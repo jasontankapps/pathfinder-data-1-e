@@ -1931,7 +1931,7 @@
 			"",
 			"When casting a spell using Sacred Geometry, first determine the effective spell level of the modified spell you are attempting to cast (calculated as normal for a spell modified by metamagic feats). You can apply any number of metamagic effects to a single spell, provided you are able to cast spells of the modified spell's effective spell level.",
 			"",
-			"| Effective Spell Level | Prime Constants |",
+			"| Effec&shy;tive Spell Level | Prime Constants |",
 			"| --- | --- |",
 			"| 1st | 3, 5, 7 |",
 			"| 2nd | 11, 13, 17 |",

@@ -462,10 +462,10 @@ const _puzzle_heel = {title: "Puzzle heel", jsx: <><h2 id="eq-misc-puzzle_heel-p
 <ScrollContainer id="eq-misc-puzzle_heel--table-0"><table>
 <thead>
 <tr>
-<th>Complexity</th>
+<th>Com&shy;plex&shy;ity</th>
 <th>Price</th>
 <th>Sleight of Hand bonus</th>
-<th>Disable Device DC</th>
+<th>Dis&shy;able Device DC</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -2290,8 +2290,8 @@ const _telescope_x10 = {title: "Telescope (&times;10)", jsx: <><h2 id="eq-misc-t
 <ScrollContainer id="eq-misc-telescope_x10--table-0"><table>
 <thead>
 <tr>
-<th>Magnification</th>
-<th>Circumstance Bonus</th>
+<th>Mag&shy;ni&shy;fi&shy;ca&shy;tion</th>
+<th>Cir&shy;cum&shy;stance Bonus</th>
 </tr>
 </thead>
 <tbody><tr>

@@ -127,7 +127,7 @@ const _black_market_rules = {title: "Black Market Rules", parent_topics: ["speci
 <td>16,000 gp</td>
 </tr>
 <tr>
-<td>Underbelly</td>
+<td>Under&shy;belly</td>
 <td>401-1,200</td>
 <td>20</td>
 <td>+1</td>
@@ -136,7 +136,7 @@ const _black_market_rules = {title: "Black Market Rules", parent_topics: ["speci
 <td>35,000 gp</td>
 </tr>
 <tr>
-<td>Underground</td>
+<td>Under&shy;ground</td>
 <td>1,201-4,000</td>
 <td>25</td>
 <td>+2</td>
@@ -145,7 +145,7 @@ const _black_market_rules = {title: "Black Market Rules", parent_topics: ["speci
 <td>75,000 gp</td>
 </tr>
 <tr>
-<td>Underworld</td>
+<td>Under&shy;world</td>
 <td>4,001 or more</td>
 <td>30</td>
 <td>+2</td>
@@ -191,7 +191,7 @@ const _black_market_rules = {title: "Black Market Rules", parent_topics: ["speci
 <td>5th</td>
 </tr>
 <tr>
-<td>Underbelly</td>
+<td>Under&shy;belly</td>
 <td>8,000 gp</td>
 <td>4d4 items</td>
 <td>3d4 items</td>
@@ -199,7 +199,7 @@ const _black_market_rules = {title: "Black Market Rules", parent_topics: ["speci
 <td>6th</td>
 </tr>
 <tr>
-<td>Underground</td>
+<td>Under&shy;ground</td>
 <td>16,000 gp</td>
 <td><sup><InnerLink showBacklink="backlink-rule-black_market_rules-ref-A-1" id="rule-black_market_rules-ref-A-1" data-hash-target to="rule-black_market_rules-A">1</InnerLink></sup></td>
 <td>4d4 items</td>
@@ -207,7 +207,7 @@ const _black_market_rules = {title: "Black Market Rules", parent_topics: ["speci
 <td>7th</td>
 </tr>
 <tr>
-<td>Underworld</td>
+<td>Under&shy;world</td>
 <td>32,000 gp</td>
 <td><sup><InnerLink showBacklink="backlink-rule-black_market_rules-ref-A-2" id="rule-black_market_rules-ref-A-2" data-hash-target to="rule-black_market_rules-A">1</InnerLink></sup></td>
 <td><sup><InnerLink showBacklink="backlink-rule-black_market_rules-ref-A-3" id="rule-black_market_rules-ref-A-3" data-hash-target to="rule-black_market_rules-A">1</InnerLink></sup></td>

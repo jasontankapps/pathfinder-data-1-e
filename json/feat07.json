@@ -522,7 +522,7 @@
 			"",
 			"| Item | Craft Skill | Craft DC |",
 			"| --- | --- | --- |",
-			"| A weapon with the fragile special quality | Weapon or Bow | Normal DC -5 |",
+			"| A weapon with the *fragile* special quality | Weapon or Bow | Normal DC -5 |",
 			"| One-handed firearm | Firearm | 20 |",
 			"| Two-handed firearm | Firearm | 20 |",
 			"| Siege firearm, heavy | Firearm | 25 |",

@@ -278,7 +278,7 @@ const _vile_leadership = {title: "Vile Leadership", jsx: <><h2 id="feat-vile_lea
 <ScrollContainer id="feat-vile_leadership--table-0"><table>
 <thead>
 <tr>
-<th>Leader's Reputation</th>
+<th>Leader's Repu&shy;tation</th>
 <th>Modifier</th>
 </tr>
 </thead>

@@ -507,7 +507,7 @@ const _favored_terrain = {title: "Favored Terrain", jsx: <><p><strong>Sources</s
 <td>Swamp</td>
 </tr>
 <tr>
-<td>Underground (caves and dungeons)</td>
+<td>Under&shy;ground (caves and dungeons)</td>
 </tr>
 <tr>
 <td>Urban (buildings, streets, and sewers)</td>

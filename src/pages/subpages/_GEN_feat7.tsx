@@ -199,7 +199,7 @@ const _field_repair = {title: "Field Repair", jsx: <><h2 id="feat-field_repair-f
 </tr>
 </thead>
 <tbody><tr>
-<td>A weapon with the fragile special quality</td>
+<td>A weapon with the <em>fragile</em> special quality</td>
 <td>Weapon or Bow</td>
 <td>Normal DC -5</td>
 </tr>

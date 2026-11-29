@@ -1563,7 +1563,7 @@ const _sentinel = {title: "Sentinel", jsx: <><h2 id="pclass-sentinel-sentinel">S
 <ScrollContainer id="pclass-sentinel--table-1"><table>
 <thead>
 <tr>
-<th>Chosen Deity's Alignment</th>
+<th>Chosen Deity's Align&shy;ment</th>
 <th>Damage Reduction</th>
 </tr>
 </thead>

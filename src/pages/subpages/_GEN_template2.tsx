@@ -219,7 +219,7 @@ const _frostfallen_creature = {title: "Frostfallen Creature", jsx: <><div style=
 <ScrollContainer id="template-frostfallen_creature--table-0"><table>
 <thead>
 <tr>
-<th>Frostfallen Creature Hit Dice</th>
+<th>Frost&shy;fallen Crea&shy;ture Hit Dice</th>
 <th>Cold Damage</th>
 </tr>
 </thead>
@@ -552,11 +552,11 @@ const _guardian_spirit = {title: "Guardian Spirit", jsx: <><div style={{clear:"b
 <ScrollContainer id="template-guardian_spirit--table-0"><table>
 <thead>
 <tr>
-<th>Conjuration Spell Level</th>
+<th>Con&shy;jur&shy;ation Spell Level</th>
 <th>CR</th>
 <th>Armor Class</th>
 <th>Hit Dice</th>
-<th>Ability Scores</th>
+<th>Ab&shy;ili&shy;ty Scores</th>
 <th>Special</th>
 </tr>
 </thead>
@@ -1107,7 +1107,7 @@ const _hellbound_creature = {title: "Hellbound Creature", jsx: <><div style={{cl
 <ScrollContainer id="template-hellbound_creature--table-0"><table>
 <thead>
 <tr>
-<th>Hellbound Creature HD</th>
+<th>Hell&shy;bound Crea&shy;ture HD</th>
 <th>Devil</th>
 <th>Spell Level</th>
 </tr>

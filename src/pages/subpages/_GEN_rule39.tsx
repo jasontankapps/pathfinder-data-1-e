@@ -23,13 +23,13 @@ const _alternate_crafting_rules = {title: "Alternate Crafting Rules", parent_top
 <ScrollContainer id="rule-alternate_crafting_rules--table-0"><table>
 <thead>
 <tr>
-<th>Crafting Difficulty</th>
+<th>Crafting Diffi&shy;culty</th>
 <th>Craft DC</th>
 <th>Base Progress per Day</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>Extremely simple</td>
+<td>Extreme&shy;ly simple</td>
 <td>DC 5</td>
 <td>5 sp</td>
 </tr>
@@ -54,12 +54,12 @@ const _alternate_crafting_rules = {title: "Alternate Crafting Rules", parent_top
 <td>8 gp</td>
 </tr>
 <tr>
-<td>Very intricate</td>
+<td>Very intri&shy;cate</td>
 <td>DC 30</td>
 <td>16 gp</td>
 </tr>
 <tr>
-<td>Extremely intricate</td>
+<td>Extreme&shy;ly intri&shy;cate</td>
 <td>DC 35</td>
 <td>32 gp</td>
 </tr>
@@ -134,7 +134,7 @@ const _supervising_helpers = {title: "Supervising Helpers", parent_topics: ["opt
 <th>Craft Bonus</th>
 <th>Cost to Hire per Day</th>
 <th>Cost to Hire per Week</th>
-<th>Settlement Size</th>
+<th>Settle&shy;ment Size</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -205,7 +205,7 @@ const _special_raw_materials = {title: "Special Raw Materials", parent_topics: [
 <ScrollContainer id="rule-special_raw_materials--table-0"><table>
 <thead>
 <tr>
-<th>Special Raw Materials (1 lb.)</th>
+<th>Special Raw Mater&shy;ials (1 lb.)</th>
 <th>Easily Worked</th>
 <th>Flawless</th>
 <th>Malleable</th>
@@ -424,10 +424,10 @@ const _setting_up_shop = {title: "Setting Up Shop", parent_topics: ["optional_sk
 <ScrollContainer id="rule-setting_up_shop--table-0"><table>
 <thead>
 <tr>
-<th>Business Size</th>
+<th>Busi&shy;ness Size</th>
 <th>Labor Factor</th>
-<th>Minimum Employees</th>
-<th>Maximum Employees</th>
+<th>Min&shy;imum Employ&shy;ees</th>
+<th>Max&shy;imum Employ&shy;ees</th>
 <th>Setup Time</th>
 <th>Initial/Upgrade Cost</th>
 <th>Monthly Profits Factor</th>
@@ -537,12 +537,12 @@ const _skill_changes = {title: "Skill Changes", parent_topics: ["optional_skill_
 <ScrollContainer id="rule-skill_changes--table-0"><table>
 <thead>
 <tr>
-<th>Adventuring Skills</th>
-<th>Background Skills</th>
+<th>Adven&shy;turing Skills</th>
+<th>Back&shy;ground Skills</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>Acrobatics</td>
+<td>Acro&shy;batics</td>
 <td>Appraise</td>
 </tr>
 <tr>
@@ -559,11 +559,11 @@ const _skill_changes = {title: "Skill Changes", parent_topics: ["optional_skill_
 </tr>
 <tr>
 <td>Disable Device</td>
-<td>Knowledge (engineering)</td>
+<td>Knowledge (engin&shy;eering)</td>
 </tr>
 <tr>
 <td>Disguise</td>
-<td>Knowledge (geography)</td>
+<td>Knowledge (geo&shy;graphy)</td>
 </tr>
 <tr>
 <td>Escape Artist</td>
@@ -578,7 +578,7 @@ const _skill_changes = {title: "Skill Changes", parent_topics: ["optional_skill_
 <td>Linguistics</td>
 </tr>
 <tr>
-<td>Intimidate</td>
+<td>Intimi&shy;date</td>
 <td>Lore</td>
 </tr>
 <tr>
@@ -586,7 +586,7 @@ const _skill_changes = {title: "Skill Changes", parent_topics: ["optional_skill_
 <td>Perform</td>
 </tr>
 <tr>
-<td>Knowledge (dungeoneering)</td>
+<td>Knowledge (dungeon&shy;eering)</td>
 <td>Profession</td>
 </tr>
 <tr>
@@ -745,8 +745,8 @@ const _lore_int = {title: "Lore", parent_topics: ["optional_skill_changes","back
 <ScrollContainer id="rule-lore_int--table-0"><table>
 <thead>
 <tr>
-<th>Appropriate Lore Skills</th>
-<th>Inappropriate Choices</th>
+<th>Appro&shy;pri&shy;ate Lore Skills</th>
+<th>In&shy;appro&shy;pri&shy;ate Choices</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -1765,7 +1765,7 @@ const _consolidated_skills = {title: "Consolidated Skills", parent_topics: ["opt
 <thead>
 <tr>
 <th>Core Skill</th>
-<th>Consolidated Skill</th>
+<th>Consol&shy;idated Skill</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -2882,8 +2882,8 @@ const _impress_audiences = {title: "Impress Audiences", parent_topics: ["optiona
 <ScrollContainer id="rule-impress_audiences--table-0"><table>
 <thead>
 <tr>
-<th>Performance Quality</th>
-<th>Performance DC</th>
+<th>Per&shy;for&shy;mance Qua&shy;lity</th>
+<th>Per&shy;for&shy;mance DC</th>
 <th>Money Earned</th>
 </tr>
 </thead>

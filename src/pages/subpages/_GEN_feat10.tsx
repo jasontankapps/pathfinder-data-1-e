@@ -98,7 +98,7 @@ const _leadership = {hasJL:true,title: "Leadership", jsx: <><div className="jump
 <ScrollContainer id="feat-leadership--table-0"><table>
 <thead>
 <tr>
-<th>Leadership Score</th>
+<th>Leader&shy;ship Score</th>
 <th>Cohort Level</th>
 <th>1st</th>
 <th>2nd</th>
@@ -363,7 +363,7 @@ const _leadership = {hasJL:true,title: "Leadership", jsx: <><div className="jump
 <ScrollContainer id="feat-leadership--table-1"><table>
 <thead>
 <tr>
-<th>Leader's Reputation</th>
+<th>Leader's Repu&shy;tation</th>
 <th>Modifier</th>
 </tr>
 </thead>

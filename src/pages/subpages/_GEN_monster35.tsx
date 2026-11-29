@@ -334,7 +334,7 @@ const _manticore = {title: "Manticore", jsx: <><p><em>This creature has a vaguel
 <ScrollContainer id="monster-manticore--table-0"><table>
 <thead>
 <tr>
-<th>Manticore's Mate</th>
+<th>Manti&shy;core's Mate</th>
 <th>Offspring</th>
 </tr>
 </thead>

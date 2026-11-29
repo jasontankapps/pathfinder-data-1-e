@@ -58,8 +58,8 @@ const _dermal_plating_mark_i = {title: "Dermal Plating (mark I)", jsx: <><h2 id=
 <thead>
 <tr>
 <th>Plating</th>
-<th>Enhancement</th>
-<th>Implantation</th>
+<th>En&shy;hance&shy;ment</th>
+<th>Im&shy;plan&shy;tation</th>
 <th>Install</th>
 </tr>
 </thead>
@@ -103,9 +103,9 @@ const _cyberfiber_muscles_mark_i = {title: "Cyberfiber Muscles (mark I)", jsx: <
 <ScrollContainer id="tech-cyber-cyberfiber_muscles_mark_i--table-0"><table>
 <thead>
 <tr>
-<th>Cyberfiber</th>
-<th>Enhancement</th>
-<th>Implantation</th>
+<th>Cyber&shy;fiber</th>
+<th>En&shy;hance&shy;ment</th>
+<th>Implan&shy;ta&shy;tion</th>
 <th>Install</th>
 </tr>
 </thead>
@@ -138,8 +138,8 @@ const _thoracic_nanite_chamber_mark_i = {title: "Thoracic Nanite Chamber (mark I
 <thead>
 <tr>
 <th>Chamber</th>
-<th>Enhancement</th>
-<th>Implantation</th>
+<th>En&shy;hance&shy;ment</th>
+<th>Im&shy;plan&shy;ta&shy;tion</th>
 <th>Install</th>
 </tr>
 </thead>
@@ -172,8 +172,8 @@ const _wirejack_tendons_mark_i = {title: "Wirejack Tendons (mark I)", jsx: <><h2
 <thead>
 <tr>
 <th>Wirejack</th>
-<th>Enhancement</th>
-<th>Implantation</th>
+<th>En&shy;hance&shy;ment</th>
+<th>Im&shy;plan&shy;ta&shy;tion</th>
 <th>Install</th>
 </tr>
 </thead>

@@ -694,7 +694,7 @@ const _sacred_geometry = {title: "Sacred Geometry", jsx: <><h2 id="feat-sacred_g
 <ScrollContainer id="feat-sacred_geometry--table-0"><table>
 <thead>
 <tr>
-<th>Effective Spell Level</th>
+<th>Effec&shy;tive Spell Level</th>
 <th>Prime Constants</th>
 </tr>
 </thead>
