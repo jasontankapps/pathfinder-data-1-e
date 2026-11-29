@@ -982,7 +982,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 				<table><tbody>
 					<tr>
 						<th id={id + "-construct"} className="hl">Construction</th>
-						<td headers={id + "-construct"}><b>Craft DC</b> {c}; <b>Cost</b> {
+						<td headers={id + "-construct"}><b className="hl">Craft DC</b> {c}; <b className="hl">Cost</b> {
 							v ? p : translateGp(Number(p))
 						};<br />{r}</td>
 					</tr>
@@ -1173,6 +1173,10 @@ interface TabularProps extends BaseProps {
 const Tabular: FC<TabularProps> = (props) => {
 	const {format, id, ...others} = props;
 	const cId = useContext(IdContext) + "-Tabular-" + format + (id ? "-" + id : "");
+	const object = FormatObject[format];
+	if(!object) {
+		return <p><strong>ERROR unknown &lt;Tabular&gt; format.</strong></p>;
+	}
 	const {required, possiblyRequired, formatter, className, postFormatter} = FormatObject[format];
 	if(
 		!required.every(x => others[x] !== undefined)
