@@ -2023,7 +2023,7 @@
 			"",
 			"@I-info Although most *nostalgia oil* is mixed to benefit only Pathfinder agents, other mixtures might be created to benefit only members of another clan, neighborhood, or organization.",
 			"",
-			"**Construction:** Craft (alchemy) DC 25"
+			"::tabular{format=craftalch a=25}"
 		]
 	},
 	"nurse": {

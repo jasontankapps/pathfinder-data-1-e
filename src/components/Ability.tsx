@@ -1,10 +1,11 @@
 import { FC, PropsWithChildren, useContext } from 'react';
 import { IdContext } from './contexts';
+import { IconType } from './getIcon';
 import Icons from './Icons';
 
 interface AbilityProps {
 	id: string
-	icon: string[]
+	icon: IconType[]
 	extraClasses?: string
 }
 

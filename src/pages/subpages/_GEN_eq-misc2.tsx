@@ -400,7 +400,7 @@ const _gabion = {title: "Gabion", jsx: <><h2 id="eq-misc-gabion-gabion">Gabion</
 <p>This tough wickerwork cylinder is typically 3 feet tall and 2 feet wide. It has no top or bottom, and can be filled with about 10 cubic feet of earth, stone, or other heavy materials while standing upright to provide substantial <Link to="/rule/cover">cover</Link>.</p>
 <p>Filling a gabion with earth using a shovel generally requires 4 minutes of work for a Medium character or 8 minutes of work for a Small character. One gabion provides cover for a Small character and might provide partial cover for a Medium character, at the GM's discretion. Two gabions together can provide cover to a Medium character, although if they aren't stacked atop each other, they can form only a low obstacle depending on the character's height.</p>
 <p>Gabions can be made of different materials, but the type described here is one of the most common varieties.</p>
-<p><strong>Construction:</strong> Craft (traps) DC 10</p>
+<Tabular format="craft" a="10" b="traps" />
 </>};
 const _galley = {title: "Galley", jsx: <><h2 id="eq-misc-galley-galley">Galley</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 87</Link>, <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 159</Link>  </p>
@@ -1217,14 +1217,14 @@ const _iniquitous_panacea = {title: "Iniquitous panacea", jsx: <><h2 id="eq-misc
 <p>Although it's often packaged and sold as a cure-all, this nefarious snake-oil concoction temporarily weakens the immune system of whoever consumes it, accelerating the rate at which the drinker suffers from a contracted poison or disease.</p>
 <p><Icons id="eq-misc-iniquitous_panacea-down-icons" wrapper="prefixIcon" list={["down"]} /> Consuming the <em>iniquitous panacea</em> while suffering the effects of a disease or poison increases the DCs of the imbiber's next three Fortitude saving throws against the disease or poison by 2 and halves the remaining onset time of any contracted diseases or poisons that have not yet taken effect; these effects wear off after 24 hours.</p>
 <p>An <em>iniquitous panacea</em> has no effect on creatures that have not contracted a disease or a poison.</p>
-<p><strong>Construction</strong> Craft (alchemy) DC 15</p>
+<Tabular format="craftalc" a="15" />
 </>};
 const _ink_of_stolen_secrets = {title: "Ink of stolen secrets", jsx: <><h2 id="eq-misc-ink_of_stolen_secrets-ink-of-stolen-secrets">Ink of stolen secrets</h2>
 <p><strong>Sources</strong> <Link to="/source/antiheros_handbook">Antihero's Handbook pg. 28</Link>  </p>
 <Tabular format="misc" a="50" b="1" d="atool" />
 <p><Icons id="eq-misc-ink_of_stolen_secrets-magic-icons" wrapper="prefixIcon" list={["magic"]} /> This alchemically concocted black ink can be attuned to a standard sheet of parchment. Anything inscribed using the ink (anywhere on the same plane of existence) appears on the attuned parchment in a sparkling blue script that lasts 1 hour.</p>
 <p>There is enough ink in one vial to fill one sheet of parchment. The ink cannot duplicate any written magical effects, such as a <Link to="/spell/symbol_of_death">symbol of death</Link> (as per the spell of the same name).</p>
-<p><strong>Construction</strong> Craft (alchemy) DC 15</p>
+<Tabular format="craftalch" a="15" />
 </>};
 const _ink_black = {title: "Ink, black", jsx: <><h2 id="eq-misc-ink_black-ink-black">Ink, black</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 57</Link>, <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 158</Link>  </p>

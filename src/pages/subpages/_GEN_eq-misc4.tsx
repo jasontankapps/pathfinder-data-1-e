@@ -911,7 +911,7 @@ const _nostalgia_oil = {title: "Nostalgia oil", jsx: <><h2 id="eq-misc-nostalgia
 <p><Icons id="eq-misc-nostalgia_oil-splash-icons" wrapper="prefixIcon" list={["splash"]} /> <em>Nostalgia oil</em> can also be <Link to="/rule/throw_splash_weapon">thrown as a splash weapon</Link>, extending its benefits for 1 hour to any Pathfinder struck with a direct hit.</p>
 <p><Icons id="eq-misc-nostalgia_oil-aura-icons" wrapper="prefixIcon" list={["aura"]} /> Alternatively, a creature can mix it with a pint of lantern <Link to="/eq-misc/oil">oil</Link> or piece of <Link to="/eq-misc/incense">incense</Link>, which grants half the <em>nostalgia oil's</em> benefits to all Pathfinders within 20 feet of the lantern or censor for 1 hour; any strong wind (21+ mph) dissipates the aroma for 1 minute.</p>
 <p><Icons id="eq-misc-nostalgia_oil-info-icons" wrapper="prefixIcon" list={["info"]} /> Although most <em>nostalgia oil</em> is mixed to benefit only Pathfinder agents, other mixtures might be created to benefit only members of another clan, neighborhood, or organization.</p>
-<p><strong>Construction:</strong> Craft (alchemy) DC 25</p>
+<Tabular format="craftalch" a="25" />
 </>};
 const _nurse = {title: "Nurse", jsx: <><h2 id="eq-misc-nurse-nurse">Nurse</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 99</Link>  </p>

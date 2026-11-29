@@ -917,7 +917,7 @@
 			"",
 			"Gabions can be made of different materials, but the type described here is one of the most common varieties.",
 			"",
-			"**Construction:** Craft (traps) DC 10"
+			"::tabular{format=craft a=10 b=traps}"
 		]
 	},
 	"galley": {
@@ -2827,7 +2827,7 @@
 			"",
 			"An *iniquitous panacea* has no effect on creatures that have not contracted a disease or a poison.",
 			"",
-			"**Construction** Craft (alchemy) DC 15"
+			"::tabular{format=craftalc a=15}"
 		]
 	},
 	"ink_of_stolen_secrets": {
@@ -2842,7 +2842,7 @@
 			"",
 			"There is enough ink in one vial to fill one sheet of parchment. The ink cannot duplicate any written magical effects, such as a ‹spell/symbol of death› (as per the spell of the same name).",
 			"",
-			"**Construction** Craft (alchemy) DC 15"
+			"::tabular{format=craftalch a=15}"
 		]
 	},
 	"ink_black": {
