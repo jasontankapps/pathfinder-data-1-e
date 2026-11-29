@@ -989,6 +989,178 @@ const FormatObject: { [x: string]: FormatProps } = {
 				</tbody></table>
 			);
 		}
+	},
+	techslot: {
+		required: [ "s" ],
+		// slot price weight capacity install usage implantation type/prof/dmg/dmg type/critical/range
+		/*
+		-ps (2)
+		-psw (11)
+		-psw cu (45)
+		-psw im (13)
+		-sw (1)
+		-sw cu (9)
+		-sw cu im (1)
+		-sw cu tfdgxr (1)
+		-sw cu taeylz (1)
+		*/
+		possiblyRequired: [
+			["p"],
+			["p", "w"],
+			["p", "w", "c", "u"],
+			["p", "w", "i", "m"],
+			["w"],
+			["w", "c", "u"],
+			["w", "c", "u", "i", "m"],
+			["w", "c", "u", "t", "f", "d", "g", "x", "r"],
+			["w", "c", "u", "t", "a", "e", "y", "l", "z"]
+		],
+		className: "startAlign spiky",
+		formatter: (props) => {
+			const {id, v, s, p, w, c, i, u, m, t, f, d, g, x, r, a, e, y, l, z} = props;
+			// p=cost
+			//     v=verbatim flag
+			// s=slot
+			// w=weight
+			// c=capacity
+			// i=install dc
+			// m=implantation
+			// t=type
+			// f=proficiency
+			// d=damage
+			// g=damage type
+			// x=critical
+			// r=range
+			// a=AC bonus
+			// e=max dex bonus
+			// y=armor check penalty
+			// l=arcane spell failure chance
+			// z=speed
+			const nW = Number(w);
+			return (
+				<table><tbody>
+					{/*Price -- only on solo line when a 'weight' line is there to interfere*/
+					(p && w) ? (<>
+						<tr>
+							<th scope="row" className="hl">Price</th>
+							<td colSpan={3}>{v ? p : translateGp(Number(p) || 0)}</td>
+						</tr>
+					</>) : (/*Price, Slot*/ p ? /*No need to check w again!*/ (
+						<tr>
+							<th id={id + "-cap"} className="hl">Price</th>
+							<td headers={id + "-cap"}>{v ? p : translateGp(Number(p) || 0)}</td>
+							<th id={id + "-usage"} className="hl">Slot</th>
+							<td headers={id + "-usage"}>{s}</td>
+						</tr>
+					) : <></>)}
+					{/*Slot, Weight*/
+					(w && s) ? (
+						<tr>
+							<th id={id + "-slot"} className="hl">Slot</th>
+							<td headers={id + "-slot"}>{s}</td>
+							<th id={id + "-weight"} className="hl">Weight</th>
+							<td headers={id + "-weight"}>{
+								nW ? translateWeight(nW) + ` lb${nW <= 1 ? "" : "s"}.` : <>&mdash;</>
+							}</td>
+						</tr>
+					) : <></>}
+					{/*Capacity, Usage*/
+					(c && u) ? (
+						<tr>
+							<th id={id + "-cap"}>Capacity</th>
+							<td headers={id + "-cap"}>{c === "x" ? <>&mdash;</> : c}</td>
+							<th id={id + "-usage"}>Usage</th>
+							<td headers={id + "-usage"}>{u === "x" ? <>&mdash;</> : u}</td>
+						</tr>
+					) : <></>}
+					{/*Install,Implanation*/
+					(i && m) ? (
+						<tr>
+							<th id={id + "-install"}>Install DC</th>
+							<td headers={id + "-install"}>{i === "x" ? <>&mdash;</> : i}</td>
+							<th id={id + "-imp"}>Implantation</th>
+							<td headers={id + "-imp"}>{m === "x" ? <>&mdash;</> : m}</td>
+						</tr>
+					) : <></>}
+					{/*Type,Proficiency,Damage,Damage Type,Critical*/
+					(t && f && d && g && x) ? (<>
+						<tr>
+							<th id={id + "-dmg"} className="hl">Damage</th>
+							<td headers={id + "-dmg"}>{d}</td>
+							<th id={id + "-dmgtype"}>Dmg Type</th>
+							<td headers={id + "-dmgtype"}>{g}</td>
+						</tr>
+						<tr>
+							<th id={id + "-crit"}>Critical</th>
+							<td headers={id + "-crit"}>{x}</td>
+							<th id={id + "-range"} className="hl">Range</th>
+							<td headers={id + "-range"}>{r} ft.</td>
+						</tr>
+					</>) : <></>}
+					{/*Type,AC,MaxDex,ACP,ASFC%,Speed30/20*/
+					(t && a && e && y && l && z) ? (
+						<tr>
+							<th id={id + "-ac"} className="hl">Armor Bonus</th>
+							<td headers={id + "-ac"}><b>+{a}</b></td>
+							<th id={id + "-act"}>Armor Type</th>
+							<td headers={id + "-act"}>{t}</td>
+						</tr>
+					) : <></>}
+				</tbody></table>
+			);
+		},
+		postFormatter: props => {
+			const {t,f,e,y,l,z} = props;
+			// t=type
+			// f=proficiency
+			// e=max dex bonus
+			// y=armor check penalty
+			// l=arcane spell failure chance
+			// z=speed
+			return (t && f) ? (
+				<ul>
+					<li><b>Type:</b> {t}</li>
+					<li><b>Proficiency:</b> {f}</li>
+				</ul>
+			) : ((e && y && l && z) ? (
+				<ul>
+					<li><b>Max Dex Bonus:</b> +{e}</li>
+					<li><b>Armor Check Penalty:</b> -{y}</li>
+					<li><b>Arcane Spell Failure Chance:</b> {l}%</li>
+					<li><b>Speed 30ft/20ft:</b> {z}</li>
+				</ul>
+			) : <></>);
+		}
+	},
+	techgenerator: {
+		required: ["y","f","h","p","e","r"],
+		className: "startAlign spiky",
+		formatter: (props) => {
+			const {id, y,f,h,p,e,r} = props;
+			// y=yield,f=fort,h=hardness,p=hp,e=explosion,r=perception penalty
+			return (
+				<table><tbody>
+					<tr>
+						<th id={id + "-yield"} className="hl">Yield</th>
+						<td headers={id + "-yield"} colSpan={2}>{y}</td>
+						<th id={id + "-ppen"} className="hl" colSpan={2}>Per&shy;cep&shy;tion Penalty</th>
+						<td headers={id + "-ppen"}>{r === "0" ? "+" : "-"}{r}</td>
+					</tr>
+					<tr>
+						<th id={id + "-fort"} className="hl">Fort</th>
+						<td headers={id + "-fort"}>+{f}</td>
+						<th id={id + "-hard"} className="hl">Hard&shy;ness</th>
+						<td headers={id + "-hard"}>{h}</td>
+						<th id={id + "hp"} className="hl">hp</th>
+						<td headers={id + "-hp"}>{p}</td>
+					</tr>
+					<tr>
+						<th scope="row" className="hl">Ex&shy;plo&shy;sion</th>
+						<td colSpan={5}>{e}</td>
+					</tr>
+				</tbody></table>
+			);
+		}
 	}
 };
 
