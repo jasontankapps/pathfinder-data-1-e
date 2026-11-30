@@ -1,247 +1,348 @@
 import {IonRippleEffect} from '@ionic/react';
 import Link from '../../components/Link';
+import Pair from '../../components/AbPair';
+import Ability from '../../components/Ability';
 import ScrollContainer from '../../components/ScrollContainer';
+import Tabular from '../../components/Tabular';
+import Icons from '../../components/Icons';
 const _not_found = {title: "Unknown", jsx: <><h2 id="tech-misc-not_found-error">Error</h2>
 <p>Unable to find the requested technological equipment.</p>
 </>};
 const _access_card_brown = {title: "Access Card (brown)", jsx: <><h2 id="tech-misc-access_card_brown-access-card">Access card</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 39</Link><br/><strong>Price</strong> 10 gp (black), 360 gp (blue), 3 gp (brown), 90 gp (gray), 160 gp (green), 490 gp (orange), 1,000 gp (prismatic), 250 gp (red), 40 gp (white)<br/><strong>Slot</strong> none; <strong>Weight</strong> &mdash; (all)<br/><strong>Capacity</strong> -; <strong>Usage</strong> -</p>
-<h3 id="tech-misc-access_card_brown-construction">Construction</h3>
-<p><strong>Craft DC</strong> 16 (black), DC 21 (blue), DC 15 (brown), DC 18 (gray), DC 19 (green), DC 22 (orange), DC 23 (prismatic), DC 20 (red), DC 17 (white)<br/><strong>Cost</strong> 5 gp (black), 180 gp (blue), 1 gp, 5 sp (brown), 45 gp (gray), 80 gp (green), 245 gp (orange), 500 gp (prismatic), 125 gp (red), 20 gp (white)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>An access card is a small strip of stiff plastic with a colorcoded stripe on one side. Some access cards are further decorated with names or titles written in Androffan, or even photographs of long-dead crew members. An access card functions as a key - when swiped through an electronic lock (a move action), an access card unlocks any lock of its color code or a color code of a lower rating. Although access cards do not consume energy themselves, they work in only electronic locks that currently have power. Among certain societies in Numeria, access cards are also used as decorations, worn as affectations, and incorporated into ceremonial regalia.</p>
-<p>Access cards must be encoded to specific locks before they can function. Often, all of the doors in a complex are keyed to a unique set of cards that don't work on doors found in other complexes, much like a skeleton key might open all the doors in one castle but none in another. Coding an access card for specific locks requires a <Link to="/tech-misc/lock_coder_brown">lock coder</Link>. Some access cards could be worth far more than the prices listed above if they're specifically encoded to locks that protect more valuable or significant contents.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 39</Link></p>
+<Tabular format="techslot" v="v" p="3-1,000 gp (see below)" s="none" w="x" c="x" u="x" />
+<p>An access card is a small strip of stiff plastic with a color-coded stripe on one side. Some access cards are further decorated with names or titles written in Androffan, or even photographs of long-dead crew members.</p>
+<p><Icons id="tech-misc-access_card_brown-power-icons" wrapper="prefixIcon" list={["power"]} /> An access card functions as a key - when swiped through an electronic lock (a <strong className="hl">move action</strong>), an access card unlocks any lock of its <Link to="/rule/color_code">color code</Link> or a color code of a lower rating. Although access cards do not consume energy themselves, they work in only electronic locks that currently have power.</p>
+<p>Among certain societies in Numeria, access cards are also used as decorations, worn as affectations, and incorporated into ceremonial regalia.</p>
+<p><Icons id="tech-misc-access_card_brown-info-icons" wrapper="prefixIcon" list={["info"]} /> Access cards must be encoded to specific locks before they can function. Often, all of the doors in a complex are keyed to a unique set of cards that don't work on doors found in other complexes, much like a skeleton key might open all the doors in one castle but none in another.</p>
+<p><Icons id="tech-misc-access_card_brown-info-icons" wrapper="prefixIcon" list={["info"]} /> Coding an access card for specific locks requires a <Link to="/tech-misc/lock_coder_brown">lock coder</Link>. Some access cards could be worth far more than the prices listed above if they're specifically encoded to locks that protect more valuable or significant contents.</p>
+<ScrollContainer id="tech-misc-access_card_brown--table-0"><table>
+<thead>
+<tr>
+<th>Card</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Brown</td>
+<td>3 gp</td>
+</tr>
+<tr>
+<td>Black</td>
+<td>10 gp</td>
+</tr>
+<tr>
+<td>White</td>
+<td>40 gp</td>
+</tr>
+<tr>
+<td>Gray</td>
+<td>90 gp</td>
+</tr>
+<tr>
+<td>Green</td>
+<td>160 gp</td>
+</tr>
+<tr>
+<td>Red</td>
+<td>250 gp</td>
+</tr>
+<tr>
+<td>Blue</td>
+<td>360 gp</td>
+</tr>
+<tr>
+<td>Orange</td>
+<td>490 gp</td>
+</tr>
+<tr>
+<td>Prismatic</td>
+<td>1,000 gp</td>
+</tr>
+</tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>15 (brown), <strong>DC</strong> 16 (black), <strong>DC</strong> 17 (white), <strong>DC</strong> 18 (gray), <strong>DC</strong> 19 (green), <strong>DC</strong> 20 (red), <strong>DC</strong> 21 (blue), <strong>DC</strong> 22 (orange), <strong>DC</strong> 23 (prismatic)</>} p="1 gp, 5 sp (brown), 5 gp (black), 20 gp (white), 45 gp (gray), 80 gp (green), 125 gp (red), 180 gp (blue), 245 gp (orange), 500 gp (prismatic)" v="v" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _e_pick_brown = {title: "E-pick (brown)", jsx: <><h2 id="tech-misc-e_pick_brown-e-pick">E-pick</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 43</Link><br/><strong>Price</strong> 100 gp (black), 3,600 gp (blue), 30 gp (brown), 900 gp (gray), 1,600 gp (green), 4,900 gp (orange), 10,000 gp (prismatic), 2,500 gp (red), 400 gp (white)<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb. (all)<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge</p>
-<h3 id="tech-misc-e_pick_brown-construction">Construction</h3>
-<p><strong>Craft DC</strong> 24 (black), DC 29 (blue), DC 21 (brown), DC 26 (gray), DC 27 (green), DC 30 (orange), DC 31 (prismatic), DC 28 (red), DC 25 (white)<br/><strong>Cost</strong> 50 gp (black), 1,800 gp (blue), 15 gp (brown), 450 gp (gray), 800 gp (green), 2,450 gp (orange), 5,000 gp (prismatic), 1,250 gp (red), 200 gp (white)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>An e-pick (short for "electronic lock pick") is a small device that can be used to unlock and disable electronic locks and devices, much in the same way that a set of thieves' tools can be used to dismantle mechanical locks and devices. Brown e-picks allow a user to make Disable Device checks against electronic devices without penalty; those of higher ratings also grant a competence bonus (as indicated below).</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 43</Link></p>
+<Tabular format="techslot" v="v" p="30-10,000 gp (see below)" s="none" w="1" c="10" u="1 charge" />
+<p>An <em>e-pick</em> (short for "electronic lock pick") is a small device that can be used to unlock and disable electronic locks and devices, much in the same way that a set of <Link to="/eq-misc/thieves_tools">thieves' tools</Link> can be used to dismantle mechanical locks and devices. Brown e-picks allow a user to make <Link to="/skill/disable_device">Disable Device</Link> checks against electronic devices without penalty; those of higher ratings also grant a competence bonus (as indicated below).</p>
 <ScrollContainer id="tech-misc-e_pick_brown--table-0"><table>
 <thead>
 <tr>
 <th>Color</th>
+<th>Price</th>
 <th>Bonus</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>Brown</td>
+<td>30 gp</td>
 <td>+0</td>
 </tr>
 <tr>
 <td>Black</td>
+<td>100 gp</td>
 <td>+1</td>
 </tr>
 <tr>
 <td>White</td>
+<td>400 gp</td>
 <td>+2</td>
 </tr>
 <tr>
 <td>Gray</td>
+<td>900 gp</td>
 <td>+3</td>
 </tr>
 <tr>
 <td>Green</td>
+<td>1,600 gp</td>
 <td>+4</td>
 </tr>
 <tr>
 <td>Red</td>
+<td>2,500 gp</td>
 <td>+5</td>
 </tr>
 <tr>
 <td>Blue</td>
+<td>3,600 gp</td>
 <td>+6</td>
 </tr>
 <tr>
 <td>Orange</td>
+<td>4,900 gp</td>
 <td>+7</td>
 </tr>
 <tr>
 <td>Prismatic</td>
+<td>10,000 gp</td>
 <td>+10</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>21 (brown), <strong>DC</strong> 24 (black), <strong>DC</strong> 25 (white) <strong>DC</strong> 26 (gray), <strong>DC</strong> 27 (green), <strong>DC</strong> 28 (red), <strong>DC</strong> 29 (blue), <strong>DC</strong> 30 (orange), <strong>DC</strong> 31 (prismatic),</>} v="v" p="15 gp (brown),50 gp (black), 200 gp (white), 450 gp (gray), 800 gp (green), 1,250 gp (red), 1,800 gp (blue), 2,450 gp (orange), 5,000 gp (prismatic)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _lock_coder_brown = {title: "Lock Coder (brown)", jsx: <><h2 id="tech-misc-lock_coder_brown-lock-coder">Lock coder</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 49</Link><br/><strong>Price</strong> 2,000 gp (black), 72,000 gp (blue), 600 gp (brown), 18,000 gp (gray), 32,000 gp (green), 98,000 gp (orange), 200,000 gp (prismatic), 50,000 gp (red), 8,000 gp (white)<br/><strong>Slot</strong> none; <strong>Weight</strong> 5 lbs. (all)<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 10 charges</p>
-<h3 id="tech-misc-lock_coder_brown-construction">Construction</h3>
-<p><strong>Craft DC</strong> 24 (black), DC 29 (blue), DC 23 (brown), DC 26 (gray), DC 27 (green), DC 30 (orange), DC 31 (prismatic), DC 28 (red), DC 25 (white)<br/><strong>Cost</strong> 1,000 gp (black), 36,000 gp (blue), 300 gp (brown), 9,000 gp (gray), 16,000 gp (green), 49,000 gp (orange), 100,000 gp (prismatic), 25,000 gp (red), 4,000 gp (white)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A lock coder is a bulky device capable of encoding an <Link to="/tech-misc/access_card_brown">access card</Link> with the capability to open specific electronic locks of a rating equal to or lower than its own. The device can also be used to encode an electronic lock to a different color code of access, allowing it to be opened by lower-rated access cards. A lock coder can code any color access equal to or lower than its color. Encoding an access card or an electronic lock requires a successful Disable Device check as if the user were attempting to disable an electronic device. The DC to encode a lock or card to a specific color code is given on the table below (these DCs are equal to the DCs required to use Disable Device to pick the locks). It takes 1 minute to use a lock coder. The user can take 20 on this check if the lock coder isn't timeworn. An <Link to="/tech-misc/e_pick_brown">e-pick</Link> can be used with a lock coder to increase the chance of success; for locks with a higher color rating, an e-pick is all but required even for the most gifted of technicians.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 49</Link></p>
+<Tabular format="techslot" v="v" p="600-200,000 gp (see below)" s="none" w="5" c="10" u="10 charges" />
+<p>A <em>lock coder</em> is a bulky device capable of encoding an <Link to="/tech-misc/access_card_brown">access card</Link> with the capability to open specific electronic locks of a rating equal to or lower than its own. The device can also be used to encode an electronic lock to a different color code of access, allowing it to be opened by lower-rated <em>access cards.</em></p>
+<p><Icons id="tech-misc-lock_coder_brown-power-icons" wrapper="prefixIcon" list={["power"]} /> A <em>lock coder</em> can code any color access equal to or lower than its color. Encoding an <em>access card</em> or an electronic lock requires a successful <Link to="/skill/disable_device">Disable Device</Link> check as if the user were attempting to disable an electronic device. The DC to encode a lock or card to a specific color code is given on the table below (these DCs are equal to the DCs required to use Disable Device to pick the locks). It takes 1 minute to use a <em>lock coder.</em> The user can take 20 on this check if the <em>lock coder</em> isn't <Link to="/rule/timeworn">timeworn</Link>. An <Link to="/tech-misc/e_pick_brown">e-pick</Link> can be used with a <em>lock coder</em> to increase the chance of success; for locks with a higher color rating, an e-pick is all but required even for the most gifted of technicians.</p>
 <ScrollContainer id="tech-misc-lock_coder_brown--table-0"><table>
 <thead>
 <tr>
 <th>Color</th>
+<th>Price</th>
 <th>Encode</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>Brown</td>
+<td>600 gp</td>
 <td>DC 20</td>
 </tr>
 <tr>
 <td>Black</td>
+<td>2,000 gp</td>
 <td>DC 25</td>
 </tr>
 <tr>
 <td>White</td>
+<td>8,000 gp</td>
 <td>DC 30</td>
 </tr>
 <tr>
 <td>Gray</td>
+<td>18,000 gp</td>
 <td>DC 35</td>
 </tr>
 <tr>
 <td>Green</td>
+<td>32,000 gp</td>
 <td>DC 40</td>
 </tr>
 <tr>
 <td>Red</td>
+<td>50,000 gp</td>
 <td>DC 45</td>
 </tr>
 <tr>
 <td>Blue</td>
+<td>72,000 gp</td>
 <td>DC 50</td>
 </tr>
 <tr>
 <td>Orange</td>
+<td>98,000 gp</td>
 <td>DC 55</td>
 </tr>
 <tr>
 <td>Prismatic</td>
+<td>200,000 gp</td>
 <td>DC 60</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>23 (brown), <strong>DC</strong> 24 (black), <strong>DC</strong> 25 (white) <strong>DC</strong> 26 (gray), <strong>DC</strong> 27 (green), <strong>DC</strong> 28 (red), <strong>DC</strong> 29 (blue), <strong>DC</strong> 30 (orange), <strong>DC</strong> 31 (prismatic),</>} v="v" p="300 gp (brown),1,000 gp (black), 4,000 gp (white), 9,000 gp (gray), 16,000 gp (green), 25,000 gp (red), 36,000 gp (blue), 49,000 gp (orange), 100,000 gp (prismatic)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _battery = {title: "Battery", jsx: <><h2 id="tech-misc-battery-battery">Battery</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 39</Link><br/><strong>Price</strong> 100 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> -; <strong>Usage</strong> -</p>
-<h3 id="tech-misc-battery-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 50 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>Most Numerian technological items are powered by electricity. While one can use the electricity provided by a generator, these are rare, expensive, and rarely portable. It's more common and practical to charge such items with batteries. A battery looks like a small silver disk that's etched with strange lines - the people of Numeria have taken to calling batteries "silverdisks" and sometimes use them as coins. A battery contains 10 charges when full; to charge an item with a battery, one simply slips the disk-shaped device into the proper slot on the item. The battery's charge instantly fully depletes, and the item's internal capacitors fill with 10 charges as it does so. If the item had fewer than 10 open slots in its capacity, the excess charges the battery once held are lost. A battery can be kept within an object indefinitely, or it can be ejected from the object for the purposes of recharging it or storing it elsewhere without affecting the item's charge. Inserting or ejecting a battery is a move action.</p>
-<p>Placing a battery in a generator's charging slot can recharge it. However, each time a battery is recharged, there's a 20% chance that the battery is destroyed in the process. A destroyed battery is worth only 10 gp. The bulk of Numerian "silverdisks" in circulation today are destroyed batteries; one can tell a functional battery from a destroyed one by the way the circuitry seems to shimmer slightly when reflecting light. The circuitry in a charged battery glows with a soft blue radiance equal to that of a <Link to="/eq-misc/candle">candle</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 39</Link></p>
+<Tabular format="techslot" p="100" s="none" w="1" c="x" u="x" />
+<p>Most Numerian technological items are powered by electricity. While one can use the electricity provided by a <Link to="/tech-artifact/generator">generator</Link>, these are rare, expensive, and rarely portable. It's more common and practical to charge such items with batteries.</p>
+<p>A battery looks like a small silver disk that's etched with strange lines - the people of Numeria have taken to calling batteries "silverdisks" and sometimes use them as coins.</p>
+<p><Icons id="tech-misc-battery-info-icons" wrapper="prefixIcon" list={["info"]} /> A battery contains 10 charges when full; to charge an item with a battery, one simply slips the disk-shaped device into the proper slot on the item. The battery's charge instantly fully depletes, and the item's internal capacitors fill with 10 charges as it does so. If the item had fewer than 10 open slots in its capacity, the excess charges the battery once held are lost.</p>
+<p>A battery can be kept within an object indefinitely, or it can be ejected from the object for the purposes of recharging it or storing it elsewhere without affecting the item's charge. Inserting or ejecting a battery is a <strong className="hl">move action</strong>.</p>
+<p><Icons id="tech-misc-battery-warning-icons" wrapper="prefixIcon" list={["warning"]} /> Placing a battery in a generator's charging slot can recharge it. However, each time a battery is recharged, there's a 20% chance that the battery is destroyed in the process. A destroyed battery is worth only 10 gp.</p>
+<p>The bulk of Numerian "silverdisks" in circulation today are destroyed batteries; one can tell a functional battery from a destroyed one by the way the circuitry seems to shimmer slightly when reflecting light. The circuitry in a charged battery glows with a soft blue radiance equal to that of a <Link to="/eq-misc/candle">candle</Link>.</p>
+<Tabular format="techcraft" p="50" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _power_cable = {title: "Power cable", jsx: <><h2 id="tech-misc-power_cable-power-cable">Power cable</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 51</Link><br/><strong>Price</strong> 500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> -; <strong>Usage</strong> -</p>
-<h3 id="tech-misc-power_cable-construction">Construction</h3>
-<p><strong>Craft DC</strong> 20; <strong>Cost</strong> 250 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A power cable is a short length of flexible cord (typically no more than 5 feet long) that can be used to attach a technological device to a <Link to="/tech-artifact/power_generator">power generator</Link>. It takes a move action to attach a cable to a generator or a device - thus, it takes a full round to fully connect the two together. Once connected, the item draws power from the generator rather than from its internal battery stores. If an item can be recharged, it automatically replenishes its missing charges from the generator (up to the generator's available yield for that hour). This process is instantaneous.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 51</Link></p>
+<Tabular format="techslot" p="500" s="none" w="1" c="x" u="x" />
+<p>A power cable is a short length of flexible cord (typically no more than 5 feet long) that can be used to attach a technological device to a <Link to="/tech-artifact/power_generator">power generator</Link>.</p>
+<p><Icons id="tech-misc-power_cable-info-icons" wrapper="prefixIcon" list={["info"]} /> It takes a <strong className="hl">move action</strong> to attach a cable to a generator or a device - thus, it takes a full round to fully connect the two together. Once connected, the item draws power from the generator rather than from its internal battery stores. If an item can be recharged, it automatically replenishes its missing charges from the generator (up to the generator's available yield for that hour). This process is instantaneous.</p>
+<Tabular format="techcraft" p="250" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _power_receiver = {title: "Power receiver", jsx: <><h2 id="tech-misc-power_receiver-power-receiver">Power receiver</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 51</Link><br/><strong>Price</strong> 5,000 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> -; <strong>Usage</strong> -</p>
-<h3 id="tech-misc-power_receiver-construction">Construction</h3>
-<p><strong>Craft DC</strong> 30; <strong>Cost</strong> 2,500 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A power receiver is a device that attaches to any technological item's battery slot. The power receiver is then set to the same frequency as a nearby <Link to="/tech-artifact/power_generator">power generator</Link> capable of broadcasting power, after which the device draws power from the generator as if it were attached via a <Link to="/tech-misc/power_cable">power cable</Link>. The generator determines the range at which the device can draw power; this <Link to="/misc/signal">signal</Link> can be enhanced by a <Link to="/tech-misc/signal_booster">signal booster</Link> or blocked by a <Link to="/tech-misc/signal_jammer">signal jammer</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 51</Link></p>
+<Tabular format="techslot" p="5000" s="none" w="1" c="x" u="x" />
+<p>A <em>power receiver</em> is a device that attaches to any technological item's battery slot. The <em>power receiver</em> is then set to the same frequency as a nearby <Link to="/tech-artifact/power_generator">power generator</Link> capable of broadcasting power, after which the device draws power from the generator as if it were attached via a <Link to="/tech-misc/power_cable">power cable</Link>. The generator determines the range at which the device can draw power; this <Link to="/misc/signal">signal</Link> can be enhanced by a <Link to="/tech-misc/signal_booster">signal booster</Link> or blocked by a <Link to="/tech-misc/signal_jammer">signal jammer</Link>.</p>
+<Tabular format="techcraft" p="2500" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _cylex = {title: "Cylex", jsx: <><h2 id="tech-misc-cylex-cylex">Cylex</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 43</Link><br/><strong>Price</strong> 3,600 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> -; <strong>Usage</strong> disposable</p>
-<h3 id="tech-misc-cylex-construction">Construction</h3>
-<p><strong>Craft DC</strong> 26; <strong>Cost</strong> 1,800 gp<br/><Link to="/feat/craft_technological_arms_and_armor">Craft Technological Arms and Armor</Link>, <Link to="/rule/crafting_laboratories">military lab</Link></p>
-<p>Cylex is an exceptionally stable form of explosive that can be shaped at room temperature, like soft clay. Neon green in color, a single charge of cylex can be triggered to explode by using a <Link to="/tech-misc/detonator">detonator</Link> or applying 10 or more points of electricity damage to it in a single action. When detonated, a single use of cylex explodes in a 40-foot-radius <Link to="/misc/spread">spread</Link> and deals 6d6 points of bludgeoning damage and 6d6 points of fire damage to all creatures and objects in the area of effect. A successful DC 17 Reflex saving throw halves the damage.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 43</Link></p>
+<Tabular format="techslot" p="3600" s="none" w="1" c="x" u="disposable" />
+<p>Cylex is an exceptionally stable form of explosive that can be shaped at room temperature, like soft clay. Neon green in color, a single charge of cylex can be triggered to explode by using a <Link to="/tech-misc/detonator">detonator</Link> or applying 10 or more points of electricity damage to it in a single action.</p>
+<p><Icons id="tech-misc-cylex-boom-icons" wrapper="prefixIcon" list={["boom"]} /> When detonated, a single use of cylex explodes in a 40-foot-radius <Link to="/misc/spread">spread</Link> and deals 6d6 points of bludgeoning damage and 6d6 points of fire damage to all creatures and objects in the area of effect. A successful DC 17 Reflex saving throw halves the damage.</p>
+<Tabular format="techcraft" p="1800" r={<><Link to="/feat/craft_technological_arms_and_armor">Craft Technological Arms and Armor</Link>, <Link to="/rule/crafting_laboratories">military lab</Link></>} />
 </>};
 const _detonator = {title: "Detonator", jsx: <><h2 id="tech-misc-detonator-detonator">Detonator</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 43</Link><br/><strong>Price</strong> 500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge</p>
-<h3 id="tech-misc-detonator-construction">Construction</h3>
-<p><strong>Craft DC</strong> 23; <strong>Cost</strong> 250 gp<br/><Link to="/feat/craft_technological_arms_and_armor">Craft Technological Arms and Armor</Link>, <Link to="/rule/crafting_laboratories">military lab</Link></p>
-<p>A detonator is a small device that can be used to trigger <Link to="/tech-cyber/cranial_bomb">cranial bombs</Link>, <Link to="/tech-misc/cylex">cylex</Link>, and other explosives remotely. While an explosive is being set, the user can key the explosive to a detonator with a standard action that costs the detonator one charge. Once the explosive is keyed, as a standard action the user can push a button to trigger the explosive. A typical detonator has a <Link to="/misc/signal">signal</Link> range of 1,000 feet, though some may have a reduced range (intentionally or otherwise) and others might be enhanced by a <Link to="/tech-misc/signal_booster">signal booster</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 43</Link></p>
+<Tabular format="techslot" p="500" s="none" w="1" c="10" u="1 charge" />
+<p>A detonator is a small device that can be used to trigger <Link to="/tech-cyber/cranial_bomb">cranial bombs</Link>, <Link to="/tech-misc/cylex">cylex</Link>, and other explosives remotely.</p>
+<p>While an explosive is being set, the user can key the explosive to a detonator with a <strong className="hl">standard action</strong> that costs the detonator one charge. Once the explosive is keyed, as a <strong className="hl">standard action</strong> the user can push a button to trigger the explosive.</p>
+<p>A typical detonator has a <Link to="/misc/signal">signal</Link> range of 1,000 feet, though some may have a reduced range (intentionally or otherwise) and others might be enhanced by a <Link to="/tech-misc/signal_booster">signal booster</Link>.</p>
+<Tabular format="techcraft" p="250" r={<><Link to="/feat/craft_technological_arms_and_armor">Craft Technological Arms and Armor</Link>, <Link to="/rule/crafting_laboratories">military lab</Link></>} />
 </>};
 const _chemalyzer = {title: "Chemalyzer", jsx: <><h2 id="tech-misc-chemalyzer-chemalyzer">Chemalyzer</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 40</Link><br/><strong>Price</strong> 2,500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 8 lbs.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge</p>
-<h3 id="tech-misc-chemalyzer-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 1,250 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A chemalyzer is a handheld unit with an extendable wand tipped with a sampling nozzle. It grants a +5 competence bonus on all Craft (alchemy) or Knowledge (engineering) checks to identify an unknown pharmaceutical, poison, chemical, or substance. It cannot aid in the identification of magical effects or items like potions.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 40</Link></p>
+<Tabular format="techslot" p="2500" s="none" w="8" c="10" u="1 charge" />
+<p><Icons id="tech-misc-chemalyzer-boost-icons" wrapper="prefixIcon" list={["boost"]} /> A <em>chemalyzer</em> is a handheld unit with an extendable wand tipped with a sampling nozzle. It grants a +5 competence bonus on all <Link to="/skill/craft">Craft</Link> (alchemy) or <Link to="/skill/knowledge_engineering">Knowledge (engineering)</Link> checks to identify an unknown pharmaceutical, poison, chemical, or substance. It cannot aid in the identification of magical effects or items like potions.</p>
+<Tabular format="techcraft" p="1250" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _clonepod = {title: "Clonepod", jsx: <><h2 id="tech-misc-clonepod-clonepod">Clonepod</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 42</Link><br/><strong>Price</strong> 60,000 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 95 lbs.<br/><strong>Capacity</strong> 200; <strong>Usage</strong> 20 charges</p>
-<h3 id="tech-misc-clonepod-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 30,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></p>
-<p>A clonepod looks like a human-sized capsule with a blue window at head height and a bank of touchsensitive screens and buttons at chest height. A small slot situated below the window can accept genetic material (fingernails, hair clippings, skin samples, and so forth). When genetic material is placed in the slot, the clonepod immediately atomizes the sample and processes the genetic information. At this point, activating the clonepod causes its interior to flood with blue biotic fluid, which is then supersaturated with a combination of proteins, nanites, and other materials. Over the course of the next 12 hours, the clonepod works nonstop to produce an exact replica of the creature from which the genetic material was harvested, as the creature was when the sample was taken. A clonepod can only duplicate a Medium or smaller creature - attempts to clone a larger creature result in a hideous, partially formed monstrosity that heaves and gasps a few times before dying.</p>
-<p>The completed clone can remain in stasis inside the pod indefinitely as long as the seals are not broken. The clone created is alive, yet has no mind until a <Link to="/tech-misc/neurocam">neurocam</Link> is used to upload a mind into the clone's brain. A clone has the same Strength, Dexterity, and Constitution scores of the original body. A clone that is awoken before any mind is uploaded into it has no Intelligence score, and its Wisdom and Charisma scores are both 1.</p>
-<p>Uploading a mind from a neurocam into a clone takes 10 minutes. If the mind belonged to the same creature that was used to grow the clone, it immediately comes back to life as if under the effects of a <Link to="/spell/clone">clone</Link> spell (including 2 <Link to="/rule/negative_levels">negative levels</Link> or 2 points of <Link to="/rule/constitution_damage">Constitution damage</Link>) - provided the user's soul has not yet passed to the Boneyard and been judged. It possesses the same Intelligence, Wisdom, and Charisma of the original mind, all of that creature's skills, and most of the memories and personality of the creature (though there may be gaps or differences). A mind uploaded into a clone after its soul has been judged results in a soulless approximation of the original. Such a creature has its Charisma permanently reduced by 2 points (which cannot be restored), and has no ability to grow more powerful or gain levels (similar to a <Link to="/spell/simulacrum">simulacrum</Link>).</p>
-<p>If the clone's body and mind are not from the same source, all six ability scores are permanently reduced by 2 points.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 42</Link></p>
+<Tabular format="techslot" p="60000" s="none" w="95" c="200" u="20 charges" />
+<p>A <em>clonepod</em> looks like a human-sized capsule with a blue window at head height and a bank of touch-sensitive screens and buttons at chest height. A small slot situated below the window can accept genetic material (fingernails, hair clippings, skin samples, and so forth).</p>
+<p><Icons id="tech-misc-clonepod-info-icons" wrapper="prefixIcon" list={["info"]} /> When genetic material is placed in the slot, the <em>clonepod</em> immediately atomizes the sample and processes the genetic information. At this point, activating the <em>clonepod</em> causes its interior to flood with blue biotic fluid, which is then supersaturated with a combination of proteins, nanites, and other materials. Over the course of the next 12 hours, the <em>clonepod</em> works nonstop to produce an exact replica of the creature from which the genetic material was harvested, as the creature was when the sample was taken.</p>
+<p><Icons id="tech-misc-clonepod-warning-icons" wrapper="prefixIcon" list={["warning"]} /> A <em>clonepod</em> can only duplicate a Medium or smaller creature - attempts to clone a larger creature result in a hideous, partially formed monstrosity that heaves and gasps a few times before dying.</p>
+<p><Icons id="tech-misc-clonepod-info-icons" wrapper="prefixIcon" list={["info"]} /> The completed clone can remain in stasis inside the pod indefinitely as long as the seals are not broken. The clone created is alive, yet has no mind until a <Link to="/tech-misc/neurocam">neurocam</Link> is used to upload a mind into the clone's brain. A clone has the same Strength, Dexterity, and Constitution scores of the original body. A clone that is awoken before any mind is uploaded into it has no Intelligence score, and its Wisdom and Charisma scores are both 1.</p>
+<p><Icons id="tech-misc-clonepod-info-icons" wrapper="prefixIcon" list={["info"]} /> Uploading a mind from a <em>neurocam</em> into a clone takes 10 minutes. If the mind belonged to the same creature that was used to grow the clone, it immediately comes back to life as if under the effects of a <Link to="/spell/clone">clone</Link> spell (including 2 <Link to="/rule/negative_levels">negative levels</Link> or 2 points of <Link to="/rule/constitution_damage">Constitution damage</Link>) - provided the user's soul has not yet passed to the Boneyard and been judged. It possesses the same Intelligence, Wisdom, and Charisma of the original mind, all of that creature's skills, and most of the memories and personality of the creature (though there may be gaps or differences).</p>
+<p><Icons id="tech-misc-clonepod-warning-icons" wrapper="prefixIcon" list={["warning"]} /> A mind uploaded into a clone after its soul has been judged results in a soulless approximation of the original. Such a creature has its Charisma permanently reduced by 2 points (which cannot be restored), and has no ability to grow more powerful or gain levels (similar to a <Link to="/spell/simulacrum">simulacrum</Link>).</p>
+<p><Icons id="tech-misc-clonepod-warning-icons" wrapper="prefixIcon" list={["warning"]} /> If the clone's body and mind are not from the same source, all six ability scores are permanently reduced by 2 points.</p>
+<Tabular format="techcraft" p="30000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></>} />
 </>};
 const _cortex_gun_mark_i = {title: "Cortex Gun (mark I)", jsx: <><h2 id="tech-misc-cortex_gun_mark_i-cortex-gun-mark-i">Cortex gun (mark I)</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 42</Link><br/><strong>Price</strong> 30,250 gp (mark I), 60,500 gp (mark II), 90,750 gp (mark III), 121,000 gp (mark IV), 151,250 gp (mark V)<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb. (all)<br/><strong>Capacity</strong> 1 nanite canister; <strong>Usage</strong> disposable</p>
-<h3 id="tech-misc-cortex_gun_mark_i-construction">Construction</h3>
-<p><strong>Craft DC</strong> 27 (mark I), DC 29 (mark II), DC 31 (mark III), DC 33 (mark IV), DC 35 (mark V)<br/><strong>Cost</strong> 15,125 gp (mark I), 30,250 gp (mark II), 45,375 gp (mark III), 60,500 gp (mark IV), 75,625 gp (mark V)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></p>
-<p>A cortex gun is an incredibly powerful device filled with nanites programmed for physical and mental enhancement. The gun is shaped like a hefty syringe with a handle and a small touch screen on which parameters can be programmed and adjusted to focus the nanites on a specific ability to augment. It can be programmed to enhance a Strength, Dexterity, Constitution, Intelligence, Wisdom, or Charisma score. Setting a cortex gun to affect one of these six abilities requires a character with the <Link to="/feat/technologist">Technologist</Link> feat succeeding at a DC 20 Linguistics check. On a failure, the programming is scrambled and non-functional until properly set. When a cortex gun is found as treasure, roll 1d8 to determine which ability score it's programmed to, with a result of 7-8 indicating that it's currently scrambled.</p>
-<p>A cortex gun is used by placing the tip against the target's forehead and pulling the trigger as a full-round action that provokes attacks of opportunity. This causes an adamantine needle to bore into the skull; the target must then succeed at a DC 25 Will saving throw to resist being <Link to="/misc/stunned">stunned</Link> for 2d6 rounds. On a success, he's merely <Link to="/misc/staggered">staggered</Link> for 1d4 rounds. If the cortex gun's programming was scrambled, the nanites die without doing any harm or aid to the target.</p>
-<p>If the cortex gun was properly programmed to one of the six ability scores, the nanites swiftly disperse through the user's body, enhancing and augmenting that ability score over the course of several days. These augmentations are inherent bonuses, and increase the ability score by 1 every 24 hours that pass until the cortex gun's maximum bonus is reached.</p>
-<p>A cortex gun can only function on living corporeal creatures, but a living creature with a bonus granted by a cortex gun that dies and becomes undead retains that bonus in undeath.</p>
-<p>A cortex gun can only be used once before it becomes useless. The final total inherent bonus granted by the cortex gun, as well as its price, cost to create, and Craft DC are as follows.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 42</Link></p>
+<Tabular format="techslot" v="v" p="30,250-151,250 gp (see below)" s="none" w="1" c="1 nanite canister" u="disposable" />
+<p>A <em>cortex gun</em> is an incredibly powerful device filled with nanites programmed for physical and mental enhancement. The gun is shaped like a hefty syringe with a handle and a small touch screen on which parameters can be programmed and adjusted to focus the nanites on a specific ability to augment.</p>
+<p><Icons id="tech-misc-cortex_gun_mark_i-warning-icons" wrapper="prefixIcon" list={["warning"]} /> It can be programmed to enhance a Strength, Dexterity, Constitution, Intelligence, Wisdom, or Charisma score. Setting a <em>cortex gun</em> to affect one of these six abilities requires a character with the <Link to="/feat/technologist">Technologist</Link> feat succeeding at a DC 20 <Link to="/skill/linguistics">Linguistics</Link> check. On a failure, the programming is scrambled and non-functional until properly set.</p>
+<p><Icons id="tech-misc-cortex_gun_mark_i-info-icons" wrapper="prefixIcon" list={["info"]} /> When a <em>cortex gun</em> is found as treasure, roll 1d8 to determine which ability score it's programmed to, with a result of 7-8 indicating that it's currently scrambled.</p>
+<p><Icons id="tech-misc-cortex_gun_mark_i-info-icons" wrapper="prefixIcon" list={["info"]} /> A <em>cortex gun</em> is used by placing the tip against the target's forehead and pulling the trigger as a <strong className="hl">full-round action</strong> that provokes attacks of opportunity. This causes an <Link to="/eq-material/adamantine">adamantine</Link> needle to bore into the skull; the target must then succeed at a DC 25 Will saving throw to resist being <Link to="/misc/stunned">stunned</Link> for 2d6 rounds. On a success, he's merely <Link to="/misc/staggered">staggered</Link> for 1d4 rounds. If the <em>cortex gun's</em> programming was scrambled, the nanites die without doing any harm or aid to the target.</p>
+<p><Icons id="tech-misc-cortex_gun_mark_i-boost-icons" wrapper="prefixIcon" list={["boost"]} /> If the <em>cortex gun</em> was properly programmed to one of the six ability scores, the nanites swiftly disperse through the user's body, enhancing and augmenting that ability score over the course of several days. These augmentations are inherent bonuses, and increase the ability score by 1 every 24 hours that pass until the <em>cortex gun's</em> maximum bonus is reached.</p>
+<p><Icons id="tech-misc-cortex_gun_mark_i-info-icons" wrapper="prefixIcon" list={["info"]} /> A <em>cortex gun</em> can only function on living corporeal creatures, but a living creature with a bonus granted by a <em>cortex gun</em> that dies and becomes undead retains that bonus in undeath.</p>
+<p>A <em>cortex gun</em> can only be used once before it becomes useless. The final total inherent bonus granted by the <em>cortex gun</em>, as well as its price, cost to create, and Craft DC are as follows.</p>
 <ScrollContainer id="tech-misc-cortex_gun_mark_i--table-0"><table>
 <thead>
 <tr>
 <th>Model</th>
+<th>Price</th>
 <th>Inherent Bonus</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>Mark I</td>
+<td>30,250 gp</td>
 <td>+1</td>
 </tr>
 <tr>
 <td>Mark II</td>
+<td>60,500 gp</td>
 <td>+2</td>
 </tr>
 <tr>
 <td>Mark III</td>
+<td>90,750 gp</td>
 <td>+3</td>
 </tr>
 <tr>
 <td>Mark IV</td>
+<td>121,000 gp</td>
 <td>+4</td>
 </tr>
 <tr>
 <td>Mark V</td>
+<td>151,250 gp</td>
 <td>+5</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>27 (mark I), <strong>DC</strong> 29 (mark II), <strong>DC</strong> 31 (mark III), <strong>DC</strong> 33 (mark IV), <strong>DC</strong> 35 (mark V)</>} v="v" p="15,125 gp (mark I), 30,250 gp (mark II), 45,375 gp (mark III), 60,500 gp (mark IV), 75,625 gp (mark V)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></>} />
 </>};
 const _envoys_mouthpiece = {title: "Envoy's mouthpiece", jsx: <><h2 id="tech-misc-envoys_mouthpiece-envoys-mouthpiece">Envoy's mouthpiece</h2>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_86_lords_of_rust">Pathfinder #86: Lords of Rust pg. 62</Link><br/><strong>Price</strong> 2,000 gp<br/><strong>Slot</strong> headband; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1/hour</p>
-<h3 id="tech-misc-envoys_mouthpiece-construction">Construction</h3>
-<p><strong>Craft DC</strong> 28; <strong>Cost</strong> 1,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>Originally worn by translators, messengers, and diplomats, these objects were always constructed to appear elegant and beautiful. An envoy's mouthpiece is a circlet worn across the mouth, with slender arms that reach along the jaw to wrap around the wearer's skull and hold the device in place. Two thin earpieces extend up from the band to slip unobtrusively into the user's ears once a mouthpiece is donned. When created, an envoy's mouthpiece is encoded with a specific single language. Whenever the language is spoken within 30 feet of the wearer, the mouthpiece translates that language into Androffan. In addition, any words spoken in Androffan by the wearer are transformed by the mouthpiece into the encoded language, allowing conversation to take place between the wearer and speakers of the encoded language. An envoy's mouthpiece cannot be used to translate languages other than the one it has been programmed to translate, but a newly created mouthpiece could, in theory, translate languages into something other than Androffan.</p>
-<p>An envoy's mouthpiece automatically records any words spoken through it, allowing anything said through the device to be replayed through its earpiece at the touch of a button on the lower right side. Up to 30 continuous hours can be recorded in this manner. Holding the button down for a full round erases any currently stored conversations.</p>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_86_lords_of_rust">Pathfinder #86: Lords of Rust pg. 62</Link></p>
+<Tabular format="techslot" p="2000" s="headband" w="1" c="10" u="1/hour" />
+<p>Originally worn by translators, messengers, and diplomats, these objects were always constructed to appear elegant and beautiful. An <em>envoy's mouthpiece</em> is a circlet worn across the mouth, with slender arms that reach along the jaw to wrap around the wearer's skull and hold the device in place. Two thin earpieces extend up from the band to slip unobtrusively into the user's ears once a <em>mouthpiece</em> is donned.</p>
+<p><Icons id="tech-misc-envoys_mouthpiece-info-icons" wrapper="prefixIcon" list={["info"]} /> When created, an <em>envoy's mouthpiece</em> is encoded with a specific single language. Whenever the language is spoken within 30 feet of the wearer, the <em>mouthpiece</em> translates that language into Androffan. In addition, any words spoken in Androffan by the wearer are transformed by the <em>mouthpiece</em> into the encoded language, allowing conversation to take place between the wearer and speakers of the encoded language. An <em>envoy's mouthpiece</em> cannot be used to translate languages other than the one it has been programmed to translate, but a newly created <em>mouthpiece</em> could, in theory, translate languages into something other than Androffan.</p>
+<p><Icons id="tech-misc-envoys_mouthpiece-info-icons" wrapper="prefixIcon" list={["info"]} /> An <em>envoy's mouthpiece</em> automatically records any words spoken through it, allowing anything said through the device to be replayed through its earpiece at the touch of a button on the lower right side. Up to 30 continuous hours can be recorded in this manner. Holding the button down for a full round erases any currently stored conversations.</p>
+<Tabular format="techcraft" p="1000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _filter_mask = {title: "Filter mask", jsx: <><h2 id="tech-misc-filter_mask-filter-mask">Filter mask</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 44</Link><br/><strong>Price</strong> 4,500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge/hour</p>
-<h3 id="tech-misc-filter_mask-construction">Construction</h3>
-<p><strong>Craft DC</strong> 24; <strong>Cost</strong> 2,250 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A filter mask is a clear plastic shield worn over the entire face. The mask has ionized filters and scrubbers that purify the air the user breathes in and give the mask an unintentionally fearsome look. While the mask has power, the wearer is completely immune to inhaled toxins or diseases. Even when the mask has no power, it grants the wearer a +3 resistance bonus on all saving throws made to resist airborne toxins and diseases.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 44</Link></p>
+<Tabular format="techslot" p="4500" s="none" w="1" c="10" u="1 charge/hour" />
+<p>A <em>filter mask</em> is a clear plastic shield worn over the entire face. The mask has ionized filters and scrubbers that purify the air the user breathes in and give the <em>mask</em> an unintentionally fearsome look.</p>
+<p><Icons id="tech-misc-filter_mask-def-icons" wrapper="prefixIcon" list={["def"]} /> While the <em>mask</em> has power, the wearer is completely immune to inhaled toxins or diseases. Even when the <em>mask</em> has no power, it grants the wearer a +3 resistance bonus on all saving throws made to resist airborne toxins and diseases.</p>
+<Tabular format="techcraft" p="2250" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _goo_tube = {title: "Goo tube", jsx: <><h2 id="tech-misc-goo_tube-goo-tube">Goo tube</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 45</Link><br/><strong>Price</strong> 6 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1/10 lb.<br/><strong>Capacity</strong> -; <strong>Usage</strong> disposable</p>
-<h3 id="tech-misc-goo_tube-construction">Construction</h3>
-<p><strong>Craft DC</strong> 14; <strong>Cost</strong> 3 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>Goo tubes are a form of preserved food. A single goo tube is a malleable cylinder with a cap on one end; when it's opened and squeezed, the colorful, goopy contents are extruded. Although the texture and appearance of this goo is unappetizing, the paste is actually quite tasty, and comes in a mind-boggling assortment of flavors. A symbol on the side of the tube often grants a clue as to what flavor may be contained within, but these symbols can sometimes be counter-intuitive. The contents of a single goo tube can provide nourishment for a day for one Medium-size creature.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 45</Link></p>
+<Tabular format="techslot" p="6" s="none" w="0.1" c="x" u="disposable" />
+<p><em>Goo tubes</em> are a form of preserved food. A single <em>goo tube</em> is a malleable cylinder with a cap on one end; when it's opened and squeezed, the colorful, goopy contents are extruded. Although the texture and appearance of this <em>goo</em> is unappetizing, the paste is actually quite tasty, and comes in a mind-boggling assortment of flavors. A symbol on the side of the <em>tube</em> often grants a clue as to what flavor may be contained within, but these symbols can sometimes be counter-intuitive.</p>
+<p><Icons id="tech-misc-goo_tube-aid-icons" wrapper="prefixIcon" list={["aid"]} /> The contents of a single <em>goo tube</em> can provide nourishment for a day for one Medium-size creature.</p>
+<Tabular format="techcraft" p="3" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _medlance = {title: "Medlance", jsx: <><h2 id="tech-misc-medlance-medlance">Medlance</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 49</Link><br/><strong>Price</strong> 500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> &mdash;<br/><strong>Capacity</strong> 10 uses; <strong>Usage</strong> disposable</p>
-<h3 id="tech-misc-medlance-construction">Construction</h3>
-<p><strong>Craft DC</strong> 23; <strong>Cost</strong> 250 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></p>
-<p>This wand-like device contains a reservoir at one end and a small pad at the other. A medlance can be filled with a single dose of liquid, such as a pharmaceutical, a potion, or a poison. It can then be used to administer the liquid to a creature - if the target does not wish to be injected with the medlance's contents, the wielder must succeed at a touch attack to dispense it as a standard action. Otherwise, administering liquid via a medlance is a move action. A medlance doesn't use charges, but after being used to administer 10 injections, its internal sterilization mechanisms are depleted and the device becomes useless.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 49</Link></p>
+<Tabular format="techslot" p="500" s="none" w="x" c="10 uses" u="disposable" />
+<p>This wand-like device contains a reservoir at one end and a small pad at the other.</p>
+<p><Icons id="tech-misc-medlance-touch-icons" wrapper="prefixIcon" list={["touch"]} /> A <em>medlance</em> can be filled with a single dose of liquid, such as a pharmaceutical, a potion, or a poison. It can then be used to administer the liquid to a creature - if the target does not wish to be injected with the <em>medlance's</em> contents, the wielder must succeed at a touch attack to dispense it as a <strong className="hl">standard action</strong>. Otherwise, administering liquid via a <em>medlance</em> is a <strong className="hl">move action</strong>.</p>
+<p><Icons id="tech-misc-medlance-info-icons" wrapper="prefixIcon" list={["info"]} /> A <em>medlance</em> doesn't use charges, but after being used to administer 10 injections, its internal sterilization mechanisms are depleted and the device becomes useless.</p>
+<Tabular format="techcraft" p="250" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
 </>};
 const _mindmelder = {title: "Mindmelder", jsx: <><h2 id="tech-misc-mindmelder-mindmelder">Mindmelder</h2>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_90_the_divinity_drive">Pathfinder #90: The Divinity Drive pg. 61</Link><br/><strong>Price</strong> 30,000 gp<br/><strong>Slot</strong> head; <strong>Weight</strong> 3 lbs.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1/hour</p>
-<h3 id="tech-misc-mindmelder-construction">Construction</h3>
-<p><strong>Craft DC</strong> 32; <strong>Cost</strong> 15,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A mindmelder resembles a bulky helm designed to cover the skull, ears, and eyes of the wearer. When worn, it projects the user's thoughts into a virtual reality created from the user's mind, memories, and personality. As long as the user wears the mindmelder, his actual physical body is <Link to="/misc/helpless">helpless</Link> and can take no actions. While in this virtual world, the user can rest and relax, gaining the benefits of such relaxation at a rapidly increased rate, as if under the effects of a <Link to="/spell/nap_stack">nap stack</Link> spell. A creature may enjoy the benefits granted by this effect without that spell's normal once-per-week limitation. A mindmelder can also be used to enter established virtual realities stored in a computer within 60 feet.</p>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_90_the_divinity_drive">Pathfinder #90: The Divinity Drive pg. 61</Link></p>
+<Tabular format="techslot" p="30000" s="head" w="3" c="10" u="1/hour" />
+<p>A <em>mindmelder</em> resembles a bulky helm designed to cover the skull, ears, and eyes of the wearer.</p>
+<p><Icons id="tech-misc-mindmelder-aid-icons" wrapper="prefixIcon" list={["aid"]} /> When worn, it projects the user's thoughts into a virtual reality created from the user's mind, memories, and personality. As long as the user wears the <em>mindmelder,</em> his actual physical body is <Link to="/misc/helpless">helpless</Link> and can take no actions. While in this virtual world, the user can rest and relax, gaining the benefits of such relaxation at a rapidly increased rate, as if under the effects of a <Link to="/spell/nap_stack">nap stack</Link> spell. A creature may enjoy the benefits granted by this effect without that spell's normal once-per-week limitation.</p>
+<p><Icons id="tech-misc-mindmelder-info-icons" wrapper="prefixIcon" list={["info"]} /> A <em>mindmelder</em> can also be used to enter established virtual realities stored in a computer within 60 feet.</p>
+<Tabular format="techcraft" p="15000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _nanite_canister = {title: "Nanite canister", jsx: <><h2 id="tech-misc-nanite_canister-nanite-canister">Nanite canister</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 50</Link><br/><strong>Price</strong> 500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb.<br/><strong>Capacity</strong> -; <strong>Usage</strong> disposable</p>
-<h3 id="tech-misc-nanite_canister-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 250 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 50</Link></p>
+<Tabular format="techslot" p="500" s="none" w="1" c="x" u="disposable" />
 <p>A nanite canister is used to power technological devices that use nanites - such items generally don't require other sources of power, as the nanites themselves do the bulk of the work when the object is activated. The canister contains a small, independent power source and a supply of nanites. A single canister contains enough nanites to provide 10 charges for a nanotech item or weapon.</p>
+<Tabular format="techcraft" p="250" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></>} />
 </>};
 const _nanite_hypogun_brown = {title: "Nanite Hypogun (brown)", jsx: <><h2 id="tech-misc-nanite_hypogun_brown-nanite-hypogun">Nanite hypogun</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 50</Link><br/><strong>Price</strong> 6,000 gp (black), 91,000 gp (blue), 1,000 gp (brown), 28,000 gp (gray), 45,000 gp (green), 125,000 gp (orange), 178,000 gp (prismatic), 66,000 gp (red), 15,000 gp (white)<br/><strong>Slot</strong> none; <strong>Weight</strong> 1 lb. (all)<br/><strong>Capacity</strong> 1 nanite canister; <strong>Usage</strong> 1 charge or 5 charges</p>
-<h3 id="tech-misc-nanite_hypogun_brown-construction">Construction</h3>
-<p><strong>Craft DC</strong> 28 (black), DC 33 (blue), DC 27 (brown), DC 30 (gray), DC 31 (green), DC 34 (orange), DC 35 (prismatic), DC 32 (red), DC 29 (white)<br/><strong>Cost</strong> 3,000 gp (black), 45,500 gp (blue), 500 gp (brown), 14,000 gp (gray), 22,500 gp (green), 62,500 gp (orange), 89,000 gp (prismatic), 33,000 gp (red), 7,500 gp (white)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></p>
-<p>Nanite hypoguns inject specialized nanites into a creature's body to heal many sorts of physical and mental injuries. Injecting someone with a nanite hypogun requires a touch attack. Nine categories of nanite hypogun exist along the color code scale, as detailed below. All nanite hypoguns have two settings. On the primary setting, the hypogun heals an amount of hit point damage determined by its color. Each use of a hypogun on its primary setting consumes 1 charge. On the secondary setting, a dose from a nanite hypogun has a different effect determined by its color - these effects mimic specific restorative spells as indicated on the chart below. Each use of a hypogun on its secondary setting consumes 5 charges. Although they are not magical, nanite hypoguns have an effective caster level for the purposes of determining the potency of their effects as required by special circumstances (such as determining if a disease is cured, or if damage caused by a clay golem's cursed wound ability can be healed).</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 50</Link></p>
+<Tabular format="techslot" v="v" p="1,000-178,000 gp (see below)" s="none" w="1" c="1 nanite canister" u="1 charge or 5 charges" />
+<p>Nanite hypoguns inject specialized nanites into a creature's body to heal many sorts of physical and mental injuries.</p>
+<p><Icons id="tech-misc-nanite_hypogun_brown-zap-info-icons" wrapper="prefixIcon" list={["zap","info"]} /> Injecting someone with a nanite hypogun requires a touch attack. Nine categories of nanite hypogun exist along the color code scale, as detailed below.</p>
+<p><Icons id="tech-misc-nanite_hypogun_brown-aid-icons" wrapper="prefixIcon" list={["aid"]} /> All nanite hypoguns have two settings. On the primary setting, the hypogun heals an amount of hit point damage determined by its color. Each use of a hypogun on its primary setting consumes 1 charge. On the secondary setting, a dose from a nanite hypogun has a different effect determined by its color - these effects mimic specific restorative spells as indicated on the chart below. Each use of a hypogun on its secondary setting consumes 5 charges.</p>
+<p><Icons id="tech-misc-nanite_hypogun_brown-info-icons" wrapper="prefixIcon" list={["info"]} /> Although they are not magical, nanite hypoguns have an effective caster level for the purposes of determining the potency of their effects as required by special circumstances (such as determining if a disease is cured, or if damage caused by a <Link to="/monster/clay_golem">clay golem's</Link> <em>cursed wound</em> ability can be healed).</p>
 <p>A nanite hypogun functions only on a living, corporeal creature. It has no effect on undead creatures whatsoever.</p>
 <ScrollContainer id="tech-misc-nanite_hypogun_brown--table-0"><table>
 <thead>
 <tr>
 <th>Color</th>
+<th>Price</th>
 <th>Primary Effect</th>
 <th>Secondary Effect</th>
 <th>CL</th>
@@ -249,264 +350,350 @@ const _nanite_hypogun_brown = {title: "Nanite Hypogun (brown)", jsx: <><h2 id="t
 </thead>
 <tbody><tr>
 <td>Brown</td>
+<td>1,000 gp</td>
 <td>1d8+1 healing</td>
 <td className="ion-activatable"><Link to="/spell/remove_sickness">Remove sickness<IonRippleEffect /></Link></td>
 <td>1st</td>
 </tr>
 <tr>
 <td>Black</td>
+<td>6,000 gp</td>
 <td>2d8+3 healing</td>
 <td className="ion-activatable"><Link to="/spell/lesser_restoration">Lesser restoration<IonRippleEffect /></Link></td>
 <td>3rd</td>
 </tr>
 <tr>
 <td>White</td>
+<td>15,000 gp</td>
 <td>3d8+5 healing</td>
 <td className="ion-activatable"><Link to="/spell/remove_disease">Remove disease<IonRippleEffect /></Link></td>
 <td>5th</td>
 </tr>
 <tr>
 <td>Gray</td>
+<td>28,000 gp</td>
 <td>4d8+7 healing</td>
 <td className="ion-activatable"><Link to="/spell/neutralize_poison">Neutralize poison<IonRippleEffect /></Link></td>
 <td>7th</td>
 </tr>
 <tr>
 <td>Green</td>
+<td>45,000 gp</td>
 <td>5d8+9 healing</td>
 <td className="ion-activatable"><Link to="/spell/breath_of_life">Breath of life<IonRippleEffect /></Link></td>
 <td>9th</td>
 </tr>
 <tr>
 <td>Red</td>
+<td>66,000 gp</td>
 <td>6d8+11 healing</td>
 <td className="ion-activatable"><Link to="/spell/heal">Heal<IonRippleEffect /></Link></td>
 <td>11th</td>
 </tr>
 <tr>
 <td>Blue</td>
+<td>91,000 gp</td>
 <td>7d8+13 healing</td>
 <td className="ion-activatable"><Link to="/spell/regenerate">Regenerate<IonRippleEffect /></Link></td>
 <td>13th</td>
 </tr>
 <tr>
 <td>Orange</td>
+<td>125,000 gp</td>
 <td>8d8+15 healing</td>
 <td className="ion-activatable"><Link to="/spell/greater_restoration">Greater restoration<IonRippleEffect /></Link></td>
 <td>15th</td>
 </tr>
 <tr>
 <td>Prismatic</td>
+<td>178,000 gp</td>
 <td>9d8+17 healing</td>
 <td className="ion-activatable"><Link to="/spell/true_resurrection">True resurrection<IonRippleEffect /></Link></td>
 <td>16th</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>27 (brown), <strong>DC</strong> 28 (black), <strong>DC</strong> 29 (white) <strong>DC</strong> 30 (gray), <strong>DC</strong> 31 (green), <strong>DC</strong> 32 (red), <strong>DC</strong> 33 (blue), <strong>DC</strong> 34 (orange), <strong>DC</strong> 35 (prismatic),</>} v="v" p="500 gp (brown),3,000 gp (black), 7,500 gp (white), 14,000 gp (gray), 22,500 gp (green), 33,000 gp (red), 45,500 gp (blue), 62,500 gp (orange), 89,000 gp (prismatic)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></>} />
 </>};
 const _neurocam = {title: "Neurocam", jsx: <><h2 id="tech-misc-neurocam-neurocam">Neurocam</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 50</Link><br/><strong>Price</strong> 36,000 gp<br/><strong>Slot</strong> head; <strong>Weight</strong> 2 lbs.<br/><strong>Capacity</strong> 1; <strong>Usage</strong> disposable</p>
-<h3 id="tech-misc-neurocam-construction">Construction</h3>
-<p><strong>Craft DC</strong> 28; <strong>Cost</strong> 18,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></p>
-<p>A neurocam consists of a strange helmet covered in flashing lights and adjustable straps with an intricate blinder that covers the eyes. This device is used to make a duplicate of a creature's mind, copying and storing all the knowledge, memories, and personality of a living creature. A neurocam can be adjusted to fit the head of any creature of size Tiny to Large. A neurocam interfaces with the subject's brain via a modulated beam of light that is transmitted through the optic nerves and several fine sensors that must press against the user's skull. Storing a person's mind takes 10 minutes of uninterrupted use; any interruption scrambles the pattern and ruins the neurocam. This process does not harm the target. An unwilling subject can attempt a DC 20 Will saving throw to resist a neurocam; if the subject is successful, the neurocam's contents are scrambled and the device is ruined.</p>
-<p>A neurocam can store only one personality. Once used, it cannot store another even after the contents are uploaded elsewhere. A personality stored in a neurocam is effectively put into stasis - the mind does not age, nor does it gain new experiences or knowledge. It's cut off from the world, and though it experiences strange dreams, it isn't aware of the passage of time. If the neurocam is destroyed, the stored personality vanishes; however, loss of power does not harm a stored personality.</p>
-<p>A stored personality can be uploaded only once. It can be uploaded into a blank clone in a <Link to="/tech-misc/clonepod">clonepod</Link>. Additional processes to upload a stored personality into a robot or an AI core exist but are complex and often drive the stored personality insane.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 50</Link></p>
+<Tabular format="techslot" p="36000" s="head" w="2" c="1" u="disposable" />
+<p>A <em>neurocam</em> consists of a strange helmet covered in flashing lights and adjustable straps with an intricate blinder that covers the eyes.</p>
+<p><Icons id="tech-misc-neurocam-info-icons" wrapper="prefixIcon" list={["info"]} /> This device is used to make a duplicate of a creature's mind, copying and storing all the knowledge, memories, and personality of a living creature. A <em>neurocam</em> can be adjusted to fit the head of any creature of size Tiny to Large. A <em>neurocam</em> interfaces with the subject's brain via a modulated beam of light that is transmitted through the optic nerves and several fine sensors that must press against the user's skull.</p>
+<p><Icons id="tech-misc-neurocam-info-icons" wrapper="prefixIcon" list={["info"]} /> Storing a person's mind takes 10 minutes of uninterrupted use; any interruption scrambles the pattern and ruins the <em>neurocam.</em> This process does not harm the target. An unwilling subject can attempt a DC 20 Will saving throw to resist a <em>neurocam;</em> if the subject is successful, the <em>neurocam's</em> contents are scrambled and the device is ruined.</p>
+<p><Icons id="tech-misc-neurocam-info-icons" wrapper="prefixIcon" list={["info"]} /> A <em>neurocam</em> can store only one personality. Once used, it cannot store another even after the contents are uploaded elsewhere. A personality stored in a <em>neurocam</em> is effectively put into stasis - the mind does not age, nor does it gain new experiences or knowledge. It's cut off from the world, and though it experiences strange dreams, it isn't aware of the passage of time. If the <em>neurocam</em> is destroyed, the stored personality vanishes; however, loss of power does not harm a stored personality.</p>
+<p><Icons id="tech-misc-neurocam-warning-icons" wrapper="prefixIcon" list={["warning"]} /> A stored personality can be uploaded only once. It can be uploaded into a blank clone in a <Link to="/tech-misc/clonepod">clonepod</Link>. Additional processes to upload a stored personality into a robot or an AI core exist but are complex and often drive the stored personality insane.</p>
+<Tabular format="techcraft" p="18000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
 const _nutrient_training_node = {title: "Nutrient training node", jsx: <><h2 id="tech-misc-nutrient_training_node-nutrient-training-node">Nutrient training node</h2>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_87_the_choking_tower">Pathfinder #87: The Choking Tower pg. 61</Link><br/><strong>Price</strong> 30,000 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 25 lbs.<br/><strong>Capacity</strong> 100; <strong>Usage</strong> 1 charge</p>
-<h3 id="tech-misc-nutrient_training_node-construction">Construction</h3>
-<p><strong>Craft DC</strong> 30; <strong>Cost</strong> 15,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></p>
-<p>One side of this foot-square metal box is covered with tiny hoses that undulate slightly, as if testing the air. A short spigot protrudes from the opposite side. The other four sides of the box are covered with panels that flash and hum in a repeating pattern. This device operates as a nutrient dispenser. Once per day, when any panel is pushed as a full-round action, the node extrudes a dollop of nutrient paste from the spigot. This paste contains sufficient nutrients to sustain a single Medium or smaller creature for one day. For 24 hours after use, the tiny hoses take in trace amounts of air, dirt, or any other nearby substances and the node processes the matter into more nutrient paste.</p>
-<p>The default nutrient paste is foul-tasting. However, if the panels are pushed in a fashion that matches the repeating pattern flashing on the box (Intelligence DC 10), the node introduces nanites that render the paste delicious. On subsequent days, the flashing pattern becomes more complex - the Intelligence check's DC increases by 2 after each success. When an Intelligence check is failed, the machine produces foul-tasting paste and the Intelligence DC resets to 10 on the following day. A creature that eats delicious paste from the same node for 6 consecutive days benefits from an accumulation of intellect-enhancing nanites and receives a permanent +1 inherent bonus to Intelligence. The same creature can benefit from a nutrient training node in this manner only once; further paste has no effect.</p>
-<p>Nodes that train other abilities, such as those that train Strength, are also rumored to exist.</p>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_87_the_choking_tower">Pathfinder #87: The Choking Tower pg. 61</Link></p>
+<Tabular format="techslot" p="30000" s="none" w="25" c="100" u="1 charge" />
+<p>One side of this foot-square metal box is covered with tiny hoses that undulate slightly, as if testing the air. A short spigot protrudes from the opposite side. The other four sides of the box are covered with panels that flash and hum in a repeating pattern.</p>
+<p><Icons id="tech-misc-nutrient_training_node-aid-icons" wrapper="prefixIcon" list={["aid"]} /> This device operates as a nutrient dispenser. Once per day, when any panel is pushed as a <strong className="hl">full-round action</strong>, the <em>node</em> extrudes a dollop of nutrient paste from the spigot. This paste contains sufficient nutrients to sustain a single Medium or smaller creature for one day. For 24 hours after use, the tiny hoses take in trace amounts of air, dirt, or any other nearby substances and the <em>node</em> processes the matter into more nutrient paste.</p>
+<p><Icons id="tech-misc-nutrient_training_node-info-icons" wrapper="prefixIcon" list={["info"]} /> The default nutrient paste is foul-tasting. However, if the panels are pushed in a fashion that matches the repeating pattern flashing on the box (Intelligence DC 10), the <em>node</em> introduces nanites that render the paste delicious. On subsequent days, the flashing pattern becomes more complex - the Intelligence check's DC increases by 2 after each success. When an Intelligence check is failed, the machine produces foul-tasting paste and the Intelligence DC resets to 10 on the following day.</p>
+<p><Icons id="tech-misc-nutrient_training_node-boost-icons" wrapper="prefixIcon" list={["boost"]} /> A creature that eats delicious paste from the same <em>node</em> for 6 consecutive days benefits from an accumulation of intellect-enhancing nanites and receives a permanent +1 inherent bonus to Intelligence. The same creature can benefit from a nutrient <em>training node</em> in this manner only once; further paste has no effect.</p>
+<p><em>Nodes</em> that train other abilities, such as those that train Strength, are also rumored to exist.</p>
+<Tabular format="techcraft" p="15000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">nanotech lab</Link></>} />
 </>};
 const _proximity_helmet = {title: "Proximity helmet", jsx: <><h2 id="tech-misc-proximity_helmet-proximity-helmet">Proximity helmet</h2>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_85_fires_of_creation">Pathfinder #85: Fires of Creation pg. 61</Link><br/><strong>Price</strong> 4,000 gp<br/><strong>Slot</strong> head; <strong>Weight</strong> 2 lbs.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge/hour</p>
-<h3 id="tech-misc-proximity_helmet-construction">Construction</h3>
-<p><strong>Craft DC</strong> 20; <strong>Cost</strong> 2,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>This open-faced, blue polymer helmet includes a nylon strap and adjustable tinted visor capable of hiding all but the wearer's mouth and chin. The interior of the tinted faceplate provides a heads-up display when activated, with each charge providing enough power to function for 1 hour of continuous use. During this time, the helmet's external motion sensors pick up on sudden movements and subtle visual cues, granting the wearer a +5 competence bonus on Perception checks to notice moving targets within 60 feet. A secondary setting on the helmet adds an audible alarm that creates a loud chirping sound near the wearer's ear whenever a Small or larger corporeal creature approaches within 60 feet. Reduce this distance by 20 feet for each interposing closed door and by 20 feet for each substantial interposing wall. This noise is loud enough to waken the wearer from sleep, but not loud enough to awaken nearby sleepers.</p>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_85_fires_of_creation">Pathfinder #85: Fires of Creation pg. 61</Link></p>
+<Tabular format="techslot" p="4000" s="head" w="2" c="10" u="1 charge/hour" />
+<p>This open-faced, blue polymer helmet includes a nylon strap and adjustable tinted visor capable of hiding all but the wearer's mouth and chin.</p>
+<p><Icons id="tech-misc-proximity_helmet-boost-icons" wrapper="prefixIcon" list={["boost"]} /> The interior of the tinted faceplate provides a heads-up display when activated, with each charge providing enough power to function for 1 hour of continuous use. During this time, the helmet's external motion sensors pick up on sudden movements and subtle visual cues, granting the wearer a +5 competence bonus on <Link to="/skill/perception">Perception</Link> checks to notice moving targets within 60 feet.</p>
+<p><Icons id="tech-misc-proximity_helmet-info-icons" wrapper="prefixIcon" list={["info"]} /> A secondary setting on the helmet adds an audible alarm that creates a loud chirping sound near the wearer's ear whenever a Small or larger corporeal creature approaches within 60 feet. Reduce this distance by 20 feet for each interposing closed door and by 20 feet for each substantial interposing wall. This noise is loud enough to waken the wearer from sleep, but not loud enough to awaken nearby sleepers.</p>
+<Tabular format="techcraft" p="2000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _skillchip_mark_i = {title: "Skillchip (mark I)", jsx: <><h2 id="tech-misc-skillchip_mark_i-skillchip-mark-i">Skillchip (mark I)</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 52</Link><br/><strong>Price</strong> 400 gp (mark I), 1,600 gp (mark II), 3,600 gp (mark III), 6,400 gp (mark IV), 10,000 gp (mark V)<br/><strong>Slot</strong> skillslot; <strong>Weight</strong> &mdash; (all)<br/><strong>Capacity</strong> -; <strong>Usage</strong> -</p>
-<h3 id="tech-misc-skillchip_mark_i-construction">Construction</h3>
-<p><strong>Craft DC</strong> 24 (mark I), DC 26 (mark II), DC 28 (mark III), DC 30 (mark IV), DC 32 (mark V)<br/><strong>Cost</strong> 200 gp (mark I), 800 gp (mark II), 1,800 gp (mark III), 3,200 gp (mark IV), 5,000 gp (mark V)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, at least 10 ranks in skill to be encoded, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></p>
-<p>A skillchip contains a wealth of knowledge and lore concerning a single skill. Skillchips for skills like Craft, Knowledge, Perform, and Profession that have multiple subcategories each encode only one subcategory; a user can have a Knowledge (engineering) skillchip, but there are no general Knowledge or Craft skillchips. In order for a user to access a skillchip's lore, it must be inserted into an active <Link to="/tech-cyber/skillslot">skillslot</Link>.</p>
-<p>The magnitude of the bonus granted by a skillchip varies, ranging from a +2 enhancement bonus to a +10 enhancement bonus, as summarized on the following table.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 52</Link></p>
+<Tabular format="techslot" v="v" p="400-10,000 gp (see below)" s="skillslot" w="x" c="x" u="x" />
+<p>A <em>skillchip</em> contains a wealth of knowledge and lore concerning a single skill. <em>Skillchips</em> for skills like Craft, Knowledge, Perform, and Profession that have multiple subcategories each encode only one subcategory; a user can have a <Link to="/skill/knowledge_engineering">Knowledge (engineering)</Link> <em>skillchip,</em> but there are no general Knowledge or Craft <em>skillchips.</em> In order for a user to access a <em>skillchip's</em> lore, it must be inserted into an active <Link to="/tech-cyber/skillslot">skillslot</Link>.</p>
+<p><Icons id="tech-misc-skillchip_mark_i-boost-icons" wrapper="prefixIcon" list={["boost"]} /> The magnitude of the bonus granted by a <em>skillchip</em> varies, ranging from a +2 enhancement bonus to a +10 enhancement bonus, as summarized on the following table.</p>
 <ScrollContainer id="tech-misc-skillchip_mark_i--table-0"><table>
 <thead>
 <tr>
 <th>Model</th>
+<th>Price</th>
 <th>Bonus</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>Mark I</td>
+<td>400 gp</td>
 <td>+2</td>
 </tr>
 <tr>
 <td>Mark II</td>
+<td>1,600 gp</td>
 <td>+4</td>
 </tr>
 <tr>
 <td>Mark III</td>
+<td>3,600 gp</td>
 <td>+6</td>
 </tr>
 <tr>
 <td>Mark IV</td>
+<td>6,400 gp</td>
 <td>+8</td>
 </tr>
 <tr>
 <td>Mark V</td>
+<td>10,000 gp</td>
 <td>+10</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>24 (mark I), <strong>DC</strong> 26 (mark II), <strong>DC</strong> 28 (mark III), <strong>DC</strong> 30 (mark IV), <strong>DC</strong> 32 (mark V)</>} v="v" p="200 gp (mark I), 800 gp (mark II), 1,800 gp (mark III), 3,200 gp (mark IV), 5,000 gp (mark V)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, at least 10 ranks in skill to be encoded, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
 const _trauma_pack = {title: "Trauma pack", jsx: <><h2 id="tech-misc-trauma_pack-trauma-pack">Trauma pack</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 52</Link><br/><strong>Price</strong> 1,500 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 5 lbs.<br/><strong>Capacity</strong> 5; <strong>Usage</strong> 1 charge (disposable)</p>
-<h3 id="tech-misc-trauma_pack-construction">Construction</h3>
-<p><strong>Craft DC</strong> 20; <strong>Cost</strong> 750 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></p>
-<p>This small box of emergency medical gear can be used to augment a creature's Heal skill to allow for enhanced healing. A full trauma pack has enough supplies to be used 5 times before it is depleted. When using a trauma pack to provide healing, attempt a DC 15 Heal check as a standard action. If he succeeds, the pack provides 1d8+1 points of healing. For every 5 points by which the Heal check's result exceeds the DC, it provides an additional 1d8+1 points of healing.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 52</Link></p>
+<Tabular format="techslot" p="1500" s="none" w="5" c="5" u="1 charge (disposable)" />
+<p>This small box of emergency medical gear can be used to augment a creature's <Link to="/skill/heal">Heal</Link> skill to allow for enhanced healing. A full <em>trauma pack</em> has enough supplies to be used 5 times before it is depleted.</p>
+<p><Icons id="tech-misc-trauma_pack-aid-icons" wrapper="prefixIcon" list={["aid"]} /> When using a <em>trauma pack</em> to provide healing, attempt a DC 15 Heal check as a <strong className="hl">standard action</strong>. If he succeeds, the <em>pack</em> provides 1d8+1 points of healing. For every 5 points by which the Heal check's result exceeds the DC, it provides an additional 1d8+1 points of healing.</p>
+<Tabular format="techcraft" p="750" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
 </>};
 const _trauma_pack_plus = {title: "Trauma pack plus", jsx: <><h2 id="tech-misc-trauma_pack_plus-trauma-pack-plus">Trauma pack plus</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 52</Link><br/><strong>Price</strong> 11,250 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 5 lbs.<br/><strong>Capacity</strong> 5; <strong>Usage</strong> 1 charge (disposable)</p>
-<h3 id="tech-misc-trauma_pack_plus-construction">Construction</h3>
-<p><strong>Craft DC</strong> 26; <strong>Cost</strong> 5,625 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></p>
-<p>A trauma pack plus functions as a <Link to="/tech-misc/trauma_pack">trauma pack</Link>, except that it's advanced chemicals and tools allow someone to restore a recently slain creature to life if the healing provided by the trauma pack plus is administered within 1 round of the target's death, as breath of life. A trauma pack heals 2d8+2 points of damage on a successful DC 15 Heal check. For every 5 points by which the result exceeds the DC, the pack provides an additional 2d8+2 points of healing.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 52</Link></p>
+<Tabular format="techslot" p="11250" s="none" w="5" c="5" u="1 charge (disposable)" />
+<p><Icons id="tech-misc-trauma_pack_plus-aid-icons" wrapper="prefixIcon" list={["aid"]} /> A <em>trauma pack plus</em> functions as a <Link to="/tech-misc/trauma_pack">trauma pack</Link>, except that it's advanced chemicals and tools allow someone to restore a recently slain creature to life if the healing provided by the <em>trauma pack plus</em> is administered within 1 round of the target's death, as <Link to="/spell/breath_of_life">breath of life</Link>.</p>
+<p><Icons id="tech-misc-trauma_pack_plus-aid-icons" wrapper="prefixIcon" list={["aid"]} /> A <em>trauma pack</em> heals 2d8+2 points of damage on a successful DC 15 <Link to="/skill/heal">Heal</Link> check. For every 5 points by which the result exceeds the DC, the <em>pack</em> provides an additional 2d8+2 points of healing.</p>
+<Tabular format="techcraft" p="5625" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
 </>};
 const _veemod_brown = {title: "Veemod (brown)", jsx: <><h2 id="tech-misc-veemod_brown-veemod">Veemod</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 53</Link><br/><strong>Price</strong> 400 gp (black), 20,000 gp (blue), 200 gp (brown), 6,000 gp (gray), 10,000 gp (green), 30,000 gp (orange), 50,000 gp (prismatic), 12,000 gp (red), 2,500 gp (white)<br/><strong>Slot</strong> veemod goggles; <strong>Weight</strong> &mdash; (all)<br/><strong>Capacity</strong> -; <strong>Usage</strong> varies</p>
-<h3 id="tech-misc-veemod_brown-construction">Construction</h3>
-<p><strong>Craft DC</strong> 28 (black), DC 33 (blue), DC 27 (brown), DC 30 (gray), DC 31 (green), DC 34 (orange), DC 35 (prismatic), DC 32 (red), DC 29 (white)<br/><strong>Cost</strong> 200 gp (black), 10,000 gp (blue), 100 gp (brown), 3,000 gp (gray), 5,000 gp (green), 15,000 gp (orange), 25,000 gp (prismatic), 6,000 gp (red), 1,250 gp (white)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A veemod ("vision enhancement module") is a narrow crystalline strip that slots into a set of <Link to="/tech-misc/veemod_goggles">veemod goggles</Link> to enhance the goggles' use. Inserting a veemod into a pair of goggles is a standard action that provokes attacks of opportunity. Veemods are color-coded items, and provide the following benefits.</p>
-<p><strong>Brown Veemod:</strong> This veemod darkens the goggles' lenses, providing a +1 circumstance bonus on all saving throws against bright light effects that cause <Link to="/misc/dazzled">dazzling</Link> or <Link to="/misc/blindness">blindness</Link>. When worn, they also allow creatures impacted by <Link to="/umr/light_blindness">light blindness</Link> or <Link to="/umr/light_sensitivity">light sensitivity</Link> to see normally in areas of bright light.<br/><strong>Black Veemod:</strong> A black veemod enhances vision, and by blinking twice rapidly, the wearer can magnify what she's seeing. Blinking twice again restores normal vision. This grants a +2 competence bonus on all Perception checks.<br/><strong>White Veemod:</strong> This veemod is similar to a black veemod, except that magnification is much stronger, granting a +5 competence bonus on Perception checks.<br/><strong>Gray Veemod:</strong> This veemod grants low-light vision.<br/><strong>Green Veemod:</strong> This veemod magnifies vision even more than a white veemod, granting a +10 competence bonus on Perception checks.<br/><strong>Red Veemod:</strong> This veemod grants darkvision to a range of 60 feet.<br/><strong>Blue Veemod:</strong> This veemod dramatically extends the scope of peripheral vision, granting the effects of <Link to="/umr/all_around_vision">all-around vision</Link> - the wearer cannot be <Link to="/rule/flanked">flanked</Link>.<br/><strong>Orange Veemod:</strong> The wearer can <Link to="/umr/see_in_darkness">see in darkness</Link> of any kind, including magical darkness.<br/><strong>Prismatic Veemod:</strong> This veemod allows the user to see through solid objects. Vision range is 20 feet, with the wearer seeing as if he were looking at something in normal light even if there is no illumination. <Link to="/umr/x_ray_vision">X-ray vision</Link> can penetrate 20 feet of cloth, wood, or similar animal or vegetable material. It can see through up to 10 feet of stone and some metals. It can see through up to 10 inches of iron, steel, copper, brass, or similar metals. It cannot see through lead, gold, platinum, plutonium, or <Link to="/eq-material/skymetal">skymetals</Link> at all. It's possible to scan an area of up to 100 square feet in 1 round. Secret compartments are 90% likely to be located by x-ray scanning.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 53</Link></p>
+<Tabular format="techslot" v="v" p="200-50,000 gp (see below)" s="veemod goggles" w="x" c="x" u="varies" />
+<p><Icons id="tech-misc-veemod_brown-info-icons" wrapper="prefixIcon" list={["info"]} /> A <em>veemod</em> ("vision enhancement module") is a narrow crystalline strip that slots into a set of <Link to="/tech-misc/veemod_goggles">veemod goggles</Link> to enhance the goggles' use. Inserting a <em>veemod</em> into a pair of goggles is a <strong className="hl">standard action</strong> that provokes attacks of opportunity. Veemods are color-coded items, and provide the following benefits.</p>
+<Ability id="brown-veemod" icon={["def"]}>
+<Pair single id="brown-veemod">Brown Veemod</Pair>
+<Pair title="Ability">This <em>veemod</em> darkens the goggles' lenses, providing a +1 circumstance bonus on all saving throws against bright light effects that cause <Link to="/misc/dazzled">dazzling</Link> or <Link to="/misc/blindness">blindness</Link>. When worn, they also allow creatures impacted by <Link to="/umr/light_blindness">light blindness</Link> or <Link to="/umr/light_sensitivity">light sensitivity</Link> to see normally in areas of bright light.</Pair>
+</Ability>
+<Ability id="black-veemod" icon={["boost"]}>
+<Pair single id="black-veemod">Black Veemod</Pair>
+<Pair title="Ability">A black <em>veemod</em> enhances vision, and by blinking twice rapidly, the wearer can magnify what she's seeing. Blinking twice again restores normal vision. This grants a +2 competence bonus on all <Link to="/skill/perception">Perception</Link> checks.</Pair>
+</Ability>
+<Ability id="white-veemod" icon={["boost"]}>
+<Pair single id="white-veemod">White Veemod</Pair>
+<Pair title="Ability">This <em>veemod</em> is similar to a black <em>veemod,</em> except that magnification is much stronger, granting a +5 competence bonus on Perception checks.</Pair>
+</Ability>
+<Ability id="gray-veemod" icon={["power"]}>
+<Pair single id="gray-veemod">Gray Veemod</Pair>
+<Pair title="Ability">This <em>veemod</em> grants low-light vision.</Pair>
+</Ability>
+<Ability id="green-veemod" icon={["boost"]}>
+<Pair single id="green-veemod">Green Veemod</Pair>
+<Pair title="Ability">This <em>veemod</em> magnifies vision even more than a white <em>veemod,</em> granting a +10 competence bonus on Perception checks.</Pair>
+</Ability>
+<Ability id="red-veemod" icon={["power"]}>
+<Pair single id="red-veemod">Red Veemod</Pair>
+<Pair title="Ability">This <em>veemod</em> grants darkvision to a range of 60 feet.</Pair>
+</Ability>
+<Ability id="blue-veemod" icon={["power","def"]}>
+<Pair single id="blue-veemod">Blue Veemod</Pair>
+<Pair title="Ability">This <em>veemod</em> dramatically extends the scope of peripheral vision, granting the effects of <Link to="/umr/all_around_vision">all-around vision</Link> - the wearer cannot be <Link to="/rule/flanked">flanked</Link>.</Pair>
+</Ability>
+<Ability id="orange-veemod" icon={["power"]}>
+<Pair single id="orange-veemod">Orange Veemod</Pair>
+<Pair title="Ability">The wearer can <Link to="/umr/see_in_darkness">see in darkness</Link> of any kind, including magical darkness.</Pair>
+</Ability>
+<Ability id="prismatic-veemod" icon={["power"]}>
+<Pair single id="prismatic-veemod">Prismatic Veemod</Pair>
+<Pair title="Ability"><p>This <em>veemod</em> allows the user to see through solid objects. Vision range is 20 feet, with the wearer seeing as if he were looking at something in normal light even if there is no illumination.</p>
+<p><Link to="/umr/x_ray_vision">X-ray vision</Link> can penetrate 20 feet of cloth, wood, or similar animal or vegetable material. It can see through up to 10 feet of stone and some metals. It can see through up to 10 inches of iron, steel, copper, brass, or similar metals. It cannot see through lead, gold, platinum, plutonium, or <Link to="/eq-material/skymetal">skymetals</Link> at all.</p>
+<p>It's possible to scan an area of up to 100 square feet in 1 round. Secret compartments are 90% likely to be located by x-ray scanning.</p>
+</Pair>
+</Ability>
 <ScrollContainer id="tech-misc-veemod_brown--table-0"><table>
 <thead>
 <tr>
 <th>Color</th>
 <th>Effect</th>
 <th>Usage</th>
+<th>Price</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>Brown</td>
 <td>Flash protection</td>
 <td>1 charge/day</td>
+<td>200 gp</td>
 </tr>
 <tr>
 <td>Black</td>
 <td>Magnification +2</td>
 <td>1 charge/day</td>
+<td>400 gp</td>
 </tr>
 <tr>
 <td>White</td>
 <td>Magnification +5</td>
 <td>1 charge/day</td>
+<td>2,500 gp</td>
 </tr>
 <tr>
 <td>Gray</td>
 <td>Low-Light Vision</td>
 <td>1 charge/hour</td>
+<td>6,000 gp</td>
 </tr>
 <tr>
 <td>Green</td>
 <td>Magnification +10</td>
 <td>1 charge/day</td>
+<td>10,000 gp</td>
 </tr>
 <tr>
 <td>Red</td>
 <td>Darkvision</td>
 <td>1 charge/hour</td>
+<td>12,000 gp</td>
 </tr>
 <tr>
 <td>Blue</td>
 <td>All-around vision</td>
 <td>1 charge/hour</td>
+<td>20,000 gp</td>
 </tr>
 <tr>
 <td>Orange</td>
 <td>See in darkness</td>
 <td>1 charge /hour</td>
+<td>30,000 gp</td>
 </tr>
 <tr>
 <td>Prismatic</td>
 <td>X-ray vision</td>
 <td>1 charge/round</td>
+<td>50,000 gp</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>27 (brown), <strong>DC</strong> 28 (black), <strong>DC</strong> 29 (white) <strong>DC</strong> 30 (gray), <strong>DC</strong> 31 (green), <strong>DC</strong> 32 (red), <strong>DC</strong> 33 (blue), <strong>DC</strong> 34 (orange), <strong>DC</strong> 35 (prismatic),</>} v="v" p="100 gp (brown),200 gp (black), 1,250 gp (white), 3,000 gp (gray), 5,000 gp (green), 6,000 gp (red), 10,000 gp (blue), 15,000 gp (orange), 25,000 gp (prismatic)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _veemod_goggles = {title: "Veemod goggles", jsx: <><h2 id="tech-misc-veemod_goggles-veemod-goggles">Veemod goggles</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 53</Link><br/><strong>Price</strong> 1,000 gp<br/><strong>Slot</strong> eyes; <strong>Weight</strong> &mdash;<br/><strong>Capacity</strong> 10; <strong>Usage</strong> varies</p>
-<h3 id="tech-misc-veemod_goggles-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 500 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>These goggles come in a variety of colors and shapes, but most are sleek and streamlined in appearance. The primary use for these goggles is to enhance vision via the application of a "vision enhancement module," or "veemod." A pair of veemod goggles can be fitted with only one veemod at a time; attaching a <Link to="/tech-misc/veemod_brown">veemod</Link> is a standard action that provokes an attack of opportunity.</p>
-<p>Veemod goggles consume charges only when a veemod is installed. The rate at which a veemod uses charges depends on the veemod installed.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 53</Link></p>
+<Tabular format="techslot" p="1000" s="eyes" w="x" c="10" u="varies" />
+<p>These goggles come in a variety of colors and shapes, but most are sleek and streamlined in appearance. The primary use for these goggles is to enhance vision via the application of a "vision enhancement module," or "veemod." A pair of <em>veemod goggles</em> can be fitted with only one <em>veemod</em> at a time; attaching a <Link to="/tech-misc/veemod_brown">veemod</Link> is a <strong className="hl">standard action</strong> that provokes an attack of opportunity.</p>
+<p><em>Veemod goggles</em> consume charges only when a <em>veemod</em> is installed. The rate at which a <em>veemod</em> uses charges depends on the <em>veemod</em> installed.</p>
+<Tabular format="techcraft" p="500" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _camera = {title: "Camera", jsx: <><h2 id="tech-misc-camera-camera">Camera</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 40</Link><br/><strong>Price</strong> 3,000 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 3 lbs.<br/><strong>Capacity</strong> 20; <strong>Usage</strong> 1 charge/hour</p>
-<h3 id="tech-misc-camera-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 1,500 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 40</Link></p>
+<Tabular format="techslot" p="3000" s="none" w="3" c="20" u="1 charge/hour" />
 <p>This handheld device can capture still photographs or record video. The device uses a charge when activated and consumes an additional charge each hour; during that hour, individual photographs or video recordings do not consume additional charges. Images and videos captured by a camera can be displayed on the camera's palm-sized screen. A camera can hold up to 20 hours of video footage and 200 photographs.</p>
+<Tabular format="techcraft" p="1500" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _chipfinder_brown = {title: "Chipfinder (brown)", jsx: <><h2 id="tech-misc-chipfinder_brown-chipfinder">Chipfinder</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 40</Link><br/><strong>Price</strong> 3,000 gp (black), 45,500 gp (blue), 500 gp (brown), 14,000 gp (gray), 22,500 gp (green), 60,000 gp (orange), 76,500 gp (prismatic), 33,000 gp (red), 7,500 gp (white)<br/><strong>Slot</strong> none; <strong>Weight</strong> 4 lbs. (all)<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge/hour</p>
-<h3 id="tech-misc-chipfinder_brown-construction">Construction</h3>
-<p><strong>Craft DC</strong> 24 (black), DC 29 (blue), DC 23 (brown), DC 26 (gray), DC 27 (green), DC 30 (orange), DC 31 (prismatic), DC 28 (red), DC 25 (white)<br/><strong>Cost</strong> 1,500 gp (black), 22,750 gp (blue), 500 gp (brown), 7,000 gp (gray), 11,250 gp (green), 30,000 gp (orange), 38,250 gp (prismatic), 16,500 gp (red), 3,750 gp (white)<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>A chipfinder is a handheld device fitted with a circular screen. When a chipfinder is activated, all active <Link to="/tech-misc/tracker_chip">tracker chips</Link> within a certain radius appear as glowing dots on the screen, indicating the direction and approximate distance to each installed tracker chip, as well identification number for each chip. The screen can filter out unwanted data to make it easier to track a specific chip. Chipfinders are color-coded items; the higher the chipfinder's color rating, the longer its range. This range is a <Link to="/misc/signal">signal</Link>, and can be enhanced by a <Link to="/tech-misc/signal_booster">signal booster</Link> or blocked by a solid enough barrier.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 40</Link></p>
+<Tabular format="techslot" v="v" p="500-76,500 gp (see below)" s="none" w="4" c="10" u="1 charge/hour" />
+<p>A <em>chipfinder</em> is a handheld device fitted with a circular screen. When a <em>chipfinder</em> is activated, all active <Link to="/tech-misc/tracker_chip">tracker chips</Link> within a certain radius appear as glowing dots on the screen, indicating the direction and approximate distance to each installed tracker chip, as well identification number for each chip. The screen can filter out unwanted data to make it easier to track a specific chip.</p>
+<p><Icons id="tech-misc-chipfinder_brown-info-icons" wrapper="prefixIcon" list={["info"]} /> Chipfinders are color-coded items; the higher the <em>chipfinder's</em> color rating, the longer its range. This range is a <Link to="/misc/signal">signal</Link>, and can be enhanced by a <Link to="/tech-misc/signal_booster">signal booster</Link> or blocked by a solid enough barrier.</p>
 <ScrollContainer id="tech-misc-chipfinder_brown--table-0"><table>
 <thead>
 <tr>
 <th>Color</th>
+<th>Price</th>
 <th>Range</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>Brown</td>
+<td>500 gp</td>
 <td>60 feet</td>
 </tr>
 <tr>
 <td>Black</td>
+<td>3,000 gp</td>
 <td>300 feet</td>
 </tr>
 <tr>
 <td>White</td>
+<td>7,500 gp</td>
 <td>1,000 feet</td>
 </tr>
 <tr>
 <td>Gray</td>
+<td>14,000 gp</td>
 <td>1 mile</td>
 </tr>
 <tr>
 <td>Green</td>
+<td>22,500 gp</td>
 <td>5 miles</td>
 </tr>
 <tr>
 <td>Red</td>
+<td>33,000 gp</td>
 <td>10 miles</td>
 </tr>
 <tr>
 <td>Blue</td>
+<td>45,500 gp</td>
 <td>50 miles</td>
 </tr>
 <tr>
 <td>Orange</td>
+<td>60,000 gp</td>
 <td>100 miles</td>
 </tr>
 <tr>
 <td>Prismatic</td>
+<td>76,500 gp</td>
 <td>500 miles</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>23 (brown), <strong>DC</strong> 24 (black), <strong>DC</strong> 25 (white) <strong>DC</strong> 26 (gray), <strong>DC</strong> 27 (green), <strong>DC</strong> 28 (red), <strong>DC</strong> 29 (blue), <strong>DC</strong> 30 (orange), <strong>DC</strong> 31 (prismatic),</>} v="v" p="500 gp (brown),1,500 gp (black), 3,750 gp (white), 7,000 gp (gray), 11,250 gp (green), 16,500 gp (red), 22,750 gp (blue), 30,000 gp (orange), 38,250 gp (prismatic)" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _commset = {title: "Commset", jsx: <><h2 id="tech-misc-commset-commset">Commset</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 42</Link><br/><strong>Price</strong> 6,000 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 2 lbs.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge/hour</p>
-<h3 id="tech-misc-commset-construction">Construction</h3>
-<p><strong>Craft DC</strong> 27; <strong>Cost</strong> 3,000 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>This handheld device allows for communication between two commset users. A commset carries audio and visual <Link to="/misc/signal">signals</Link>, and includes a built-in camera that can record all communications being broadcast. Communication between two commsets requires both users to tune their individual devices to the same frequency. A commset has a range of 1 mile - beyond this range, communication is impossible without enhancing the signal strength with a <Link to="/tech-misc/signal_booster">signal booster</Link>. The price and cost listed for this item are for a single commset.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 42</Link></p>
+<Tabular format="techslot" p="6000" s="none" w="2" c="10" u="1 charge/hour" />
+<p>This handheld device allows for communication between two <em>commset</em> users. A <em>commset</em> carries audio and visual <Link to="/misc/signal">signals</Link>, and includes a built-in <Link to="/tech-misc/camera">camera</Link> that can record all communications being broadcast.</p>
+<p><Icons id="tech-misc-commset-info-icons" wrapper="prefixIcon" list={["info"]} /> Communication between two commsets requires both users to tune their individual devices to the same frequency. A <em>commset</em> has a range of 1 mile - beyond this range, communication is impossible without enhancing the signal strength with a <Link to="/tech-misc/signal_booster">signal booster</Link>.</p>
+<p>The price and cost listed for this item are for a single <em>commset.</em></p>
+<Tabular format="techcraft" p="3000" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _emergency_beacon = {title: "Emergency beacon", jsx: <><h2 id="tech-misc-emergency_beacon-emergency-beacon">Emergency beacon</h2>
-<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 44</Link><br/><strong>Price</strong> 900 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 10 lbs.<br/><strong>Capacity</strong> 30; <strong>Usage</strong> 1 charge</p>
-<h3 id="tech-misc-emergency_beacon-construction">Construction</h3>
-<p><strong>Craft DC</strong> 25; <strong>Cost</strong> 450 gp<br/><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></p>
-<p>An emergency beacon is a small, pod-shaped device that emits a bright red flash from a dome on its top once every 6 seconds when activated. The beacon also transmits its location. Any device capable of receiving <Link to="/misc/signal">signals</Link> of any sort can pick up a beacon's signal, which can then be tracked back to the source with a successful DC 15 Knowledge (engineering) or Survival check. A beacon's transmissions have a range of 100 miles over flat terrain, but this range is halved in forests or hills, and quartered in mountainous terrain or through water.</p>
+<p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 44</Link></p>
+<Tabular format="techslot" p="900" s="none" w="10" c="30" u="1 charge" />
+<p>An emergency beacon is a small, pod-shaped device that emits a bright red flash from a dome on its top once every 6 seconds when activated. The beacon also transmits its location. Any device capable of receiving <Link to="/misc/signal">signals</Link> of any sort can pick up a beacon's signal, which can then be tracked back to the source with a successful DC 15 <Link to="/skill/knowledge_engineering">Knowledge (engineering)</Link> or <Link to="/skill/survival">Survival</Link> check.</p>
+<p>A beacon's transmissions have a range of 100 miles over flat terrain, but this range is halved in forests or hills, and quartered in mountainous terrain or through water.</p>
+<Tabular format="techcraft" p="450" r={<><Link to="/feat/craft_technological_item">Craft Technological Item</Link>, <Link to="/rule/crafting_laboratories">production lab</Link></>} />
 </>};
 const _emergency_raft = {title: "Emergency raft", jsx: <><h2 id="tech-misc-emergency_raft-emergency-raft">Emergency raft</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 44</Link><br/><strong>Price</strong> 3,600 gp<br/><strong>Slot</strong> none; <strong>Weight</strong> 10 lbs.<br/><strong>Capacity</strong> 10; <strong>Usage</strong> 1 charge</p>

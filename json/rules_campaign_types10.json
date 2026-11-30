@@ -368,6 +368,7 @@
 			"technological_equipment"
 		]
 	},
+	"color_code": { "redirect": "technological_equipment" },
 	"timeworn_technology": {
 		"name": "Timeworn Technology",
 		"sources": [ "Technology Guide" ],
@@ -415,6 +416,7 @@
 		]
 	},
 	"glitch": { "redirect": "timeworn_technology" },
+	"timeworn": { "redirect": "timeworn_technology" },
 	"armor_glitches": {
 		"name": "Armor Glitches",
 		"subtitle": "Timeworn Technology",

@@ -395,6 +395,7 @@
 			"- ‹tech-artifact/Solar Generator›"
 		]
 	},
+	"generator": { "redirect": "power_generator" },
 	"fission_reactor": {
 		"name": "Fission Reactor",
 		"sources": [ "Technology Guide" ],
