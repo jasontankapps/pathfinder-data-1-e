@@ -3269,7 +3269,7 @@
 			"",
 			"This ‹eq-weapon/double-barreled pistol› variant has its barrel attached to its stock by a hinge, enabling ammunition to be loaded quickly and easily. Reloading a breech-loader is a @SA that reloads both barrels; the ‹feat/Rapid Reload› feat reduces this to a @MA.",
 			"",
-			"::tabular{format=weap1 a=3000 b=4 d=s1d4~m1d6 e=x4 f=20 g=\"B and P\" m=\"1 (5 ft.)\" n=2 i=one j=E}"
+			"::tabular{format=weap1 a=3000 b=4 d=s1d4~m1d6 e=x4 f=20 g=\"B and P\" m=\"1 (5 ft.)\" n=2 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3287,7 +3287,7 @@
 			"",
 			"@I-info Each barrel of a buckler gun uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. Because of its awkward construction, a buckler gun is always considered an ‹rule/off-hand«ed› weapon. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=750 b=6 d=s1d4~m1d6 e=x4 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=2 i=one j=E}"
+			"::tabular{format=weap1 a=750 b=6 d=s1d4~m1d6 e=x4 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=2 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3305,7 +3305,7 @@
 			"",
 			"@I-info A coat pistol uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=750 b=1 d=s1d3~m1d4 e=x3 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=one j=E}"
+			"::tabular{format=weap1 a=750 b=1 d=s1d3~m1d4 e=x3 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3323,7 +3323,7 @@
 			"",
 			"If this firearm gains the ‹misc/broken› condition, both the firearm component and the dagger component are considered broken. A dagger pistol uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=740 b=1 d=s1d3~m1d4 e=x3 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=one j=E}"
+			"::tabular{format=weap1 a=740 b=1 d=s1d3~m1d4 e=x3 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3343,7 +3343,7 @@
 			"",
 			"This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=1750 b=5 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=\"1-2 (5 ft.)\" n=2 i=one j=E}"
+			"::tabular{format=weap1 a=1750 b=5 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=\"1-2 (5 ft.)\" n=2 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3363,7 +3363,7 @@
 			"",
 			"This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=1000 b=3 d=s1d4~m1d6 e=x4 f=special g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2 (5 ft.)\" n=1 i=one j=E}"
+			"::tabular{format=weap1 a=1000 b=3 d=s1d4~m1d6 e=x4 f=special g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2 (5 ft.)\" n=1 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3376,7 +3376,7 @@
 			"",
 			"Like the ‹eq-weapon/dragoon musket›, this long-barreled pistol is more precise than a typical pistol but slightly less deadly on a critical hit. It can fire only ‹eq-weapon/dragoon cartridge«s› or specially modified ‹magic-weapon/mage shot›.",
 			"",
-			"::tabular{format=weap1 a=1500 b=5 d=s1d6~m1d8 e=x3 f=30 g=\"B and P\" m=\"1 (5 ft.)\" n=3 i=one j=E}"
+			"::tabular{format=weap1 a=1500 b=5 d=s1d6~m1d8 e=x3 f=30 g=\"B and P\" m=\"1 (5 ft.)\" n=3 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3393,7 +3393,7 @@
 			"",
 			"Each barrel of a paddle-foot pistol can hold 1 dose of ‹eq-weapon/black powder›, along with either ‹eq-weapon/pellets› or a ‹eq-weapon/bullet›, or it can hold a single ‹eq-weapon/alchemical cartridge›.",
 			"",
-			"::tabular{format=weap1 a=2500 b=5 d=s1d4~m1d6 e=x3 f=20 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2 (5 ft.)\" n=4 i=one j=E}"
+			"::tabular{format=weap1 a=2500 b=5 d=s1d4~m1d6 e=x3 f=20 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2 (5 ft.)\" n=4 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3409,7 +3409,7 @@
 			"",
 			"This ‹eq-weapon/pistol› has six barrels instead of one. The entire barrel housing can be quickly rotated by hand between shots (a @FA requiring one free hand), allowing all six bullets to be fired before the weapon must be reloaded. Each barrel of a pepperbox uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=3000 b=5 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=\"1-2 (5 ft.)\" n=6 i=one j=E}"
+			"::tabular{format=weap1 a=3000 b=5 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=\"1-2 (5 ft.)\" n=6 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3427,7 +3427,7 @@
 			"",
 			"A pistol uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=1000 b=4 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=one j=E}"
+			"::tabular{format=weap1 a=1000 b=4 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3449,7 +3449,7 @@
 			"",
 			"A sword cane pistol uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. The sword part of the weapon must be drawn in order to load the pistol part of the weapon. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=775 b=1 d=s1d3~m1d4 e=x3 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=one j=E}"
+			"::tabular{format=weap1 a=775 b=1 d=s1d3~m1d4 e=x3 f=10 g=\"B and P\" m=\"1 (5 ft.)\" n=1 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3464,7 +3464,7 @@
 			"",
 			"@I-info A misfire while an air repeater has the ‹misc/broken› condition does not cause the firearm to explode, but it does destroy the air reservoir. An air repeater can fire 6 shots before the air reservoir is depleted. An air repeater comes with three air reservoirs. Replacing the air reservoir requires 1 minute. The ‹feat/Rapid Reload› feat reduces this to a @RA.",
 			"",
-			"::tabular{format=weap1 a=600 b=6 d=s1d6~m1d8 e=x4 f=50 g=\"B and P\" m=\"1 (see text)\" n=6 i=two j=E}"
+			"::tabular{format=weap1 a=600 b=6 d=s1d6~m1d8 e=x4 f=50 g=\"B and P\" m=\"1 (see text)\" n=6 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3482,7 +3482,7 @@
 			"",
 			"An axe musket uses either a ‹eq-weapon/bullet› and a single dose of ‹eq-weapon/black powder› or an ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=1600 b=6 d=s1d6~m1d8 e=x4 f=30 g=\"B and P\" m=\"1-2 (5 ft.)\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=1600 b=6 d=s1d6~m1d8 e=x4 f=30 g=\"B and P\" m=\"1-2 (5 ft.)\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3500,7 +3500,7 @@
 			"",
 			"A blunderbuss uses a bullet or pellets and a single dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=2000 b=8 d=s1d6~m1d8 e=x2 f=special g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2 (10 ft.)\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=2000 b=8 d=s1d6~m1d8 e=x2 f=special g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2 (10 ft.)\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3520,7 +3520,7 @@
 			"",
 			"@I-info Note that these statistics simulate only the original, hand-held culverins - their larger descendants are considered ‹eq-siegeengine/cannon«s›. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=4000 b=40 d=s2d6~m2d8 e=x4 f=30 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1 (10 ft.)\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=4000 b=40 d=s2d6~m2d8 e=x4 f=30 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1 (10 ft.)\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3537,7 +3537,7 @@
 			"",
 			"@I-info Reloading a cylinder rifle requires two @HL[full-round actions], regardless of the number of slots being loaded. The ‹feat/Rapid Reload› feat reduces this to a single @RA.",
 			"",
-			"::tabular{format=weap1 a=6000 b=12 d=s1d6~m1d8 e=x4 f=40 g=\"B and P\" m=\"1-3 (10 ft.)\" n=8 i=two j=E}"
+			"::tabular{format=weap1 a=6000 b=12 d=s1d6~m1d8 e=x4 f=40 g=\"B and P\" m=\"1-3 (10 ft.)\" n=8 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3559,7 +3559,7 @@
 			"",
 			"This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=4000 b=18 d=s2d10~m2d12 e=x4 f=50 g=\"B and P\" m=\"1-2 (5 ft.)\" n=2 i=two j=E}"
+			"::tabular{format=weap1 a=4000 b=18 d=s2d10~m2d12 e=x4 f=50 g=\"B and P\" m=\"1-2 (5 ft.)\" n=2 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3579,7 +3579,7 @@
 			"",
 			"Each barrel of a double-barreled musket uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=2500 b=11 d=s1d10~m1d12 e=x4 f=10 g=\"B and P\" m=\"1-3 (5 ft.)\" n=2 i=two j=E}"
+			"::tabular{format=weap1 a=2500 b=11 d=s1d10~m1d12 e=x4 f=10 g=\"B and P\" m=\"1-3 (5 ft.)\" n=2 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3592,7 +3592,7 @@
 			"",
 			"This long-barreled ‹eq-weapon/musket› shoots more precisely than other muskets but is slightly less damaging on a critical hit. It can fire only ‹eq-weapon/dragoon cartridge«s› or specially modified ‹magic-weapon/mage shot›.",
 			"",
-			"::tabular{format=weap1 a=2000 b=12 d=s1d10~m1d12 e=x3 f=60 g=\"B and P\" m=\"1-2 (5 ft.)\" n=3 i=two j=E}"
+			"::tabular{format=weap1 a=2000 b=12 d=s1d10~m1d12 e=x3 f=60 g=\"B and P\" m=\"1-2 (5 ft.)\" n=3 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3612,7 +3612,7 @@
 			"",
 			"A fire lance uses a javelin and 2 doses of ‹eq-weapon/black powder› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=25 b=4 d=s1d4~m1d6 e=x4 f=10 g=P m=\"1-4 (5 ft.)\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=25 b=4 d=s1d4~m1d6 e=x4 f=10 g=P m=\"1-4 (5 ft.)\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3628,7 +3628,7 @@
 			"",
 			"This long-barreled firearm has a much greater range than a ‹eq-weapon/pistol›. A musket uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as its ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=1500 b=9 d=s1d10~m1d12 e=x4 f=40 g=\"B and P\" m=\"1-2 (5 ft.)\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=1500 b=9 d=s1d10~m1d12 e=x4 f=40 g=\"B and P\" m=\"1-2 (5 ft.)\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3648,7 +3648,7 @@
 			"",
 			"A warhammer musket uses either a ‹eq-weapon/bullet› and 1 dose of ‹eq-weapon/black powder› or a single ‹eq-weapon/alchemical cartridge› as ammunition. This is an early firearm.",
 			"",
-			"::tabular{format=weap1 a=1600 b=6 d=s1d6~m1d8 e=x4 f=30 g=\"B and P\" m=\"1-2 (5 ft.)\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=1600 b=6 d=s1d6~m1d8 e=x4 f=30 g=\"B and P\" m=\"1-2 (5 ft.)\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3661,7 +3661,7 @@
 			"",
 			"A radium pistol is a one-handed weapon with a revolving cylinder containing six chambers. Each chamber holds a special radium-powder cartridge, and when one cartridge is fired, the cylinder automatically rotates (no extra hand or action required), readying the next cartridge for firing.",
 			"",
-			"::tabular{format=weap1 a=4500 b=3 d=s1d6~m1d8 e=x4 f=30 g=\"B and P\" h=\"see text\" m=1 n=6 i=one j=E}",
+			"::tabular{format=weap1 a=4500 b=3 d=s1d6~m1d8 e=x4 f=30 g=\"B and P\" h=\"see text\" m=1 n=6 i=oneF j=E}",
 			"",
 			"::msg-radium"
 		],
@@ -3681,7 +3681,7 @@
 			"",
 			"A revolver uses ‹eq-weapon/metal cartridges› as ammunition. This is an advanced firearm.",
 			"",
-			"::tabular{format=weap1 a=4000 b=4 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=1 n=6 i=one j=E}"
+			"::tabular{format=weap1 a=4000 b=4 d=s1d6~m1d8 e=x4 f=20 g=\"B and P\" m=1 n=6 i=oneF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3701,7 +3701,7 @@
 			"",
 			"A double-barreled shotgun uses ‹eq-weapon/metal cartridges› (loaded with either a ‹eq-weapon/bullet› or ‹eq-weapon/pellets›) as ammunition. This is an advanced firearm.",
 			"",
-			"::tabular{format=weap1 a=7000 b=15 d=s1d6~m1d8 e=x2 f=20 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2\" n=2 i=two j=E}"
+			"::tabular{format=weap1 a=7000 b=15 d=s1d6~m1d8 e=x2 f=20 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2\" n=2 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3717,7 +3717,7 @@
 			"",
 			"The four barrels of this ‹eq-weapon/rifle› are set into a turnable housing that can be quickly rotated by hand (a @FA) between shots. A pepperbox rifle uses ‹eq-weapon/metal cartridges› as ammunition. This is an advanced firearm.",
 			"",
-			"::tabular{format=weap1 a=7000 b=15 d=s1d8~m1d10 e=x4 f=80 g=\"B and P\" m=\"1-2\" n=4 i=two j=E}"
+			"::tabular{format=weap1 a=7000 b=15 d=s1d8~m1d10 e=x4 f=80 g=\"B and P\" m=\"1-2\" n=4 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3730,7 +3730,7 @@
 			"",
 			"The long barrel and line construction of this two handed weapon allows for a range superior to even modern Earth ‹eq-weapon/rifle«s›.",
 			"",
-			"::tabular{format=weap1 a=5500 b=10 d=s1d8~m1d10 e=x4 f=100 g=\"B and P\" h=\"see text\" m=1 n=1 i=two j=E}",
+			"::tabular{format=weap1 a=5500 b=10 d=s1d8~m1d10 e=x4 f=100 g=\"B and P\" h=\"see text\" m=1 n=1 i=twoF j=E}",
 			"",
 			"::msg-radium"
 		],
@@ -3750,7 +3750,7 @@
 			"",
 			"A rifle uses ‹eq-weapon/metal cartridges› as ammunition. This is an advanced firearm.",
 			"",
-			"::tabular{format=weap1 a=5000 b=12 d=s1d8~m1d10 e=x4 f=80 g=\"B and P\" m=1 n=1 i=two j=E}"
+			"::tabular{format=weap1 a=5000 b=12 d=s1d8~m1d10 e=x4 f=80 g=\"B and P\" m=1 n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3770,7 +3770,7 @@
 			"",
 			"A shotgun uses ‹eq-weapon/metal cartridges› (loaded with either a bullet or pellets) as ammunition. This is an advanced firearm.",
 			"",
-			"::tabular{format=weap1 a=5000 b=12 d=s1d6~m1d8 e=x2 f=20 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2\" n=1 i=two j=E}"
+			"::tabular{format=weap1 a=5000 b=12 d=s1d6~m1d8 e=x2 f=20 g=\"B and P\" h=\"‹misc/scatter›\" m=\"1-2\" n=1 i=twoF j=E}"
 		],
 		"topLink": [ "Firearms", "main/equipment_firearms" ]
 	},
@@ -3783,7 +3783,7 @@
 			"",
 			"Similar in construction to the standard ‹eq-weapon/radium rifle› employed by Barsoom's red Martians, the Thark rifle (named for Barsoom's most prominent green Martian tribe) offers a staggering range and greater damage capacity fitting the brutality of its Large wielder. The Thark rifle is a Large two-handed weapon.",
 			"",
-			"::tabular{format=weap1 a=6500 b=12 d=s1d8~m1d10 e=x4 f=\"1 mile\" g=\"B and P\" h=\"see text\" m=\"1-2\" n=1 i=two j=E}",
+			"::tabular{format=weap1 a=6500 b=12 d=s1d8~m1d10 e=x4 f=\"1 mile\" g=\"B and P\" h=\"see text\" m=\"1-2\" n=1 i=twoF j=E}",
 			"",
 			"::msg-radium"
 		],
@@ -4208,7 +4208,7 @@
 			"",
 			"The Maxim M1910 is automatic-fire only. The armored shield provides cover when firing the weapon from the prone position.",
 			"",
-			"::tabular{format=weap1 a=1500 b=140 d=\"2d8 (medium)\" e=x4 f=120 g=\"B and P\" h=automatic m=\"1-2\" n=250 i=two j=E}"
+			"::tabular{format=weap1 a=1500 b=140 d=\"2d8 (medium)\" e=x4 f=120 g=\"B and P\" h=automatic m=\"1-2\" n=250 i=twoF j=E}"
 		]
 	},
 	"m1914_concussion_grenade": {
@@ -4236,7 +4236,7 @@
 			"",
 			"Ammunition is typically sold in groups of 5 rounds. The rifle has a lug for the attachment of a ‹eq-weapon/socket »bayonet›, and can be equipped with a unique sidemount scope system.",
 			"",
-			"::tabular{format=weap1 a=500 b=9 d=\"1d10 (medium)\" e=x4 f=80 g=\"B and P\" h=\"&mdash&\" m=1 n=5 i=two j=E}"
+			"::tabular{format=weap1 a=500 b=9 d=\"1d10 (medium)\" e=x4 f=80 g=\"B and P\" h=\"&mdash&\" m=1 n=5 i=twoF j=E}"
 		]
 	}
 }

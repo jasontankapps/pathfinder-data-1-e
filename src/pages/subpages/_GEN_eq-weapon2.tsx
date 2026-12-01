@@ -1131,62 +1131,62 @@ const _kobold_tail_long_lash = {title: "Kobold tail, long lash", topLink: ["Ligh
 const _breech_loader = {title: "Breech-loader", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-breech_loader-breech-loader">Breech-loader</h2>
 <p><strong>Sources</strong> <Link to="/source/heroes_of_golarion">Heroes of Golarion pg. 18</Link></p>
 <p>This <Link to="/eq-weapon/double_barreled_pistol">double-barreled pistol</Link> variant has its barrel attached to its stock by a hinge, enabling ammunition to be loaded quickly and easily. Reloading a breech-loader is a <strong className="hl">standard action</strong> that reloads both barrels; the <Link to="/feat/rapid_reload">Rapid Reload</Link> feat reduces this to a <strong className="hl">move action</strong>.</p>
-<Tabular format="weap1" a="3000" b="4" d="s1d4~m1d6" e="x4" f="20" g="B and P" m="1 (5 ft.)" n="2" i="one" j="E" />
+<Tabular format="weap1" a="3000" b="4" d="s1d4~m1d6" e="x4" f="20" g="B and P" m="1 (5 ft.)" n="2" i="oneF" j="E" />
 </>};
 const _buckler_gun = {title: "Buckler gun", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-buckler_gun-buckler-gun">Buckler gun</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
 <p>The front of this <Link to="/eq-armor/buckler">buckler</Link> is fitted with a small, double-barreled gun that can be shot while wearing the buckler. Unlike with a <Link to="/eq-weapon/double_barreled_pistol">double-barreled pistol</Link>, you can shoot only one barrel at a time. You must remove the buckler to reload the gun.</p>
 <p><Icons id="eq-weapon-buckler_gun-info-icons" wrapper="prefixIcon" list={["info"]} /> Each barrel of a buckler gun uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. Because of its awkward construction, a buckler gun is always considered an <Link to="/rule/off_hand">off-handed</Link> weapon. This is an early firearm.</p>
-<Tabular format="weap1" a="750" b="6" d="s1d4~m1d6" e="x4" f="10" g="B and P" m="1 (5 ft.)" n="2" i="one" j="E" />
+<Tabular format="weap1" a="750" b="6" d="s1d4~m1d6" e="x4" f="10" g="B and P" m="1 (5 ft.)" n="2" i="oneF" j="E" />
 </>};
 const _coat_pistol = {title: "Coat pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-coat_pistol-coat-pistol">Coat pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
 <p><Icons id="eq-weapon-coat_pistol-def-icons" wrapper="prefixIcon" list={["def"]} /> Though less powerful than other, larger firearms, this pistol is small enough to be easily concealed in a jacket or coat. You get a +2 bonus on <Link to="/skill/sleight_of_hand">Sleight of Hand</Link> checks made to conceal a coat pistol on your body.</p>
 <p><Icons id="eq-weapon-coat_pistol-info-icons" wrapper="prefixIcon" list={["info"]} /> A coat pistol uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="750" b="1" d="s1d3~m1d4" e="x3" f="10" g="B and P" m="1 (5 ft.)" n="1" i="one" j="E" />
+<Tabular format="weap1" a="750" b="1" d="s1d3~m1d4" e="x3" f="10" g="B and P" m="1 (5 ft.)" n="1" i="oneF" j="E" />
 </>};
 const _dagger_pistol = {title: "Dagger pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-dagger_pistol-dagger-pistol">Dagger pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
 <p><Icons id="eq-weapon-dagger_pistol-info-icons" wrapper="prefixIcon" list={["info"]} /> A combination of a <Link to="/eq-weapon/coat_pistol">coat pistol</Link> and a <Link to="/eq-weapon/dagger">blade</Link>, the dagger pistol can be used as both weapons. The awkwardness of the configuration means you do not gain the bonus on <Link to="/skill/sleight_of_hand">Sleight of Hand</Link> checks that either of those stand-alone weapons grants. The dagger pistol is considered a <Link to="/misc/double">double</Link> weapon for the purpose of creating <Link to="/rule/masterwork_w">masterwork</Link> or magical versions of this weapon.</p>
 <p>If this firearm gains the <Link to="/misc/broken">broken</Link> condition, both the firearm component and the dagger component are considered broken. A dagger pistol uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="740" b="1" d="s1d3~m1d4" e="x3" f="10" g="B and P" m="1 (5 ft.)" n="1" i="one" j="E" />
+<Tabular format="weap1" a="740" b="1" d="s1d3~m1d4" e="x3" f="10" g="B and P" m="1 (5 ft.)" n="1" i="oneF" j="E" />
 </>};
 const _double_barreled_pistol = {title: "Double-barreled pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-double_barreled_pistol-double-barreled-pistol">Double-barreled pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
 <p><Icons id="eq-weapon-double_barreled_pistol-info-icons" wrapper="prefixIcon" list={["info"]} /> This pistol has two parallel barrels; each barrel can be fired independently as separate attacks, or both can be fired at once as a <strong className="hl">standard action</strong> (the attack action).</p>
 <p><Icons id="eq-weapon-double_barreled_pistol-warning-icons" wrapper="prefixIcon" list={["warning"]} /> If both barrels are shot at once, they must both target the same creature or object, and the pistol becomes wildly inaccurate, imposing a -4 penalty on each shot.</p>
 <p>This is an early firearm.</p>
-<Tabular format="weap1" a="1750" b="5" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1-2 (5 ft.)" n="2" i="one" j="E" />
+<Tabular format="weap1" a="1750" b="5" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1-2 (5 ft.)" n="2" i="oneF" j="E" />
 </>};
 const _dragon_pistol = {title: "Dragon pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-dragon_pistol-dragon-pistol">Dragon pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
 <p>Like a miniature <Link to="/eq-weapon/blunderbuss">blunderbuss</Link>, the dragon pistol fires pellets or a bullet from its flared barrel.</p>
 <p>The dragon pistol fires in a 15-foot cone when firing pellets, and has a 10-foot range increment when firing a bullet. A dragon pistol uses either a <Link to="/eq-weapon/bullet">bullet</Link> or group of <Link to="/eq-weapon/pellets">pellets</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link>, or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> (with either bullets or pellets) as ammunition.</p>
 <p>This is an early firearm.</p>
-<Tabular format="weap1" a="1000" b="3" d="s1d4~m1d6" e="x4" f="special" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2 (5 ft.)" n="1" i="one" j="E" />
+<Tabular format="weap1" a="1000" b="3" d="s1d4~m1d6" e="x4" f="special" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2 (5 ft.)" n="1" i="oneF" j="E" />
 </>};
 const _dragoon_pistol = {title: "Dragoon Pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-dragoon_pistol-dragoon-pistol">Dragoon Pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/villain_codex">Villain Codex pg. 57</Link></p>
 <p>Like the <Link to="/eq-weapon/dragoon_musket">dragoon musket</Link>, this long-barreled pistol is more precise than a typical pistol but slightly less deadly on a critical hit. It can fire only <Link to="/eq-weapon/dragoon_cartridge">dragoon cartridges</Link> or specially modified <Link to="/magic-weapon/mage_shot">mage shot</Link>.</p>
-<Tabular format="weap1" a="1500" b="5" d="s1d6~m1d8" e="x3" f="30" g="B and P" m="1 (5 ft.)" n="3" i="one" j="E" />
+<Tabular format="weap1" a="1500" b="5" d="s1d6~m1d8" e="x3" f="30" g="B and P" m="1 (5 ft.)" n="3" i="oneF" j="E" />
 </>};
 const _paddle_foot_pistol = {title: "Paddle-foot pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-paddle_foot_pistol-paddle-foot-pistol">Paddle-foot pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/people_of_the_wastes">People of the Wastes pg. 15</Link></p>
 <p>This early firearm has four barrels, each of which can be fired one at a time with a single adjustable flintlock.</p>
 <p><Icons id="eq-weapon-paddle_foot_pistol-info-icons" wrapper="prefixIcon" list={["info"]} /> The paddle-foot pistol fires in a 20-foot cone when making a scattering shot, and it has a 20-foot range increment when firing a bullet. Additionally, the paddle-foot pistol has a maximum range of three range increments.</p>
 <p>Each barrel of a paddle-foot pistol can hold 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link>, along with either <Link to="/eq-weapon/pellets">pellets</Link> or a <Link to="/eq-weapon/bullet">bullet</Link>, or it can hold a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link>.</p>
-<Tabular format="weap1" a="2500" b="5" d="s1d4~m1d6" e="x3" f="20" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2 (5 ft.)" n="4" i="one" j="E" />
+<Tabular format="weap1" a="2500" b="5" d="s1d4~m1d6" e="x3" f="20" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2 (5 ft.)" n="4" i="oneF" j="E" />
 </>};
 const _pepperbox = {title: "Pepperbox", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-pepperbox-pepperbox">Pepperbox</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 138</Link></p>
 <p>This <Link to="/eq-weapon/pistol">pistol</Link> has six barrels instead of one. The entire barrel housing can be quickly rotated by hand between shots (a <strong className="hl">free action</strong> requiring one free hand), allowing all six bullets to be fired before the weapon must be reloaded. Each barrel of a pepperbox uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="3000" b="5" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1-2 (5 ft.)" n="6" i="one" j="E" />
+<Tabular format="weap1" a="3000" b="5" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1-2 (5 ft.)" n="6" i="oneF" j="E" />
 </>};
 const _pistol = {title: "Pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-pistol-pistol">Pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 138</Link></p>
 <p>The basic single-shot pistol is one of the most common firearms, although in most campaigns it is still rare enough to be an object of envy or curiosity to most. As such, it can take a variety of different forms, from wildly ornate masterpieces in the shape of fire-breathing dragons to the more common wood-handled pistols, or nothing more than a simple metal tube with a triggering device.</p>
 <p>A pistol uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="1000" b="4" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1 (5 ft.)" n="1" i="one" j="E" />
+<Tabular format="weap1" a="1000" b="4" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1 (5 ft.)" n="1" i="oneF" j="E" />
 </>};
 const _sword_cane_pistol = {title: "Sword cane pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-sword_cane_pistol-sword-cane-pistol">Sword cane pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
@@ -1194,39 +1194,39 @@ const _sword_cane_pistol = {title: "Sword cane pistol", topLink: ["Firearms","ma
 <p>The sword cane pistol is considered a <Link to="/misc/double">double</Link> weapon for the purpose of creating <Link to="/rule/masterwork_w">masterwork</Link> or magical versions of this weapon.</p>
 <p><Icons id="eq-weapon-sword_cane_pistol-warning-icons" wrapper="prefixIcon" list={["warning"]} /> The pistol attachment makes the nature of the weapon a little more difficult to hide. An observer must succeed at a DC 15 <Link to="/skill/perception">Perception</Link> check to realize that an undrawn sword cane pistol is a weapon rather than a simple walking stick; the DC decreases to 5 if the observer is able to handle the weapon.</p>
 <p>A sword cane pistol uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. The sword part of the weapon must be drawn in order to load the pistol part of the weapon. This is an early firearm.</p>
-<Tabular format="weap1" a="775" b="1" d="s1d3~m1d4" e="x3" f="10" g="B and P" m="1 (5 ft.)" n="1" i="one" j="E" />
+<Tabular format="weap1" a="775" b="1" d="s1d3~m1d4" e="x3" f="10" g="B and P" m="1 (5 ft.)" n="1" i="oneF" j="E" />
 </>};
 const _air_repeater = {title: "Air repeater", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-air_repeater-air-repeater">Air repeater</h2>
 <p><strong>Sources</strong> <Link to="/source/heroes_of_golarion">Heroes of Golarion pg. 18</Link></p>
 <p>This long-barreled firearm is powered by a removable compressed <Link to="/eq-weapon/air_reservoir">air reservoir</Link>.</p>
 <p><Icons id="eq-weapon-air_repeater-info-icons" wrapper="prefixIcon" list={["info"]} /> A misfire while an air repeater has the <Link to="/misc/broken">broken</Link> condition does not cause the firearm to explode, but it does destroy the air reservoir. An air repeater can fire 6 shots before the air reservoir is depleted. An air repeater comes with three air reservoirs. Replacing the air reservoir requires 1 minute. The <Link to="/feat/rapid_reload">Rapid Reload</Link> feat reduces this to a <strong className="hl">full-round action</strong>.</p>
-<Tabular format="weap1" a="600" b="6" d="s1d6~m1d8" e="x4" f="50" g="B and P" m="1 (see text)" n="6" i="two" j="E" />
+<Tabular format="weap1" a="600" b="6" d="s1d6~m1d8" e="x4" f="50" g="B and P" m="1 (see text)" n="6" i="twoF" j="E" />
 </>};
 const _axe_musket = {title: "Axe musket", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-axe_musket-axe-musket">Axe musket</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
 <p>This short musket features an axe blade at the end of its barrel. It can be used as both a <Link to="/eq-weapon/musket">musket</Link> and a <Link to="/eq-weapon/battleaxe">battleaxe</Link>. It is considered a <Link to="/misc/double">double</Link> weapon for the purposes of creating <Link to="/rule/masterwork_w">masterwork</Link> or magical versions of this weapon. If this firearm gains the <Link to="/misc/broken">broken</Link> condition, both the firearm component and the axe are considered broken.</p>
 <p>An axe musket uses either a <Link to="/eq-weapon/bullet">bullet</Link> and a single dose of <Link to="/eq-weapon/black_powder">black powder</Link> or an <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="1600" b="6" d="s1d6~m1d8" e="x4" f="30" g="B and P" m="1-2 (5 ft.)" n="1" i="two" j="E" />
+<Tabular format="weap1" a="1600" b="6" d="s1d6~m1d8" e="x4" f="30" g="B and P" m="1-2 (5 ft.)" n="1" i="twoF" j="E" />
 </>};
 const _blunderbuss = {title: "Blunderbuss", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-blunderbuss-blunderbuss">Blunderbuss</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
 <p>This weapon fires <Link to="/eq-weapon/pellets">pellets</Link> or a <Link to="/eq-weapon/bullet">bullet</Link> from its trumpet-shaped barrel, making it an effective fowling weapon or close-fighting personal defense weapon. The blunderbuss fires in a 15-foot cone when firing pellets, and has a 10-foot range increment when firing a bullet.</p>
 <p>A blunderbuss uses a bullet or pellets and a single dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="2000" b="8" d="s1d6~m1d8" e="x2" f="special" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2 (10 ft.)" n="1" i="two" j="E" />
+<Tabular format="weap1" a="2000" b="8" d="s1d6~m1d8" e="x2" f="special" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2 (10 ft.)" n="1" i="twoF" j="E" />
 </>};
 const _culverin = {title: "Culverin", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-culverin-culverin">Culverin</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
 <p>The culverin, also known as a hand bombard, consists of a simple smoothbore tube, sealed at one end except for a small hole used to ignite a gunpowder charge. A wooden stock partially encases the barrel, allowing you to hold it under your arm with relative ease when carrying it.</p>
 <p><Icons id="eq-weapon-culverin-warning-icons" wrapper="prefixIcon" list={["warning"]} /> Firing a culverin without support (such as a wall, a window, or a stand) imposes a -4 penalty on attack rolls, and knocks you <Link to="/rule/prone">prone</Link>. A culverin uses 4 doses of <Link to="/eq-weapon/black_powder">black powder</Link> and grapeshot (a handful of <Link to="/eq-weapon/pellets">pellets</Link>) as ammunition.</p>
 <p><Icons id="eq-weapon-culverin-info-icons" wrapper="prefixIcon" list={["info"]} /> Note that these statistics simulate only the original, hand-held culverins - their larger descendants are considered <Link to="/eq-siegeengine/cannon">cannons</Link>. This is an early firearm.</p>
-<Tabular format="weap1" a="4000" b="40" d="s2d6~m2d8" e="x4" f="30" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1 (10 ft.)" n="1" i="two" j="E" />
+<Tabular format="weap1" a="4000" b="40" d="s2d6~m2d8" e="x4" f="30" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1 (10 ft.)" n="1" i="twoF" j="E" />
 </>};
 const _cylinder_rifle = {title: "Cylinder rifle", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-cylinder_rifle-cylinder-rifle">Cylinder rifle</h2>
 <p><strong>Sources</strong> <Link to="/source/people_of_the_wastes">People of the Wastes pg. 15</Link></p>
 <p>This long-barreled early firearm has a slim horizontal disk with eight uncovered slots, each of which can hold one <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> (but not alchemical cartridges). Each time the weapon is fired, the disk rotates to load the next available shot.</p>
 <p><Icons id="eq-weapon-cylinder_rifle-warning-icons" wrapper="prefixIcon" list={["warning"]} /> Misfiring with a cylinder rifle causes rogue sparks to cause the gun to erratically fire all the remaining bullets loaded in the disk, and each stray bullet has a 50% chance to hit the wielder, dealing 1d6 points of damage.</p>
 <p><Icons id="eq-weapon-cylinder_rifle-info-icons" wrapper="prefixIcon" list={["info"]} /> Reloading a cylinder rifle requires two <strong className="hl">full-round actions</strong>, regardless of the number of slots being loaded. The <Link to="/feat/rapid_reload">Rapid Reload</Link> feat reduces this to a single <strong className="hl">full-round action</strong>.</p>
-<Tabular format="weap1" a="6000" b="12" d="s1d6~m1d8" e="x4" f="40" g="B and P" m="1-3 (10 ft.)" n="8" i="two" j="E" />
+<Tabular format="weap1" a="6000" b="12" d="s1d6~m1d8" e="x4" f="40" g="B and P" m="1-3 (10 ft.)" n="8" i="twoF" j="E" />
 </>};
 const _double_hackbut = {title: "Double hackbut", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-double_hackbut-double-hackbut">Double hackbut</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
@@ -1234,86 +1234,86 @@ const _double_hackbut = {title: "Double hackbut", topLink: ["Firearms","main/equ
 <p><Icons id="eq-weapon-double_hackbut-info-icons" wrapper="prefixIcon" list={["info"]} /> It takes a <strong className="hl">full-round action</strong> to set up the carriage. The carriage has a hind leg, allowing the wielder to wheel the device about and immediately prop it for stability during combat.</p>
 <p><Icons id="eq-weapon-double_hackbut-warning-icons" wrapper="prefixIcon" list={["warning"]} /> Unlike other two-handed firearms, you must fire the double hackbut while it is mounted, or else firing it imparts a -4 penalty on attack rolls and the recoil knocks you <Link to="/rule/prone">prone</Link>. A Large or larger creature can fire a double hackbut one size smaller than itself without the gun's mounting as a normal two-handed weapon and without the danger of being knocked prone, but takes the normal penalty for firing an <Link to="/misc/inappropriately_sized_weapon">inappropriately sized weapon</Link>.</p>
 <p>This is an early firearm.</p>
-<Tabular format="weap1" a="4000" b="18" d="s2d10~m2d12" e="x4" f="50" g="B and P" m="1-2 (5 ft.)" n="2" i="two" j="E" />
+<Tabular format="weap1" a="4000" b="18" d="s2d10~m2d12" e="x4" f="50" g="B and P" m="1-2 (5 ft.)" n="2" i="twoF" j="E" />
 </>};
 const _double_barreled_musket = {title: "Double-barreled musket", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-double_barreled_musket-double-barreled-musket">Double-barreled musket</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 138</Link></p>
 <p>This musket has two parallel barrels; each barrel can be shot independently as separate attacks, or both can be fired at once as a <strong className="hl">standard action</strong> (the attack action).</p>
 <p><Icons id="eq-weapon-double_barreled_musket-warning-icons" wrapper="prefixIcon" list={["warning"]} /> If both barrels are fired at once, they must both target the same creature or object, and the gun becomes wildly inaccurate, taking a -4 penalty on each shot.</p>
 <p>Each barrel of a double-barreled musket uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="2500" b="11" d="s1d10~m1d12" e="x4" f="10" g="B and P" m="1-3 (5 ft.)" n="2" i="two" j="E" />
+<Tabular format="weap1" a="2500" b="11" d="s1d10~m1d12" e="x4" f="10" g="B and P" m="1-3 (5 ft.)" n="2" i="twoF" j="E" />
 </>};
 const _dragoon_musket = {title: "Dragoon Musket", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-dragoon_musket-dragoon-musket">Dragoon Musket</h2>
 <p><strong>Sources</strong> <Link to="/source/villain_codex">Villain Codex pg. 57</Link></p>
 <p>This long-barreled <Link to="/eq-weapon/musket">musket</Link> shoots more precisely than other muskets but is slightly less damaging on a critical hit. It can fire only <Link to="/eq-weapon/dragoon_cartridge">dragoon cartridges</Link> or specially modified <Link to="/magic-weapon/mage_shot">mage shot</Link>.</p>
-<Tabular format="weap1" a="2000" b="12" d="s1d10~m1d12" e="x3" f="60" g="B and P" m="1-2 (5 ft.)" n="3" i="two" j="E" />
+<Tabular format="weap1" a="2000" b="12" d="s1d10~m1d12" e="x3" f="60" g="B and P" m="1-2 (5 ft.)" n="3" i="twoF" j="E" />
 </>};
 const _fire_lance = {title: "Fire lance", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-fire_lance-fire-lance">Fire lance</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
 <p>This primitive firearm is merely a long tube that, when ignited, propels forth a short gout of flame and a <Link to="/eq-weapon/javelin">javelin</Link>.</p>
 <p><Icons id="eq-weapon-fire_lance-down-icons" wrapper="prefixIcon" list={["down"]} /> Unlike other firearms, the fire lance is wildly imprecise, and targets AC rather than touch AC. A fire lance is always treated as having the <Link to="/misc/broken">broken</Link> condition for the purpose of determining the effects of a misfire.</p>
 <p>A fire lance uses a javelin and 2 doses of <Link to="/eq-weapon/black_powder">black powder</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="25" b="4" d="s1d4~m1d6" e="x4" f="10" g="P" m="1-4 (5 ft.)" n="1" i="two" j="E" />
+<Tabular format="weap1" a="25" b="4" d="s1d4~m1d6" e="x4" f="10" g="P" m="1-4 (5 ft.)" n="1" i="twoF" j="E" />
 </>};
 const _musket = {title: "Musket", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-musket-musket">Musket</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 137</Link></p>
 <p>This long-barreled firearm has a much greater range than a <Link to="/eq-weapon/pistol">pistol</Link>. A musket uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as its ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="1500" b="9" d="s1d10~m1d12" e="x4" f="40" g="B and P" m="1-2 (5 ft.)" n="1" i="two" j="E" />
+<Tabular format="weap1" a="1500" b="9" d="s1d10~m1d12" e="x4" f="40" g="B and P" m="1-2 (5 ft.)" n="1" i="twoF" j="E" />
 </>};
 const _warhammer_musket = {title: "Warhammer musket", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-warhammer_musket-warhammer-musket">Warhammer musket</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 138</Link></p>
 <p>This musket has a warhammer head at the end of its barrel, which allows it to be used as both a <Link to="/eq-weapon/musket">musket</Link> and a <Link to="/eq-weapon/warhammer">warhammer</Link>.</p>
 <p><Icons id="eq-weapon-warhammer_musket-info-icons" wrapper="prefixIcon" list={["info"]} /> It is considered a <Link to="/misc/double">double</Link> weapon for the purposes of creating <Link to="/rule/masterwork_w">masterwork</Link> or magical versions of this weapon. If this firearm gains the <Link to="/misc/broken">broken</Link> condition, both the firearm component and the warhammer are considered broken.</p>
 <p>A warhammer musket uses either a <Link to="/eq-weapon/bullet">bullet</Link> and 1 dose of <Link to="/eq-weapon/black_powder">black powder</Link> or a single <Link to="/eq-weapon/alchemical_cartridge">alchemical cartridge</Link> as ammunition. This is an early firearm.</p>
-<Tabular format="weap1" a="1600" b="6" d="s1d6~m1d8" e="x4" f="30" g="B and P" m="1-2 (5 ft.)" n="1" i="two" j="E" />
+<Tabular format="weap1" a="1600" b="6" d="s1d6~m1d8" e="x4" f="30" g="B and P" m="1-2 (5 ft.)" n="1" i="twoF" j="E" />
 </>};
 const _radium_pistol = {title: "Radium pistol", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-radium_pistol-radium-pistol">Radium pistol</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_worldscape_2">Pathfinder Worldscape #2 pg. 26</Link></p>
 <p>A radium pistol is a one-handed weapon with a revolving cylinder containing six chambers. Each chamber holds a special radium-powder cartridge, and when one cartridge is fired, the cylinder automatically rotates (no extra hand or action required), readying the next cartridge for firing.</p>
-<Tabular format="weap1" a="4500" b="3" d="s1d6~m1d8" e="x4" f="30" g="B and P" h="see text" m="1" n="6" i="one" j="E" />
+<Tabular format="weap1" a="4500" b="3" d="s1d6~m1d8" e="x4" f="30" g="B and P" h="see text" m="1" n="6" i="oneF" j="E" />
 <Message radium />
 </>};
 const _revolver = {title: "Revolver", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-revolver-revolver">Revolver</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
 <p>A revolver is a <Link to="/eq-weapon/pistol">pistol</Link> with a revolving cylinder containing six chambers. Each chamber can hold a metal cartridge, and when one cartridge is fired, the cylinder automatically rotates (no extra hand or action required), readying the next chamber for firing.</p>
 <p>A revolver uses <Link to="/eq-weapon/metal_cartridges">metal cartridges</Link> as ammunition. This is an advanced firearm.</p>
-<Tabular format="weap1" a="4000" b="4" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1" n="6" i="one" j="E" />
+<Tabular format="weap1" a="4000" b="4" d="s1d6~m1d8" e="x4" f="20" g="B and P" m="1" n="6" i="oneF" j="E" />
 </>};
 const _double_barreled_shotgun = {title: "Double-barreled shotgun", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-double_barreled_shotgun-double-barreled-shotgun">Double-barreled shotgun</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 140</Link></p>
 <p>This twin-barreled <Link to="/eq-weapon/shotgun">shotgun</Link> can be shot one barrel at a time, or both together as one attack.</p>
 <p><Icons id="eq-weapon-double_barreled_shotgun-warning-icons" wrapper="prefixIcon" list={["warning"]} /> A double shot that fires bullets is inaccurate, and takes a -4 penalty on both attacks. A double shot that fires bullets targets only a single creature and increases the damage of each barrel to 2d6 points (Small) or 2d8 points (Medium) for a total of 4d6 or 4d8 points of damage.</p>
 <p>A double-barreled shotgun uses <Link to="/eq-weapon/metal_cartridges">metal cartridges</Link> (loaded with either a <Link to="/eq-weapon/bullet">bullet</Link> or <Link to="/eq-weapon/pellets">pellets</Link>) as ammunition. This is an advanced firearm.</p>
-<Tabular format="weap1" a="7000" b="15" d="s1d6~m1d8" e="x2" f="20" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2" n="2" i="two" j="E" />
+<Tabular format="weap1" a="7000" b="15" d="s1d6~m1d8" e="x2" f="20" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2" n="2" i="twoF" j="E" />
 </>};
 const _pepperbox_rifle = {title: "Pepperbox rifle", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-pepperbox_rifle-pepperbox-rifle">Pepperbox rifle</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 140</Link></p>
 <p>The four barrels of this <Link to="/eq-weapon/rifle">rifle</Link> are set into a turnable housing that can be quickly rotated by hand (a <strong className="hl">free action</strong>) between shots. A pepperbox rifle uses <Link to="/eq-weapon/metal_cartridges">metal cartridges</Link> as ammunition. This is an advanced firearm.</p>
-<Tabular format="weap1" a="7000" b="15" d="s1d8~m1d10" e="x4" f="80" g="B and P" m="1-2" n="4" i="two" j="E" />
+<Tabular format="weap1" a="7000" b="15" d="s1d8~m1d10" e="x4" f="80" g="B and P" m="1-2" n="4" i="twoF" j="E" />
 </>};
 const _radium_rifle = {title: "Radium rifle", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-radium_rifle-radium-rifle">Radium rifle</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_worldscape_2">Pathfinder Worldscape #2 pg. 27</Link></p>
 <p>The long barrel and line construction of this two handed weapon allows for a range superior to even modern Earth <Link to="/eq-weapon/rifle">rifles</Link>.</p>
-<Tabular format="weap1" a="5500" b="10" d="s1d8~m1d10" e="x4" f="100" g="B and P" h="see text" m="1" n="1" i="two" j="E" />
+<Tabular format="weap1" a="5500" b="10" d="s1d8~m1d10" e="x4" f="100" g="B and P" h="see text" m="1" n="1" i="twoF" j="E" />
 <Message radium />
 </>};
 const _rifle = {title: "Rifle", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-rifle-rifle">Rifle</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 139</Link></p>
 <p>This improvement on the <Link to="/eq-weapon/musket">musket</Link> features a grooved barrel that imparts a twisting, spiral motion to the bullet as it exits, stabilizing it and preventing the end-over-end tumbling common to projectiles from simpler firearms. As a result, a rifle can fire significantly farther and with more accuracy than early long-bore firearms.</p>
 <p>A rifle uses <Link to="/eq-weapon/metal_cartridges">metal cartridges</Link> as ammunition. This is an advanced firearm.</p>
-<Tabular format="weap1" a="5000" b="12" d="s1d8~m1d10" e="x4" f="80" g="B and P" m="1" n="1" i="two" j="E" />
+<Tabular format="weap1" a="5000" b="12" d="s1d8~m1d10" e="x4" f="80" g="B and P" m="1" n="1" i="twoF" j="E" />
 </>};
 const _shotgun = {title: "Shotgun", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-shotgun-shotgun">Shotgun</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_equipment">Ultimate Equipment pg. 43</Link>, <Link to="/source/ultimate_combat">Ultimate Combat pg. 140</Link></p>
 <p>This advanced version of the <Link to="/eq-weapon/blunderbuss">blunderbuss</Link> shoots in a 30-foot cone when firing <Link to="/eq-weapon/pellets">pellets</Link>, and has a 20-foot range increment when firing a <Link to="/eq-weapon/bullet">bullet</Link> (often called a slug).</p>
 <p>Shotguns can either be simple and functional, or art pieces in their own right, with engravings and inlay on the stocks and breeches. Those used by the upper class are often emblazoned with images of game animals, family crests, or elaborate maker's marks.</p>
 <p>A shotgun uses <Link to="/eq-weapon/metal_cartridges">metal cartridges</Link> (loaded with either a bullet or pellets) as ammunition. This is an advanced firearm.</p>
-<Tabular format="weap1" a="5000" b="12" d="s1d6~m1d8" e="x2" f="20" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2" n="1" i="two" j="E" />
+<Tabular format="weap1" a="5000" b="12" d="s1d6~m1d8" e="x2" f="20" g="B and P" h={<><Link to="/misc/scatter">scatter</Link></>} m="1-2" n="1" i="twoF" j="E" />
 </>};
 const _thark_rifle = {title: "Thark rifle", topLink: ["Firearms","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-thark_rifle-thark-rifle">Thark rifle</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_worldscape_2">Pathfinder Worldscape #2 pg. 27</Link></p>
 <p>Similar in construction to the standard <Link to="/eq-weapon/radium_rifle">radium rifle</Link> employed by Barsoom's red Martians, the Thark rifle (named for Barsoom's most prominent green Martian tribe) offers a staggering range and greater damage capacity fitting the brutality of its Large wielder. The Thark rifle is a Large two-handed weapon.</p>
-<Tabular format="weap1" a="6500" b="12" d="s1d8~m1d10" e="x4" f="1 mile" g="B and P" h="see text" m="1-2" n="1" i="two" j="E" />
+<Tabular format="weap1" a="6500" b="12" d="s1d8~m1d10" e="x4" f="1 mile" g="B and P" h="see text" m="1-2" n="1" i="twoF" j="E" />
 <Message radium />
 </>};
 const _air_reservoir = {title: "Air reservoir", topLink: ["Firearms Ammunition","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-air_reservoir-air-reservoir">Air reservoir</h2>
@@ -1473,7 +1473,7 @@ const _maxim_m1910_machine_gun = {title: "Maxim M1910 machine gun", jsx: <><h2 i
 <p>This heavy machine gun uses 7.6254mmR ammunition in 250-round belts. Although a single person can fire a Maxim, it typically has a two-person crew: the gunner, and a loader who assists with feeding the ammunition belt into the weapon. As a <strong className="hl">full-round action</strong>, the loader can use a special <Link to="/rule/aid_another_2">aid another</Link> action to grant the gunner a +2 bonus on his next attack roll.</p>
 <p><Icons id="eq-weapon-maxim_m1910_machine_gun-warning-icons" wrapper="prefixIcon" list={["warning"]} /> Because of its size and heavy weight, a Maxim is often either mounted on a wheeled chassis with a gun shield for trench defensive use, or on the back of a horse-drawn wagon called a tachanka. Assuming a user can even lift the weapon, firing a Maxim M1910 machine gun that is not mounted imparts a -4 penalty on attack rolls and the recoil knocks the wielder <Link to="/rule/prone">prone</Link>.</p>
 <p>The Maxim M1910 is automatic-fire only. The armored shield provides cover when firing the weapon from the prone position.</p>
-<Tabular format="weap1" a="1500" b="140" d="2d8 (medium)" e="x4" f="120" g="B and P" h="automatic" m="1-2" n="250" i="two" j="E" />
+<Tabular format="weap1" a="1500" b="140" d="2d8 (medium)" e="x4" f="120" g="B and P" h="automatic" m="1-2" n="250" i="twoF" j="E" />
 </>};
 const _m1914_concussion_grenade = {title: "M1914 grenade (concussion)", jsx: <><h2 id="eq-weapon-m1914_concussion_grenade-m1914-grenade-concussion">M1914 grenade (concussion)</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_71_rasputin_must_die">Pathfinder #71: Rasputin Must Die! pg. 64</Link></p>
@@ -1485,7 +1485,7 @@ const _mosin_nagant_m1891_rifle = {title: "Mosin-Nagant M1891 rifle", jsx: <><h2
 <p><strong>Sources</strong> <Link to="/source/pathfinder_71_rasputin_must_die">Pathfinder #71: Rasputin Must Die! pg. 64</Link></p>
 <p>This bolt-action rifle is the mainstay of Russian military forces. It is similar to the advanced firearms <Link to="/eq-weapon/rifle">rifle</Link> with the following differences. It uses the same ammunition as the Madsen machine gun, and is fed from a 5-round internal, nondetachable magazine that is typically loaded with 5-round stripper clips (loading it is a <strong className="hl">move action</strong>). Without stripper clips, you may only reload up to 2 rounds of ammunition as a move action.</p>
 <p>Ammunition is typically sold in groups of 5 rounds. The rifle has a lug for the attachment of a <Link to="/eq-weapon/bayonet">socket bayonet</Link>, and can be equipped with a unique sidemount scope system.</p>
-<Tabular format="weap1" a="500" b="9" d="1d10 (medium)" e="x4" f="80" g="B and P" h="&mdash;" m="1" n="5" i="two" j="E" />
+<Tabular format="weap1" a="500" b="9" d="1d10 (medium)" e="x4" f="80" g="B and P" h="&mdash;" m="1" n="5" i="twoF" j="E" />
 </>};
 const _shrillshaft_javelin = {..._stormshaft_javelin, title: "Shrillshaft javelin"};
 const _kobold_tail = {..._kobold_tail_long_lash, title: "Kobold Tail Attachment"};

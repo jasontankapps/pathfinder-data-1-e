@@ -98,11 +98,53 @@ const category = (i: string) => {
 			return "Ammunition";
 		case "alch":
 			return "Alchemical Weapon";
+		case "oneF":
+			return "One-Handed Firearm";
+		case "twoF":
+			return "Two-Handed Firearm";
+		case "oneM":
+			return "One-Handed Melee";
+		case "twoM":
+			return "Two-Handed Melee";
+		case "lightM":
+			return "Light Melee";
+		case "oneR":
+			return "One-Handed Ranged";
+		case "twoR":
+			return "Two-Handed Ranged";
 	}
 	return "";
 }
 
 const FormatObject: { [x: string]: FormatProps } = {
+	price: {
+		required: ["p"],
+		className: "startAlign",
+		formatter: (props) => {
+			// p=price
+			return (
+				<table><tbody>
+					<tr><th scope="row">Price</th><td>{
+						props.v ? props.p : (translateGp(Number(props.p) || 0))
+					}</td></tr>
+				</tbody></table>
+			);
+		}
+	},
+	techprice: {
+		required: ["p"],
+		className: "startAlign spiky",
+		formatter: (props) => {
+			// p=price
+			return (
+				<table><tbody>
+					<tr><th scope="row">Price</th><td>{
+						props.v ? props.p : (translateGp(Number(props.p) || 0))
+					}</td></tr>
+				</tbody></table>
+			);
+		}
+	},
 	conmod: {
 		required: ["a", "b", "c", "d"],
 		className: "startAlign",
@@ -276,6 +318,23 @@ const FormatObject: { [x: string]: FormatProps } = {
 			["i","j"],
 			["x","y","z"]
 		],
+		// a = price in gp
+		// b = weight in lbs
+		// c = 'x' indicates the above should be rendered verbatim,
+		//     'M' indicates this is a modification to a base price
+		// x,y,z = if present, represents a bundle (e.g. 20 arrows): size (x), price (y), weight (z)
+		// d = damage (s[dmg]m[dmg] format or plain text)
+		// e = critical
+		// f = range (x = none)
+		// g = damage type
+		// h = special (ignored if not present)
+		// i = category (light, one, two, ranged, ammo, alch, ?)
+		// j = proficiency (S, M, E, ?)
+		// k = if present (but not d..j,m..n), indicates a category,
+		//       otherwise, indicates fighter weapon groups (ignored if not present)
+		// m = misfire value (firearm)
+		// n = capacity value (firearm or tech)
+		// o = usage value (tech)
 		formatter: props => {
 			const {id, a, b, c, d, k, x, y, z} = props;
 			// a = cost in gp
@@ -351,6 +410,9 @@ const FormatObject: { [x: string]: FormatProps } = {
 			// e = critical
 			// f = range (x = none)
 			// g = damage type
+			// m = misfire value (firearm)
+			// n = capacity value (firearm or tech)
+			// o = usage value (tech)
 			let damage = d;
 			let critical = e;
 			let doubleflag: boolean | string[] = false;
