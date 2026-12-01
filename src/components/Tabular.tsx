@@ -992,11 +992,12 @@ const FormatObject: { [x: string]: FormatProps } = {
 	},
 	techslot: {
 		required: [ "s" ],
-		// slot price weight capacity install usage implantation type/prof/dmg/dmg type/critical/range
+		// slot price weight capacity install usage implantation aura type/prof/dmg/dmg type/critical/range
 		/*
 		-ps (2)
 		-psw (11)
-		-psw cu (45)
+		-psw cu (44)
+		-psw cu o (1)
 		-psw im (13)
 		-sw (1)
 		-sw cu (9)
@@ -1008,6 +1009,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 			["p"],
 			["p", "w"],
 			["p", "w", "c", "u"],
+			["p", "w", "c", "u", "o"],
 			["p", "w", "i", "m"],
 			["w"],
 			["w", "c", "u"],
@@ -1017,7 +1019,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 		],
 		className: "startAlign spiky",
 		formatter: (props) => {
-			const {id, v, s, p, w, c, i, u, m, t, f, d, g, x, r, a, e, y, l, z} = props;
+			const {id, v, s, p, w, c, i, u, m, t, f, d, g, x, r, a, e, y, l, z, o} = props;
 			// p=cost
 			//     v=verbatim flag
 			// s=slot
@@ -1036,6 +1038,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 			// y=armor check penalty
 			// l=arcane spell failure chance
 			// z=speed
+			// o=aura
 			const nW = Number(w);
 			return (
 				<table><tbody>
@@ -1104,6 +1107,13 @@ const FormatObject: { [x: string]: FormatProps } = {
 							<td headers={id + "-ac"}><b>+{a}</b></td>
 							<th id={id + "-act"}>Armor Type</th>
 							<td headers={id + "-act"}>{t}</td>
+						</tr>
+					) : <></>}
+					{/*Aura*/
+					(o) ? (
+						<tr>
+							<th scope="row">Aura</th>
+							<td>{o}</td>
 						</tr>
 					) : <></>}
 				</tbody></table>

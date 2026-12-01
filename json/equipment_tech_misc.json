@@ -351,7 +351,7 @@
 		"name": "Cortex Gun (mark I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Cortex gun (mark I)",
+			"## Cortex gun",
 			"",
 			"‹SOURCE Technology Guide/42›",
 			"",
@@ -640,7 +640,7 @@
 		"name": "Skillchip (mark I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Skillchip (mark I)",
+			"## Skillchip",
 			"",
 			"‹SOURCE Technology Guide/52›",
 			"",
@@ -830,7 +830,7 @@
 			"",
 			"::tabular{format=techslot v p=\"500-76,500 gp (see below)\" s=none w=4 c=10 u=\"1 charge/hour\"}",
 			"",
-			"A *chipfinder* is a handheld device fitted with a circular screen. When a *chipfinder* is activated, all active ‹tech-misc/tracker chip«s› within a certain radius appear as glowing dots on the screen, indicating the direction and approximate distance to each installed tracker chip, as well identification number for each chip. The screen can filter out unwanted data to make it easier to track a specific chip.",
+			"A *chipfinder* is a handheld device fitted with a circular screen. When a *chipfinder* is activated, all active ‹tech-misc/tracker chip«s› within a certain radius appear as glowing dots on the screen, indicating the direction and approximate distance to each installed *tracker chip,* as well identification number for each chip. The screen can filter out unwanted data to make it easier to track a specific chip.",
 			"",
 			"@I-info Chipfinders are color-coded items; the higher the *chipfinder's* color rating, the longer its range. This range is a ‹misc/signal›, and can be enhanced by a ‹tech-misc/signal booster› or blocked by a solid enough barrier.",
 			"",
@@ -923,17 +923,15 @@
 		"description": [
 			"## Emergency raft",
 			"",
-			"‹SOURCE Technology Guide/44›  ",
-			"**Price** 3,600 gp  ",
-			"**Slot** none; **Weight** 10 lbs.  ",
-			"**Capacity** 10; **Usage** 1 charge",
+			"‹SOURCE Technology Guide/44›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=3600 s=none w=10 c=10 u=\"1 charge\"}",
 			"",
-			"**Craft DC** 24; **Cost** 1,800 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"An emergency raft initially looks like a bright red plastic cylinder, 6 inches wide and 2 feet long. When activated, it rapidly inflates into a tough little boat that measures 10 feet long, 4 feet wide, and 2 feet deep. It can hold four Medium creatures. The raft comes with two pairs of collapsible, dense plastic oars to row with.",
 			"",
-			"An emergency raft initially looks like a bright red plastic cylinder, 6 inches wide and 2 feet long. When activated, it rapidly inflates into a tough little boat that measures 10 feet long, 4 feet wide, and 2 feet deep. It can hold four Medium creatures. The raft comes with two pairs of collapsible, dense plastic oars to row with. The raft can be commanded to compact back into its portable shape at a touch of a button, as long as no foreign objects or creatures remain inside. An emergency raft only consumes charges when commanded to unfold or compact."
+			"The raft can be commanded to compact back into its portable shape at a touch of a button, as long as no foreign objects or creatures remain inside. An emergency raft only consumes charges when commanded to unfold or compact.",
+			"",
+			"::tabular{format=techcraft p=24 p=1800 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"emergency_shelter": {
@@ -942,17 +940,21 @@
 		"description": [
 			"## Emergency shelter",
 			"",
-			"‹SOURCE Technology Guide/44›  ",
-			"**Price** 18,000 gp  ",
-			"**Slot** none; **Weight** 15 lbs.  ",
-			"**Capacity** 60; **Usage** 1 charge/hour",
+			"‹SOURCE Technology Guide/44›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=18000 s=none w=15 c=60 u=\"1 charge/hour\"}",
 			"",
-			"**Craft DC** 27; **Cost** 9,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"An emergency shelter is a small, 2-foot-long egg-shaped device that can be activated with the touch of a button (a @SA). Once activated, the shelter rapidly unfolds and inflates into a 10-foot-radius hut capable of providing shelter for up to six Medium creatures. This process takes 1 minute to complete.",
 			"",
-			"An emergency shelter is a small, 2-foot-long egg-shaped device that can be activated with the touch of a button (a standard action). Once activated, the shelter rapidly unfolds and inflates into a 10-foot-radius hut capable of providing shelter for up to six Medium creatures. This process takes 1 minute to complete. The shelter includes pneumatic spike anchors that can attach it to any ground cover of hardness 8 or less. Several windows allow those inside to see outside. The interior contains several fluorescent lights. The shelter can withstand winds of up to 120 mph, and provides excellent insulation for those inside, maintaining a temperature between 50 and 80 degrees Fahrenheit. A small combination heater/air scrubber set on the floor near the entrance to the shelter controls the temperature and purifies any noxious external air into breathable air. The hut has fire resistance 20, cold resistance 20, and acid resistance 10. The dense plastic walls have hardness 8 and 10 hit points. The hut cannot float on water. The door is self-sealing, allowing anyone inside an emergency shelter to live in inhospitable conditions with ease for as long as the power holds out. As long as no foreign objects or creatures remain inside an emergency shelter, it can be commanded at the touch of a button to compact back down into its portable shape over the course of 1 minute. After this point, the device consumes 1 charge over the course of 8 hours resetting its internal structure, limiting its deployment to 3 times a day at most."
+			"The shelter includes pneumatic spike anchors that can attach it to any ground cover of ‹rule/hardness› 8 or less. Several windows allow those inside to see outside. The interior contains several fluorescent lights.",
+			"",
+			"@I-protect The shelter can withstand winds of up to 120 mph, and provides excellent insulation for those inside, maintaining a temperature between 50 and 80 degrees Fahrenheit. A small combination heater/air scrubber set on the floor near the entrance to the shelter controls the temperature and purifies any noxious external air into breathable air. ",
+			"",
+			"@I-def-info The hut has fire ‹umr/resistance› 20, cold resistance 20, and acid resistance 10. The dense plastic walls have hardness 8 and 10 hit points. The hut cannot float on water. The door is self-sealing, allowing anyone inside an emergency shelter to live in inhospitable conditions with ease for as long as the power holds out.",
+			"",
+			"@I-warning As long as no foreign objects or creatures remain inside an emergency shelter, it can be commanded at the touch of a button to compact back down into its portable shape over the course of 1 minute. After this point, the device consumes 1 charge over the course of 8 hours resetting its internal structure, limiting its deployment to 3 times a day at most.",
+			"",
+			"::tabular{format=techcraft p=27 p=9000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"fire_extinguisher": {
@@ -961,19 +963,19 @@
 		"description": [
 			"## Fire extinguisher",
 			"",
-			"‹SOURCE Technology Guide/44›  ",
-			"**Price** 6,000 gp  ",
-			"**Slot** none; **Weight** 7 lbs.  ",
-			"**Capacity** 10 (disposable); **Usage** 1 charge",
+			"‹SOURCE Technology Guide/44›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=6000 s=none w=7 c=\"10 (disposable)\" u=\"1 charge\"}",
 			"",
-			"**Craft DC** 26; **Cost** 3,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"This cylindrical device has a nozzle at one end and a handle on one side.",
 			"",
-			"This cylindrical device has a nozzle at one end and a handle on one side. When activated as a standard action, a fire extinguisher creates a 15-foot cone of misty vapor that swiftly extinguishes fires within its area of effect. Against magical fire effects, such as those created by a ‹spell/wall of fire› or similar spell, the fire extinguisher only extinguishes the part of the larger effect its vapors directly contact. Continual magic flames, such as those of a ‹magic-enh/flaming› weapon or fire creature, are suppressed for 6 rounds before they automatically reignite. To extinguish an instantaneous fire effect or spell, the wielder must use a readied action with the fire extinguisher to counter the effect; this can cancel the entire effect, provided the source of the effect is in the extinguisher's area of effect.",
+			"@I-cone-lower When activated as a @SA, a fire extinguisher creates a 15-foot cone of misty vapor that swiftly extinguishes fires within its area of effect. Against magical fire effects, such as those created by a ‹spell/wall of fire› or similar spell, the fire extinguisher only extinguishes the part of the larger effect its vapors directly contact. Continual magic flames, such as those of a ‹magic-enh/flaming› weapon or fire creature, are suppressed for 6 rounds before they automatically reignite.",
 			"",
-			"When used against a creature of the fire subtype, a blast from a fire extinguisher deals 4d6 points of damage (Reflex DC 15 halves). A breathing creature exposed to a direct blast from a fire extinguisher is not harmed as long as the area is relatively well-ventilated - using a fire extinguisher in a confined area with poor or no ventilation can result in slow ‹rule/suffocation› (at the GM's discretion)."
+			"To extinguish an instantaneous fire effect or spell, the wielder must use a ‹rule/readied action› with the fire extinguisher to counter the effect; this can cancel the entire effect, provided the source of the effect is in the extinguisher's area of effect.",
+			"",
+			"@I-warning When used against a creature of the fire subtype, a blast from a fire extinguisher deals 4d6 points of damage (Reflex DC 15 halves). A breathing creature exposed to a direct blast from a fire extinguisher is not harmed as long as the area is relatively well-ventilated - using a fire extinguisher in a confined area with poor or no ventilation can result in slow ‹rule/suffocation› (at the GM's discretion).",
+			"",
+			"::tabular{format=techcraft p=26 p=3000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"flashlight": {
@@ -982,17 +984,13 @@
 		"description": [
 			"## Flashlight",
 			"",
-			"‹SOURCE Technology Guide/45›  ",
-			"**Price** 30 gp  ",
-			"**Slot** none; **Weight** 1 lb.  ",
-			"**Capacity** 10; **Usage** 1 charge/8 hours",
+			"‹SOURCE Technology Guide/45›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=30 s=none w=1 c=10 u=\"1 charge/8 hours\"}",
 			"",
-			"**Craft DC** 16; **Cost** 15 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"@I-power-cone When activated, a flashlight creates a beam of normal light in a 60-foot cone. It also increases the ‹rule/light level› in the area beyond this initial cone by one step, out to a 120-foot cone. It does not increase the light level in normal light or bright light. A flashlight has no effect in areas of magical darkness.",
 			"",
-			"When activated, a flashlight creates a beam of normal light in a 60-foot cone. It also increases the light level in the area beyond this initial cone by one step, out to a 120-foot cone. It does not increase the light level in normal light or bright light. A flashlight has no effect in areas of magical darkness."
+			"::tabular{format=techcraft p=16 p=15 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"force_field": {
@@ -1001,34 +999,33 @@
 		"description": [
 			"## Force field",
 			"",
-			"‹SOURCE Technology Guide/45›  ",
-			"**Price** 20,000 gp (black), 120,000 gp (blue), 4,000 gp (brown), 60,000 gp (gray), 80,000 gp (green), 140,000 gp (orange), 220,000 gp (prismatic), 100,000 gp (red), 40,000 gp (white)  ",
-			"**Slot** wrists; **Weight** 1 lb. (all)  ",
-			"**Capacity** varies; **Usage** 1 charge/minute",
+			"‹SOURCE Technology Guide/45›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot v p=\"4,000-220,000 gp (see below)\" s=wrists w=1 c=\"10-50 (see below)\" u=\"1 charge/minute\"}",
 			"",
-			"**Craft DC** 28 (black), DC 33 (blue), DC 27 (brown), DC 30 (gray), DC 31 (green), DC 34 (orange), DC 35 (prismatic), DC 32 (red), DC 29 (white)  ",
-			"**Cost** 10,000 gp (black), 60,000 gp (blue), 2,000 gp (brown), 30,000 gp (gray), 40,000 gp (green), 70,000 gp (orange), 110,000 gp (prismatic), 50,000 gp (red), 20,000 gp (white)  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›",
+			"@I-down-def Force fields are powered by a surprisingly light pair of slender, silvery bracelets. When activated as a @SA, dozens of tiny biofeedback needles pierce the wearer's arms to interface with the nervous system; this process is somewhat painful and the wearer must succeed at a DC 15 Fortitude save to avoid being ‹misc/dazed› for 1 round as the force field is activated. Once active, the device generates an invisible and intangible field of force around the target. The force field blocks solids and liquids, but not gases or light (including laser beams). The user of a force field can still breathe, but she cannot eat or drink.",
 			"",
-			"Force fields are powered by a surprisingly light pair of slender, silvery bracelets. When activated as a standard action, dozens of tiny biofeedback needles pierce the wearer's arms to interface with the nervous system; this process is somewhat painful and the wearer must succeed at a DC 15 Fortitude save to avoid being ‹misc/dazed› for 1 round as the force field is activated. Once active, the device generates an invisible and intangible field of force around the target. The force field blocks solids and liquids, but not gases or light (including laser beams). The user of a force field can still breathe, but she cannot eat or drink.",
+			"Activating a force field is a @SA that consumes 1 charge, after which point the field consumes 1 additional charge every minute it remains active. While a force field is active, the user gains a number of temporary hit points that varies depending on the force field's power. All damage dealt to the wearer of a force field is subtracted from the temporary hit points it grants first. As long as the force field is active, the wearer is immune to critical hits (but not ‹misc/precision«-based» damage›, such as ‹ability/sneak attack«s›).",
 			"",
-			"Activating a force field is a standard action that consumes 1 charge, after which point the field consumes 1 additional charge every minute it remains active. While a force field is active, the user gains a number of temporary hit points that varies depending on the force field's power. All damage dealt to the wearer of a force field is subtracted from the temporary hit points it grants first. As long as the force field is active, the wearer is immune to critical hits (but not ‹misc/precision«-based» damage›, such as ‹ability/sneak attack«s›). A force field has ‹umr/fast healing› that replenishes its temporary hit points at a fixed rate each round, but if the force field's temporary hit points are ever reduced to 0, the force field shuts down and cannot be reactivated for 24 hours. Force fields are automatically reduced to 0 hp by ‹spell/disintegrat«ion<e› effects. A force field can be deactivated as a free action.",
+			"@I-warning A force field has ‹umr/fast healing› that replenishes its temporary hit points at a fixed rate each round, but if the force field's temporary hit points are ever reduced to 0, the force field shuts down and cannot be reactivated for 24 hours. Force fields are automatically reduced to 0 hp by ‹spell/disintegrat«ion<e› effects.",
 			"",
-			"The charge capacity, amount of temporary hit points granted, and rate of fast healing these temporary hit points have varies according to the force field's color code, as detailed below.",
+			"A force field can be deactivated as a @FA.",
 			"",
-			"| Color | Capacity | Temp HP | Fast Healing |",
-			"| --- | --- | --- | --- |",
-			"| Brown | 10 | 5 | 1 |",
-			"| Black | 15 | 10 | 2 |",
-			"| White | 20 | 15 | 3 |",
-			"| Gray | 25 | 20 | 4 |",
-			"| Green | 30 | 25 | 5 |",
-			"| Red | 35 | 30 | 6 |",
-			"| Blue | 40 | 35 | 7 |",
-			"| Orange | 45 | 40 | 8 |",
-			"| Prismatic | 50 | 60 | 10 |"
+			"The price, charge capacity, amount of temporary hit points granted, and rate of fast healing these temporary hit points have varies according to the force field's color code, as detailed below.",
+			"",
+			"| Color | Price | Capacity | Temp HP | Fast Healing |",
+			"| --- | --- | --- | --- | --- |",
+			"| Brown | 4,000 gp | 10 | 5 | 1 |",
+			"| Black | 20,000 gp | 15 | 10 | 2 |",
+			"| White | 40,000 gp | 20 | 15 | 3 |",
+			"| Gray | 60,000 gp | 25 | 20 | 4 |",
+			"| Green | 80,000 gp | 30 | 25 | 5 |",
+			"| Red | 100,000 gp | 35 | 30 | 6 |",
+			"| Blue | 120,000 gp | 40 | 35 | 7 |",
+			"| Orange | 140,000 gp | 45 | 40 | 8 |",
+			"| Prismatic | 220,000 gp | 50 | 60 | 10 |",
+			"",
+			"::tabular{format=techcraft c=\"27 (brown), **DC** 28 (black), **DC** 29 (white) **DC** 30 (gray), **DC** 31 (green), **DC** 32 (red), **DC** 33 (blue), **DC** 34 (orange), **DC** 35 (prismatic),\" v p=\"2,000 gp (brown),10,000 gp (black), 20,000 gp (white), 30,000 gp (gray), 40,000 gp (green), 50,000 gp (red), 60,000 gp (blue), 70,000 gp (orange), 110,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
 		]
 	},
 	"force_field_brown": {
@@ -1082,17 +1079,15 @@
 		"description": [
 			"## Gravity clip",
 			"",
-			"‹SOURCE Technology Guide/46›  ",
-			"**Price** 2,000 gp  ",
-			"**Slot** none; **Weight** &mdash;  ",
-			"**Capacity** 10; **Usage** 1 charge/round",
+			"‹SOURCE Technology Guide/46›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=2000 s=none w=x c=10 u=\"1 charge/round\"}",
 			"",
-			"**Craft DC** 26; **Cost** 1,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›",
+			"A *gravity clip* is a small, disc-shaped device that can be attached to any melee weapon. Once mounted, the *clip* modulates the weapon's mass on the moment of impact, via the manipulation of the gravity fields around the weapon.",
 			"",
-			"A gravity clip is a small, disc-shaped device that can be attached to any melee weapon. Once mounted, the clip modulates the weapon's mass on the moment of impact, via the manipulation of the gravity fields around the weapon. Each successful hit against a target consumes a charge from a gravity clip and causes the damage from the hit to resolve as if the weapon were ‹misc/one size category larger› than its actual size. This effect does not stack with similar effects, such as those granted by the spell ‹spell/lead blades›."
+			"@I-boost Each successful hit against a target consumes a charge from a *gravity clip* and causes the damage from the hit to resolve as if the weapon were ‹misc/one size category larger› than its actual size. This effect does not stack with similar effects, such as those granted by the spell ‹spell/lead blades›.",
+			"",
+			"::tabular{format=techcraft p=26 p=1000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
 		]
 	},
 	"grip_of_death": {
@@ -1101,18 +1096,17 @@
 		"description": [
 			"## Grip of death",
 			"",
-			"‹SOURCE Pathfinder #88: Valley of the Brain Collectors/72›  ",
-			"**Price** 90,000 gp  ",
-			"**Slot** none; **Weight** 1 lb.  ",
-			"**Capacity** 10; **Usage** 1 charge/round",
+			"‹SOURCE Pathfinder #88: Valley of the Brain Collectors/72›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=90000 s=none w=1 c=10 u=\"1 charge/round\" o=\"moderate necromancy and transmutation\" }",
 			"",
-			"**Craft DC** 32; **Cost** 45,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹feat/Craft Wondrous Item›, ‹rule/crafting>graviton» lab<oratories›, ‹spell/enervation›, ‹spell/telekinesis›",
+			"This black, wand-like object creates a narrow gravitational field that affects both body and soul.",
 			"",
-			"**Aura** moderate necromancy and transmutation  ",
-			"This black, wand-like object creates a narrow gravitational field that affects both body and soul. It duplicates the effects of *telekinesis,* but only to create a sustained force (maximum 250 lbs.) toward or away from the wielder, or to perform a bull rush, drag, or steal ‹rule/combat maneuver› (CMB +15). The grip of death can perform combat maneuvers on incorporeal undead. If the user performs a successful combat maneuver against a living creature using the grip of death, the target gains 1 negative level as a portion of its soul is wrenched from its body. A living creature killed in this way becomes a ‹monster/spectre›. Otherwise, the negative levels fade after 10 hours."
+			"@I-magic-boost It duplicates the effects of *telekinesis,* but only to create a sustained force (maximum 250 lbs.) toward or away from the wielder, or to perform a ‹rule/bull rush›, ‹rule/drag›, or ‹rule/steal› combat maneuver (CMB +15).",
+			"",
+			"@I-lower The *grip of death* can perform combat maneuvers on incorporeal undead. If the user performs a successful combat maneuver against a living creature using the *grip of death,* the target gains 1 ‹rule/negative level› as a portion of its soul is wrenched from its body. A living creature killed in this way becomes a ‹monster/spectre›. Otherwise, the negative levels fade after 10 hours.",
+			"",
+			"::tabular{format=techcraft p=32 p=45000 r=\"‹feat/Craft Technological Item›, ‹feat/Craft Wondrous Item›, ‹rule/crafting>graviton» lab<oratories›, ‹spell/enervation›, ‹spell/telekinesis›\"}"
 		]
 	},
 	"grippers": {
@@ -1121,17 +1115,17 @@
 		"description": [
 			"## Grippers",
 			"",
-			"‹SOURCE Technology Guide/47›  ",
-			"**Price** 100 gp  ",
-			"**Slot** none; **Weight** 5 lbs.  ",
-			"**Capacity** -; **Usage** -",
+			"‹SOURCE Technology Guide/47›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=100 s=none w=5 c=x u=x}",
 			"",
-			"**Craft DC** 14; **Cost** 50 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"*Grippers* are powerful, long-handled tools that resemble a blacksmith's tongs. Once they're set, they can be locked into place to grip an object.",
 			"",
-			"Grippers are powerful, long-handled tools that resemble a blacksmith's tongs. Once they're set, they can be locked into place to grip an object. Used when attempting to pry open a stuck object (in a manner similar to the use of a ‹eq-misc/crowbar›), grippers grant a +2 circumstance bonus on Strength checks. When used to attach two devices, a set of grippers holds on with an effective Strength score of 24. Applying grippers to a creature and then locking the grippers to crush flesh and bone is a standard action that provokes an attack of opportunity and also requires a successful melee attack with an ‹misc/improvised weapon›. Once locked, the grippers deal 1d4+7 points of damage."
+			"@I-boost Used when attempting to pry open a stuck object (in a manner similar to the use of a ‹eq-misc/crowbar›), *grippers* grant a +2 circumstance bonus on Strength checks. When used to attach two devices, a set of *grippers* holds on with an effective Strength score of 24.",
+			"",
+			"@I-melee Applying *grippers* to a creature and then locking the *grippers* to crush flesh and bone is a @SA that provokes an attack of opportunity and also requires a successful melee attack with an ‹misc/improvised weapon›. Once locked, the *grippers* deal 1d4+7 points of damage.",
+			"",
+			"::tabular{format=techcraft p=14 p=50 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"hologram_generator_brown": {
@@ -1140,56 +1134,55 @@
 		"description": [
 			"## Hologram generator",
 			"",
-			"‹SOURCE Technology Guide/47›  ",
-			"**Price** 1,000 gp (black), 50,000 gp (blue), 500 gp (brown), 4,000 gp (gray), 30,000 gp (green), 60,000 gp (orange), 90,000 gp (prismatic), 40,000 gp (red), 2,000 gp (white)  ",
-			"**Slot** none; **Weight** 1 lb. (all)  ",
-			"**Capacity** varies; **Usage** 1 charge/round",
+			"‹SOURCE Technology Guide/47›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot v p=\"500-90,000 gp (see below)\" s=none w=1 c=\"10-90 (see below)\" u=\"1 charge/round\"}",
 			"",
-			"**Craft DC** 27 (black), DC 32 (blue), DC 26 (brown), DC 29 (gray), DC 30 (green), DC 33 (orange), DC 34 (prismatic), DC 31 (red), DC 28 (white)  ",
-			"**Cost** 500 gp (black), 25,000 gp (blue), 250 gp (brown), 2,000 gp (gray), 15,000 gp (green), 30,000 gp (orange), 45,000 gp (prismatic), 20,000 gp (red), 1,000 gp (white)  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories› (prismatic hologram generator requires a graviton lab)",
+			"A *hologram generator* is a handheld device with a long, thin barrel. It manipulates photons and sound waves to produce highly realistic images and sounds, similar in nature to those generated by ‹spelldef/figment› ‹spelldef/illusion«s›.",
 			"",
-			"A hologram generator is a handheld device with a long, thin barrel. It manipulates photons and sound waves to produce highly realistic images and sounds, similar in nature to those generated by figment illusions.",
+			"@I-info Before a *hologram generator* can generate an image, though, it must store the image in its memory. The maximum size and maximum number of images a generator can store vary according to its color, but storing an image is a @SA regardless of the strength of the generator. More powerful generators can store moving images and sounds, or even generate illusions that interact with their environments.",
 			"",
-			"Before a hologram generator can generate an image, though, it must store the image in its memory. The maximum size and maximum number of images a generator can store vary according to its color, but storing an image is a standard action regardless of the strength of the generator. More powerful generators can store moving images and sounds, or even generate illusions that interact with their environments.",
+			"@I-warning Once a *hologram generator's* memory is full, additional images overwrite existing images as chosen by the user at the time of their recording.",
 			"",
-			"Once a hologram generator's memory is full, additional images overwrite existing images as chosen by the user at the time of their recording.",
+			"@I-info Generating a *hologram* is a @SA. If the *hologram generator* is then left alone, it continues to project the image until it depletes its charges. Alternatively, the user can aim the *hologram* at a different location as a @MA.",
 			"",
-			"Generating a hologram is a standard action. If the hologram generator is then left alone, it continues to project the image until it depletes its charges. Alternatively, the user can aim the hologram at a different location as a move action.",
+			"A *hologram generator* is a color-coded item, and the particulars of its abilities, including its energy capacity, the range at which it can create its *holograms,* and the Will save DC to disbelieve the *hologram* if it is interacted with, vary as detailed below.",
 			"",
-			"A hologram generator is a color-coded item, and the particulars of its abilities, including its energy capacity, the range at which it can create its holograms, and the Will save DC to disbelieve the hologram if it is interacted with, vary as detailed below.",
+			":::block",
 			"",
-			"**Brown Hologram Generator:** A brown hologram generator can create only a static, motionless image no larger than a Small creature, and can store only one such image.",
+			"::row[Brown Hologram Generator]{info=\"Can create only a static, motionless image no larger than a Small creature, and can store only one such image.\"}",
 			"",
-			"**Black Hologram Generator:** A black hologram generator can create a static, motionless image no larger than a Medium creature, and can store three images.",
+			"::row[Black Hologram Generator]{info=\"Can create a static, motionless image no larger than a Medium creature, and can store three images.\"}",
 			"",
-			"**White Hologram Generator:** A white hologram generator can create a static, motionless image no larger than a Large creature, and can store five images.",
+			"::row[White Hologram Generator]{info=\"Can create a static, motionless image no larger than a Large creature, and can store five images.\"}",
 			"",
-			"**Gray Hologram Generator:** A gray hologram generator functions as a white hologram generator (and can store up to seven images), but can also store up to 1 minute of moving imagery as well. A moving hologram can move anywhere in range of the generator, as long as the user continues to take a move action each round to aim and direct the motion. An unattended generator's hologram cannot leave its imagery, but it can be mobile in that area.",
+			"::row[Gray Hologram Generator]{info=\"This functions as a white *hologram generator* (and can store up to seven images), but can also store up to 1 minute of moving imagery as well. A moving *hologram* can move anywhere in range of the generator, as long as the user continues to take a @MA each round to aim and direct the motion. An unattended generator's *hologram* cannot leave its imagery, but it can be mobile in that area.\"}",
 			"",
-			"**Green Hologram Generator:** A green hologram generator functions as a gray one, except that it can incorporate sound as well, with all appropriate sound coming from the image. It can store up to nine images or 2 minutes of moving imagery. It can store images equal in size to a Huge or smaller creature.",
+			"::row[Green Hologram Generator]{info=\"This functions as a gray *hologram generator,* except that it can incorporate sound as well, with all appropriate sound coming from the image. It can store up to nine images or 2 minutes of moving imagery. It can store images equal in size to a Huge or smaller creature.\"}",
 			"",
-			"**Red Hologram Generator:** A red hologram generator functions as a green one, except that it can create two images within range simultaneously. Directing these images is a free action. A red hologram generator can store up to 11 images or 3 minutes of moving imagery.",
+			"::row[Red Hologram Generator]{info=\"This functions as a green *generator,* except that it can create two images within range simultaneously. Directing these images is a @FA. It can store up to 11 images or 3 minutes of moving imagery.\"}",
 			"",
-			"**Blue Hologram Generator:** A blue hologram generator functions as a red one, except that it can create three images simultaneously, can store up to 13 images, and can play up to 4 minutes of moving imagery.",
+			"::row[Blue Hologram Generator]{info=\"This functions as a red *generator,* except that it can create three images simultaneously, can store up to 13 images, and can play up to 4 minutes of moving imagery.\"}",
 			"",
-			"**Orange Hologram Generator:** An orange hologram generator functions as a blue one, except that it can create up to four images simultaneously, can store up to 15 images, and can play up to 4 minutes of moving imagery. In addition, it can store images equal in size to a Gargantuan or smaller creature.",
+			"::row[Orange Hologram Generator]{info=\"This functions as a blue *generator,* except that it can create up to four images simultaneously, can store up to 15 images, and can play up to 4 minutes of moving imagery. In addition, it can store images equal in size to a Gargantuan or smaller creature.\"}",
 			"",
-			"**Prismatic Hologram Generator:** A prismatic hologram generator functions as an orange one. As long as only one image is created, the image is further enhanced by graviton fields, which give it the ability to interact with the environment. (Such images still last for only 4 minutes.) A barrier generated by a prismatic hologram generator has hardness 10 and 50 hit points (break DC 28). A creature generated in this manner can be directed to attack targets. The creature can make only one attack per round regardless of its appearance, attacking at the wielder's base attack bonus modified by the wielder's Intelligence score. On a successful hit, the hologram deals 2d6+6 points of force damage, regardless of the hologram's size.",
+			"::row[Prismatic Hologram Generator]{info=\"This functions as an orange *generator.* As long as only one image is created, the image is further enhanced by graviton fields, which give it the ability to interact with the environment. (Such images still last for only 4 minutes.) A barrier generated by a prismatic *hologram generator* has ‹rule/hardness› 10 and 50 hit points (break DC 28).~~~@I-melee A creature generated in this manner can be directed to attack targets. The creature can make only one attack per round regardless of its appearance, attacking at the wielder's base attack bonus modified by the wielder's Intelligence score. On a successful hit, the *hologram* deals 2d6+6 points of force damage, regardless of the *hologram's* size.\"}",
 			"",
-			"| Color | Capacity | Range | Will |",
-			"| --- | --- | --- | --- |",
-			"| Brown | 10 | 100 ft. | DC 11 |",
-			"| Black | 20 | 200 ft. | DC 13 |",
-			"| White | 30 | 300 ft. | DC 14 |",
-			"| Gray | 40 | 400 ft. | DC 16 |",
-			"| Green | 50 | 500 ft. | DC 17 |",
-			"| Red | 60 | 600 ft. | DC 19 |",
-			"| Blue | 70 | 700 ft. | DC 20 |",
-			"| Orange | 80 | 800 ft. | DC 22 |",
-			"| Prismatic | 90 | 900 ft. | DC 23 |"
+			":::",
+			"",
+			"| Color | Price | Capacity | Range | Will |",
+			"| --- | --- | --- | --- | --- |",
+			"| Brown | 500 gp | 10 | 100 ft. | DC 11 |",
+			"| Black | 1,000 gp | 20 | 200 ft. | DC 13 |",
+			"| White | 2,000 gp | 30 | 300 ft. | DC 14 |",
+			"| Gray | 4,000 gp | 40 | 400 ft. | DC 16 |",
+			"| Green | 30,000 gp | 50 | 500 ft. | DC 17 |",
+			"| Red | 40,000 gp | 60 | 600 ft. | DC 19 |",
+			"| Blue | 50,000 gp | 70 | 700 ft. | DC 20 |",
+			"| Orange | 60,000 gp | 80 | 800 ft. | DC 22 |",
+			"| Prismatic | 90,000 gp | 90 | 900 ft. | DC 23 |",
+			"",
+			"::tabular{format=techcraft c=\"26 (brown), **DC** 27 (black), **DC** 28 (white) **DC** 29 (gray), **DC** 30 (green), **DC** 31 (red), **DC** 32 (blue), **DC** 33 (orange), **DC** 34 (prismatic),\" v p=\"250 gp (brown),500 gp (black), 1,000 gp (white), 2,000 gp (gray), 15,000 gp (green), 20,000 gp (red), 25,000 gp (blue), 30,000 gp (orange), 45,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories› (*prismatic hologram generator* requires a graviton lab)\"}"
 		]
 	},
 	"hologram_generator_blue": {
@@ -1230,17 +1223,13 @@
 		"description": [
 			"## Inertial dampening belt",
 			"",
-			"‹SOURCE Technology Guide/48›  ",
-			"**Price** 10,000 gp  ",
-			"**Slot** none; **Weight** 2 lbs.  ",
-			"**Capacity** 20; **Usage** see text",
+			"‹SOURCE Technology Guide/48›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=10000 s=none w=2 c=20 u=\"see text\"}",
 			"",
-			"**Craft DC** 28; **Cost** 5,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›",
+			"@I-def When activated, an *inertial dampening belt* anchors the wearer in place, protecting her against outside forces. This effect gives the wearer a +4 bonus to her combat maneuver defense against ‹rule/bull rush›, ‹rule/reposition›, and ‹rule/trip› attempts, consuming 1 charge per minute. If the wearer falls from a height of greater than 10 feet, the *inertial dampening belt* automatically activates just prior to impact and reduces the falling damage by half, consuming 1 charge per die of falling damage. If the *belt* has insufficient charges to reduce the entire amount of damage, the damage is not reduced for the excess dice. Damage from landing on hazardous objects such as spikes is not reduced.",
 			"",
-			"When activated, an inertial dampening belt anchors the wearer in place, protecting her against outside forces. This effect gives the wearer a +4 bonus to her combat maneuver defense against bull rush, reposition, and trip attempts, consuming 1 charge per minute. If the wearer falls from a height of greater than 10 feet, the inertial dampening belt automatically activates just prior to impact and reduces the falling damage by half, consuming 1 charge per die of falling damage. If the belt has insufficient charges to reduce the entire amount of damage, the damage is not reduced for the excess dice. Damage from landing on hazardous objects such as spikes is not reduced."
+			"::tabular{format=techcraft p=28 p=5000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
 		]
 	},
 	"ion_tape": {
@@ -1249,17 +1238,17 @@
 		"description": [
 			"## Ion tape",
 			"",
-			"‹SOURCE Technology Guide/48›  ",
-			"**Price** 100 gp  ",
-			"**Slot** none; **Weight** 1 lb.  ",
-			"**Capacity** -; **Usage** disposable",
+			"‹SOURCE Technology Guide/48›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=100 s=none w=1 c=x u=disposable}",
 			"",
-			"**Craft DC** 14; **Cost** 50 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"*Ion tape* is a ribbon of material tightly wound around a spindle. A roll of *ion tape* fits in the palm of a hand and comes in a wide range of colors. A single roll contains 50 feet of *tape.* A single strip of *tape* is easy to cut through or tear.",
 			"",
-			"Ion tape is a ribbon of material tightly wound around a spindle. A roll of ion tape fits in the palm of a hand and comes in a wide range of colors. A single roll contains 50 feet of tape. A single strip of tape is easy to cut through or tear. When wrapped around an object, it has a weak adhesive that keeps it in place. When ion tape is exposed to an electrical charge of any power (including a jolt from a zip stick), the tape bonds together into a single mass of plastic-like material, gaining hardness 8 and 30 hit points. When used to bind a creature, a few strips of activated ion tape require a successful DC 28 Strength check to break. A second jolt from an electrical source causes the tape to revert to its weaker ribbon condition, at which point it can be torn free easily. A strip of ion tape can hold about 5 pounds of weight normally, but when activated via a jolt, a single hardened strip can support up to 300 pounds of weight. The uses for ion tape are many - it can be used to construct basic objects (such as a ladder), patch holes, bind prisoners, and so on."
+			"@I-info When wrapped around an object, it has a weak adhesive that keeps it in place. When *ion tape* is exposed to an electrical charge of any power (including a jolt from a ‹tech-misc/zipstick›), the *tape* bonds together into a single mass of plastic-like material, gaining ‹rule/hardness› 8 and 30 hit points. When used to bind a creature, a few strips of activated *ion tape* require a successful DC 28 Strength check to break. A second jolt from an electrical source causes the *tape* to revert to its weaker ribbon condition, at which point it can be torn free easily.",
+			"",
+			"A strip of *ion tape* can hold about 5 pounds of weight normally, but when activated via a jolt, a single hardened strip can support up to 300 pounds of weight. The uses for *ion tape* are many - it can be used to construct basic objects (such as a ladder), patch holes, bind prisoners, and so on.",
+			"",
+			"::tabular{format=techcraft p=14 p=50 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"jetpack": {
@@ -1268,21 +1257,19 @@
 		"description": [
 			"## Jetpack",
 			"",
-			"‹SOURCE Technology Guide/48›  ",
-			"**Price** 18,000 gp  ",
-			"**Slot** shoulders; **Weight** 10 lbs.  ",
-			"**Capacity** 100; **Usage** 1 charge/round",
+			"‹SOURCE Technology Guide/48›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=18000 s=shoulders w=10 c=100 u=\"1 charge/round\"}",
 			"",
-			"**Craft DC** 26; **Cost** 9,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>military» lab<oratories›",
+			"A jetpack consists of a pair of cylindrical tanks worn on a shoulder harness with a pair of motion-sensitive rings worn on the thumbs that are used as wireless thrust and attitude controls.",
 			"",
-			"A jetpack consists of a pair of cylindrical tanks worn on a shoulder harness with a pair of motion-sensitive rings worn on the thumbs that are used as wireless thrust and attitude controls. The jetpack can be activated as a swift action and grants a fly speed of 60 feet with poor maneuverability. If the wearer successfully hovers near ground level, she obscures visibility as though she had the ‹feat/Hover› feat. The exhaust isn't hot or concentrated enough to be used as a weapon.",
+			"@I-power The jetpack can be activated as a @WA and grants a fly speed of 60 feet with poor maneuverability. If the wearer successfully hovers near ground level, she obscures visibility as though she had the ‹feat/Hover› feat. The exhaust isn't hot or concentrated enough to be used as a weapon.",
 			"",
-			"A jetpack can be operated in overdrive, giving the wearer a fly speed of 90 feet with clumsy maneuverability and consuming twice as many charges per round.",
+			"@I-boost A jetpack can be operated in overdrive, giving the wearer a fly speed of 90 feet with clumsy maneuverability and consuming twice as many charges per round.",
 			"",
-			"While it is normally possible to wear an item in the shoulders slot as well as an item on the back, a jetpack's bulk precludes the wearer also using a ‹eq-misc/backpack›, ‹magic-wondrous/handy haversack›, or other items worn on the back."
+			"While it is normally possible to wear an item in the ‹rule/shoulders slot› as well as an item on the back, a jetpack's bulk precludes the wearer also using a ‹eq-misc/backpack›, ‹magic-wondrous/handy haversack›, or other items worn on the back.",
+			"",
+			"::tabular{format=techcraft p=26 p=9000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>military» lab<oratories›\"}"
 		]
 	},
 	"laser_sight": {
@@ -1291,17 +1278,13 @@
 		"description": [
 			"## Laser sight",
 			"",
-			"‹SOURCE Technology Guide/48›  ",
-			"**Price** 8,000 gp  ",
-			"**Slot** none; **Weight** 1 lb.  ",
-			"**Capacity** 10; **Usage** 1 charge/hour",
+			"‹SOURCE Technology Guide/48›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=8000 s=none w=1 c=10 u=\"1 charge/hour\"}",
 			"",
-			"**Craft DC** 24; **Cost** 4,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"@I-boost This small, cylindrical device can be attached to the barrel of any firearm. When activated, it emits a low-power laser beam that paints a small red dot on the target. This effect grants the user a +1 circumstance bonus on all attack rolls made with that weapon. Further, a laser sight reduces the penalty for firing into melee by 2.",
 			"",
-			"This small, cylindrical device can be attached to the barrel of any firearm. When activated, it emits a low-power laser beam that paints a small red dot on the target. This effect grants the user a +1 circumstance bonus on all attack rolls made with that weapon. Further, a laser sight reduces the penalty for firing into melee by 2."
+			"::tabular{format=techcraft p=24 p=4000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"lighter": {
@@ -1310,17 +1293,13 @@
 		"description": [
 			"## Lighter",
 			"",
-			"‹SOURCE Technology Guide/49›  ",
-			"**Price** 10 gp  ",
-			"**Slot** none; **Weight** &mdash;  ",
-			"**Capacity** 10; **Usage** 1 charge",
+			"‹SOURCE Technology Guide/49›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=10 s=none w=x c=10 u=\"1 charge\"}",
 			"",
-			"**Craft DC** 11; **Cost** 5 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"This small handheld tool creates a tiny open flame when activated. Once triggered, a lighter's flame (which gives illumination as a ‹eq-misc/candle›) continues to burn as long as the lighter's trigger is depressed, consuming energy at the rate of 1 charge per hour. The flame can be used to light larger items on fire, but is not large enough to cause significant damage on its own.",
 			"",
-			"This small handheld tool creates a tiny open flame when activated. Once triggered, a lighter's flame (which gives illumination as a ‹eq-misc/candle›) continues to burn as long as the lighter's trigger is depressed, consuming energy at the rate of 1 charge per hour. The flame can be used to light larger items on fire, but is not large enough to cause significant damage on its own."
+			"::tabular{format=techcraft p=11 p=5 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"magboots": {
@@ -1329,17 +1308,13 @@
 		"description": [
 			"## Magboots",
 			"",
-			"‹SOURCE Technology Guide/49›  ",
-			"**Price** 5,000 gp  ",
-			"**Slot** feet; **Weight** 6 lbs.  ",
-			"**Capacity** 10; **Usage** 1 charge/hour",
+			"‹SOURCE Technology Guide/49›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=5000 s=feet w=6 c=10 u=\"1 charge/hour\"}",
 			"",
-			"**Craft DC** 20; **Cost** 2,500 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›",
+			"@I-boost These clunky-looking boots have powerful electromagnets built into their soles that activate and deactivate automatically as the wearer flexes her foot, allowing her to walk on a metal surface with relative ease in zero gravity. They grant a +10 circumstance bonus on all ‹skill/Climb› checks made while scaling metal surfaces.",
 			"",
-			"These clunky-looking boots have powerful electromagnets built into their soles that activate and deactivate automatically as the wearer flexes her foot, allowing her to walk on a metal surface with relative ease in zero gravity. They grant a +10 circumstance bonus on all Climb checks made while scaling metal surfaces."
+			"::tabular{format=techcraft p=20 p=2500 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
 		]
 	},
 	"motion_tracker": {
@@ -1348,17 +1323,15 @@
 		"description": [
 			"## Motion tracker",
 			"",
-			"‹SOURCE Technology Guide/49›  ",
-			"**Price** 10,000 gp  ",
-			"**Slot** none; **Weight** 2 lbs.  ",
-			"**Capacity** 20; **Usage** 1 charge",
+			"‹SOURCE Technology Guide/49›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=10000 s=none w=2 c=20 u=\"1 charge\"}",
 			"",
-			"**Craft DC** 25; **Cost** 5,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"This handheld device has a circular screen and several swiveling, dish-shaped objects on flexible stalks that writhe about like short snakes.",
 			"",
-			"This handheld device has a circular screen and several swiveling, dish-shaped objects on flexible stalks that writhe about like short snakes. The device monitors and interprets motion in a 30-foot radius, but must be deployed in a sweeping motion to function - this is a move action that consumes a charge. When used, the device grants a +10 circumstance bonus on Perception checks against moving objects within 30 feet that are size Tiny or larger."
+			"@I-info-boost The device monitors and interprets motion in a 30-foot radius, but must be deployed in a sweeping motion to function - this is a @MA that consumes a charge. When used, the device grants a +10 circumstance bonus on ‹skill/Perception› checks against moving objects within 30 feet that are size Tiny or larger.",
+			"",
+			"::tabular{format=techcraft p=25 p=5000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"quantum_box": {
@@ -1367,17 +1340,13 @@
 		"description": [
 			"## Quantum box",
 			"",
-			"‹SOURCE Technology Guide/51›  ",
-			"**Price** 40,000 gp  ",
-			"**Slot** none; **Weight** 2 lbs.  ",
-			"**Capacity** 10; **Usage** 10 charges",
+			"‹SOURCE Technology Guide/51›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=40000 s=none w=2 c=10 u=\"10 charges\"}",
 			"",
-			"**Craft DC** 32; **Cost** 20,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›",
+			"@I-power-info This silvery box holds up to 1 cubic foot of items or material. *Quantum boxes* always exist as a pair. When activated as a @SA, a *quantum box* connects to its mate, at which point they trade contents. A *quantum box* must be activated again to switch the contents back. Effects that prevent dimensional travel block activation of a *quantum box,* but items that block ‹misc/signal«s› do not. This effect works only if both *quantum boxes* are located on the same plane.",
 			"",
-			"This silvery box holds up to 1 cubic foot of items or material. Quantum boxes always exist as a pair. When activated as a standard action, a quantum box connects to its mate, at which point they trade contents. A quantum box must be activated again to switch the contents back. Effects that prevent dimensional travel block activation of a quantum box, but items that block signals do not. This effect works only if both quantum boxes are located on the same plane."
+			"::tabular{format=techcraft p=32 p=20000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
 		]
 	},
 	"radiation_detector": {
@@ -1386,17 +1355,13 @@
 		"description": [
 			"## Radiation detector",
 			"",
-			"‹SOURCE Technology Guide/51›  ",
-			"**Price** 2,000 gp  ",
-			"**Slot** none; **Weight** 3 lbs.  ",
-			"**Capacity** 10; **Usage** 1 charge/hour",
+			"‹SOURCE Technology Guide/51›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=2000 s=none w=3 c=10 u=\"1 charge/hour\"}",
 			"",
-			"**Craft DC** 27; **Cost** 1,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"@I-info-aura This device measures ‹rule/radiation› levels in a 120-foot-radius circle, as the ‹spell/detect radiation› spell. When activated, the device makes a soft clicking sound that changes in volume and frequency according to the radiation level encountered. A small screen on the top of the handheld device indicates the approximate source and strength of radiation in these areas, with red areas indicating severe radiation, yellow high radiation, green medium radiation, and blue low radiation. Areas with less radiation don't register on the device's screen.",
 			"",
-			"This device measures ‹rule/radiation› levels in a 120-foot-radius circle, as the ‹spell/detect radiation› spell. When activated, the device makes a soft clicking sound that changes in volume and frequency according to the radiation level encountered. A small screen on the top of the handheld device indicates the approximate source and strength of radiation in these areas, with red areas indicating severe radiation, yellow high radiation, green medium radiation, and blue low radiation. Areas with less radiation don't register on the device's screen."
+			"::tabular{format=techcraft p=27 p=1000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"robojack": {
@@ -1405,17 +1370,17 @@
 		"description": [
 			"## Robojack",
 			"",
-			"‹SOURCE Technology Guide/51›  ",
-			"**Price** 30,000 gp  ",
-			"**Slot** none; **Weight** 3 lbs.  ",
-			"**Capacity** 10; **Usage** 1 charge",
+			"‹SOURCE Technology Guide/51›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=30000 s=none w=3 c=10 u=\"1 charge\"}",
 			"",
-			"**Craft DC** 29; **Cost** 15,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>military» lab<oratories›",
+			"A *robojack* is a strange, rod-like device that can be used to usurp control of an otherwise functional robot.",
 			"",
-			"A robojack is a strange, rod-like device that can be used to usurp control of an otherwise functional robot. In order to gain control of a robot, the wielder must first make a ranged touch attack against a target robot within a range of 60 feet. If the attack is successful, the robot must succeed at a DC 14 Will saving throw to prevent the robojack from linking to the robot's command processor. On a subsequent turn after a link is established, the wielder can issue a command to the robot as a standard action - each attempt to do so consumes 1 charge from the robojack, and the robot gets a new DC 14 Will saving throw to resist following each command. The wielder must be within 60 feet of the robot and must issue the command in a language understood by the robot. The types of commands he can issue are similar to those allowed by a ‹spell/suggestion› spell - once a command is successfully issued, the robot does its best to carry out the orders over the course of the next hour. This does not drain further charges from the robojack."
+			"@I-zap In order to gain control of a robot, the wielder must first make a ranged touch attack against a target robot within a range of 60 feet. If the attack is successful, the robot must succeed at a DC 14 Will saving throw to prevent the *robojack* from linking to the robot's command processor.",
+			"",
+			"@I-power On a subsequent turn after a link is established, the wielder can issue a command to the robot as a @SA - each attempt to do so consumes 1 charge from the *robojack,* and the robot gets a new DC 14 Will saving throw to resist following each command. The wielder must be within 60 feet of the robot and must issue the command in a language understood by the robot. The types of commands he can issue are similar to those allowed by a ‹spell/suggestion› spell - once a command is successfully issued, the robot does its best to carry out the orders over the course of the next hour. This does not drain further charges from the *robojack.*",
+			"",
+			"::tabular{format=techcraft p=29 p=15000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>military» lab<oratories›\"}"
 		]
 	},
 	"signal_booster": {
@@ -1424,17 +1389,15 @@
 		"description": [
 			"## Signal booster",
 			"",
-			"‹SOURCE Technology Guide/51›  ",
-			"**Price** 9,000 gp  ",
-			"**Slot** none; **Weight** 7 lbs.  ",
-			"**Capacity** 10; **Usage** 1 charge/hour",
+			"‹SOURCE Technology Guide/51›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=9000 s=none w=7 c=10 u=\"1 charge/hour\"}",
 			"",
-			"**Craft DC** 24; **Cost** 4,500 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"This spherical object is the size of a human head. When it's activated, several panels on its surface fold back and extend dozens of arms tipped with cup-shaped flashing lights.",
 			"",
-			"This spherical object is the size of a human head. When it's activated, several panels on its surface fold back and extend dozens of arms tipped with cup-shaped flashing lights. Once activated, a signal booster amplifies the strength of any ‹misc/signal›-based technology effect within 600 feet, doubling the effective range of the signal. For example, a ‹tech-misc/commset› normally has a range of 1 mile, but in the area of effect of a signal booster, this range increases to 2 miles."
+			"@I-boost Once activated, a *signal booster* amplifies the strength of any ‹misc/signal›-based technology effect within 600 feet, doubling the effective range of the signal. For example, a ‹tech-misc/commset› normally has a range of 1 mile, but in the area of effect of a *signal booster,* this range increases to 2 miles.",
+			"",
+			"::tabular{format=techcraft p=24 p=4500 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"signal_jammer": {
@@ -1443,17 +1406,13 @@
 		"description": [
 			"## Signal jammer",
 			"",
-			"‹SOURCE Technology Guide/52›  ",
-			"**Price** 10,000 gp  ",
-			"**Slot** none; **Weight** 8 lbs.  ",
-			"**Capacity** 24; **Usage** 1 charge/hour",
+			"‹SOURCE Technology Guide/52›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=10000 s=none w=8 c=24 u=\"1 charge/hour\"}",
 			"",
-			"**Craft DC** 26; **Cost** 5,000 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"@I-lower-aura This small device emits a low, hissing sound when activated. While active, a white noise generator creates a 60-foot-radius ‹misc/spread› in which all ‹misc/signal«s› are completely blocked.",
 			"",
-			"This small device emits a low, hissing sound when activated. While active, a white noise generator creates a 60-foot-radius ‹misc/spread› in which all ‹misc/signal«s› are completely blocked."
+			"::tabular{format=techcraft p=26 p=5000 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"tracker_chip": {
@@ -1462,19 +1421,15 @@
 		"description": [
 			"## Tracker chip",
 			"",
-			"‹SOURCE Technology Guide/52›  ",
-			"**Price** 500 gp  ",
-			"**Slot** none; **Weight** &mdash;  ",
-			"**Capacity** -; **Usage** -",
+			"‹SOURCE Technology Guide/52›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=500 s=none w=x c=x u=x}",
 			"",
-			"**Craft DC** 26; **Cost** 250 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"@I-info A *tracker chip* appears to be a bit of metal the size of a small fingernail. Before a *tracker chip* activates, it must be implanted in a living creature just under the skin. This procedure takes 1 minute to perform. As part of the installation process, the installer attempts a ‹skill/Heal› check, the result of which is the DC of noticing the implant. Once a *chip* is implanted, its ingenious bioelectric circuits are powered by nerve impulses in the implanted creature's body.",
 			"",
-			"A tracker chip appears to be a bit of metal the size of a small fingernail. Before a tracker chip activates, it must be implanted in a living creature just under the skin. This procedure takes 1 minute to perform. As part of the installation process, the installer attempts a Heal check, the result of which is the DC of noticing the implant. Once a chip is implanted, its ingenious bioelectric circuits are powered by nerve impulses in the implanted creature's body.",
+			"@I-warning Noticing an implanted *tracker chip* requires a @RA to search the target creature and a successful ‹skill/Perception› check equal to 10 + the result of the Heal check used to implant the *chip.* Extracting an installed *tracker chip* is a @SA that requires a slashing weapon or tool and deals 1 point of damage. Once installed, the *tracker chip* emits a signal that can be detected by any ‹tech-misc/chipfinder<_brown› in range. If removed from a body or its host dies, an activated *tracker chip* retains enough of a charge to continue to be detected by a *chipfinder* for 1 week.",
 			"",
-			"Noticing an implanted tracker chip requires a full-round action to search the target creature and a successful Perception check equal to 10 + the result of the Heal check used to implant the chip. Extracting an installed tracker chip is a standard action that requires a slashing weapon or tool and deals 1 point of damage. Once installed, the tracker chip emits a signal that can be detected by any ‹tech-misc/chipfinder<_brown› in range. If removed from a body or its host dies, an activated tracked chip retains enough of a charge to continue to be detected by a chipfinder for 1 week."
+			"::tabular{format=techcraft p=26 p=250 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"zipstick": {
@@ -1483,17 +1438,13 @@
 		"description": [
 			"## Zipstick",
 			"",
-			"‹SOURCE Technology Guide/53›  ",
-			"**Price** 20 gp  ",
-			"**Slot** none; **Weight** 1 lb.  ",
-			"**Capacity** 10; **Usage** 1 charge",
+			"‹SOURCE Technology Guide/53›",
 			"",
-			"### Construction",
+			"::tabular{format=techslot p=20 s=none w=1 c=10 u=\"1 charge\"}",
 			"",
-			"**Craft DC** 18; **Cost** 10 gp  ",
-			"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›",
+			"@I-touch-info A *zipstick* is a small pen-like device used to administer a small jolt of electricity. This jolt is enough to cause 1 point of nonlethal damage with a successful touch attack. A *zipstick* is used most often to activate or deactivate items that function on ion-bonding technology, such as ‹tech-misc/ion tape›.",
 			"",
-			"A zipstick is a small pen-like device used to administer a small jolt of electricity. This jolt is enough to cause 1 point of nonlethal damage with a successful touch attack. A zipstick is used most often to activate or deactivate items that function on ion-bonding technology, such as ‹tech-misc/ion tape›."
+			"::tabular{format=techcraft p=18 p=10 r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	}
 }
