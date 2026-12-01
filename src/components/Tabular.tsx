@@ -316,7 +316,10 @@ const FormatObject: { [x: string]: FormatProps } = {
 		possiblyRequired: [
 			["d","e","f","g","i","j"],
 			["i","j"],
-			["x","y","z"]
+			["x","y","z"],
+			["m","n"],
+			["n","o"],
+			["p","q"]
 		],
 		// a = price in gp
 		// b = weight in lbs
@@ -335,8 +338,10 @@ const FormatObject: { [x: string]: FormatProps } = {
 		// m = misfire value (firearm)
 		// n = capacity value (firearm or tech)
 		// o = usage value (tech)
+		// p = aura
+		// q = caster level
 		formatter: props => {
-			const {id, a, b, c, d, k, x, y, z} = props;
+			const {id, a, b, c, d, k, p, q, x, y, z} = props;
 			// a = cost in gp
 			// b = weight in lbs
 			// c = 'x' indicates the above should be rendered verbatim,
@@ -382,6 +387,14 @@ const FormatObject: { [x: string]: FormatProps } = {
 						</tr>
 					) : <></> }
 					{ d ? FormatObject.weap2.formatter(props) : <></> }
+					{ p ? (
+						<tr>
+							<th id={id + "-aura"} className="hl">Aura</th>
+							<td headers={id + "-aura"}>{p}</td>
+							<th id={id + "-cl"} className="hl">CL</th>
+							<td headers={id + "-cl"}>{q}</td>
+						</tr>
+					) : <></> }
 					{ !d && k ? (
 						<tr>
 							<th scope="row">Category</th>
