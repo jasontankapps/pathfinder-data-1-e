@@ -37,7 +37,7 @@ const _cureall = {title: "Cureall", jsx: <><h2 id="tech-pharma-cureall-cureall">
 <p><Icons id="tech-pharma-cureall-aid-icons" wrapper="prefixIcon" list={["aid"]} /> <em>Cureall</em> also restores 1d4 points of ability damage or 1 point of <Link to="/rule/ability_drain">ability drain</Link> that has been inflicted by a disease or poison, even if the user doesn't succeed at the save. A dose cures any ability drain before curing ability damage. If the target is suffering from drain or damage to multiple ability scores, the <em>cureall</em> cures the score with the most damage or drain (or randomly selects one if multiple scores have equal drain or damage).</p>
 <Tabular format="techcraft" c="25" p="700" r={<><Link to="/feat/craft_pharmaceutical">Craft Pharmaceutical</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
 </>};
-const _hemochem_grade_i = {title: "Hemochem (grade I)", jsx: <><h2 id="tech-pharma-hemochem_grade_i-hemochem-grade-i">Hemochem (Grade I)</h2>
+const _hemochem_grade_i = {title: "Hemochem (grade I)", jsx: <><h2 id="tech-pharma-hemochem_grade_i-hemochem">Hemochem</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 34</Link>  </p>
 <Tabular format="techprice" p="250 gp (Grade I), 500 gp (Grade II), 750 gp (Grade III), 1,000 gp (Grade IV), 1,250 gp (Grade V)" v="v" />
 <p><Icons id="tech-pharma-hemochem_grade_i-aid-icons" wrapper="prefixIcon" list={["aid"]} /> <em>Hemochem</em> stops bleeding and promotes healing. A single dose of <em>hemochem</em> grants <Link to="/umr/fast_healing">fast healing</Link> for 1 minute. Multiple doses injected do not stack, but they do reset the duration of the fast healing back to 1 minute.</p>
@@ -70,7 +70,7 @@ const _hemochem_grade_i = {title: "Hemochem (grade I)", jsx: <><h2 id="tech-phar
 <td>5</td>
 </tr>
 </tbody></table></ScrollContainer>
-<Tabular format="techcraft" c={<>23 (Grade I), <strong>DC</strong> 24 (Grade II), <strong>DC</strong> 25 (Grade III), <strong>DC</strong> 26 (Grade IV), <strong>DC</strong> 27 (Grade V)</>} p="125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)" r={<><Link to="/feat/craft_pharmaceutical">Craft Pharmaceutical</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
+<Tabular format="techcraft" c={<>23 (Grade I), <strong className="hl">DC</strong> 24 (Grade II), <strong className="hl">DC</strong> 25 (Grade III), <strong className="hl">DC</strong> 26 (Grade IV), <strong className="hl">DC</strong> 27 (Grade V)</>} p="125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)" r={<><Link to="/feat/craft_pharmaceutical">Craft Pharmaceutical</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
 </>};
 const _hype = {title: "Hype", jsx: <><h2 id="tech-pharma-hype-hype">Hype</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 34</Link></p>

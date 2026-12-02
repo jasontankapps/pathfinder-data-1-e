@@ -61,10 +61,9 @@ const _frenzychip = {title: "Frenzychip", jsx: <><h2 id="tech-cyber-frenzychip-f
 <p><Icons id="tech-cyber-frenzychip-info-down-icons" wrapper="prefixIcon" list={["info","down"]} /> The user may use a <em>frenzychip</em> for up to 10 rounds per day, though the rounds need not be consecutive. Once the effects end, she becomes fatigued for twice as many rounds as she was under the <em>frenzychip's</em> effects.</p>
 <Tabular format="techcraft" c="30" p="18200" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
-const _dermal_plating_mark_i = {title: "Dermal Plating (mark I)", jsx: <><h2 id="tech-cyber-dermal_plating_mark_i-dermal-plating-mark-i">Dermal Plating (Mark I)</h2>
+const _dermal_plating_mark_i = {title: "Dermal Plating (mark I)", jsx: <><h2 id="tech-cyber-dermal_plating_mark_i-dermal-plating">Dermal Plating</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 37</Link></p>
 <Tabular format="techslot" p="4,000-100,000 gp (see below)" v="v" s="body" w="5" i="24-32 (see below)" m="2-10 (see below)" />
-<Tabular format="techcraft" c={<>24 (Mark I), <strong>DC</strong> 25 (Mark II), <strong>DC</strong> 26 (Mark III), <strong>DC</strong> 27 (Mark IV), <strong>DC</strong> 28 (Mark V)</>} p="2,000 gp (Mark I), 8,000 gp (Mark II), 18,000 gp (Mark III), 32,000 gp (Mark IV), 50,000 gp (Mark V)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 <p><Icons id="tech-cyber-dermal_plating_mark_i-def-icons" wrapper="prefixIcon" list={["def"]} /> <em>Dermal plating</em> consists of sheets of highly resistant bioplastics anchored directly onto the patient's skin. These armored plates grant an enhancement bonus to natural armor; this bonus influences other elements of the <em>dermal plating,</em> as detailed below.</p>
 <ScrollContainer id="tech-cyber-dermal_plating_mark_i--table-0"><table>
 <thead>
@@ -112,8 +111,9 @@ const _dermal_plating_mark_i = {title: "Dermal Plating (mark I)", jsx: <><h2 id=
 <td>DC 32</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>24 (Mark I), <strong className="hl">DC</strong> 25 (Mark II), <strong className="hl">DC</strong> 26 (Mark III), <strong className="hl">DC</strong> 27 (Mark IV), <strong className="hl">DC</strong> 28 (Mark V)</>} p="2,000 gp (Mark I), 8,000 gp (Mark II), 18,000 gp (Mark III), 32,000 gp (Mark IV), 50,000 gp (Mark V)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
-const _cyberfiber_muscles_mark_i = {title: "Cyberfiber Muscles (mark I)", jsx: <><h2 id="tech-cyber-cyberfiber_muscles_mark_i-cyberfiber-muscles-mark-i">Cyberfiber Muscles (Mark I)</h2>
+const _cyberfiber_muscles_mark_i = {title: "Cyberfiber Muscles (mark I)", jsx: <><h2 id="tech-cyber-cyberfiber_muscles_mark_i-cyberfiber-muscles">Cyberfiber Muscles</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 36</Link></p>
 <Tabular format="techslot" s="body" v="v" p="8,000-72,000 gp (see below)" w="10" i="24-36 (see below)" m="2-8 (see below)" />
 <p><em>Cyberfiber muscles</em> are powerful synthetic muscles that augment but do not replace existing muscle mass in a creature. Once installed, <em>cyberfiber muscles</em> grant an enhancement bonus to Strength. This enhancement bonus alters price, implantation value, install DCs, and Craft DCs as listed below.</p>
@@ -149,12 +149,11 @@ const _cyberfiber_muscles_mark_i = {title: "Cyberfiber Muscles (mark I)", jsx: <
 <td>DC 36</td>
 </tr>
 </tbody></table></ScrollContainer>
-<Tabular format="techcraft" c={<>24 (Mark I), <strong>DC</strong> 28 (Mark II), <strong>DC</strong> 32 (Mark III)</>} p="4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
+<Tabular format="techcraft" c={<>24 (Mark I), <strong className="hl">DC</strong> 28 (Mark II), <strong className="hl">DC</strong> 32 (Mark III)</>} p="4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
-const _thoracic_nanite_chamber_mark_i = {title: "Thoracic Nanite Chamber (mark I)", jsx: <><h2 id="tech-cyber-thoracic_nanite_chamber_mark_i-thoracic-nanite-chamber-mark-i">Thoracic Nanite Chamber (Mark I)</h2>
+const _thoracic_nanite_chamber_mark_i = {title: "Thoracic Nanite Chamber (mark I)", jsx: <><h2 id="tech-cyber-thoracic_nanite_chamber_mark_i-thoracic-nanite-chamber">Thoracic Nanite Chamber</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 38</Link></p>
 <Tabular format="techslot" p="8,000-72,000 gp (see below)" v="v" s="body" w="5" i="24-36 (see below)" m="2-8 (see below)" />
-<Tabular format="techcraft" c={<>24 (Mark I), <strong>DC</strong> 28 (Mark II), <strong>DC</strong> 32 (Mark III)</>} p="4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 <p>A thoracic nanite chamber augments the vital organs within a creature's chest, particularly its heart, lungs, and pulmonary system.</p>
 <p><Icons id="tech-cyber-thoracic_nanite_chamber_mark_i-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Once installed, a thoracic nanite chamber grants an enhancement bonus to Constitution. This enhancement bonus alters the implant's price, implantation value, install DCs, and Craft DCs as listed below.</p>
 <ScrollContainer id="tech-cyber-thoracic_nanite_chamber_mark_i--table-0"><table>
@@ -189,11 +188,11 @@ const _thoracic_nanite_chamber_mark_i = {title: "Thoracic Nanite Chamber (mark I
 <td>DC 36</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>24 (Mark I), <strong className="hl">DC</strong> 28 (Mark II), <strong className="hl">DC</strong> 32 (Mark III)</>} p="4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
-const _wirejack_tendons_mark_i = {title: "Wirejack Tendons (mark I)", jsx: <><h2 id="tech-cyber-wirejack_tendons_mark_i-wirejack-tendons-mark-i">Wirejack Tendons (Mark I)</h2>
+const _wirejack_tendons_mark_i = {title: "Wirejack Tendons (mark I)", jsx: <><h2 id="tech-cyber-wirejack_tendons_mark_i-wirejack-tendons">Wirejack Tendons</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 38</Link></p>
 <Tabular format="techslot" p="8,000-72,000 gp (see below)" v="v" s="body" w="10" i="24-36 (see below)" m="2-8 (see below)" />
-<Tabular format="techcraft" c={<>24 (Mark I), <strong>DC</strong> 28 (Mark II), <strong>DC</strong> 32 (Mark III)</>} p="4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 <p><em>Wirejack tendons</em> not only strengthen and enhance existing reflexes, but also enhance the transmission of nerve impulses to surrounding musculature.</p>
 <p><Icons id="tech-cyber-wirejack_tendons_mark_i-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Once installed, <em>wirejack tendons</em> grant an enhancement bonus to Dexterity. This enhancement bonus alters the price, implantation values, install DCs, and Craft DCs of the implant as listed below.</p>
 <ScrollContainer id="tech-cyber-wirejack_tendons_mark_i--table-0"><table>
@@ -216,8 +215,8 @@ const _wirejack_tendons_mark_i = {title: "Wirejack Tendons (mark I)", jsx: <><h2
 <tr>
 <td>Mark II</td>
 <td>+4 Dex</td>
-<td>32,000 gp</td>
 <td>4</td>
+<td>32,000 gp</td>
 <td>DC 28</td>
 </tr>
 <tr>
@@ -228,6 +227,7 @@ const _wirejack_tendons_mark_i = {title: "Wirejack Tendons (mark I)", jsx: <><h2
 <td>DC 36</td>
 </tr>
 </tbody></table></ScrollContainer>
+<Tabular format="techcraft" c={<>24 (Mark I), <strong className="hl">DC</strong> 28 (Mark II), <strong className="hl">DC</strong> 32 (Mark III)</>} p="4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)" v="v" r={<><Link to="/feat/craft_cybernetics">Craft Cybernetics</Link>, <Link to="/rule/crafting_laboratories">cybernetics lab</Link></>} />
 </>};
 const _biofilter = {title: "Biofilter", jsx: <><h2 id="tech-cyber-biofilter-biofilter">Biofilter</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 35</Link></p>

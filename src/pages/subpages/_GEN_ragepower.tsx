@@ -1160,7 +1160,7 @@ const _hshurhas_veil = {title: "Hshurha's Veil", jsx: <><p><strong>Sources</stro
 </>};
 const _kelizandris_tide = {title: "Kelizandri's Tide", jsx: <><p><strong>Sources</strong> <Link to="/source/planes_of_power">Planes of Power</Link></p>
 <Ability id="kelizandris-tide-su" icon={["aura","melee"]}>
-<Pair single id="kelizandris-tide-su">Kelizandri's Tide (Su)</Pair>
+<Pair single id="kelizandris-tide-su" flavor={<>When the barbarian <em>rages,</em> enemies find it difficult to escape the vortex of her fury.</>}>Kelizandri's Tide (Su)</Pair>
 <Pair title="Prerequisites">6th-level barbarian or <Link to="/class/skald">skald</Link> with <Link to="/ragepower/lesser_elemental_rage">lesser elemental rage</Link> or <Link to="/ragepower/lesser_elemental_blood">lesser elemental blood</Link>; or 6th-level <Link to="/class/unchained_barbarian">unchained barbarian</Link> with <Link to="/ragepower/elemental_stance">elemental stance</Link> (and must adopt that stance to use this power)</Pair>
 <Pair title="Full-Round Action">The barbarian can attempt a single combat maneuver check against each creature within 10 feet of her. If her roll equals or exceeds a creature's CMD, she moves that creature 5 feet closer to her.</Pair>
 <Pair title="Free Action">Once per day after attempting this maneuver, she can attack each adjacent creature as if using the <Link to="/feat/whirlwind_attack">Whirlwind Attack</Link> feat. If she has the Whirlwind Attack feat, she can also use it as a free action in this way one additional time per day.</Pair>

@@ -1242,7 +1242,7 @@
 		"category": "Elemental",
 		"compilationSources": [ [ "Planes of Power" ] ],
 		"description": [
-			"::ab{icon=aura-melee title=\"&L&Kelizandri's Tide (Su)&FN&\" order=rf fullround=\"When the barbarian *rages,* enemies find it difficult to escape the vortex of her fury.\" fullround=\"The barbarian can attempt a single combat maneuver check against each creature within 10 feet of her. If her roll equals or exceeds a creature's CMD, she moves that creature 5 feet closer to her.\" free=\"Once per day after attempting this maneuver, she can attack each adjacent creature as if using the ‹feat/Whirlwind Attack› feat. If she has the Whirlwind Attack feat, she can also use it as a free action in this way one additional time per day.\" &Elemental&}"
+			"::ab{icon=aura-melee title=\"&L&Kelizandri's Tide (Su)&FN&\" order=rf flavor=\"When the barbarian *rages,* enemies find it difficult to escape the vortex of her fury.\" fullround=\"The barbarian can attempt a single combat maneuver check against each creature within 10 feet of her. If her roll equals or exceeds a creature's CMD, she moves that creature 5 feet closer to her.\" free=\"Once per day after attempting this maneuver, she can attack each adjacent creature as if using the ‹feat/Whirlwind Attack› feat. If she has the Whirlwind Attack feat, she can also use it as a free action in this way one additional time per day.\" &Elemental&}"
 		],
 		"replacements": [
 			["&Elemental&", "prereq=\"6th-level barbarian or ‹class/skald› with ‹ragepower/lesser elemental rage› or ‹ragepower/lesser elemental blood›; or 6th-level ‹class/unchained barbarian› with ‹ragepower/elemental stance› (and must adopt that stance to use this power)\""]

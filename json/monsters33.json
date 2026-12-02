@@ -2836,7 +2836,7 @@
 			"",
 			"::moffense{sp=30 melee=\"2 claws +13 (1d4+5), bite +13 (2d6+5 plus disease)\" specAtt=\"dream haunting\"}",
 			"",
-			"::mspell{sla cl=8 constant=\"detect chaos~detect evil~detect good~detect law~detect magic\" atWill=\"deep slumber|DC 16~invisibility~magic missile~ray of enfeeblement|DC 14\" atWill=\"etherealness|with heartstone~soul bind|with heartstone\"}",
+			"::mspell{sla cl=8 constant=\"detect chaos~detect evil~detect good~detect law~detect magic\" atWill=\"deep slumber|DC 16~invisibility~magic missile~ray of enfeeblement|DC 14~etherealness|with heartstone~soul bind|with heartstone\"}",
 			"",
 			"::mstats{str=21 dex=19 con=22 int=18 wis=16 cha=17 bab=+8 cmb=+13 cmd=27 feats=\"Alertness~Combat Casting~Deceitful~Mounted Combat\" skills=\"bluff|16~diplo|11~dis|16~ride|15~sm|16~spc|15\" lang=A~Ce~C~I sq=\"‹umr/change shape› (any humanoid; ‹spell/alter self›), heartstone\"}",
 			"",

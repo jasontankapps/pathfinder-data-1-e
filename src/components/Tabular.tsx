@@ -124,7 +124,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 			// p=price
 			return (
 				<table><tbody>
-					<tr><th scope="row">Price</th><td>{
+					<tr><th scope="row" className="hl">Price</th><td>{
 						props.v ? props.p : (translateGp(Number(props.p) || 0))
 					}</td></tr>
 				</tbody></table>
@@ -132,18 +132,10 @@ const FormatObject: { [x: string]: FormatProps } = {
 		}
 	},
 	techprice: {
+		// Redirects to price after changing the className
 		required: ["p"],
 		className: "startAlign spiky",
-		formatter: (props) => {
-			// p=price
-			return (
-				<table><tbody>
-					<tr><th scope="row">Price</th><td>{
-						props.v ? props.p : (translateGp(Number(props.p) || 0))
-					}</td></tr>
-				</tbody></table>
-			);
-		}
+		formatter: (props) => FormatObject.price.formatter(props)
 	},
 	conmod: {
 		required: ["a", "b", "c", "d"],
@@ -397,7 +389,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 					) : <></> }
 					{ !d && k ? (
 						<tr>
-							<th scope="row">Category</th>
+							<th scope="row">Cate&shy;gory</th>
 							<td colSpan={3}>{category(String(k)) || k}</td>
 						</tr>
 					) : <></> }
@@ -416,7 +408,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 		required: ["d","e","f","g","i","j"],
 		className: "startAlign",
 		formatter: props => {
-			const {id, a, d, e, f, g, m, n} = props;
+			const {id, a, d, e, f, g, m, n, o} = props;
 			// a = if present and true, this is already in a table
 			//
 			// d = damage (s[dmg]m[dmg] format or plain text)
@@ -447,7 +439,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 					<tr className="headerRowSpan">
 						<th id={id + "-dmg"} className="hl" rowSpan={2}>Damage</th>
 						<td headers={id + "-dmg"}>{doubleflag[0]} (small)</td>
-						<th id={id + "-crit"} className="hl" rowSpan={2}>Critical</th>
+						<th id={id + "-crit"} className="hl" rowSpan={2}>Criti&shy;cal</th>
 						<td headers={id + "-crit"} className="ion-text-nowrap" rowSpan={2}>{critical}</td>
 					</tr>
 					<tr>
@@ -457,7 +449,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 					<tr>
 						<th id={id + "-dmg"} className="hl">Damage</th>
 						<td headers={id + "-dmg"}>{damage}</td>
-						<th id={id + "-crit"} className="hl">Critical</th>
+						<th id={id + "-crit"} className="hl">Criti&shy;cal</th>
 						<td headers={id + "-crit"} className="ion-text-nowrap">{critical}</td>
 					</tr>
 				)}
@@ -471,14 +463,21 @@ const FormatObject: { [x: string]: FormatProps } = {
 					<th id={id + "-type"}>Dmg Type</th>
 					<td headers={id + "-type"}>{g}</td>
 				</tr>
-				{(m ||n) ? <>
+				{m ? <>
 					<tr>
-						<th id={id + "-misf"}>Misfire</th>
+						<th id={id + "-misf"}>Mis&shy;fire</th>
 						<td headers={id + "-misf"}>{m}</td>
-						<th id={id + "-cap"}>Capacity</th>
+						<th id={id + "-cap"}>Capa&shy;city</th>
 						<td headers={id + "-cap"}>{n}</td>
 					</tr>
-				</> : ""}
+				</> : (o ? <>
+					<tr>
+						<th id={id + "-cap"}>Capa&shy;city</th>
+						<td headers={id + "-cap"}>{n}</td>
+						<th id={id + "-usage"}>Usage</th>
+						<td headers={id + "-usage"}>{o}</td>
+					</tr>
+				</> : "")}
 			</>);
 			return a ? core : (
 				<table><tbody>
@@ -622,7 +621,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 						const [title, url] = skills[String(f)] || ["knowledge", "ERROR"];
 						return (
 							<tr>
-								<th scope="row">Associated Skill</th>
+								<th scope="row">Asso&shy;ciated Skill</th>
 								<td colSpan={3}><Link to={"/skill/" + url}>{title}</Link> (DC {g})</td>
 							</tr>
 						);
@@ -663,7 +662,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 						}</td>
 					</tr>
 					<tr>
-						<th scope="row" className="hl">Category</th>
+						<th scope="row" className="hl">Cate&shy;gory</th>
 						<td colSpan={3}>{cat}</td>
 					</tr>
 					{otherRows}
@@ -757,7 +756,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 			return (
 				<table><tbody>
 					<tr>
-						<th scope="col" className="hl" colSpan={4}><Link to="/rule/spontaneous_alchemy">Spontaneous Alchemy</Link> Recipe</th>
+						<th scope="col" className="hl" colSpan={4}><Link to="/rule/spontaneous_alchemy">Spon&shy;tan&shy;eous Alchemy</Link> Recipe</th>
 					</tr>
 					<tr>
 						<td className="ion-text-center" colSpan={4}>{components} / {b}</td>
@@ -787,7 +786,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 			return (
 				<table><tbody>
 					<tr>
-						<th scope="row">Construction</th>
+						<th scope="row">Con&shy;struc&shy;tion</th>
 						<td><Link to="/skills/craft">Craft ({b})</Link> DC {a}</td>
 					</tr>
 				</tbody></table>
@@ -812,15 +811,15 @@ const FormatObject: { [x: string]: FormatProps } = {
 					<tr><th scope="col" className="headerLike hl" colSpan={6}>{a}</th></tr>
 					<tr><td colSpan={6} className="ion-text-center"><b>{b}</b></td></tr>
 					<tr>
-						<th id={id + "diameter"}>Diameter</th>
+						<th id={id + "diameter"}>Dia&shy;meter</th>
 						<td headers={id + "-diameter"}>&times;{d}</td>
 						<th id={id + "-mass"}>Mass</th>
 						<td headers={id + "-mass"}>&times;{c}</td>
-						<th id={id + "grav"}>Gravity</th>
+						<th id={id + "grav"}>Grav&shy;ity</th>
 						<td headers={id + "-grav"}>&times;{g}</td>
 					</tr>
 					<tr>
-						<th id={id + "atmosphere"} colSpan={2}>Atmosphere</th>
+						<th id={id + "atmosphere"} colSpan={2}>Atmo&shy;sphere</th>
 						<td headers={id + "-atmosphere"}>{e}</td>
 						<th id={id + "-orbit"}>Orbit</th>
 						<td headers={id + "-orbit"} colSpan={2}>{f}</td>
@@ -888,7 +887,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 					<tr>
 						<th id={id + "-price"} className="hl">Damage</th>
 						<td headers={id + "-dmg"} colSpan={3}>{d || <>&mdash;</>}</td>
-						<th id={id + "-crit"} className="hl">Critical</th>
+						<th id={id + "-crit"} className="hl">Cri&shy;tical</th>
 						<td headers={id + "-crit"} colSpan={3}>{e || <>&mdash;</>}</td>
 					</tr>
 					<tr>
@@ -908,7 +907,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 						<td headers={id + "-speed"}>{s} ft.</td>
 					</tr>
 					<tr>
-						<th scope="row" colSpan={2} className="hl">Category</th>
+						<th scope="row" colSpan={2} className="hl">Cate&shy;gory</th>
 						<td colSpan={6}>{category}</td>
 					</tr>
 				</tbody></table>
@@ -930,8 +929,8 @@ const FormatObject: { [x: string]: FormatProps } = {
 						<td headers={id + "-weight"}>{translateWeight(Number(w))} lbs.</td>
 					</tr>
 					<tr>
-						<th scope="row" className="hl">Category</th>
-						<td colSpan={4}>Ammunition (Siege Engine)</td>
+						<th scope="row" className="hl">Cate&shy;gory</th>
+						<td colSpan={4}>Ammu&shy;ni&shy;tion (Siege En&shy;gine)</td>
 					</tr>
 				</tbody></table>
 			);
@@ -946,11 +945,11 @@ const FormatObject: { [x: string]: FormatProps } = {
 			return (
 				<table><tbody>
 					{o ? <tr>
-						<th scope="row" className="hl">Opposition</th>
+						<th scope="row" className="hl">Oppo&shy;si&shy;tion</th>
 						<td>{o}</td>
 					</tr> : ""}
 					{p ? <tr>
-						<th scope="row" className="hl">Protection</th>
+						<th scope="row" className="hl">Pro&shy;tec&shy;tion</th>
 						<td>{p}</td>
 					</tr> : ""}
 					<tr>
@@ -996,7 +995,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 						<td headers={id + "-bonus"}>{nB ? "+" : ""}{b}</td>
 					</tr>{
 						y ? <tr>
-							<th id={id + "-capacity"}>Capacity</th>
+							<th id={id + "-capacity"}>Capa&shy;city</th>
 							<td headers={id + "-capacity"}>{y}</td>
 							<th id={id + "-use"} colSpan={2}>Usage</th>
 							<td headers={id + "-use"} colSpan={2}>{u}</td>
@@ -1006,18 +1005,18 @@ const FormatObject: { [x: string]: FormatProps } = {
 								<tr>
 									<th id={id + "-dex"} colSpan={2}>Max Dex Bonus</th>
 									<td headers={id + "-dex"}>+{d}</td>
-									<th id={id + "-acp"} colSpan={2}>Armor Check Penalty</th>
+									<th id={id + "-acp"} colSpan={2}>Armor Check Pen&shy;alty</th>
 									<td headers={id + "-acp"}>{acp ? "-" : ""}{acp}</td>
 								</tr>
 								<tr>
-									<th scope="row" colSpan={4}>Arcane Spell Failure Chance</th>
+									<th scope="row" colSpan={4}>Ar&shy;cane Spell Fail&shy;ure Chance</th>
 									<td colSpan={2}>{f}%</td>
 								</tr>
 							</> : <>
 								<tr>
-									<th id={id + "-asfc"} colSpan={2}>Arcane Spell Failure Chance</th>
+									<th id={id + "-asfc"} colSpan={2}>Arcane Spell Fail&shy;ure Chance</th>
 									<td headers={id + "-asfc"}>{f}%</td>
-									<th id={id + "-acp"} colSpan={2}>Armor Check Penalty</th>
+									<th id={id + "-acp"} colSpan={2}>Armor Check Pen&shy;alty</th>
 									<td headers={id + "-acp"}>{acp ? "-" : ""}{acp}</td>
 								</tr>
 							</>
@@ -1056,7 +1055,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 			return (
 				<table><tbody>
 					<tr>
-						<th id={id + "-construct"} className="hl">Construction</th>
+						<th id={id + "-construct"} className="hl">Con&shy;struc&shy;tion</th>
 						<td headers={id + "-construct"}><b className="hl">Craft DC</b> {c}; <b className="hl">Cost</b> {
 							v ? p : translateGp(Number(p))
 						};<br />{r}</td>
@@ -1145,7 +1144,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 					{/*Capacity, Usage*/
 					(c && u) ? (
 						<tr>
-							<th id={id + "-cap"}>Capacity</th>
+							<th id={id + "-cap"}>Cap&shy;acity</th>
 							<td headers={id + "-cap"}>{c === "x" ? <>&mdash;</> : c}</td>
 							<th id={id + "-usage"}>Usage</th>
 							<td headers={id + "-usage"}>{u === "x" ? <>&mdash;</> : u}</td>
@@ -1154,14 +1153,14 @@ const FormatObject: { [x: string]: FormatProps } = {
 					{/*Install,Implanation*/
 					(i && m) ? (
 						<tr>
-							<th id={id + "-install"}>Install DC</th>
+							<th id={id + "-install"}>In&shy;stall DC</th>
 							<td headers={id + "-install"}>{i === "x" ? <>&mdash;</> : i}</td>
-							<th id={id + "-imp"}>Implantation</th>
+							<th id={id + "-imp"}>Im&shy;plan&shy;ta&shy;tion</th>
 							<td headers={id + "-imp"}>{m === "x" ? <>&mdash;</> : m}</td>
 						</tr>
 					) : <></>}
 					{/*Type,Proficiency,Damage,Damage Type,Critical*/
-					(t && f && d && g && x) ? (<>
+					(t && f && d && g && x && r) ? (<>
 						<tr>
 							<th id={id + "-dmg"} className="hl">Damage</th>
 							<td headers={id + "-dmg"}>{d}</td>
@@ -1169,7 +1168,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 							<td headers={id + "-dmgtype"}>{g}</td>
 						</tr>
 						<tr>
-							<th id={id + "-crit"}>Critical</th>
+							<th id={id + "-crit"}>Cri&shy;tical</th>
 							<td headers={id + "-crit"}>{x}</td>
 							<th id={id + "-range"} className="hl">Range</th>
 							<td headers={id + "-range"}>{r} ft.</td>
@@ -1216,6 +1215,21 @@ const FormatObject: { [x: string]: FormatProps } = {
 				</ul>
 			) : <></>);
 		}
+	},
+	techweap: {
+		// Redirects to weap1 after changing the className
+		required: ["a", "b"],
+		className: "startAlign spiky",
+		possiblyRequired: [
+			["d","e","f","g","i","j"],
+			["i","j"],
+			["x","y","z"],
+			["m","n"],
+			["n","o"],
+			["p","q"]
+		],
+		formatter: (props) => FormatObject.weap1.formatter(props),
+		postFormatter: (props) => FormatObject.weap1.postFormatter!(props)
 	},
 	techgenerator: {
 		required: ["y","f","h","p","e","r"],

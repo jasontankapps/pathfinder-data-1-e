@@ -541,7 +541,7 @@ const _dark_tapestry = {hasJL:true,title: "Dark Tapestry", jsx: <><div className
 <Pair single id="interstellar-void-su" flavor="You call upon the frigid depths of outer space to bring a terrible chill to your enemies.">Interstellar Void (Su)</Pair>
 <Pair title="Usage">Once per day.</Pair>
 <Pair title="Standard Action">One target within 30 feet is cloaked in the void and takes 1d6 points of cold damage for every oracle level you possess. A successful Fortitude save halves this damage.</Pair>
-<Pair title="At 10th Level">You can use this ability twice a day.</Pair>
+<Pair title="At 10th Level">You can use this ability twice a day, and the interstellar void is so extreme that a creature that fails its save is <Link to="/misc/fatigued">fatigued</Link>.</Pair>
 <Pair title="At 15th Level">A creature that fail its save is <Link to="/misc/exhausted">exhausted</Link> and <Link to="/misc/stunned">stunned</Link> for 1 round.</Pair>
 </Ability>
 <Ability id="many-forms-su" icon={["magic"]}>
@@ -1029,7 +1029,7 @@ const _heavens = {hasJL:true,title: "Heavens", jsx: <><div className="jumpList" 
 <Pair single id="interstellar-void-su" flavor="You call upon the frigid depths of outer space to bring a terrible chill to your enemies.">Interstellar Void (Su)</Pair>
 <Pair title="Usage">Once per day.</Pair>
 <Pair title="Standard Action">One target within 30 feet is cloaked in the void and takes 1d6 points of cold damage for every oracle level you possess. A successful Fortitude save halves this damage.</Pair>
-<Pair title="At 10th Level">You can use this ability twice a day.</Pair>
+<Pair title="At 10th Level">You can use this ability twice a day, and the interstellar void is so extreme that a creature that fails its save is <Link to="/misc/fatigued">fatigued</Link>.</Pair>
 <Pair title="At 15th Level">A creature that fail its save is <Link to="/misc/exhausted">exhausted</Link> and <Link to="/misc/stunned">stunned</Link> for 1 round.</Pair>
 </Ability>
 <Ability id="lure-of-the-heavens-su" icon={["def","power"]}>

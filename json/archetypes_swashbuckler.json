@@ -184,7 +184,7 @@
 			"",
 			"::ab[Inspired Panache (Ex)]{icon=boost-down info=\"Each day, an inspired blade gains a number of panache points equal to her Charisma modifier (minimum 1) and Intelligence modifier (minimum 1), instead of just her Charisma modifier.\" special=\"Unlike other swashbucklers, an inspired blade gains no panache from a killing blow. She gains panache only from scoring a critical hit with a ‹eq-weapon/rapier›.\" alter=Panache}",
 			"",
-			"::ab[Inspired Finesse (Ex)]{l=1 icon=feat icon=power ability=\"An inspired blade gains the benefits of ‹feat/Weapon Finesse› with the rapier (this ability counts as having the Weapon Finesse feat for the purpose of meeting feat prerequisites) and gains ‹feat/Weapon Focus› (rapier) as a bonus feat.\" replace=\"Swashbuckler finesse\"}",
+			"::ab[Inspired Finesse (Ex)]{l=1 icon=power ability=\"An inspired blade gains the benefits of ‹feat/Weapon Finesse› with the rapier (this ability counts as having the Weapon Finesse feat for the purpose of meeting feat prerequisites) and gains ‹feat/Weapon Focus› (rapier) as a bonus feat.\" replace=\"Swashbuckler finesse\"}",
 			"",
 			"::ab[Deeds]{head icon=power ability=\"The inspired blade gains the following deed.\"}",
 			"",

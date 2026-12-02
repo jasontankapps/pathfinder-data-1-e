@@ -661,7 +661,7 @@
 		"compilationSources": [ [ "Ultimate Intrigue", 17 ] ],
 		"category": "Other Talents",
 		"description": [
-			"::ab{title=\"&L&Vital Punishment (Ex)&FN&\" icon=power-melee ability=\"The vigilante gains ‹feat/Vital Strike› as a bonus feat, though he does not have to meet the prerequisites for this feat.\" ability=\"Once per round, before he makes an attack of opportunity, he can declare it to be a *vital punishment.* If the attack hits, the vigilante can apply the Vital Strike feat. The vigilante can apply the ‹feat/Improved Vital Strike› or ‹feat/Greater Vital Strike› feat as his *vital punishment* instead if he later gains those feats.\" prereq=\"6th-level vigilante\"}"
+			"::ab{title=\"&L&Vital Punishment (Ex)&FN&\" icon=power-melee order=a2 ability=\"The vigilante gains ‹feat/Vital Strike› as a bonus feat, though he does not have to meet the prerequisites for this feat.\" ability2=\"Once per round, before he makes an attack of opportunity, he can declare it to be a *vital punishment.* If the attack hits, the vigilante can apply the Vital Strike feat. The vigilante can apply the ‹feat/Improved Vital Strike› or ‹feat/Greater Vital Strike› feat as his *vital punishment* instead if he later gains those feats.\" prereq=\"6th-level vigilante\"}"
 		]
 	},
 	"volatile_arrows": {

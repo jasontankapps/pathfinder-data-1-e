@@ -356,7 +356,7 @@
 			"",
 			"::ab[Elemental Focus (Su)]{next icon=power flavor=\"Relevant text from the kineticist class ability.\" order=pa passive=\"You choose one primary element on which to focus.\" ability=\"You gain your selected element's basic utility wild talent as a bonus wild talent.\"}",
 			"",
-			":::ab{next title=\"Kinetic Blast (Sp)\" flavor=\"Relevant text from the kineticist class ability.\" icon=power icon=power order=asC action=Special ability=\"You gain a ‹ability/simple_>kinetic blast« wild talent<s› of your choice. This kinetic blast must be a simple blast that matches your element.\" standard=\"You can unleash a kinetic blast at a single target up to a range of 30 feet. You must have at least one hand free to aim the blast (or one prehensile appendage, if you lack hands).\"}",
+			":::ab{next title=\"Kinetic Blast (Sp)\" flavor=\"Relevant text from the kineticist class ability.\" icon=power order=asC action=Special ability=\"You gain a ‹ability/simple_>kinetic blast« wild talent<s› of your choice. This kinetic blast must be a simple blast that matches your element.\" standard=\"You can unleash a kinetic blast at a single target up to a range of 30 feet. You must have at least one hand free to aim the blast (or one prehensile appendage, if you lack hands).\"}",
 			"",
 			"All damage from a kinetic blast is treated as magic for the purpose of bypassing damage reduction.",
 			"",

@@ -94,7 +94,8 @@ const _pack_mule = {title: "Pack Mule", jsx: <><h2 id="arc-fighter-pack_mule-pac
 <Pair title="Passive Ability">A pack mule learns to be more maneuverable when carrying loads. Whenever he is carrying a medium or heavy load, he reduces the check penalty by 1 (to a minimum of 0) and increases the maximum Dexterity bonus allowed by 1.</Pair>
 <Pair title="Ability">A pack mule can move at his normal speed while carrying a medium load.</Pair>
 <Pair title="At 7th Level">The check penalty is now reduced by 2, the max Dex bonus is increased by 2, and the pack mule can now move at his normal speed while carrying a heavy load.</Pair>
-<Pair title="At 11th Level">The check penalty is now reduced by 4, the max Dex bonus is increased by 4.</Pair>
+<Pair title="At 11th Level">The check penalty is now reduced by 3, the max Dex bonus is increased by 3.</Pair>
+<Pair title="At 15th Level">The check penalty is now reduced by 4, the max Dex bonus is increased by 4.</Pair>
 </Ability>
 <Ability id="healthy-as-a-mule-ex" icon={["def"]}>
 <Pair single id="healthy-as-a-mule-ex">Healthy as a Mule (Ex)</Pair>

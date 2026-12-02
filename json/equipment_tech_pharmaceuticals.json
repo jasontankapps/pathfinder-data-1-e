@@ -87,7 +87,7 @@
 		"name": "Hemochem (grade I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Hemochem (Grade I)",
+			"## Hemochem",
 			"",
 			"‹SOURCE Technology Guide/34›  ",
 			"::tabular{format=techprice p=\"250 gp (Grade I), 500 gp (Grade II), 750 gp (Grade III), 1,000 gp (Grade IV), 1,250 gp (Grade V)\" v}",
@@ -104,7 +104,7 @@
 			"| Grade IV | 4 |",
 			"| Grade V | 5 |",
 			"",
-			"::tabular{format=techcraft c=\"23 (Grade I), **DC** 24 (Grade II), **DC** 25 (Grade III), **DC** 26 (Grade IV), **DC** 27 (Grade V)\" p=\"125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)\" r=\"‹feat/Craft Pharmaceutical›, ‹rule/crafting>medical» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"23 (Grade I), @HLDC 24 (Grade II), @HLDC 25 (Grade III), @HLDC 26 (Grade IV), @HLDC 27 (Grade V)\" p=\"125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)\" r=\"‹feat/Craft Pharmaceutical›, ‹rule/crafting>medical» lab<oratories›\"}"
 		]
 	},
 	"hemochem_grade_ii": {

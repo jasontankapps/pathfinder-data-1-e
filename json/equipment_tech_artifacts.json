@@ -78,7 +78,7 @@
 			"",
 			"‹SOURCE Pathfinder #89: Palace of Fallen Stars/62›",
 			"",
-			"::tabular{format=techslot s=none w=18 c=50 u=\"1 charge\" t=\"two-handed, ranged\" f=\"exotic (heavy weaponry)\" d=Special g=Special c=\"&times&2\" r=300}",
+			"::tabular{format=techslot s=none w=18 c=50 u=\"1 charge\" t=\"two-handed, ranged\" f=\"exotic (heavy weaponry)\" d=Special g=Special x=\"&times&2\" r=300}",
 			"",
 			"A ‹tech-weapon/beam cannon› is an immense version of one of the six more common *beam rifle* types. In addition to the standard *automatic* firing mode options, a *beam cannon* can be used to launch a devastating blast of energy. This is a @RA, and these blasts can't be used to make iterative attacks.",
 			"",

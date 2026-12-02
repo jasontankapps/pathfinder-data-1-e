@@ -144,13 +144,11 @@
 		"name": "Dermal Plating (mark I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Dermal Plating (Mark I)",
+			"## Dermal Plating",
 			"",
 			"‹SOURCE Technology Guide/37›",
 			"",
 			"::tabular{format=techslot p=\"4,000-100,000 gp (see below)\" v s=body w=5 i=\"24-32 (see below)\" m=\"2-10 (see below)\"}",
-			"",
-			"::tabular{format=techcraft c=\"24 (Mark I), **DC** 25 (Mark II), **DC** 26 (Mark III), **DC** 27 (Mark IV), **DC** 28 (Mark V)\" p=\"2,000 gp (Mark I), 8,000 gp (Mark II), 18,000 gp (Mark III), 32,000 gp (Mark IV), 50,000 gp (Mark V)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}",
 			"",
 			"@I-def *Dermal plating* consists of sheets of highly resistant bioplastics anchored directly onto the patient's skin. These armored plates grant an enhancement bonus to natural armor; this bonus influences other elements of the *dermal plating,* as detailed below.",
 			"",
@@ -160,7 +158,9 @@
 			"| Mark II | +2 | 16,000 gp | 4 | DC 26 |",
 			"| Mark III | +3 | 36,000 gp | 4 | DC 28 |",
 			"| Mark IV | +4 | 64,000 gp | 8 | DC 30 |",
-			"| Mark V | +5 | 100,000 gp | 10 | DC 32 |"
+			"| Mark V | +5 | 100,000 gp | 10 | DC 32 |",
+			"",
+			"::tabular{format=techcraft c=\"24 (Mark I), @HLDC 25 (Mark II), @HLDC 26 (Mark III), @HLDC 27 (Mark IV), @HLDC 28 (Mark V)\" p=\"2,000 gp (Mark I), 8,000 gp (Mark II), 18,000 gp (Mark III), 32,000 gp (Mark IV), 50,000 gp (Mark V)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}"
 		]
 	},
 	"dermal_plating_mark_ii": {
@@ -183,7 +183,7 @@
 		"name": "Cyberfiber Muscles (mark I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Cyberfiber Muscles (Mark I)",
+			"## Cyberfiber Muscles",
 			"",
 			"‹SOURCE Technology Guide/36›",
 			"",
@@ -197,7 +197,7 @@
 			"| Mark II | +4 Str | 32,000 gp | 4 | DC 28 |",
 			"| Mark III | +6 Str | 72,000 gp | 8 | DC 36 |",
 			"",
-			"::tabular{format=techcraft c=\"24 (Mark I), **DC** 28 (Mark II), **DC** 32 (Mark III)\" p=\"4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"24 (Mark I), @HLDC 28 (Mark II), @HLDC 32 (Mark III)\" p=\"4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}"
 		]
 	},
 	"cyberfiber_muscles_mark_ii": {
@@ -212,13 +212,11 @@
 		"name": "Thoracic Nanite Chamber (mark I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Thoracic Nanite Chamber (Mark I)",
+			"## Thoracic Nanite Chamber",
 			"",
 			"‹SOURCE Technology Guide/38›",
 			"",
 			"::tabular{format=techslot p=\"8,000-72,000 gp (see below)\" v s=body w=5 i=\"24-36 (see below)\" m=\"2-8 (see below)\"}",
-			"",
-			"::tabular{format=techcraft c=\"24 (Mark I), **DC** 28 (Mark II), **DC** 32 (Mark III)\" p=\"4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}",
 			"",
 			"A thoracic nanite chamber augments the vital organs within a creature's chest, particularly its heart, lungs, and pulmonary system.",
 			"",
@@ -228,7 +226,9 @@
 			"| --- | --- | --- | --- | --- |",
 			"| Mark I | +2 Con | 8,000 gp | 2 | DC 24 |",
 			"| Mark II | +4 Con | 32,000 gp | 4 | DC 28 |",
-			"| Mark III | +6 Con | 72,000 gp |  8 | DC 36 |"
+			"| Mark III | +6 Con | 72,000 gp | 8 | DC 36 |",
+			"",
+			"::tabular{format=techcraft c=\"24 (Mark I), @HLDC 28 (Mark II), @HLDC 32 (Mark III)\" p=\"4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}"
 		]
 	},
 	"thoracic_nanite_chamber_mark_ii": {
@@ -243,13 +243,11 @@
 		"name": "Wirejack Tendons (mark I)",
 		"sources": [ "Technology Guide" ],
 		"description": [
-			"## Wirejack Tendons (Mark I)",
+			"## Wirejack Tendons",
 			"",
 			"‹SOURCE Technology Guide/38›",
 			"",
 			"::tabular{format=techslot p=\"8,000-72,000 gp (see below)\" v s=body w=10 i=\"24-36 (see below)\" m=\"2-8 (see below)\"}",
-			"",
-			"::tabular{format=techcraft c=\"24 (Mark I), **DC** 28 (Mark II), **DC** 32 (Mark III)\" p=\"4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}",
 			"",
 			"*Wirejack tendons* not only strengthen and enhance existing reflexes, but also enhance the transmission of nerve impulses to surrounding musculature.",
 			"",
@@ -258,8 +256,10 @@
 			"| Wirejack | En&shy;hance&shy;ment | Price | Im&shy;plan&shy;ta&shy;tion | Install |",
 			"| --- | --- | --- | --- | --- |",
 			"| Mark I | +2 Dex | 2 | 8,000 gp | DC 24 |",
-			"| Mark II | +4 Dex | 32,000 gp | 4 | DC 28 |",
-			"| Mark III | +6 Dex | 8 | 72,000 gp | DC 36 |"
+			"| Mark II | +4 Dex | 4 | 32,000 gp | DC 28 |",
+			"| Mark III | +6 Dex | 8 | 72,000 gp | DC 36 |",
+			"",
+			"::tabular{format=techcraft c=\"24 (Mark I), @HLDC 28 (Mark II), @HLDC 32 (Mark III)\" p=\"4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)\" v r=\"‹feat/Craft Cybernetics›, ‹rule/crafting>cybernetics» lab<oratories›\"}"
 		]
 	},
 	"wirejack_tendons_mark_ii": {
