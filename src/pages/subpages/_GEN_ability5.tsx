@@ -3484,6 +3484,7 @@ const _vigilante_talents = {hasJL:true,title: "Vigilante Talents", topLink: ["Vi
 <Ability id="vigtalentvitalpunishment-vital-punishment-ex-fn8-2" icon={["power","melee"]}>
 <Pair single id="vigtalentvitalpunishment-vital-punishment-ex-fn8-2"><Link to="/vigtalent/vital_punishment">⮞</Link> Vital Punishment (Ex) <sup><InnerLink showBacklink="backlink-ability-vigilante_talents-fake-fn-8.2" id="ability-vigilante_talents-fake-fn-8.2" data-hash-target to="ability-vigilante_talents-fake-fn-8-target">8</InnerLink></sup></Pair>
 <Pair title="Prerequisites">6th-level vigilante</Pair>
+<Pair title="Ability">The vigilante gains <Link to="/feat/vital_strike">Vital Strike</Link> as a bonus feat, though he does not have to meet the prerequisites for this feat.</Pair>
 <Pair title="Ability">Once per round, before he makes an attack of opportunity, he can declare it to be a <em>vital punishment.</em> If the attack hits, the vigilante can apply the Vital Strike feat. The vigilante can apply the <Link to="/feat/improved_vital_strike">Improved Vital Strike</Link> or <Link to="/feat/greater_vital_strike">Greater Vital Strike</Link> feat as his <em>vital punishment</em> instead if he later gains those feats.</Pair>
 </Ability>
 <Ability id="vigtalentvolatilearrows-volatile-arrows-ex-fn4-5" extraClasses="hasSubs" icon={["power"]}>

@@ -464,7 +464,7 @@
 			"",
 			"‹SOURCE Technology Guide/63›",
 			"",
-			"::tabular{format=techgenerator y=50 f=5 h=2 p=100 e=\"none\" r=0}",
+			"::tabular{format=techgenerator y=50 f=5 h=2 p=100 e=none r=0}",
 			"",
 			"A solar generator consists of a fairly small converter attached to a set of huge reflective panels. It produces full yield while receiving direct sunlight. Its yield halves during overcast conditions. At night or when densely overcast, its yield drops to 0. A solar generator runs silently. A solar generator cannot be forced to exceed its yield."
 		]
