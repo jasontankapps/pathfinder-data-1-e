@@ -234,7 +234,7 @@
 					[ [ "hemochem (grade II)", "hemochem_grade_ii" ], 500 ],
 					[ [ "hemochem (grade III)", "hemochem_grade_iii" ], 750 ],
 					[ [ "hemochem (grade IV)", "hemochem_grade_iv" ], 1000 ],
-					[ [ "hemochem (grave V)", "hemochem_grave_v" ], 1250 ],
+					[ [ "hemochem (grade V)", "hemochem_grave_v" ], 1250 ],
 					[ [ "hype", "hype" ], 250 ],
 					[ [ "soothe", "soothe" ], 200 ],
 					[ [ "torpinal", "torpinal" ], 300 ],

@@ -70,7 +70,7 @@ const _hemochem_grade_i = {title: "Hemochem (grade I)", jsx: <><h2 id="tech-phar
 <td>5</td>
 </tr>
 </tbody></table></ScrollContainer>
-<Tabular format="techcraft" c={<>23 (Grade I), <strong className="hl">DC</strong> 24 (Grade II), <strong className="hl">DC</strong> 25 (Grade III), <strong className="hl">DC</strong> 26 (Grade IV), <strong className="hl">DC</strong> 27 (Grade V)</>} p="125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)" r={<><Link to="/feat/craft_pharmaceutical">Craft Pharmaceutical</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
+<Tabular format="techcraft" c={<>23 (Grade I), <strong className="hl">DC</strong> 24 (Grade II), <strong className="hl">DC</strong> 25 (Grade III), <strong className="hl">DC</strong> 26 (Grade IV), <strong className="hl">DC</strong> 27 (Grade V)</>} p="125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)" v="v" r={<><Link to="/feat/craft_pharmaceutical">Craft Pharmaceutical</Link>, <Link to="/rule/crafting_laboratories">medical lab</Link></>} />
 </>};
 const _hype = {title: "Hype", jsx: <><h2 id="tech-pharma-hype-hype">Hype</h2>
 <p><strong>Sources</strong> <Link to="/source/technology_guide">Technology Guide pg. 34</Link></p>
@@ -129,5 +129,5 @@ const _zortaphen = {title: "Zortaphen", jsx: <><h2 id="tech-pharma-zortaphen-zor
 const _hemochem_grade_ii = {..._hemochem_grade_i, title: "Hemochem (grade II)"};
 const _hemochem_grade_iii = {..._hemochem_grade_i, title: "Hemochem (grade III)"};
 const _hemochem_grade_iv = {..._hemochem_grade_i, title: "Hemochem (grade IV)"};
-const _hemochem_grave_v = {..._hemochem_grade_i, title: "Hemochem (grave V)"};
+const _hemochem_grave_v = {..._hemochem_grade_i, title: "Hemochem (grade V)"};
 export default {not_found:_not_found,azonite_pellets:_azonite_pellets,baseline:_baseline,cardioamp:_cardioamp,cureall:_cureall,hemochem_grade_i:_hemochem_grade_i,hype:_hype,soothe:_soothe,torpinal:_torpinal,universal_serum:_universal_serum,vitality_serum:_vitality_serum,vive:_vive,zortaphen:_zortaphen,hemochem_grade_ii:_hemochem_grade_ii,hemochem_grade_iii:_hemochem_grade_iii,hemochem_grade_iv:_hemochem_grade_iv,hemochem_grave_v:_hemochem_grave_v}

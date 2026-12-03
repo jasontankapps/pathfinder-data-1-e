@@ -104,7 +104,7 @@
 			"| Grade IV | 4 |",
 			"| Grade V | 5 |",
 			"",
-			"::tabular{format=techcraft c=\"23 (Grade I), @HLDC 24 (Grade II), @HLDC 25 (Grade III), @HLDC 26 (Grade IV), @HLDC 27 (Grade V)\" p=\"125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)\" r=\"‹feat/Craft Pharmaceutical›, ‹rule/crafting>medical» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"23 (Grade I), @HLDC 24 (Grade II), @HLDC 25 (Grade III), @HLDC 26 (Grade IV), @HLDC 27 (Grade V)\" p=\"125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)\" v r=\"‹feat/Craft Pharmaceutical›, ‹rule/crafting>medical» lab<oratories›\"}"
 		]
 	},
 	"hemochem_grade_ii": {
@@ -120,7 +120,7 @@
 		"copyof": "hemochem_grade_i"
 	},
 	"hemochem_grave_v": {
-		"name": "Hemochem (grave V)",
+		"name": "Hemochem (grade V)",
 		"copyof": "hemochem_grade_i"
 	},
 	"hype": {

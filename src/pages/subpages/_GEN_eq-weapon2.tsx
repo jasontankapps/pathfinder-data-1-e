@@ -160,7 +160,7 @@ const _composite_shortbow = {title: "Composite shortbow", topLink: ["Ranged Weap
 <p><Icons id="eq-weapon-composite_shortbow-boost-icons" wrapper="prefixIcon" list={["boost"]} /> A composite shortbow can be made with a high strength rating to take advantage of an above-average Strength score; this feature allows you to add your Strength modifier on damage rolls, up to the maximum bonus indicated for the bow. Each point of Strength bonus granted by the bow adds 75 gp to its cost.</p>
 <p><Icons id="eq-weapon-composite_shortbow-down-icons" wrapper="prefixIcon" list={["down"]} /> If you have a negative modifier due to low Strength, apply it to damage rolls when you use a composite shortbow.</p>
 <p>A composite shortbow fires <Link to="/eq-weapon/arrows">arrows</Link>. For the purposes of Weapon Proficiency, <Link to="/feat/weapon_focus">Weapon Focus</Link>, and similar feats, a composite shortbow is treated as if it were a <Link to="/eq-weapon/shortbow">shortbow</Link>.</p>
-<Tabular format="weap1" a="75 gp (+0), 150 gp (+1), 225 gp (+2), 300 gp (+3) and so on" b="2 lbs." c="x" d="s1d4~m1d6" e="x3" f="70" g="P" i="ranged" j="M" k="Bows" />
+<Tabular format="weap1" a="75 gp (+0), 150 gp (+1), 225 gp (+2), 300 gp (+3), and so on" b="2 lbs." c="x" d="s1d4~m1d6" e="x3" f="70" g="P" i="ranged" j="M" k="Bows" />
 </>};
 const _gastraphetes = {title: "Gastraphetes", topLink: ["Ranged Weapons","main/equipment_weapons_ranged"], jsx: <><h2 id="eq-weapon-gastraphetes-gastraphetes">Gastraphetes</h2>
 <p><strong>Sources</strong> <Link to="/source/distant_shores">Distant Shores pg. 12</Link></p>
@@ -1389,7 +1389,7 @@ const _black_powder_dose = {title: "Black Powder (dose)", topLink: ["Firearms Am
 <p><Icons id="eq-weapon-black_powder_dose-info-icons" wrapper="prefixIcon" list={["info"]} /> A single dose of black powder is enough to power a single shot from most one-handed and two-handed firearms, while 10 doses are required to fire a <Link to="/eq-siegeengine/cannon">cannon</Link>.</p>
 <p><Icons id="eq-weapon-black_powder_dose-warning-icons" wrapper="prefixIcon" list={["warning"]} /> Black powder is often stored and transported in kegs (which hold 100 doses), but in this quantity the powder itself becomes dangerous. Exposure to fire, electricity, or a misfire explosion causes black powder to explode - a single keg that explodes in this manner deals 5d6 points of fire damage to anyone within a 20-foot <Link to="/misc/burst">burst</Link> (DC 15 Reflex half).</p>
 <p>Storing black powder in a <Link to="/eq-weapon/powder_horn">powder horn</Link> protects the powder from explosion.</p>
-<Tabular format="weap1" a="10 gp (dose)/1,000 gp (keg)" b="&mdash; (dose)/5 lbs. (keg)" c="x" i="ammo" j="E" />
+<Tabular format="weap1" a="10 gp (dose), 1,000 gp (keg)" b="&mdash; (dose), 5 lbs. (keg)" c="x" i="ammo" j="E" />
 </>};
 const _bullet_adamantine = {title: "Bullet, adamantine", topLink: ["Firearms Ammunition","main/equipment_firearms"], jsx: <><h2 id="eq-weapon-bullet_adamantine-bullet-adamantine">Bullet, adamantine</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_combat">Ultimate Combat pg. 141</Link></p>

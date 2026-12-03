@@ -795,7 +795,7 @@
 			"",
 			"::mdefense{ac=\"20/13/17\" mod=\"+7 armor, +3 Dex\" hp=\"85~10d10+30\" fort=+9 ref=+12 will=\"+4; +2 bonus vs. illusion spells or effects\"}",
 			"",
-			"::moffense{sp=20 fl=45 average melee=\"+1 longspear +13/+8 (1d8+4/&times&3), 2 wings +7 (1d6+1)\" ranged=\"mwk composite longbow +17/+12 (1d8+2/&times&3)\" sneak=\"+3d6\" specAtt=\"hatred,~studied target +3 (3 targets)\"}",
+			"::moffense{sp=20 fl=45 average melee=\"+1 longspear +13/+8 (1d8+4/&times&3), 2 wings +7 (1d6+1)\" ranged=\"mwk composite longbow +17/+12 (1d8+2/&times&3)\" sneak=\"+3d6\" specAtt=\"hatred~studied target +3 (3 targets)\"}",
 			"",
 			"::mstats{str=14 dex=20 con=14 int=8 wis=12 cha=8 bab=+10 cmb=+12 cmd=27 feats=\"Fling~Flyby Attack~Point-Blank Shot~Powerful Wings~Rapid Shot~Skill Focus|Fly~Snatch and Drop~Weapon Focus|longbow\" skills=\"acro|11|+7 when jumping~climb|5~intm|6~k|g|5~per|12|+14 in dim light or darkness\" lang=Strix sq=\"nocturnal, slayer talents (‹talent/combat trick›, ‹talent/fast stealth›, ‹slayertalent/ranger combat style› &#91&archery&#93&, ‹talent/sniper's eye›, ‹talent/weapon training›), stalker, suspicious, track +5\" combat=\"8|+1|BANE-human|Wars~Pbarkskin~Pinvisibility\" othergear=\"+2|MN|Abp~+1|Wlsp~Mw|Wcl40+2~WIboid2\"}",
 			"",

@@ -2267,7 +2267,7 @@
 			"",
 			"::minfo[Gargoyle ‹class/fighter› 2]{source=\"Pathfinder #48: Shadows of Gallowspire/84\" xp=\"3,200\" ce medium monstrousHumanoid subs=aquatic~earth init=+8 dv=60 pcp=-1}",
 			"",
-			"::mdefense{ac=\"18/14/14\" mod=\"+4 Dex, +4 natural\" hp=\"66~5d10+2d10+28~7\" fort=+8 ref=+10 will=\"+3; +1 vs. fear,\" def=\"bravery +1\" dr=\"10/magic\"}",
+			"::mdefense{ac=\"18/14/14\" mod=\"+4 Dex, +4 natural\" hp=\"66~5d10+2d10+28~7\" fort=+8 ref=+10 will=\"+3; +1 vs. fear\" def=\"bravery +1\" dr=\"10/magic\"}",
 			"",
 			"::moffense{sp=40 sw=60 melee=\"spear +12/+7 (1d8+4/&times&3), bite +11 (1d4+4), gore +11 (1d4+4) or bite +11 (1d4+4), 2 claws +11 (1d6+4), gore +11 (1d4+4)\" ranged=\"1 spear +12/+7 (1d8+4/&times&3)\"}",
 			"",

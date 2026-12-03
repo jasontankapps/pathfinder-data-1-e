@@ -464,7 +464,7 @@
 			"",
 			"A composite shortbow fires ‹eq-weapon/arrows›. For the purposes of Weapon Proficiency, ‹feat/Weapon Focus›, and similar feats, a composite shortbow is treated as if it were a ‹eq-weapon/shortbow›.",
 			"",
-			"::tabular{format=weap1 a=\"75 gp (+0), 150 gp (+1), 225 gp (+2), 300 gp (+3) and so on\" b=\"2 lbs.\" c=x   d=s1d4~m1d6 e=x3 f=70 g=P i=ranged j=M k=Bows}"
+			"::tabular{format=weap1 a=\"75 gp (+0), 150 gp (+1), 225 gp (+2), 300 gp (+3), and so on\" b=\"2 lbs.\" c=x   d=s1d4~m1d6 e=x3 f=70 g=P i=ranged j=M k=Bows}"
 		],
 		"topLink": [ "Ranged Weapons", "main/equipment_weapons_ranged" ]
 	},
@@ -4003,7 +4003,7 @@
 			"",
 			"Storing black powder in a ‹eq-weapon/powder horn› protects the powder from explosion.",
 			"",
-			"::tabular{format=weap1 a=\"10 gp (dose)/1,000 gp (keg)\" b=\"&mdash& (dose)/5 lbs. (keg)\" c=x i=ammo j=E}"
+			"::tabular{format=weap1 a=\"10 gp (dose), 1,000 gp (keg)\" b=\"&mdash& (dose), 5 lbs. (keg)\" c=x i=ammo j=E}"
 		],
 		"topLink": [ "Firearms Ammunition", "main/equipment_firearms" ]
 	},

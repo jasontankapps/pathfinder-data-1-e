@@ -1185,7 +1185,7 @@
 			"",
 			"::mdefense{ac=\"26/15/22\" mod=\"+7 armor, +4 Dex, +1 natural, +3 shield, +1 size\" hp=\"72~5d10+4d8+23~9\" fort=+6 ref=+9 will=\"+2 (+1 vs. fear)\" eva trapS=+1 def=\"bravery +1\" weak=\"‹umr/light sensitivity›\"}",
 			"",
-			"::moffense{sp=30 melee=\"+1 rapier +15/+10 (1d4+2/18-20)\" sneak=\"+3d6\" specAtt=\"death attack (DC 12),~weapon training (light blades +1)\"}",
+			"::moffense{sp=30 melee=\"+1 rapier +15/+10 (1d4+2/18-20)\" sneak=\"+3d6\" specAtt=\"death attack (DC 12)~weapon training (light blades +1)\"}",
 			"",
 			"::mstats{str=11 dex=18 con=12 int=13 wis=10 cha=8 bab=+7 cmb=+6 cmd=20 feats=\"Combat Expertise~Diehard~Endurance~Greater Feint~Improved Feint~Toughness~Vital Strike~Weapon Finesse~Weapon Focus|rapier\" skills=\"bluff|11~craft|trapmaking|3~sm|6~soh|7~stl|17~umd|5\" lang=C~DF~D~Dw~U sq=\"armor training 1, crafty, ‹ability/poison use›, rogue talents (‹talent/finesse rogue›), ‹ability/trapfinding› +1\" gear=\"+1|Abp~+1|Ahws~+1|Wr~WIbomc2~!1,223 gp\"}",
 			"",

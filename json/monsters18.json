@@ -254,7 +254,7 @@
 			"",
 			"::mdefense{ac=\"12/12/10\" mod=\"+2 Dex\" hp=\"14~4d6\" fort=+1 ref=+6 will=+4 dr=\"2/cold iron\" weak=blind}",
 			"",
-			"::moffense{sp=30 melee=\"dagger +5 (1d4+2/19-20)\" ranged=\"dagger +5 (1d4+2/19-20)\" sneak=\"+1d6\" specAtt=\"improvised weaponry,~steal eyesight\"}",
+			"::moffense{sp=30 melee=\"dagger +5 (1d4+2/19-20)\" ranged=\"dagger +5 (1d4+2/19-20)\" sneak=\"+1d6\" specAtt=\"improvised weaponry~steal eyesight\"}",
 			"",
 			"::mstats{str=14 dex=15 con=11 int=10 wis=10 cha=7 bab=+2 cmb=+4 cmd=16 feats=\"Skill Focus|Stealth~Weapon Focus|dagger\" skills=\"bluff|5~dd|6~dis|5~soh|9~stl|12\" lang=C~S}",
 			"",

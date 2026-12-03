@@ -269,7 +269,7 @@
 			"",
 			"::mdefense{ac=\"15/15/11\" mod=\"+4 Dex, +1 size\" hp=\"22~4d8+4\" fort=+2 ref=+8 will=+1 weak=\"‹umr/light blindness›\"}",
 			"",
-			"::moffense{sp=30 melee=\"kukri +8 (1d3-1/18-20 plus black smear poison)\" sneak=\"+2d6\" specAtt=\"death throes~poison use,~soul harvest\"}",
+			"::moffense{sp=30 melee=\"kukri +8 (1d3-1/18-20 plus black smear poison)\" sneak=\"+2d6\" specAtt=\"death throes~poison use~soul harvest\"}",
 			"",
 			"::mspell{sla cl=4 con=+6 constant=\"detect magic\" atWill=\"bleed|DC 12~chill touch|DC 13~darkness~spectral hand\" day=\"3~daze monster|DC 14~death knell|DC 14~inflict moderate wounds|DC 14\"}",
 			"",

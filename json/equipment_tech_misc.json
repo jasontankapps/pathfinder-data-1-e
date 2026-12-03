@@ -98,7 +98,7 @@
 			"| Orange | 4,900 gp | +7 |",
 			"| Prismatic | 10,000 gp | +10 |",
 			"",
-			"::tabular{format=techcraft c=\"21 (brown), @HLDC 24 (black), @HLDC 25 (white) @HLDC 26 (gray), @HLDC 27 (green), @HLDC 28 (red), @HLDC 29 (blue), @HLDC 30 (orange), @HLDC 31 (prismatic),\" v p=\"15 gp (brown),50 gp (black), 200 gp (white), 450 gp (gray), 800 gp (green), 1,250 gp (red), 1,800 gp (blue), 2,450 gp (orange), 5,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"21 (brown), @HLDC 24 (black), @HLDC 25 (white), @HLDC 26 (gray), @HLDC 27 (green), @HLDC 28 (red), @HLDC 29 (blue), @HLDC 30 (orange), @HLDC 31 (prismatic)\" v p=\"15 gp (brown), 50 gp (black), 200 gp (white), 450 gp (gray), 800 gp (green), 1,250 gp (red), 1,800 gp (blue), 2,450 gp (orange), 5,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"e_pick": {
@@ -173,7 +173,7 @@
 			"| Orange | 98,000 gp | DC 55 |",
 			"| Prismatic | 200,000 gp | DC 60 |",
 			"",
-			"::tabular{format=techcraft c=\"23 (brown), @HLDC 24 (black), @HLDC 25 (white) @HLDC 26 (gray), @HLDC 27 (green), @HLDC 28 (red), @HLDC 29 (blue), @HLDC 30 (orange), @HLDC 31 (prismatic),\" v p=\"300 gp (brown),1,000 gp (black), 4,000 gp (white), 9,000 gp (gray), 16,000 gp (green), 25,000 gp (red), 36,000 gp (blue), 49,000 gp (orange), 100,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"23 (brown), @HLDC 24 (black), @HLDC 25 (white), @HLDC 26 (gray), @HLDC 27 (green), @HLDC 28 (red), @HLDC 29 (blue), @HLDC 30 (orange), @HLDC 31 (prismatic)\" v p=\"300 gp (brown),1,000 gp (black), 4,000 gp (white), 9,000 gp (gray), 16,000 gp (green), 25,000 gp (red), 36,000 gp (blue), 49,000 gp (orange), 100,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"lock_coder_blue": {
@@ -536,7 +536,7 @@
 			"| Orange | 125,000 gp | 8d8+15 healing | @ripple[spell/Greater restoration] | 15th |",
 			"| Prismatic | 178,000 gp | 9d8+17 healing | @ripple[spell/True resurrection] | 16th |",
 			"",
-			"::tabular{format=techcraft c=\"27 (brown), @HLDC 28 (black), @HLDC 29 (white) @HLDC 30 (gray), @HLDC 31 (green), @HLDC 32 (red), @HLDC 33 (blue), @HLDC 34 (orange), @HLDC 35 (prismatic),\" v p=\"500 gp (brown),3,000 gp (black), 7,500 gp (white), 14,000 gp (gray), 22,500 gp (green), 33,000 gp (red), 45,500 gp (blue), 62,500 gp (orange), 89,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>nanotech» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"27 (brown), @HLDC 28 (black), @HLDC 29 (white), @HLDC 30 (gray), @HLDC 31 (green), @HLDC 32 (red), @HLDC 33 (blue), @HLDC 34 (orange), @HLDC 35 (prismatic)\" v p=\"500 gp (brown),3,000 gp (black), 7,500 gp (white), 14,000 gp (gray), 22,500 gp (green), 33,000 gp (red), 45,500 gp (blue), 62,500 gp (orange), 89,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>nanotech» lab<oratories›\"}"
 		]
 	},
 	"nanite_hypogun_blue": {
@@ -753,7 +753,7 @@
 			"| Orange | See in darkness | 1 charge /hour | 30,000 gp |",
 			"| Prismatic | X-ray vision | 1 charge/round | 50,000 gp |",
 			"",
-			"::tabular{format=techcraft c=\"27 (brown), @HLDC 28 (black), @HLDC 29 (white) @HLDC 30 (gray), @HLDC 31 (green), @HLDC 32 (red), @HLDC 33 (blue), @HLDC 34 (orange), @HLDC 35 (prismatic),\" v p=\"100 gp (brown),200 gp (black), 1,250 gp (white), 3,000 gp (gray), 5,000 gp (green), 6,000 gp (red), 10,000 gp (blue), 15,000 gp (orange), 25,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"27 (brown), @HLDC 28 (black), @HLDC 29 (white), @HLDC 30 (gray), @HLDC 31 (green), @HLDC 32 (red), @HLDC 33 (blue), @HLDC 34 (orange), @HLDC 35 (prismatic)\" v p=\"100 gp (brown),200 gp (black), 1,250 gp (white), 3,000 gp (gray), 5,000 gp (green), 6,000 gp (red), 10,000 gp (blue), 15,000 gp (orange), 25,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"veemod_blue": {
@@ -846,7 +846,7 @@
 			"| Orange | 60,000 gp | 100 miles |",
 			"| Prismatic | 76,500 gp | 500 miles |",
 			"",
-			"::tabular{format=techcraft c=\"23 (brown), @HLDC 24 (black), @HLDC 25 (white) @HLDC 26 (gray), @HLDC 27 (green), @HLDC 28 (red), @HLDC 29 (blue), @HLDC 30 (orange), @HLDC 31 (prismatic),\" v p=\"500 gp (brown),1,500 gp (black), 3,750 gp (white), 7,000 gp (gray), 11,250 gp (green), 16,500 gp (red), 22,750 gp (blue), 30,000 gp (orange), 38,250 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"23 (brown), @HLDC 24 (black), @HLDC 25 (white), @HLDC 26 (gray), @HLDC 27 (green), @HLDC 28 (red), @HLDC 29 (blue), @HLDC 30 (orange), @HLDC 31 (prismatic)\" v p=\"500 gp (brown),1,500 gp (black), 3,750 gp (white), 7,000 gp (gray), 11,250 gp (green), 16,500 gp (red), 22,750 gp (blue), 30,000 gp (orange), 38,250 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories›\"}"
 		]
 	},
 	"chipfinder_blue": {
@@ -1025,7 +1025,7 @@
 			"| Orange | 140,000 gp | 45 | 40 | 8 |",
 			"| Prismatic | 220,000 gp | 50 | 60 | 10 |",
 			"",
-			"::tabular{format=techcraft c=\"27 (brown), @HLDC 28 (black), @HLDC 29 (white) @HLDC 30 (gray), @HLDC 31 (green), @HLDC 32 (red), @HLDC 33 (blue), @HLDC 34 (orange), @HLDC 35 (prismatic),\" v p=\"2,000 gp (brown),10,000 gp (black), 20,000 gp (white), 30,000 gp (gray), 40,000 gp (green), 50,000 gp (red), 60,000 gp (blue), 70,000 gp (orange), 110,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
+			"::tabular{format=techcraft c=\"27 (brown), @HLDC 28 (black), @HLDC 29 (white), @HLDC 30 (gray), @HLDC 31 (green), @HLDC 32 (red), @HLDC 33 (blue), @HLDC 34 (orange), @HLDC 35 (prismatic)\" v p=\"2,000 gp (brown),10,000 gp (black), 20,000 gp (white), 30,000 gp (gray), 40,000 gp (green), 50,000 gp (red), 60,000 gp (blue), 70,000 gp (orange), 110,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>graviton» lab<oratories›\"}"
 		]
 	},
 	"force_field_brown": {
@@ -1182,7 +1182,7 @@
 			"| Orange | 60,000 gp | 80 | 800 ft. | DC 22 |",
 			"| Prismatic | 90,000 gp | 90 | 900 ft. | DC 23 |",
 			"",
-			"::tabular{format=techcraft c=\"26 (brown), @HLDC 27 (black), @HLDC 28 (white) @HLDC 29 (gray), @HLDC 30 (green), @HLDC 31 (red), @HLDC 32 (blue), @HLDC 33 (orange), @HLDC 34 (prismatic),\" v p=\"250 gp (brown),500 gp (black), 1,000 gp (white), 2,000 gp (gray), 15,000 gp (green), 20,000 gp (red), 25,000 gp (blue), 30,000 gp (orange), 45,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories› (*prismatic hologram generator* requires a graviton lab)\"}"
+			"::tabular{format=techcraft c=\"26 (brown), @HLDC 27 (black), @HLDC 28 (white), @HLDC 29 (gray), @HLDC 30 (green), @HLDC 31 (red), @HLDC 32 (blue), @HLDC 33 (orange), @HLDC 34 (prismatic)\" v p=\"250 gp (brown),500 gp (black), 1,000 gp (white), 2,000 gp (gray), 15,000 gp (green), 20,000 gp (red), 25,000 gp (blue), 30,000 gp (orange), 45,000 gp (prismatic)\" r=\"‹feat/Craft Technological Item›, ‹rule/crafting>production» lab<oratories› (*prismatic hologram generator* requires a graviton lab)\"}"
 		]
 	},
 	"hologram_generator_blue": {

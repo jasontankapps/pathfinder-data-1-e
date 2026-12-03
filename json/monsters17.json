@@ -1055,7 +1055,7 @@
 			"",
 			"::mdefense{ac=\"15/14/11\" mod=\"+4 Dex, +1 natural\" hp=\"22~3d10+6\" fort=+3 ref=+9 will=+5 immune=\"disease, poison\" weak=\"‹umr/light blindness›\"}",
 			"",
-			"::moffense{sp=40 cl=30 melee=\"club +5 (1d6+2), bite +0 (1d4+1)\" sneak=\"+1d6\" specAtt=\"leap attack,~swarming\"}",
+			"::moffense{sp=40 cl=30 melee=\"club +5 (1d6+2), bite +0 (1d4+1)\" sneak=\"+1d6\" specAtt=\"leap attack~swarming\"}",
 			"",
 			"::mstats{str=14 dex=19 con=15 int=5 wis=14 cha=6 bab=+3 cmb=+5 cmd=19 feats=\"Improved Initiative~Lightning Reflexes\" skills=\"acro|13~climb|22~stl|8|+12 in caverns\" racial=\"+4 Stealth in caverns, +8 Acrobatics, +16 Climb\" lang=U sq=\"expert climber\"}",
 			"",

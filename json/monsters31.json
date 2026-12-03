@@ -1849,7 +1849,7 @@
 			"",
 			"::mdefense{ac=\"19/13/17\" mod=\"+2 Dex, +6 natural, +1 size\" hp=\"75~10d8+30\" fort=+6 ref=+5 will=+9 dr=\"5/bludgeoning or slashing\" immune=\"acid, disease\"}",
 			"",
-			"::moffense{sp=30 melee=\"2 claws +13 (1d8+4 plus spores)\" sneak=\"+2d6\" specAtt=\"acidic tears,~spores\"}",
+			"::moffense{sp=30 melee=\"2 claws +13 (1d8+4 plus spores)\" sneak=\"+2d6\" specAtt=\"acidic tears~spores\"}",
 			"",
 			"::mstats{str=19 dex=14 con=17 int=6 wis=11 cha=8 bab=+7 cmb=+10 cmd=22 feats=\"Iron Will~Power Attack~Skill Focus|Perception~!Skill Focus (Stealth)~Weapon Focus|claw\" skills=\"per|19~stl|25\" lang=\"UX~Vegepygmy (can't speak)\"}",
 			"",

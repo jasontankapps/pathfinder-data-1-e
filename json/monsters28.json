@@ -1163,7 +1163,7 @@
 			"",
 			"::mdefense{ac=\"22/16/17\" mod=\"+2 armor, +4 Dex, +1 dodge, +2 natural, +2 shield, +1 size\" hp=\"53~3d8+4d10+18~7\" fort=+8 ref=+12 will=+5}",
 			"",
-			"::moffense{sp=30 cl=30 melee=\"mwk scimitar +12/+7 (1d4+4/18-20), bite +6 (1d3+6)\" ranged=\"mwk composite shortbow +10/+5 (1d4+4/&times&3) or rock +10 (1d4+4, 19-20)\" sneak=\"+1d6\" specAtt=\"bleed,~studied target +1 (1 target)\"}",
+			"::moffense{sp=30 cl=30 melee=\"mwk scimitar +12/+7 (1d4+4/18-20), bite +6 (1d3+6)\" ranged=\"mwk composite shortbow +10/+5 (1d4+4/&times&3) or rock +10 (1d4+4, 19-20)\" sneak=\"+1d6\" specAtt=\"bleed~studied target +1 (1 target)\"}",
 			"",
 			"::mstats{str=19 dex=18 con=14 int=10 wis=14 cha=9 bab=+6 cmb=+9 cmd=24 feats=\"Dodge~Point-Blank Shot~Precise Shot~Rapid Shot~Throw Anything\" skills=\"acro|13~climb|17~craft|traps|8~k|g|5~per|10\" racial=\"+4 Stealth\" lang=A~Po sq=\"shrieking frenzy, slayer talents (‹talent/bleeding attack› +1, ‹slayertalent/slowing strike›), thrown-weapon mastery, track +2\" combat=\"2|Pcure light wounds~Phide from animals~4|Qcaltrops~4|PXgiant wasp poison~2|Wtbs\" othergear=\"Mw|Al~+1|Alws~Mw|Wcsb40+4~Mw|Wsc~WIclk1~Qbear trap~!‹eq-misc/hemp »rope («100 ft.)<50_ft›~Qsurgeon's tools\"}",
 			"",

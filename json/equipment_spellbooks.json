@@ -490,7 +490,7 @@
 			"#### Spells",
 			"",
 			":::block{size=simple}",
-			"::row[5th]{info=\"‹spell/Contact other plane›&#42&, ‹spell/major creation›, ‹spell/telepathic bond›&#42&,\"}",
+			"::row[5th]{info=\"‹spell/Contact other plane›&#42&, ‹spell/major creation›, ‹spell/telepathic bond›&#42&\"}",
 			"::row[4th]{info=\"‹spell/Detect scrying›&#42&, ‹spell/locate creature›&#42&, ‹spell/remove curse›, ‹spell/scrying›&#42&\"}",
 			"::row[3rd]{info=\"‹spell/Arcane sight›&#42&, ‹spell/clairaudience/clairvoyance›&#42&, ‹spell/secret page›&dagger&, ‹spell/tongues›&#42&\"}",
 			"::row[2nd]{info=\"‹spell/Detect thoughts›&#42&, ‹spell/flaming sphere›, ‹spell/locate object›&#42&, ‹spell/resist energy›, ‹spell/see invisibility›&#42&, ‹spell/summon monster II›\"}",

@@ -183,7 +183,7 @@
 			"",
 			"::mdefense{ac=\"48/37/31\" mod=\"+16 Dex, +1 dodge, +10 insight, +11 natural\" hp=\"731~34d8+578\" fh=25 fort=+28 ref=+27 will=+29 def=\"*freedom of movement*~immortality~insanity (DC 40)\" dr=\"15/epic and lawful\" immune=\"ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, sonic\" resist=\"acid 30, electricity 30, fire 30\" sr=40}",
 			"",
-			"::moffense{sp=80 spExtra=\"*air walk*\" melee=\"4 tattered lash +41 (2d8+7 plus bleed)\" space=5 reach=40 bleed=\"1d6\" mPower=\"10/day, surge +1d12\" sneak=\"+10d6\" specAtt=\"fulvous dreams~reveal visage,~Yellow Sign\"}",
+			"::moffense{sp=80 spExtra=\"*air walk*\" melee=\"4 tattered lash +41 (2d8+7 plus bleed)\" space=5 reach=40 bleed=\"1d6\" mPower=\"10/day, surge +1d12\" sneak=\"+10d6\" specAtt=\"fulvous dreams~reveal visage~Yellow Sign\"}",
 			"",
 			"::mspell{sla cl=29 con=+42 constant=\"air walk~freedom of movement~tongues~true seeing\" atWill=\"astral projection~dimension door~dream~enervation~greater dispel magic~insanity|DC 30~mirage arcana|DC 28~nightmare|DC 28~sending~veil~wish|see below\" day=\"3~demand|DC 31~&Q feeblemind~interplanetary teleport~mass suggestion|DC 29~project image|DC 30~~1~symbol of death|DC 31~symbol of fear|DC 29~symbol of insanity|DC 31~symbol of pain|DC 28~symbol of persuasion|DC 29~symbol of strife|DC 32~symbol of stunning|DC 30~symbol of weakness|DC 30\"}",
 			"",

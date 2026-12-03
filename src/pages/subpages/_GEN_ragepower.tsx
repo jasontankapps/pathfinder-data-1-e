@@ -230,7 +230,7 @@ const _lesser_elemental_rage = {title: "Lesser Elemental Rage", jsx: <><p><stron
 const _elemental_rage = {title: "Elemental Rage", jsx: <><p><strong>Sources</strong> <Link to="/source/advanced_players_guide">Advanced Player's Guide</Link></p>
 <Ability id="elemental-rage-su" icon={["boost"]}>
 <Pair single id="elemental-rage-su">Elemental Rage (Su)</Pair>
-<Pair title="Prerequisites">8th-level barbarian,<Link to="/ragepower/lesser_elemental_rage">lesser elemental rage</Link></Pair>
+<Pair title="Prerequisites">8th-level barbarian, <Link to="/ragepower/lesser_elemental_rage">lesser elemental rage</Link></Pair>
 <Pair title="Passive Ability">While <em>raging,</em> all of the barbarian's melee attacks deal an additional 1d6 points of energy damage (acid, cold, electricity, or fire). The type is chosen when the barbarian begins her <em>rage.</em></Pair>
 <Pair title="Special">The barbarian can still use her <em>lesser elemental rage</em> power while using this rage power, but she must select a different energy type.</Pair>
 </Ability>

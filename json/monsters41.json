@@ -2096,7 +2096,7 @@
 			"",
 			"::mdefense{ac=\"12/11/12\" mod=\"+1 natural, +1 size\" hp=\"13~2d8+4\" fort=+2 ref=+0 will=\"+3; +4 vs. poison\" weak=\"hydrophobia~‹umr/light blindness›\"}",
 			"",
-			"::moffense{sp=30 br=30 cl=30 melee=\"bite +4 (1d6+3/19-20)\" sneak=\"+1d6\" specAtt=\"devastating maw,~swarming\"}",
+			"::moffense{sp=30 br=30 cl=30 melee=\"bite +4 (1d6+3/19-20)\" sneak=\"+1d6\" specAtt=\"devastating maw~swarming\"}",
 			"",
 			"::mstats{str=12 dex=11 con=14 int=3 wis=10 cha=5 bab=+1 cmb=+1 cmd=\"11 (15 vs. trip)\" feats=\"Improved Critical#B|bite~Weapon Focus|bite~Weapon Specialization#B|bite\" skills=\"climb|17~per|5\" racial=\"+8 Climb\" lang=Ak}",
 			"",

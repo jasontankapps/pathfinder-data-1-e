@@ -1585,7 +1585,7 @@
 			"",
 			"::mdefense{ac=\"38/21/27\" mod=\"+10 Dex, +1 dodge, +17 natural\" hp=\"317~19d10+213\" fh=5 fort=+13 ref=+21 will=+17 fortif=50 blockAt dr=\"10/adamantine, bludgeoning, and epic\" immune=\"elemental traits\" sr=31}",
 			"",
-			"::moffense{sp=40 br=30 cl=40 spExtra=\"earth glide\" melee=\"4 claws +29 (2d4+10/19-20 plus crystallization)\" mPower=\"10/day, surge +1d10\" rend=\"2 claws, 2d4+9\" mMagic=\"3/day\" specAtt=\"crystal burst~crystallization,xiomorn spellcasting\"}",
+			"::moffense{sp=40 br=30 cl=40 spExtra=\"earth glide\" melee=\"4 claws +29 (2d4+10/19-20 plus crystallization)\" mPower=\"10/day, surge +1d10\" rend=\"2 claws, 2d4+9\" mMagic=\"3/day\" specAtt=\"crystal burst~crystallization~xiomorn spellcasting\"}",
 			"",
 			"::mspell{sla cl=19 con=+27 atWill=\"dispel magic~greater teleport|self plus 50 lbs. of objects only~shatter|DC 20~statue|DC 25~stone shape~stone tell\" day=\"3~command stone|DC 27~flesh to stone|DC 24~spike stones|DC 22~wall of stone~~1~permanency~summon monster VII|earth elementals only~symbol of scrying\"}",
 			"",
