@@ -67,21 +67,21 @@ const BasicRulesPage: FC<BasicRulesProps> = ({
 			];
 		}
 		return [null, null];
-	}, [siblings, id]);
+	}, [siblings, id, getName]);
 	const prevNextClass = "prevNext" + (next && !previous ? " nextOnly" : "");
 
 	const subs: HierarchyArray = useMemo(
 		() => subtopics ? subtopics.map(
 			sub => [getName(sub) || `ERROR fetching [${sub}.name]`, "/rule/" + sub]
 		) : [],
-	[subtopics]);
+	[subtopics, getName]);
 
 	const h: HierarchyArray = useMemo(() => {
 		if(!parent_topics) {
 			return [];
 		}
 		return parent_topics.map(prop => [getName(prop), "rule/" + prop]) as HierarchyArray;
-	}, [parent_topics]);
+	}, [parent_topics, getName]);
 
 	return (
 		<BasicPage title={title} pageId={`/rule/${id}`} hasJL={hasJL} noFinder={noFinder}>

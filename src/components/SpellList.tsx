@@ -29,7 +29,7 @@ export const SpellInfo: FC<PropsWithChildren<SpellInfoProps>> = (props) => {
 					const key = cId + `-${c}`;
 					if(link) {
 						return <tr key={key}><th scope="col">{ordinal(c)}</th><td>
-							<Link to={getLink("spell/" + link)}>{text}</Link>{
+							<Link to={"/" + getLink("spell/" + link)}>{text}</Link>{
 								parens ? <> ({parens})</> : ""
 							}
 						</td></tr>;
