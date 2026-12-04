@@ -1313,7 +1313,10 @@ const FormatObject: { [x: string]: FormatProps } = {
 		required: ["a","g"],
 		className: "startAlign",
 		formatter: props => {
-			const {id, a, g, d, s, i, navigator} = props;
+			const {id, a, g, d, s, i, w, v, navigator} = props;
+			// a=alignment, g=gender, d=domains,comma,separated
+			// s=subdomains,separated i=inquisitions,separated
+			// w=favored weapon v=indicates weapon should be printed verbatim
 			const subs = String(s);
 			return (
 				<table className="hl"><tbody>
@@ -1342,6 +1345,12 @@ const FormatObject: { [x: string]: FormatProps } = {
 						<td colSpan={3}><div className="chips">{
 							chipMaker(id, "inquisition", String(i).split(","), navigator)
 						}</div></td>
+					</tr> : <></>}
+					{w ? <tr>
+						<th scope="row" colSpan={2}>Favored Weapon</th>
+						<td colSpan={2}>{
+							v ? w : <Link to={"/eq-weapon/" + convertTextToLink(String(w))}>{w}</Link>
+						}</td>
 					</tr> : <></>}
 				</tbody></table>
 			);
