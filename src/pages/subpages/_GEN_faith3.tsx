@@ -1465,7 +1465,7 @@ const _general_susumu = {hasJL:true,title: "General Susumu", jsx: <><div classNa
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Tabular format="faithhead" w="General Susumu~General%20Susumu" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Glory,Law,Nobility,War" s="Blood,Corruption,Devil (Evil),Devil (Law),Heroism,Honor,Hubris (Glory)&#42;,Hubris (Nobility)&#42;,Leadership,Legend›,* ‹domain/Tactics" />
+<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Glory,Law,Nobility,War" s="Blood,Corruption,Devil (Evil),Devil (Law),Heroism,Honor,Hubris (Glory)&#42;,Hubris (Nobility)&#42;,Leadership,Legend&#42;,Tactics" />
 <p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Archery, horses, personal glory, war<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/longbow">Longbow</Link><br/><strong>Symbol</strong> Black winged horse<br/><strong>Sacred Animal(s)</strong> Horse</p>
 <h3 id="faith-general_susumu-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Chu Ye, Hongal, Kaoling, Minkai, Shokuro, Xa Hoi<br/><strong>Nationality</strong> Tian-Min (Dragon)</p>
@@ -1585,7 +1585,7 @@ const _geryon = {hasJL:true,title: "Geryon", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/pathfinder_107_scourge_of_the_godclaw">Pathfinder #107: Scourge of the Godclaw pg. 73</Link></p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/venomous_snake_swarm">Venomous Snake Swarm</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/drowning_devil_sarglagon">Drowning Devil (Sarglagon)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/drowning_devil">Drowning Devil (Sarglagon)</Link></li>
 <li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/aghasura">Aghasura (Asura)</Link></li>
 </ul>
 </blockquote>

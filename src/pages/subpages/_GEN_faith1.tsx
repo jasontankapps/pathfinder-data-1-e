@@ -248,7 +248,7 @@ const _acavna = {hasJL:true,title: "Acavna", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/pathfinder_123_the_flooded_cathedral">Pathfinder #123: The Flooded Cathedral pg. 66</Link></p>
 <Tabular format="faithhead" w="Acavna" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Darkness,Protection,Repose,War" s="Ancestors,Defense,Moon,Night,Tactics,Wards" />
+<Tabular format="faithdata" a="CN" g="Female" d="Chaos,Darkness,Protection,Repose,War" s="Ancestors,Defense,Moon,Night,Tactics,Wards" />
 <p><strong>Pantheon</strong> Azlanti Pantheon<br/><strong>Areas of Concern</strong> Companionship, defensive battle, and the moon<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/spear">Spear</Link><br/><strong>Symbol</strong> Crossed spears over a full moon</p>
 <h2 id="faith-acavna-description" data-hash-target>Description</h2>
 <p>Kind and compassionate, Acavna regarded humanity, especially the Azlanti, as something to be protected and cherished. From rural militias to elite city guards, many in Azlant praised Acavna and prayed to her for protection in times of peace as well as in times of war. Acavna looked most favorably upon those who were besieged or outnumbered. An important story in her holy text tells of the siege of the city-state of Bilith-Vel. The invading army was approaching the city under cover of night, and while the besieged awaited attack, a lone guard prayed to Acavna for a revelation that she could use to save her city. As the army neared, the sliver of the crescent moon suddenly shone as bright as a full moon, revealing the attackers and giving the defending forces enough time to reposition and repel the invaders.</p>

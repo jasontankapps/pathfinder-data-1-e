@@ -81,8 +81,8 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 <p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 72</Link></p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/guardian_scroll">Guardian Scroll</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/contract_devil_phistophilus">Contract Devil (Phistophilus)</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> <Link to="/monster/heresy_devil_ayngavhaul">Heresy Devil (Ayngavhaul)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/contract_devil">Contract Devil (Phistophilus)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> <Link to="/monster/heresy_devil">Heresy Devil (Ayngavhaul)</Link></li>
 </ul>
 </blockquote>
 <h2 id="faith-mephistopheles-description" data-hash-target>Description</h2>
@@ -178,9 +178,8 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 71</Link></p>
 <Tabular format="faithhead" w="Milani" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Healing,Liberation,Protection" s="Azata (Chaos),Azata (Good),Defense,Freedom,Purity,Restoration,Revolution,Riot" />
-<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Devotion, hope, uprisings<br/><strong>Inquisitions</strong> <Link to="/inquisition/clandestinesedition">Clandestine,Sedition</Link>
-<strong>Favored Weapon</strong> <Link to="/eq-weapon/morningstar">Morningstar</Link><br/><strong>Symbol</strong> Rose on bloody street<br/><strong>Sacred Animal(s)</strong> Mouse<br/><strong>Sacred Color(s)</strong> Red, white</p>
+<Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Healing,Liberation,Protection" s="Azata (Chaos),Azata (Good),Defense,Freedom,Purity,Restoration,Revolution,Riot" i="Clandestine,Sedition" />
+<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Devotion, hope, uprisings<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/morningstar">Morningstar</Link><br/><strong>Symbol</strong> Rose on bloody street<br/><strong>Sacred Animal(s)</strong> Mouse<br/><strong>Sacred Color(s)</strong> Red, white</p>
 <h3 id="faith-milani-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Cheliax, Galt, Irrisen, Isger, Rahadoum<br/><strong>Nationality</strong> half-elf</p>
 <h2 id="faith-milani-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
@@ -445,7 +444,7 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 73</Link></p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/monster/phantom_armor_guardian">Phantom Armor (Guardian)</Link> - LE</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/warmonger_devil_levaloch">Warmonger Devil (Levaloch)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/warmonger_devil">Warmonger Devil (Levaloch)</Link></li>
 <li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/tophet">Tophet</Link></li>
 </ul>
 </blockquote>

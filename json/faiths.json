@@ -340,7 +340,7 @@
 			"",
 			"::h3[Details]{clear}",
 			"",
-			"::tabular{format=faithdata a=CN g=Unknown d=\"Chaos,Darkness,Protection,Repose,War\" s=\"Ancestors,Defense,Moon,Night,Tactics,Wards\"}",
+			"::tabular{format=faithdata a=CN g=Female d=\"Chaos,Darkness,Protection,Repose,War\" s=\"Ancestors,Defense,Moon,Night,Tactics,Wards\"}",
 			"",
 			"**Pantheon** Azlanti Pantheon  ",
 			"**Areas of Concern** Companionship, defensive battle, and the moon  ",
