@@ -229,6 +229,7 @@
 			"This subdomain is associated with both the ‹domain/Artifice› and ‹domain/Magic› domains."
 		]
 	},
+	"alchemy_artifice": { "redirect": "artifice" },
 	"construct": { "redirect": "artifice" },
 	"industry": { "redirect": "artifice" },
 	"toil": { "redirect": "artifice" },
@@ -375,6 +376,7 @@
 			"This subdomain is associated with both the ‹domain/Chaos› and ‹domain/Good› domains."
 		]
 	},
+	"azata_chaos": { "redirect": "chaos" },
 	"demodand": {
 		"name": "Demodand and Demon",
 		"description": [
@@ -526,6 +528,7 @@
 			"This subdomain is associated with both the ‹domain/Community› and ‹domain/Knowledge› domains."
 		]
 	},
+	"education_community": { "redirect": "community" },
 	"family": { "redirect": "community" },
 	"home": { "redirect": "community" },
 	"darkness": {
@@ -611,6 +614,8 @@
 			"This subdomain is associated with both the ‹domain/Darkness› and ‹domain/Death› domains."
 		]
 	},
+	"shadow_darkness": { "redirect": "darkness" },
+	"shadow_death": { "redirect": "death" },
 	"death": {
 		"name": "Death",
 		"sources": [
@@ -724,6 +729,7 @@
 			"This subdomain is associated with both the ‹domain/Death› and ‹domain/Evil› domains."
 		]
 	},
+	"plague_death": { "redirect": "death" },
 	"psychopomp": {
 		"name": "Psychopomp",
 		"description": [
@@ -732,6 +738,7 @@
 			"This subdomain is associated with both the ‹domain/Death› and ‹domain/Repose› domains."
 		]
 	},
+	"psychopomp_death": { "redirect": "death" },
 	"undead": { "redirect": "death" },
 	"destruction": {
 		"name": "Destruction",

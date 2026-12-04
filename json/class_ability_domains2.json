@@ -142,6 +142,7 @@
 			"::list[These Deities Grant This Domain]{link=faith all=\"Abadar~Achaekek~Aesocar~Aksha~Akuma~Alichino~Alocer~Alseta~Amaznen~Andak~Andoletta~Angradd~Anubis~Apsu~Ardad Lili~Aroden~Aroggus~Arqueros~Asmodeus~Baalzebul~Barbariccia~Barbatos~Barravoclair~Belial~Bifrons~Bohga~Bundha~Caera~Cagnazzo~Calcabrina~Chugarra~Chupurvagasti~Circiatto~Crocell~Damerrich~Deumus~Dhalavei~Dispater~Doloras~Dradjit~Draghignazzo~Dranngvit~Eaqueo~Easivra~Eiseth~Eldas~Eligos~Erastil~Erecura~Falayna~Farfarello~Fharaas~Folgrit~Furcas~Gaap~Gavidya~General Susumu~Geryon~Ghenshau~Graffiacane~Gruhastha~Grundinnar~Haborym~Hadregash~Horus~Hudima~Hydim~Iaozrael~Imbrex~Inkariax~Inma~Iomedae~Ioramvol~Irori~Jerishall~Jiraviddain~Jyotah~Kaikyton~Kalma~Kelinahat~Kerkamoth~Kols~Kroina~Kunkarna~Libicocco~Lissala~Lissala (pre-Earthfall)~Lorcan~Lorthact~Losarkur~Lymnieris~Maat~Maeha~Magdh~Magrim~Mahathallah~Malacoda~Malthus~Mammon~Matravash~Mephistopheles~Minderhal~Moloch~Morrobahn~Mursha~Myr~Nergal~Neshen~Olheon~Onamahli~Ose~Osiris~Otikaya~Otolmens~Pirias~Prihasta~Psomeira~Quindiovatos~Ra~Raetorgash~Ragathiel~Rahu~Rasvocel~Ravana~Rubicante~Ruzel~Rytara~Sabnach~Scarmiglione~Shizuru~Sicva~Smiad~Sugroz~Surpa~Svarozic~Tanagaar~Taraksun~Thoth~Titivilus~Torag~Tsukiyo~Uruskreil~Uzumae~Valmallos~Vapula~Vevelor~Vibhishah~Vildeis~Vois~Wadjet~Winlas~Wylgart~Xhasnaphar~Yaezhing~Yan-gant-y-tan~Zabha~Zaebos~Zepar~Zohls~Zon-Kuthon~Zurapadyn~Zursvaater\"}"
 		]
 	},
+	"archon_law": { "redirect": "law" },
 	"inevitable": { "redirect": "law" },
 	"judgment": { "redirect": "law" },
 	"legislation": {
@@ -152,6 +153,8 @@
 			"This subdomain is associated with both the ‹domain/Law› and ‹domain/Rune› domains."
 		]
 	},
+	"legislation_law": { "redirect": "law" },
+	"legislation_rune": { "redirect": "rune" },
 	"loyalty": { "redirect": "law" },
 	"slavery": { "redirect": "law" },
 	"sovereignty": { "redirect": "law" },
@@ -224,6 +227,8 @@
 			"This subdomain is associated with both the ‹domain/Liberation› and ‹domain/Strength› domains."
 		]
 	},
+	"self_realization_liberation": { "redirect": "liberation" },
+	"self_realization_strength": { "redirect": "strength" },
 	"luck": {
 		"name": "Luck",
 		"sources": [
@@ -414,6 +419,7 @@
 			"::list[These Deities Grant This Domain]{link=faith all=\"Abraxas~Aerekostes~Aesdurath~Alseta~Amaznen~Asmodeus~Barbatos~Chamiaholom~Chucaro~Circiatto~Irez~Isis~Korada~Kroina~Lorthact~Nalinivati~Narakaas~Nethys~Ng~Nyarlathotep (Black Pharaoh)~Nyarlathotep (Faceless Sphinx)~Nyarlathotep (Haunter of the Dark)~Orcus~Qi Zhong~Sezelrian~Shiggarreb~Shyka~Sivanah~Skrymir~Slandrais~Teshallas~Thoth~Tsathoggua~Urgathoa~Valmallos~Vorasha~Yuelral\"}"
 		]
 	},
+	"alchemy_magic": { "redirect": "magic" },
 	"arcane": { "redirect": "magic" },
 	"divine": { "redirect": "magic" },
 	"rites": { "redirect": "magic" },
@@ -500,6 +506,7 @@
 			"::list[These Deities Grant This Domain]{link=faith all=\"Abadar~Arazni~Chinostes (Evil Aspect)~Chinostes (Good Aspect)~Count Ranalc~Dispater~Erecura~Eritrice~Folgrit~General Susumu~Horus~Inma~Jacarkas~Kols~Lanishra~Lissala~Lissala (pre-Earthfall)~Losarkur~Myr~Naderi~Nalinivati~Nameless~Olheon~Omrataji~Ragathiel~Ruapceras~Seramaydiel~Shamira~Shax~Sicva~Smiad~Sugroz~Thamir Gixx~The Lost Prince~Trudd~Vale~Ydersius~Zaebos\"}"
 		]
 	},
+	"hubris_nobility": { "redirect": "nobility" },
 	"aristocracy": { "redirect": "nobility" },
 	"leadership": { "redirect": "nobility" },
 	"martyr": { "redirect": "nobility" },
@@ -730,6 +737,7 @@
 		]
 	},
 	"ancestors": { "redirect": "repose" },
+	"psychopomp_repose": { "redirect": "repose" },
 	"souls": { "redirect": "repose" },
 	"rune": {
 		"name": "Rune",

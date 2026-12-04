@@ -153,6 +153,7 @@
 	},
 	"kyton": { "redirect": "devil" },
 	"fear": { "redirect": "evil" },
+	"plague_evil": { "redirect": "evil" },
 	"sahkil": { "redirect": "evil" },
 	"glory": {
 		"name": "Glory",
@@ -252,6 +253,7 @@
 			"This subdomain is associated with both the ‹domain/Glory› and ‹domain/Nobility› domains."
 		]
 	},
+	"hubris_glory": { "redirect": "glory" },
 	"legend": { "redirect": "glory" },
 	"good": {
 		"name": "Good",
@@ -347,6 +349,8 @@
 			"This subdomain is associated with both the ‹domain/Good› and ‹domain/Law› domains."
 		]
 	},
+	"archon_good": { "redirect": "good" },
+	"azata_good": { "redirect": "good" },
 	"friendship": { "redirect": "good" },
 	"redemption": { "redirect": "good" },
 	"healing": {
@@ -506,6 +510,7 @@
 		]
 	},
 	"aeon": { "redirect": "knowledge" },
+	"education_knowledge": { "redirect": "knowledge" },
 	"espionage": {
 		"name": "Espionage",
 		"description": [
@@ -514,6 +519,8 @@
 			"This subdomain is associated with both the ‹domain/Knowledge› and ‹domain/Trickery› domains."
 		]
 	},
+	"espionage_knowledge": { "redirect": "knowledge" },
+	"espionage_trickery": { "redirect": "trickery" },
 	"memory": { "redirect": "knowledge" },
 	"thought": { "redirect": "knowledge" },
 	"travel": {
