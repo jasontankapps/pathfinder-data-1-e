@@ -5,7 +5,8 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 <p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 70</Link></p>
 <Tabular format="faithhead" w="Mephistopheles" m="Mephistopheles" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Archdevils<br/><strong>Areas of Concern</strong> Contracts, devils, secrets<br/><strong>Domains</strong> <Link to="/domain/evil">Evil</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/rune">Rune</Link><br/><strong>Subdomains</strong> <Link to="/domain/evil">Devil (Evil)</Link>, <Link to="/domain/law">Devil (Law)</Link>, <Link to="/domain/language">Language</Link>, <Link to="/domain/memory">Memory</Link>, <Link to="/domain/thought">Thought</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/trident">Trident</Link><br/><strong>Symbol</strong> Trident and ring<br/><strong>Sacred Animal(s)</strong> Mockingbird<br/><strong>Sacred Color(s)</strong> Red, yellow</p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Knowledge,Law,Rune" s="Devil (Evil),Devil (Law),Language,Memory,Thought" />
+<p><strong>Pantheon</strong> Archdevils<br/><strong>Areas of Concern</strong> Contracts, devils, secrets<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/trident">Trident</Link><br/><strong>Symbol</strong> Trident and ring<br/><strong>Sacred Animal(s)</strong> Mockingbird<br/><strong>Sacred Color(s)</strong> Red, yellow</p>
 <h2 id="faith-mephistopheles-deificfiendish-obedience" data-hash-target>Deific/Fiendish Obedience</h2>
 <blockquote>
 <p>Every day you must lie to someone for your own personal gain (this cannot be the same person more than once a week). Additionally, once per week, you must write down a new secret that you have learned about someone else and burn it as a sacrifice to Mephistopheles. Gain a +4 profane bonus to Diplomacy checks attempted against targets whose attitudes are unfriendly or worse.</p>
@@ -80,14 +81,12 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 <p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 72</Link></p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/guardian_scroll">Guardian Scroll</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/phistophilus">Contract Devil (Phistophilus)</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> <Link to="/monster/ayngavhaul">Heresy Devil (Ayngavhaul)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/contract_devil_phistophilus">Contract Devil (Phistophilus)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> <Link to="/monster/heresy_devil_ayngavhaul">Heresy Devil (Ayngavhaul)</Link></li>
 </ul>
 </blockquote>
 <h2 id="faith-mephistopheles-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 74</Link><br/>Mephistopheles offers the world to those willing to pay his price. The Seneschal of Hell and manipulator of humanity, the Lord of the Eighth has the magic and resources to grant nearly anything a mortal might imagine. However, Mephistopheles signs each of his contracts in mortal blood and ends every deal richer in souls. Few can deny the deadly temptations and fiery rhetoric of Hell's most fervent apostle, who is also known as the Crimson Son, the Devil King, and the Merchant of Souls.</p>
-</blockquote>
 <p>When Asmodeus arrived in what would become Hell, he began to survey his newly claimed land. In creating Hell's layers, he stripped the scorched skin off the land, molded it into a being of ashes and hellfire, and called it Mephistopheles. The primogenial devil, Mephistopheles knew the will of the Pit and that it welcomed the hordes of fallen angels, and so he revealed to Asmodeus the secrets that would make his empire the ordered and unconquerable dominion he envisioned. Countless ages later, the Crimson Son continues to serve his creator obediently, his insight into Hell's domains allowing him to foresee changes in the planar terrain, the genesis of new diabolical breeds, and the shifting whims of the infernal realm.</p>
 <p>Forceful and proud, Mephistopheles exudes charisma and can charm a creature with but a gesture. He has skin the color of embers over Hell's scarred plains and elaborate horns and wings in triplicate like some infernal solar. Having stripped the belongings from mortals unable to fulfill their bargains, Mephistopheles wears fantastic jewels and the robes of an exotic prince. He looks like an emissary of some decadent and darkly fantastic empire, which is, after a fashion, true. Never far from the Crimson Son's hand is his adamantine quill, Visineir, said to have been scratched from the pit of Nessus by the dragon god Dahak.</p>
 </>};
@@ -95,7 +94,8 @@ const _mestama = {hasJL:true,title: "Mestama", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Tabular format="faithhead" w="Mestama" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Cruelty, deception, hags<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/charm">Charm</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/deception">Deception</Link>, <Link to="/domain/chaos">Demon (Chaos)</Link>, <Link to="/domain/evil">Demon (Evil)</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/thievery">Thievery</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/punching_dagger">Punching dagger</Link><br/><strong>Symbol</strong> Eye on three sharp stones<br/><strong>Sacred Animal(s)</strong> Black widow<br/><strong>Sacred Color(s)</strong> Black, red</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Charm,Evil,Trickery" s="Deception,Demon (Chaos),Demon (Evil),Lust,Thievery" />
+<p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Cruelty, deception, hags<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/punching_dagger">Punching dagger</Link><br/><strong>Symbol</strong> Eye on three sharp stones<br/><strong>Sacred Animal(s)</strong> Black widow<br/><strong>Sacred Color(s)</strong> Black, red</p>
 <h2 id="faith-mestama-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p>Perform an act of cruelty upon a nonbeliever of Mestama after spending an hour observing the nonbeliever, preferably from a vantage unknown by the vicitm. This act must, at the very least, incite the victim to tears or anger. Gain a +4 profane bonus on saves against illusions.</p>
@@ -145,9 +145,7 @@ const _mestama = {hasJL:true,title: "Mestama", jsx: <><div className="jumpList" 
 </ul>
 </blockquote>
 <h2 id="faith-mestama-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 77</Link><br/>Patron of hags, vengeful widows, and witches, Mestama takes great delight in murdering young women on the eve of their wedding day so she can take their forms and wed their husbands-to-be. At the height of such a marriage's consummation, she returns to her true form (that of a fanged crone with sunken black eyes, talons, raven wings, and a donkey's tail), and she castrates the new husband and vanishes. Those who survive often receive visits decades later from twisted and hideous half-fiends - their sons or daughters, sent by Mestama to finish off the job and murder their fathers.</p>
-</blockquote>
 <p>Patron of hags, vengeful widows, and witches, Mestama takes great delight in murdering young women on the eve of their wedding day so she can take their forms and wed their husbands-to-be. At the height of such a marriage's consummation, she returns to her true form (that of a fanged crone with sunken black eyes, talons, raven wings, and a donkey's tail), and she castrates the new husband and vanishes. Those who survive often receive visits decades later from twisted and hideous half-fiends - their sons or daughters, sent by Mestama to finish off the job and murder their fathers.</p>
 <p>Mestama prefers to use stealth, subtlety, and unexpected violence in combat, striking from hiding to inflict horrific, bleeding mutilations before vanishing once more. Her mere presence complicates cooperation and antagonizes those already in pain, so that wounds are difficult to heal, and often those who seek to provide aid and comfort to those in agony find themselves in greater peril when their own magic or aid turns back on them in horrific ways. Despite Mestama's brutal skill and cackling glee in combat, she much prefers to deal with her enemies via subtler methods. Deception is her preference, working from within a group to turn its members against each other and manipulating events and relationships so that support structures collapse and good intentions inevitably result in atrocities that are disturbingly easy to accept as deliberate treacheries.</p>
 </>};
@@ -155,7 +153,8 @@ const _mhar = {hasJL:true,title: "Mhar", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 68</Link></p>
 <Tabular format="faithhead" w="Mhar" m="Mhar" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CN<br/><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Caverns, mountains, volcanoes<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/destruction">Destruction</Link>, <Link to="/domain/earth">Earth</Link>, <Link to="/domain/fire">Fire</Link><br/><strong>Subdomains</strong> <Link to="/domain/ash">Ash</Link>, <Link to="/domain/catastrophe">Catastrophe</Link>, <Link to="/domain/caves">Caves</Link>, <Link to="/domain/smoke">Smoke</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/heavy_pick">Heavy pick</Link><br/><strong>Symbol</strong> Shattered triangular rune<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Black, orange</p>
+<Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Destruction,Earth,Fire" s="Ash,Catastrophe,Caves,Smoke" />
+<p><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Caverns, mountains, volcanoes<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/heavy_pick">Heavy pick</Link><br/><strong>Symbol</strong> Shattered triangular rune<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Black, orange</p>
 <h2 id="faith-mhar-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-mhar-feats">Feats</h3>
@@ -179,7 +178,8 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 71</Link></p>
 <Tabular format="faithhead" w="Milani" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CG<br/><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Devotion, hope, uprisings<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/good">Good</Link>, <Link to="/domain/healing">Healing</Link>, <Link to="/domain/liberation">Liberation</Link>, <Link to="/domain/protection">Protection</Link><br/><strong>Subdomains</strong> <Link to="/domain/chaos">Azata (Chaos)</Link>, <Link to="/domain/good">Azata (Good)</Link>, <Link to="/domain/defense">Defense</Link>, <Link to="/domain/freedom">Freedom</Link>, <Link to="/domain/purity">Purity</Link>, <Link to="/domain/restoration">Restoration</Link>, <Link to="/domain/revolution">Revolution</Link>, <Link to="/domain/riot">Riot</Link><br/><strong>Inquisitions</strong> <Link to="/inquisition/clandestine">Clandestine</Link>, <Link to="/inquisition/sedition">Sedition</Link>
+<Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Healing,Liberation,Protection" s="Azata (Chaos),Azata (Good),Defense,Freedom,Purity,Restoration,Revolution,Riot" />
+<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Devotion, hope, uprisings<br/><strong>Inquisitions</strong> <Link to="/inquisition/clandestinesedition">Clandestine,Sedition</Link>
 <strong>Favored Weapon</strong> <Link to="/eq-weapon/morningstar">Morningstar</Link><br/><strong>Symbol</strong> Rose on bloody street<br/><strong>Sacred Animal(s)</strong> Mouse<br/><strong>Sacred Color(s)</strong> Red, white</p>
 <h3 id="faith-milani-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Cheliax, Galt, Irrisen, Isger, Rahadoum<br/><strong>Nationality</strong> half-elf</p>
@@ -289,7 +289,8 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/pathfinder_93_forge_of_the_giant_god">Pathfinder #93: Forge of the Giant God pg. 70, 74-75</Link></p>
 <Tabular format="faithhead" w="Minderhal" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Creation, justice, giants, strength<br/><strong>Domains</strong> <Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/earth">Earth</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/strength">Strength</Link><br/><strong>Subdomains</strong> <Link to="/domain/construct">Construct</Link>, <Link to="/domain/evil">Devil (Evil)</Link>, <Link to="/domain/law">Devil (Law)</Link>, <Link to="/domain/ferocity">Ferocity</Link>, <Link to="/domain/metal">Metal</Link>, <Link to="/domain/petrification">Petrification</Link><sup><InnerLink showBacklink="backlink-faith-minderhal-ref-A-1" id="faith-minderhal-ref-A-1" data-hash-target to="faith-minderhal-A">1</InnerLink></sup>, <Link to="/domain/resolve">Resolve</Link>, <Link to="/domain/toil">Toil</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/warhammer">Warhammer</Link><br/><strong>Symbol</strong> Anvil on a cave floor in front of a triangular background with a moon, a planet, and a star, respectively, at the corners<br/><strong>Sacred Animal(s)</strong> Cave bear<br/><strong>Sacred Color(s)</strong> Brown, gray</p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Artifice,Earth,Evil,Law,Strength" s="Construct,Devil (Evil),Devil (Law),Ferocity,Metal,Petrification&#42;,Resolve,Toil" />
+<p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Creation, justice, giants, strength<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/warhammer">Warhammer</Link><br/><strong>Symbol</strong> Anvil on a cave floor in front of a triangular background with a moon, a planet, and a star, respectively, at the corners<br/><strong>Sacred Animal(s)</strong> Cave bear<br/><strong>Sacred Color(s)</strong> Brown, gray</p>
 <h2 id="faith-minderhal-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
 <blockquote>
 <p>Spend an hour working a piece of stone into a tool, a vurra, a weapon, or a stone that is destined to be engraved as part of Minderhal's holy text using only your hands or a tool that uses only your own strength and skill (rather than something that requires another person such as a long saw or a machine such as a mill). Recite relevant passages from One Hundred Sacred Stones while you craft this object. Gain a +1 profane bonus on Strength checks and on attack rolls with thrown weapons.</p>
@@ -337,25 +338,16 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 </ul>
 </blockquote>
 <h2 id="faith-minderhal-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_93_forge_of_the_giant_god">Pathfinder #93: Forge of the Giant God pg. 71</Link><br/>Also known as the Lord of Giants, the Maker, or (more formally) He Who Makes and Unmakes, Minderhal treasures his worshipers as if he had crafted them out of raw stone with his own hands. He is filled with contempt toward those who have turned their backs on him, like a master sculptor condemning a journeyman who dared strike out on her own without his explicit blessing. Communications with his faithful are slow and ponderous; each word is assigned great weight and laden with context about the past and the future.</p>
-</blockquote>
 <p>Minderhal instructs his followers with well-worn adages, wise parables, and poignant philosophical questions that can be answered only after long introspection. Faith, history, knowledge, and works of skilled craftsmanship are respected. Superiors and existing practices should not be challenged; if there is a conflict, it is better to exile yourself with dignity than to shame yourself and your tribe by violating a taboo or disputing a tradition.</p>
 <p>Minderhal's stone giant worshipers prefer to portray him as a bearded, strong, and wise elder giant, carving his image in soft stone to capture his strength and the nuances of his power. At the height of his popularity, he was depicted either as a powerful crafter and builder or as a raging, rocky colossus. Evil tribes tend to show him with narrowed eyes, clenched hands, and a frowning mouth, representing his scrutiny, swift discipline, and admonishments.</p>
-<section data-footnotes>
-<h3 id="faith-minderhal-label">Footnotes</h3>
-<ol>
-<li id="faith-minderhal-A">
-<p>Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait. <InnerLink id="backlink-faith-minderhal-ref-A-1" data-hash-target to="faith-minderhal-ref-A-1" aria-label="Back to reference A-1">↩</InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _mneoc = {hasJL:true,title: "Mneoc", jsx: <><div className="jumpList" id="faith-mneoc-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-mneoc-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-mneoc-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Mneoc</div><div className="sub">Grandfather Scab</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Tabular format="faithhead" w="Mneoc" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NE<br/><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Aging pains, organ failure, senility<br/><strong>Domains</strong> <Link to="/domain/death">Death</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/liberation">Liberation</Link>, <Link to="/domain/rune">Rune</Link><br/><strong>Subdomains</strong> <Link to="/domain/daemon">Daemon</Link>, <Link to="/domain/fear">Fear</Link>, <Link to="/domain/isolation">Isolation</Link>, <Link to="/domain/undead">Undead</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">Dagger</Link><br/><strong>Symbol</strong> Cracked mirror<br/><strong>Sacred Animal(s)</strong> Vulture<br/><strong>Sacred Color(s)</strong> Gray, white</p>
+<Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Liberation,Rune" s="Daemon,Fear,Isolation,Undead" />
+<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Aging pains, organ failure, senility<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">Dagger</Link><br/><strong>Symbol</strong> Cracked mirror<br/><strong>Sacred Animal(s)</strong> Vulture<br/><strong>Sacred Color(s)</strong> Gray, white</p>
 <h2 id="faith-mneoc-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Trick an elderly creature into believing it has forgotten something. Gain a +4 profane bonus on saving throws against disease and effects related to memory.</p>
@@ -374,7 +366,8 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 68</Link></p>
 <Tabular format="faithhead" w="Moloch" m="Moloch" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Archdevils<br/><strong>Areas of Concern</strong> Fire, obedience, war<br/><strong>Domains</strong> <Link to="/domain/evil">Evil</Link>, <Link to="/domain/fire">Fire</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/war">War</Link><br/><strong>Subdomains</strong> <Link to="/domain/ash">Ash</Link>, <Link to="/domain/evil">Devil (Evil)</Link>, <Link to="/domain/law">Devil (Law)</Link>, <Link to="/domain/smoke">Smoke</Link>, <Link to="/domain/tactics">Tactics</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/whip">Whip</Link><br/><strong>Symbol</strong> Bull's head with flame<br/><strong>Sacred Animal(s)</strong> Bull<br/><strong>Sacred Color(s)</strong> Orange, yellow</p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Fire,Law,War" s="Ash,Devil (Evil),Devil (Law),Smoke,Tactics" />
+<p><strong>Pantheon</strong> Archdevils<br/><strong>Areas of Concern</strong> Fire, obedience, war<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/whip">Whip</Link><br/><strong>Symbol</strong> Bull's head with flame<br/><strong>Sacred Animal(s)</strong> Bull<br/><strong>Sacred Color(s)</strong> Orange, yellow</p>
 <h2 id="faith-moloch-deificfiendish-obedience" data-hash-target>Deific/Fiendish Obedience</h2>
 <blockquote>
 <p>Heat an iron bar, tool, or weapon in an open flame while speaking prayers to Moloch. At the end of this time, snuff the fire with your hand or let the fire burn your flesh before extinguishing it (taking 1 point of fire damage). You gain a +4 profane bonus on saving throws against fire effects.</p>
@@ -452,20 +445,19 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 73</Link></p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/monster/phantom_armor_guardian">Phantom Armor (Guardian)</Link> - LE</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/levaloch">Warmonger Devil (Levaloch)</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/warmonger_devil_levaloch">Warmonger Devil (Levaloch)</Link></li>
 <li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/tophet">Tophet</Link></li>
 </ul>
 </blockquote>
 <h2 id="faith-moloch-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 80</Link><br/>Moloch is an embodiment of the most devastating, inhuman aspects of war - a creature of fearsome spiked armor encrusted with the blood of countless opponents. His helm is shaped like a powerful bull skull bearing a pair of bladed horns. Upon his chest he wears the severed wings of the angel Imopheil, who once sought to harrow Hell, and upon his mighty arms clawed gauntlets. He exerts the strength of a titan to heft the thorned sword Ramithaine and the wicked battleaxe Goreletch. He never removes his armor, and on the rare occasions when it becomes damaged, nothing can be seen beneath but flames and the suggestion of fire-charred bones.</p>
-</blockquote>
 </>};
 const _monad = {hasJL:true,title: "Monad", jsx: <><div className="jumpList" id="faith-monad-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-monad-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-monad-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-monad-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Monad</div><div className="sub">The Condition of All</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 11</Link></p>
 <Tabular format="faithhead" w="Monad" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Aeon<br/><strong>Areas of Concern</strong> Creation, the infinite, and truth<br/><strong>Domains</strong> <Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/void">Void</Link><br/><strong>Subdomains</strong> N/A<br/><strong>Favored Weapon</strong> <Link to="/rule/unarmed_strike">Unarmed strike</Link><br/><strong>Symbol</strong> Spiral galaxy</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Artifice,Darkness,Knowledge,Void" />
+<p><strong>Pantheon</strong> Aeon<br/><strong>Areas of Concern</strong> Creation, the infinite, and truth<br/><strong>Favored Weapon</strong> <Link to="/rule/unarmed_strike">Unarmed strike</Link><br/><strong>Symbol</strong> Spiral galaxy</p>
 <h2 id="faith-monad-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Spend 30 minutes in meditation, clearing your mind of needs and prejudices. Then briefly wander and observe your surroundings, seeking a source of excess, accomplishment, or emptiness. Spend at least 30 minutes counteracting that phenomenon in some way, such as by creating something where nothing exists, providing comfort to a morose stranger, or thinning the excess population of ants in a field. Upon completing this obedience, choose two Knowledge skills; you gain a +4 sacred or profane bonus on checks with those skills.</p>
@@ -493,7 +485,8 @@ const _mordiggian = {hasJL:true,title: "Mordiggian", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 69</Link></p>
 <Tabular format="faithhead" w="Mordiggian" m="Mordiggian" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Darkness, ghouls, voices of the dead<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/death">Death</Link>, <Link to="/domain/evil">Evil</Link><br/><strong>Subdomains</strong> <Link to="/domain/entropy">Entropy</Link>, <Link to="/domain/loss">Loss</Link>, <Link to="/domain/night">Night</Link>, <Link to="/domain/undead">Undead</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/scimitar">Scimitar</Link><br/><strong>Symbol</strong> Bloody fangs surrounded by darkness</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Death,Evil" s="Entropy,Loss,Night,Undead" />
+<p><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Darkness, ghouls, voices of the dead<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/scimitar">Scimitar</Link><br/><strong>Symbol</strong> Bloody fangs surrounded by darkness</p>
 <h2 id="faith-mordiggian-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-mordiggian-feats">Feats</h3>
@@ -518,7 +511,8 @@ const _morrobahn = {hasJL:true,title: "Morrobahn", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 120</Link></p>
 <Tabular format="faithhead" w="Morrobahn" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Kyton Demagogues<br/><strong>Areas of Concern</strong> Invasiveness, proliferation, redundancy<br/><strong>Domains</strong> <Link to="/domain/animal">Animal</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/travel">Travel</Link><br/><strong>Subdomains</strong> <Link to="/domain/exploration">Exploration</Link>, <Link to="/domain/fear">Fear</Link>, <Link to="/domain/feather">Feather</Link>, <Link to="/domain/fur">Fur</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/heavy_flail">Heavy flail</Link></p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Travel" s="Exploration,Fear,Feather,Fur" />
+<p><strong>Pantheon</strong> Kyton Demagogues<br/><strong>Areas of Concern</strong> Invasiveness, proliferation, redundancy<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/heavy_flail">Heavy flail</Link></p>
 <h2 id="faith-morrobahn-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Find two similar creatures of any type (animals, insects, people, etc.) and make them fight to the death. Gain a +2 profane bonus to your CMD.</p>
@@ -537,7 +531,8 @@ const _mother_vulture = {hasJL:true,title: "Mother Vulture", jsx: <><div classNa
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 12</Link></p>
 <Tabular format="faithhead" w="Mother Vulture~Mother%20Vulture" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Consumption, renewal, and transformation<br/><strong>Domains</strong> <Link to="/domain/animal">Animal</Link>, <Link to="/domain/destruction">Destruction</Link>, <Link to="/domain/healing">Healing</Link>, <Link to="/domain/repose">Repose</Link><br/><strong>Subdomains</strong> N/A<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/sickle">Sickle</Link><br/><strong>Symbol</strong> Two crossed diagonal lines with an empty circle above and a filled circle below</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Animal,Destruction,Healing,Repose" />
+<p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Consumption, renewal, and transformation<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/sickle">Sickle</Link><br/><strong>Symbol</strong> Two crossed diagonal lines with an empty circle above and a filled circle below</p>
 <h2 id="faith-mother_vulture-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Consume the flesh or blood of your own people and reflect on the pain and death required to grant strength and life; if this is your own flesh or blood, the process deals 1d6 points of damage. Gain a +4 insight bonus against effects that would cause you to become sickened or nauseated. You can survive by eating rotting and diseased food with no ill effect.</p>
@@ -565,7 +560,8 @@ const _mrtyu = {hasJL:true,title: "Mrtyu", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 12</Link></p>
 <Tabular format="faithhead" w="Mrtyu" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Poetry, trauma, and war<br/><strong>Domains</strong> <Link to="/domain/charm">Charm</Link>, <Link to="/domain/death">Death</Link>, <Link to="/domain/repose">Repose</Link>, <Link to="/domain/war">War</Link><br/><strong>Subdomains</strong> N/A<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/greatsword">Greatsword</Link><br/><strong>Symbol</strong> A circle with five curved lines extending from it</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Charm,Death,Repose,War" />
+<p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Poetry, trauma, and war<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/greatsword">Greatsword</Link><br/><strong>Symbol</strong> A circle with five curved lines extending from it</p>
 <h2 id="faith-mrtyu-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Hear confessions of the dying or spend at least 1 hour burying the dead after a battle. If there are no dying or dead people in the area, spend the hour uttering prayers for the last dead person you encountered. Gain a +4 insight bonus on saving throws against spells that affect multiple creatures.</p>
@@ -593,7 +589,8 @@ const _murnath = {hasJL:true,title: "Murnath", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Tabular format="faithhead" w="Murnath" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Nascent Demon Lords<br/><strong>Areas of Concern</strong> Rats, sewers<br/><strong>Domains</strong> <Link to="/domain/animal">Animal</Link>, <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/earth">Earth</Link>, <Link to="/domain/evil">Evil</Link><br/><strong>Subdomains</strong> <Link to="/domain/caves">Caves</Link>, <Link to="/domain/chaos">Demon (Chaos)</Link>, <Link to="/domain/evil">Demon (Evil)</Link>, <Link to="/domain/fur">Fur</Link>, <Link to="/domain/metal">Metal</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/short_sword">Short sword</Link><br/><strong>Symbol</strong> Horned rat with long tail<br/><strong>Sacred Animal(s)</strong> Rat<br/><strong>Sacred Color(s)</strong> Brown, gray</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Earth,Evil" s="Caves,Demon (Chaos),Demon (Evil),Fur,Metal" />
+<p><strong>Pantheon</strong> Nascent Demon Lords<br/><strong>Areas of Concern</strong> Rats, sewers<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/short_sword">Short sword</Link><br/><strong>Symbol</strong> Horned rat with long tail<br/><strong>Sacred Animal(s)</strong> Rat<br/><strong>Sacred Color(s)</strong> Brown, gray</p>
 <h2 id="faith-murnath-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Meditate while floating in sewage or similar filth. Gain a +4 profane bonus on saves against disease.</p>
@@ -618,7 +615,8 @@ const _muronna = {hasJL:true,title: "Muronna", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Tabular format="faithhead" w="Muronna" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NE<br/><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Eclipses, sunsets, unseen things<br/><strong>Domains</strong> <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/sun">Sun</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/day">Day</Link>, <Link to="/domain/deception">Deception</Link>, <Link to="/domain/night">Night</Link>, <Link to="/domain/thievery">Thievery</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/kusarigama">Kusarigama</Link></p>
+<Tabular format="faithdata" a="NE" g="Unknown" d="Darkness,Evil,Sun,Trickery" s="Day,Deception,Night,Thievery" />
+<p><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Eclipses, sunsets, unseen things<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/kusarigama">Kusarigama</Link></p>
 <h2 id="faith-muronna-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>While blindfolded, turn your back to the setting sun and concentrate on what the world might be like should the sun fail to rise the next day. Gain a +4 profane bonus on saving throws against blindness and vision-based effects.</p>
@@ -637,7 +635,8 @@ const _mursha = {hasJL:true,title: "Mursha", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
 <Tabular format="faithhead" w="Mursha" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Rakshasa Immortals<br/><strong>Areas of Concern</strong> N/A<br/><strong>Domains</strong> <Link to="/domain/animal">Animal</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/deception">Deception</Link>, <Link to="/domain/fear">Fear</Link>, <Link to="/domain/fur">Fur</Link>, <Link to="/domain/tyranny">Tyranny</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/kukri">Kukri</Link></p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" />
+<p><strong>Pantheon</strong> Rakshasa Immortals<br/><strong>Areas of Concern</strong> N/A<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/kukri">Kukri</Link></p>
 <h2 id="faith-mursha-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Howl prayers to Mursha and pay homage to each of his mighty heads. Gain a +4 profane bonus on saving throws against effects from summoned creatures.</p>
@@ -656,7 +655,8 @@ const _myr = {hasJL:true,title: "Myr", jsx: <><div className="jumpList" id="fait
 <p><strong>Sources</strong> <Link to="/source/pathfinder_123_the_flooded_cathedral">Pathfinder #123: The Flooded Cathedral pg. 71</Link></p>
 <Tabular format="faithhead" w="Myr" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LG<br/><strong>Pantheon</strong> Azlanti Pantheon<br/><strong>Areas of Concern</strong> Charity, lineage, and physical perfection<br/><strong>Domains</strong> <Link to="/domain/glory">Glory</Link>, <Link to="/domain/good">Good</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/nobility">Nobility</Link>, <Link to="/domain/strength">Strength</Link><br/><strong>Subdomains</strong> <Link to="/domain/ancestors">Ancestors</Link>, <Link to="/domain/good">Archon (Good)</Link>, <Link to="/domain/law">Archon (Law)</Link>, <Link to="/domain/heroism">Heroism</Link>, <Link to="/domain/honor">Honor</Link>, <Link to="/domain/leadership">Leadership</Link>, <Link to="/domain/resolve">Resolve</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/longsword">Longsword</Link><br/><strong>Symbol</strong> Branching tree and its roots</p>
+<Tabular format="faithdata" a="LG" g="Unknown" d="Glory,Good,Law,Nobility,Strength" s="Ancestors,Archon (Good),Archon (Law),Heroism,Honor,Leadership,Resolve" />
+<p><strong>Pantheon</strong> Azlanti Pantheon<br/><strong>Areas of Concern</strong> Charity, lineage, and physical perfection<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/longsword">Longsword</Link><br/><strong>Symbol</strong> Branching tree and its roots</p>
 <h2 id="faith-myr-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-myr-traits">Traits</h3>
@@ -674,7 +674,8 @@ const _naderi = {hasJL:true,title: "Naderi", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 77</Link></p>
 <Tabular format="faithhead" w="Naderi" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Drowning, romantic tragedy, suicide<br/><strong>Domains</strong> <Link to="/domain/charm">Charm</Link>, <Link to="/domain/nobility">Nobility</Link>, <Link to="/domain/repose">Repose</Link>, <Link to="/domain/water">Water</Link><br/><strong>Subdomains</strong> <Link to="/domain/love">Love</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/martyr">Martyr</Link>, <Link to="/domain/souls">Souls</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">Dagger</Link><br/><strong>Symbol</strong> Ornate golden dagger<br/><strong>Sacred Animal(s)</strong> Swan<br/><strong>Sacred Color(s)</strong> Blue, red</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Charm,Nobility,Repose,Water" s="Love,Lust,Martyr,Souls" />
+<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Drowning, romantic tragedy, suicide<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">Dagger</Link><br/><strong>Symbol</strong> Ornate golden dagger<br/><strong>Sacred Animal(s)</strong> Swan<br/><strong>Sacred Color(s)</strong> Blue, red</p>
 <h3 id="faith-naderi-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Galt, Nidal, Taldor, Qadira, Ustalav<br/><strong>Nationality</strong> Taldan</p>
 <h2 id="faith-naderi-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
@@ -730,7 +731,8 @@ const _nalinivati = {hasJL:true,title: "Nalinivati", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Tabular format="faithhead" w="Nalinivati" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Fertility, nagaji, snakes, sorcery<br/><strong>Domains</strong> <Link to="/domain/charm">Charm</Link>, <Link to="/domain/magic">Magic</Link>, <Link to="/domain/nobility">Nobility</Link>, <Link to="/domain/rune">Rune</Link>, <Link to="/domain/scalykind">Scalykind</Link><br/><strong>Subdomains</strong> <Link to="/domain/arcane">Arcane</Link>, <Link to="/domain/aristocracy">Aristocracy</Link>, <Link to="/domain/captivation">Captivation</Link><sup><InnerLink showBacklink="backlink-faith-nalinivati-ref-A-1" id="faith-nalinivati-ref-A-1" data-hash-target to="faith-nalinivati-A">1</InnerLink></sup>, <Link to="/domain/divine">Divine</Link>, <Link to="/domain/leadership">Leadership</Link>, <Link to="/domain/love">Love</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/rites">Rites</Link><sup><InnerLink showBacklink="backlink-faith-nalinivati-ref-A-2" id="faith-nalinivati-ref-A-2" data-hash-target to="faith-nalinivati-A">1</InnerLink></sup>, <Link to="/domain/wards">Wards</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/urumi">Urumi</Link><br/><strong>Symbol</strong> Snake coiled in a lotus flower<br/><strong>Sacred Animal(s)</strong> Snake</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Charm,Magic,Nobility,Rune,Scalykind" s="Arcane,Aristocracy,Captivation&#42;,Divine,Leadership,Love,Lust,Rites&#42;,Wards" />
+<p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Fertility, nagaji, snakes, sorcery<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/urumi">Urumi</Link><br/><strong>Symbol</strong> Snake coiled in a lotus flower<br/><strong>Sacred Animal(s)</strong> Snake</p>
 <h3 id="faith-nalinivati-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Dtang Ma, Nagajor, Xa Hoi, Xidao<br/><strong>Nationality</strong> Naga</p>
 <h2 id="faith-nalinivati-follower-options" data-hash-target>Follower Options</h2>
@@ -744,20 +746,13 @@ const _nalinivati = {hasJL:true,title: "Nalinivati", jsx: <><div className="jump
 </blockquote>
 <h2 id="faith-nalinivati-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 61</Link><br/>Nalinivati was the legendary first queen of Nagajor, who gave birth to the varied <Link to="/family/naga">naga</Link> races in ages past. A powerful sorceress, Nalinivati used her own sorcery to ascend to godhood. Called the Queen of Nagas, Nalinivati is the goddess of sorcery and snakes, and is the patron goddess of the nagaji. Also known as the Serpent's Kiss, Nalinivati is a goddess of fertility as well, and has been romantically linked with <Link to="/faith/daikitsu">Daikitsu</Link>, though the two goddesses neither confirm nor deny the rumors. Her worship is most widespread in Nagajor, but sorcerers, nagas, smitten lovers, and snake cults throughout Tian Xia venerate her. Nalinivati appears as an immense naga with brilliantly colored hair and scales. She is often depicted in art as emerging from an egg, or as guarding a clutch of eggs.</p>
-<section data-footnotes>
-<h3 id="faith-nalinivati-label">Footnotes</h3>
-<ol>
-<li id="faith-nalinivati-A">
-<p>Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait. <InnerLink id="backlink-faith-nalinivati-ref-A-1" data-hash-target to="faith-nalinivati-ref-A-1" aria-label="Back to reference A-1">↩</InnerLink> <InnerLink id="backlink-faith-nalinivati-ref-A-2" data-hash-target to="faith-nalinivati-ref-A-2" aria-label="Back to reference A-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _nalmungder = {hasJL:true,title: "Nalmungder", jsx: <><div className="jumpList" id="faith-nalmungder-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nalmungder-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-nalmungder-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nalmungder</div><div className="sub">He Who Waits Below the Stairs</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Tabular format="faithhead" w="Nalmungder" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NE<br/><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Basements, closets, delusions of safety<br/><strong>Domains</strong> <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/earth">Earth</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/caves">Caves</Link>, <Link to="/domain/daemon">Daemon</Link>, <Link to="/domain/deception">Deception</Link>, <Link to="/domain/loss">Loss</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/sickle">Sickle</Link><br/><strong>Symbol</strong> Stairs down into darkness<br/><strong>Sacred Animal(s)</strong> Spider<br/><strong>Sacred Color(s)</strong> Black, brown</p>
+<Tabular format="faithdata" a="NE" g="Unknown" d="Darkness,Earth,Evil,Trickery" s="Caves,Daemon,Deception,Loss" />
+<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Basements, closets, delusions of safety<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/sickle">Sickle</Link><br/><strong>Symbol</strong> Stairs down into darkness<br/><strong>Sacred Animal(s)</strong> Spider<br/><strong>Sacred Color(s)</strong> Black, brown</p>
 <h2 id="faith-nalmungder-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Meditate in a basement or cellar (preferably one that does not belong to you). Gain a +4 profane bonus on all saving throws attempted while in complete darkness.</p>
@@ -776,7 +771,8 @@ const _nameless = {hasJL:true,title: "Nameless", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Tabular format="faithhead" w="Nameless" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Sahkil Tormentors<br/><strong>Areas of Concern</strong> Delusions of authority, doubt, torment<br/><strong>Domains</strong> <Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/nobility">Nobility</Link>, <Link to="/domain/strength">Strength</Link><br/><strong>Subdomains</strong> <Link to="/domain/sahkil">Sahkil</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/longsword">Longsword</Link></p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Artifice,Evil,Nobility,Strength" s="Sahkil" />
+<p><strong>Pantheon</strong> Sahkil Tormentors<br/><strong>Areas of Concern</strong> Delusions of authority, doubt, torment<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/longsword">Longsword</Link></p>
 <h2 id="faith-nameless-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Erase evidence of your deeds or compel a sentient creature to act against its own interests for your benefit. Gain a +2 profane bonus on Will saving throws.</p>
@@ -794,7 +790,8 @@ const _narakaas = {hasJL:true,title: "Narakaas", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 13</Link></p>
 <Tabular format="faithhead" w="Narakaas" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Atonement, difficult choices, and pain<br/><strong>Domains</strong> <Link to="/domain/death">Death</Link>, <Link to="/domain/magic">Magic</Link>, <Link to="/domain/repose">Repose</Link>, <Link to="/domain/rune">Rune</Link><br/><strong>Subdomains</strong> N/A<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/greataxe">Greataxe</Link><br/><strong>Symbol</strong> A vertical line intersected by two diagonal lines and capped with a circle</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Death,Magic,Repose,Rune" />
+<p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Atonement, difficult choices, and pain<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/greataxe">Greataxe</Link><br/><strong>Symbol</strong> A vertical line intersected by two diagonal lines and capped with a circle</p>
 <h2 id="faith-narakaas-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Flagellate yourself while reflecting on your personal failings or harm you have done to others, dealing 1d6 points of damage to yourself. You gain DR 2/-. If the damage you took from this obedience is healed, this damage reduction immediately ends.</p>
@@ -822,7 +819,8 @@ const _narriseminek = {hasJL:true,title: "Narriseminek", jsx: <><div className="
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 14</Link></p>
 <Tabular format="faithhead" w="Narriseminek" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CN<br/><strong>Pantheon</strong> Protean Lord<br/><strong>Areas of Concern</strong> Ascendance, keketars, and revelations<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/liberation">Liberation</Link>, <Link to="/domain/madness">Madness</Link><br/><strong>Subdomains</strong> N/A<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/handaxe">Handaxe</Link><br/><strong>Symbol</strong> Imentesh head wreathed in a circle of flame</p>
+<Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Knowledge,Liberation,Madness" />
+<p><strong>Pantheon</strong> Protean Lord<br/><strong>Areas of Concern</strong> Ascendance, keketars, and revelations<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/handaxe">Handaxe</Link><br/><strong>Symbol</strong> Imentesh head wreathed in a circle of flame</p>
 <h2 id="faith-narriseminek-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Surround yourself in a burning circle of flames at least 5 feet out from where you stand, chanting prayers until the flames burn down to coals or smoke from any source harms you. Gain a +4 sacred bonus on saves against fire-based spells and attacks.</p>
@@ -850,7 +848,8 @@ const _nataka = {hasJL:true,title: "Nataka", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Tabular format="faithhead" w="Nataka" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NE<br/><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Drought, forest fires, perfume<br/><strong>Domains</strong> <Link to="/domain/destruction">Destruction</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/fire">Fire</Link>, <Link to="/domain/weather">Weather</Link><br/><strong>Subdomains</strong> <Link to="/domain/arson">Arson</Link>, <Link to="/domain/catastrophe">Catastrophe</Link>, <Link to="/domain/seasons">Seasons</Link>, <Link to="/domain/smoke">Smoke</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/scimitar">Scimitar</Link></p>
+<Tabular format="faithdata" a="NE" g="Unknown" d="Destruction,Evil,Fire,Weather" s="Arson,Catastrophe,Seasons,Smoke" />
+<p><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Drought, forest fires, perfume<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/scimitar">Scimitar</Link></p>
 <h2 id="faith-nataka-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Meditate within a ring of fire while periodically casting incense into the flames. Gain a +4 profane bonus on saves against fire effects.</p>
@@ -869,7 +868,8 @@ const _neith = {hasJL:true,title: "Neith", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/pathfinder_80_empty_graves">Pathfinder #80: Empty Graves pg. 65</Link></p>
 <Tabular format="faithhead" w="Neith" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NG<br/><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Hunting, war, weaving<br/><strong>Domains</strong> <Link to="/domain/animal">Animal</Link>, <Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/good">Good</Link>, <Link to="/domain/war">War</Link>, <Link to="/domain/water">Water</Link><br/><strong>Subdomains</strong> <Link to="/domain/agathion">Agathion</Link>, <Link to="/domain/construct">Construct</Link>, <Link to="/domain/feather">Feather</Link>, <Link to="/domain/fur">Fur</Link>, <Link to="/domain/oceans">Oceans</Link>, <Link to="/domain/tactics">Tactics</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/shortbow">Shortbow</Link><br/><strong>Symbol</strong> A shield and two crossed arrows<br/><strong>Sacred Animal(s)</strong> Bee</p>
+<Tabular format="faithdata" a="NG" g="Unknown" d="Animal,Artifice,Good,War,Water" s="Agathion,Construct,Feather,Fur,Oceans,Tactics" />
+<p><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Hunting, war, weaving<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/shortbow">Shortbow</Link><br/><strong>Symbol</strong> A shield and two crossed arrows<br/><strong>Sacred Animal(s)</strong> Bee</p>
 <h2 id="faith-neith-description" data-hash-target>Description</h2>
 <p>Neith is a goddess of war and hunting, but also of domestic arts such as weaving. She stands guard over the bodies of fallen soldiers and is responsible for teaching humanity how to make the weapons of war. From her loom, she also weaves bandages and shrouds for wounded or slain warriors, and in this aspect she is venerated as a funerary goddess. Neith is the protector of the stomach, and guards the canopic jar that holds this organ. A divinity of creation, Neith is said to weave the world on her loom every day, though <Link to="/faith/ptah">Ptah</Link> and <Link to="/faith/ra">Ra</Link> are more usually venerated as creators.</p>
 <p>Neith is also a water deity, and as <Link to="/faith/wadjet">Wadjet</Link> is the embodiment of the River Sphinx, Neith is goddess of the oceans that surround Osirion. While on a long hunt in the desert, Neith encountered <Link to="/faith/set">Set</Link>, and their liaison resulted in the birth of a son, the crocodile god <Link to="/faith/sobek">Sobek</Link>. Neith is respected for her wisdom, and on many occasions has served as a mediator between <Link to="/faith/horus">Horus</Link> and Set. Neith appears as a woman wearing a red deshret crown. She is occasionally depicted wearing armor, and always carries a bow and arrows.</p>
@@ -879,7 +879,8 @@ const _nephthys = {hasJL:true,title: "Nephthys", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/pathfinder_80_empty_graves">Pathfinder #80: Empty Graves pg. 71</Link></p>
 <Tabular format="faithhead" w="Nephthys" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CN<br/><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Mourning, night, protection of the dead<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/charm">Charm</Link>, <Link to="/domain/community">Community</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/protection">Protection</Link><br/><strong>Subdomains</strong> <Link to="/domain/cooperation">Cooperation</Link>, <Link to="/domain/defense">Defense</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/night">Night</Link>, <Link to="/domain/protean">Protean</Link>, <Link to="/domain/purity">Purity</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_mace">Light mace</Link><br/><strong>Symbol</strong> A basket atop a palace<br/><strong>Sacred Animal(s)</strong> Kite</p>
+<Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Charm,Community,Darkness,Protection" s="Cooperation,Defense,Lust,Night,Protean,Purity" />
+<p><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Mourning, night, protection of the dead<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_mace">Light mace</Link><br/><strong>Symbol</strong> A basket atop a palace<br/><strong>Sacred Animal(s)</strong> Kite</p>
 <h2 id="faith-nephthys-description" data-hash-target>Description</h2>
 <p>The ancient Osirians placed great importance on the safety of their deceased loved ones, and Nephthys was a funerary deity who protected the dead and mourned their loss. In particular, Nephthys is the guardian of the lungs and the canopic jar that contains them. As her husband and brother <Link to="/faith/set">Set</Link> is the god of darkness and deserts, Nephthys is the goddess of night and the edge of the desert, the border between civilization and wilderness.</p>
 <p>Nephthys is the sister of <Link to="/faith/isis">Isis</Link> and <Link to="/faith/osiris">Osiris</Link> and the sister-wife of Set. Following Osiris's murder at the hands of Set, Nephthys grieved along with Isis, and helped her sister gather the scattered pieces of Osiris's dismembered body. She also nursed and protected the young <Link to="/faith/horus">Horus</Link>. Although she is Set's wife, Nephthys does not normally support her husband, instead siding with Isis and Osiris in most conflicts. Having conceived no children with Set, Nephthys plied Osiris with wine and seduced him, later giving birth to a son, <Link to="/faith/anubis">Anubis</Link>. Nephthys appears as a woman with winged arms wearing a headdress in the shape of a basket atop a tower - a representation of the hieroglyphic symbol of her name, and also her holy symbol.</p>
@@ -889,7 +890,8 @@ const _nergal = {hasJL:true,title: "Nergal", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Tabular format="faithhead" w="Nergal" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Atrocity, pestilence, war<br/><strong>Domains</strong> <Link to="/domain/death">Death</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/war">War</Link><br/><strong>Subdomains</strong> <Link to="/domain/blood">Blood</Link>, <Link to="/domain/evil">Devil (Evil)</Link>, <Link to="/domain/law">Devil (Law)</Link>, <Link to="/domain/murder">Murder</Link>, <Link to="/domain/venom">Venom</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/spiked_chain">Spiked chain</Link><br/><strong>Symbol</strong> Sun rising over battlefield<br/><strong>Sacred Animal(s)</strong> Jackal<br/><strong>Sacred Color(s)</strong> Black, tan</p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,War" s="Blood,Devil (Evil),Devil (Law),Murder,Venom" />
+<p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Atrocity, pestilence, war<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/spiked_chain">Spiked chain</Link><br/><strong>Symbol</strong> Sun rising over battlefield<br/><strong>Sacred Animal(s)</strong> Jackal<br/><strong>Sacred Color(s)</strong> Black, tan</p>
 <h2 id="faith-nergal-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Mix volatile chemicals together, smash them at your feet, and pray. Gain a +4 profane bonus on saving throws against disease and poisons.</p>
@@ -915,7 +917,8 @@ const _neshen = {hasJL:true,title: "Neshen", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Tabular format="faithhead" w="Neshen" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LG<br/><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Penitence, repentance, suffering<br/><strong>Domains</strong> <Link to="/domain/good">Good</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/liberation">Liberation</Link>, <Link to="/domain/strength">Strength</Link><br/><strong>Subdomains</strong> <Link to="/domain/good">Archon (Good)</Link>, <Link to="/domain/law">Archon (Law)</Link>, <Link to="/domain/freedom">Freedom</Link>, <Link to="/domain/judgment">Judgment</Link>, <Link to="/domain/resolve">Resolve</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/ranseur">Ranseur</Link><br/><strong>Symbol</strong> Coiled steel lash<br/><strong>Sacred Animal(s)</strong> Ram<br/><strong>Sacred Color(s)</strong> Iron gray, red</p>
+<Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Liberation,Strength" s="Archon (Good),Archon (Law),Freedom,Judgment,Resolve" />
+<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Penitence, repentance, suffering<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/ranseur">Ranseur</Link><br/><strong>Symbol</strong> Coiled steel lash<br/><strong>Sacred Animal(s)</strong> Ram<br/><strong>Sacred Color(s)</strong> Iron gray, red</p>
 <h2 id="faith-neshen-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-neshen-feats">Feats</h3>
@@ -934,7 +937,8 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 100</Link></p>
 <Tabular format="faithhead" w="Nethys" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Core Deities<br/><strong>Other Pantheons</strong> Ascended Pantheon, Elven Deities, Gnomish Deities, Kobold Deities<br/><strong>Areas of Concern</strong> Magic<br/><strong>Domains</strong> <Link to="/domain/destruction">Destruction</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/magic">Magic</Link>, <Link to="/domain/protection">Protection</Link>, <Link to="/domain/rune">Rune</Link><br/><strong>Subdomains</strong> <Link to="/domain/aeon">Aeon</Link>, <Link to="/domain/arcane">Arcane</Link>, <Link to="/domain/catastrophe">Catastrophe</Link>, <Link to="/domain/defense">Defense</Link>, <Link to="/domain/divine">Divine</Link>, <Link to="/domain/knowledge">Education (Knowledge)</Link>, <Link to="/domain/rites">Rites</Link><sup><InnerLink showBacklink="backlink-faith-nethys-ref-A-1" id="faith-nethys-ref-A-1" data-hash-target to="faith-nethys-A">1</InnerLink></sup>, <Link to="/domain/solitude">Solitude</Link>, <Link to="/domain/thought">Thought</Link>, <Link to="/domain/wards">Wards</Link><br/><strong>Inquisitions</strong> <Link to="/inquisition/clandestine">Clandestine</Link>, <Link to="/inquisition/fate">Fate</Link>, <Link to="/inquisition/heresy">Heresy</Link>, <Link to="/inquisition/possession">Possession</Link>, <Link to="/inquisition/sedition">Sedition</Link>, <Link to="/inquisition/zeal">Zeal</Link><br/><strong>Realm</strong> Ahkanefti, Maelstrom<br/><strong>Allies</strong> none<br/><strong>Enemies</strong> none<br/><strong>Temples</strong> cathedrals, libraries, towers<br/><strong>Holy Days</strong> Abjurant Day (traditional day for the testing of apprentices, November 8), Evoking Day (festival of fireworks and trading of spells, November 18), Transmutatum (day of reflection; November 28)<br/><strong>Minions</strong> <Link to="/family/aeon">aeons</Link>, elementals, <Link to="/family/sphinx">sphinxes</Link><br/><strong>Herald</strong> <Link to="/monster/arcanotheign">Arcanotheign</Link> (a feminine cloud of energy)<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/quarterstaff">Quarterstaff</Link><br/><strong>Symbol</strong> Two-toned mask<br/><strong>Sacred Animal(s)</strong> Zebra<br/><strong>Sacred Color(s)</strong> Black, white</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Destruction,Knowledge,Magic,Protection,Rune" s="Aeon,Arcane,Catastrophe,Defense,Divine,Education (Knowledge),Rites&#42;,Solitude,Thought,Wards" i="Clandestine,Fate,Heresy,Possession,Sedition,Zeal" />
+<p><strong>Pantheon</strong> Core Deities<br/><strong>Other Pantheons</strong> Ascended Pantheon, Elven Deities, Gnomish Deities, Kobold Deities<br/><strong>Areas of Concern</strong> Magic<br/><strong>Realm</strong> Ahkanefti, Maelstrom<br/><strong>Allies</strong> none<br/><strong>Enemies</strong> none<br/><strong>Temples</strong> cathedrals, libraries, towers<br/><strong>Holy Days</strong> Abjurant Day (traditional day for the testing of apprentices, November 8), Evoking Day (festival of fireworks and trading of spells, November 18), Transmutatum (day of reflection; November 28)<br/><strong>Minions</strong> <Link to="/family/aeon">aeons</Link>, elementals, <Link to="/family/sphinx">sphinxes</Link><br/><strong>Herald</strong> <Link to="/monster/arcanotheign">Arcanotheign</Link> (a feminine cloud of energy)<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/quarterstaff">Quarterstaff</Link><br/><strong>Symbol</strong> Two-toned mask<br/><strong>Sacred Animal(s)</strong> Zebra<br/><strong>Sacred Color(s)</strong> Black, white</p>
 <h3 id="faith-nethys-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Absalom, Geb, Katapesh, Kyonin, Nex, Numeria, Osirion, Thuvia<br/><strong>Nationality</strong> Garundi</p>
 <h2 id="faith-nethys-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
@@ -1051,8 +1055,8 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <h3 id="faith-nethys-unique-summon-rules">Unique Summon Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_41_the_thousand_fangs_below">Pathfinder #41: The Thousand Fangs Below pg. 73</Link></p>
 <ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/monster/blink_dog">Blink Dog</Link> <sup><InnerLink showBacklink="backlink-faith-nethys-ref-T-1" id="faith-nethys-ref-T-1" data-hash-target to="faith-nethys-T">2</InnerLink></sup></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/cloaker">Cloaker</Link> <sup><InnerLink showBacklink="backlink-faith-nethys-ref-T-2" id="faith-nethys-ref-T-2" data-hash-target to="faith-nethys-T">2</InnerLink></sup></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/monster/blink_dog">Blink Dog</Link> <sup><InnerLink showBacklink="backlink-faith-nethys-ref-T-1" id="faith-nethys-ref-T-1" data-hash-target to="faith-nethys-T">1</InnerLink></sup></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/cloaker">Cloaker</Link> <sup><InnerLink showBacklink="backlink-faith-nethys-ref-T-2" id="faith-nethys-ref-T-2" data-hash-target to="faith-nethys-T">1</InnerLink></sup></li>
 </ul>
 <h3 id="faith-nethys-other-rules">Other Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 107</Link></p>
@@ -1068,9 +1072,6 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <section data-footnotes>
 <h3 id="faith-nethys-label">Footnotes</h3>
 <ol>
-<li id="faith-nethys-A">
-<p>Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait. <InnerLink id="backlink-faith-nethys-ref-A-1" data-hash-target to="faith-nethys-ref-A-1" aria-label="Back to reference A-1">↩</InnerLink></p>
-</li>
 <li id="faith-nethys-T">
 <p>This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral. <InnerLink id="backlink-faith-nethys-ref-T-1" data-hash-target to="faith-nethys-ref-T-1" aria-label="Back to reference T-1">↩</InnerLink> <InnerLink id="backlink-faith-nethys-ref-T-2" data-hash-target to="faith-nethys-ref-T-2" aria-label="Back to reference T-2">↩<sup>2</sup></InnerLink></p>
 </li>
@@ -1081,7 +1082,8 @@ const _ng = {hasJL:true,title: "Ng", jsx: <><div className="jumpList" id="faith-
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 30</Link></p>
 <Tabular format="faithhead" w="Ng" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> <Link to="/rule/eldest">Eldest</Link><br/><strong>Areas of Concern</strong> Seasons, secrets, wanderers<br/><strong>Domains</strong> <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/magic">Magic</Link>, <Link to="/domain/travel">Travel</Link>, <Link to="/domain/weather">Weather</Link><br/><strong>Subdomains</strong> <Link to="/domain/exploration">Exploration</Link>, <Link to="/domain/seasons">Seasons</Link>, <Link to="/domain/thought">Thought</Link>, <Link to="/domain/trade">Trade</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/gauntlet">Gauntlet</Link><br/><strong>Symbol</strong> Silver hood containing stars and a comet<br/><strong>Sacred Animal(s)</strong> Migratory animals<br/><strong>Sacred Color(s)</strong> Silver</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Knowledge,Magic,Travel,Weather" s="Exploration,Seasons,Thought,Trade" />
+<p><strong>Pantheon</strong> <Link to="/rule/eldest">Eldest</Link><br/><strong>Areas of Concern</strong> Seasons, secrets, wanderers<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/gauntlet">Gauntlet</Link><br/><strong>Symbol</strong> Silver hood containing stars and a comet<br/><strong>Sacred Animal(s)</strong> Migratory animals<br/><strong>Sacred Color(s)</strong> Silver</p>
 <h2 id="faith-ng-fey-obedience" data-hash-target><Link to="/feat/fey_obedience">Fey Obedience</Link></h2>
 <blockquote>
 <p>Wear gloves or a veil at all times. As long as you have followed this stricture for the last 24 hours, you gain a +4 sacred bonus on saving throws against effects that damage, drain, or penalize ability scores.</p>
@@ -1112,7 +1114,8 @@ const _nhimbaloth = {hasJL:true,title: "Nhimbaloth", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 69</Link></p>
 <Tabular format="faithhead" w="Nhimbaloth" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Despair, ghosts, swamps<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/death">Death</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/plant">Plant</Link>, <Link to="/domain/void">Void</Link><br/><strong>Subdomains</strong> <Link to="/domain/dark_tapestry">Dark Tapestry</Link>, <Link to="/domain/decay">Decay</Link>, <Link to="/domain/entropy">Entropy</Link>, <Link to="/domain/fear">Fear</Link>, <Link to="/domain/isolation">Isolation</Link>, <Link to="/domain/undead">Undead</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_flail">Flail</Link><br/><strong>Symbol</strong> Dripping skull with jaw stuffed with wet moss</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Plant,Void" s="Dark Tapestry,Decay,Entropy,Fear,Isolation,Undead" />
+<p><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Despair, ghosts, swamps<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_flail">Flail</Link><br/><strong>Symbol</strong> Dripping skull with jaw stuffed with wet moss</p>
 <h2 id="faith-nhimbaloth-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-nhimbaloth-feats">Feats</h3>
@@ -1133,7 +1136,8 @@ const _nightripper = {hasJL:true,title: "Nightripper", jsx: <><div className="ju
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Tabular format="faithhead" w="Nightripper" m="Nightripper" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Nascent Demon Lords<br/><strong>Areas of Concern</strong> Botched executions, pits<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/strength">Strength</Link><br/><strong>Subdomains</strong> <Link to="/domain/chaos">Demon (Chaos)</Link>, <Link to="/domain/evil">Demon (Evil)</Link>, <Link to="/domain/ferocity">Ferocity</Link>, <Link to="/domain/loss">Loss</Link>, <Link to="/domain/murder">Murder</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/bastard_sword">Bastard sword</Link><br/><strong>Symbol</strong> Knife-fingered bone hand<br/><strong>Sacred Animal(s)</strong> Trap-door spider<br/><strong>Sacred Color(s)</strong> Black, red</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Evil,Strength" s="Demon (Chaos),Demon (Evil),Ferocity,Loss,Murder" />
+<p><strong>Pantheon</strong> Nascent Demon Lords<br/><strong>Areas of Concern</strong> Botched executions, pits<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/bastard_sword">Bastard sword</Link><br/><strong>Symbol</strong> Knife-fingered bone hand<br/><strong>Sacred Animal(s)</strong> Trap-door spider<br/><strong>Sacred Color(s)</strong> Black, red</p>
 <h2 id="faith-nightripper-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Perform a series of cuts upon the flesh while periodically auto-asphyxiating. Gain a +4 profane bonus on all effects linked to slashing damage.</p>
@@ -1158,7 +1162,8 @@ const _nivi_rhombodazzle = {hasJL:true,title: "Nivi Rhombodazzle", jsx: <><div c
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 184</Link></p>
 <Tabular format="faithhead" w="Nivi Rhombodazzle~Nivi%20Rhombodazzle" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> N<br/><strong>Pantheon</strong> Other Deities<br/><strong>Other Pantheons</strong> Gnomish Deities, Gnomish Deities<br/><strong>Areas of Concern</strong> Gems, stealth, gambling<br/><strong>Domains</strong> <Link to="/domain/community">Community</Link>, <Link to="/domain/earth">Earth</Link>, <Link to="/domain/luck">Luck</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/caves">Caves</Link>, <Link to="/domain/deception">Deception</Link>, <Link to="/domain/fate">Fate</Link>, <Link to="/domain/thievery">Thievery</Link><br/><strong>Inquisitions</strong> <Link to="/inquisition/recovery">Recovery</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_hammer">Light hammer</Link><br/><strong>Symbol</strong> Seven-pipped gem die<br/><strong>Sacred Animal(s)</strong> Mole<br/><strong>Sacred Color(s)</strong> Gray, red</p>
+<Tabular format="faithdata" a="N" g="Unknown" d="Community,Earth,Luck,Trickery" s="Caves,Deception,Fate,Thievery" i="Recovery" />
+<p><strong>Pantheon</strong> Other Deities<br/><strong>Other Pantheons</strong> Gnomish Deities, Gnomish Deities<br/><strong>Areas of Concern</strong> Gems, stealth, gambling<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_hammer">Light hammer</Link><br/><strong>Symbol</strong> Seven-pipped gem die<br/><strong>Sacred Animal(s)</strong> Mole<br/><strong>Sacred Color(s)</strong> Gray, red</p>
 <h3 id="faith-nivi_rhombodazzle-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Dwimovel, Darklands<br/><strong>Nationality</strong> Gnome</p>
 <h2 id="faith-nivi_rhombodazzle-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
@@ -1213,7 +1218,8 @@ const _nocticula_redeemed = {hasJL:true,title: "Nocticula (Redeemed)", jsx: <><d
 <p><strong>Sources</strong> <Link to="/source/pathfinder_144_midwives_to_death">Pathfinder #144: Midwives to Death pg. 78</Link></p>
 <Tabular format="faithhead" w="Nocticula (Redeemed)~Nocticula%20(Redeemed)" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CN<br/><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Artists, exiles, midnight<br/><strong>Domains</strong> <Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/travel">Travel</Link>, <Link to="/domain/void">Void</Link><br/><strong>Subdomains</strong> <Link to="/domain/exploration">Exploration</Link>, <Link to="/domain/isolation">Isolation</Link>, <Link to="/domain/moon">Moon</Link>, <Link to="/domain/night">Night</Link>, <Link to="/domain/revelry">Revelry</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">dagger</Link><br/><strong>Symbol</strong> moon with a pair of smirking lips and a seven-pointed crown<br/><strong>Sacred Animal(s)</strong> bat<br/><strong>Sacred Color(s)</strong> blue, white</p>
+<Tabular format="faithdata" a="CN" g="Unknown" d="Artifice,Chaos,Darkness,Travel,Void" s="Exploration,Isolation,Moon,Night,Revelry" />
+<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Artists, exiles, midnight<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">dagger</Link><br/><strong>Symbol</strong> moon with a pair of smirking lips and a seven-pointed crown<br/><strong>Sacred Animal(s)</strong> bat<br/><strong>Sacred Color(s)</strong> blue, white</p>
 <h3 id="faith-nocticula_redeemed-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> New Thassilon, Varisia<br/><strong>Nationality</strong> risen demon lord</p>
 <h2 id="faith-nocticula_redeemed-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
@@ -1252,7 +1258,8 @@ const _nocticula = {hasJL:true,title: "Nocticula", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Tabular format="faithhead" w="Nocticula" m="Nocticula" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Assassins, darkness, lust<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/charm">Charm</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/evil">Evil</Link><br/><strong>Subdomains</strong> <Link to="/domain/chaos">Demon (Chaos)</Link>, <Link to="/domain/evil">Demon (Evil)</Link>, <Link to="/domain/loss">Loss</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/night">Night</Link>, <Link to="/domain/darkness">Shadow (Darkness)</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/hand_crossbow">Hand crossbow</Link><br/><strong>Symbol</strong> Thorny pointed crown<br/><strong>Sacred Animal(s)</strong> Bat<br/><strong>Sacred Color(s)</strong> Black, pink</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Charm,Darkness,Evil" s="Demon (Chaos),Demon (Evil),Loss,Lust,Night,Shadow (Darkness)" />
+<p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Assassins, darkness, lust<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/hand_crossbow">Hand crossbow</Link><br/><strong>Symbol</strong> Thorny pointed crown<br/><strong>Sacred Animal(s)</strong> Bat<br/><strong>Sacred Color(s)</strong> Black, pink</p>
 <h2 id="faith-nocticula-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Ingest a dose of psychedelic plants or fungi and engage in any number of sexual acts (either alone or with others), during which at least a pint of blood must be shed. Gain a +4 profane bonus on saves against blindness and charm effects.</p>
@@ -1294,9 +1301,7 @@ const _nocticula = {hasJL:true,title: "Nocticula", jsx: <><div className="jumpLi
 </ul>
 </blockquote>
 <h2 id="faith-nocticula-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 80</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 21</Link><br/>The first <Link to="/monster/succubus">succubus</Link> is a beautiful but deadly creature. Lady Nocticula is fond of wearing her dark hair in complex styles. Her eyes are devoid of pupils, her fingers are tipped with talons, and her legs end in stony hooves that weep molten iron. Bat-like wings covered with glowing runes and three tails ending in stingers complete her demonic appearance. Yet, she typically appears to unsuspecting folk as a particularly beautiful woman or handsome man in order to lure them into her clutches.</p>
-</blockquote>
 <p>Even demon lords aren't safe from her deadly temptations; the number of demon lords she's seduced and then assassinated is impressive. Among her greatest triumphs was Vyriavaxus, the demon lord of shadows, from whom she won the grudging loyalty of the shadow demons. Other notable victims include several of her prior competitors for the position of Queen of the Succubi, including Marah (once a demigoddess of shame and scandal) and Alinythia (a demon lord of harpies, music, and seduction, and the most powerful demon lord she's slain). Her first such victim, Nahyndri, was a demigod of gems, prisons, and slavery; it was his attempt to enslave Nocticula that resulted in his death at her hands - an event that opened her eyes to the startling fact that she had the power to murder her demonic brothers and sisters. From that first death, Nocticula's lust for slaying rivals has only grown. When they die at her hands, something in her nature disrupts what usually happens to dead demon lords - rather than their essence merging with the quintessence of the Rift of Repose, her victims' energy and lives form islands in her realm of the Midnight Isles.</p>
 <p>A cult of heretics preaches that Nocticula is working toward her own redemption, slaying demon lords in a bid to ascend to true divinity as a goddess of artists, outcasts, and the glories of midnight. Though the Cult of the Redeemer Queen's claims are open to dispute (particularly for those who worship Nocticula in her more traditional role as a demon lord of assassins, darkness, and lust), the cult's clerics not only continue to gain divine support from their goddess but also seem to be thriving. Their good fortune suggests there may be more than blind faith at work, and that Nocticula is indeed on the verge of being the next demon lord to attain full divinity.</p>
 </>};
@@ -1304,7 +1309,8 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 108</Link></p>
 <Tabular format="faithhead" w="Norgorber" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NE<br/><strong>Pantheon</strong> Core Deities<br/><strong>Other Pantheons</strong> Ascended Pantheon, Halfling Deities, Taldan Pantheon<br/><strong>Areas of Concern</strong> Greed, murder, poison, secrets<br/><strong>Domains</strong> <Link to="/domain/charm">Charm</Link>, <Link to="/domain/death">Death</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/artifice">Alchemy (Artifice)</Link><sup><InnerLink showBacklink="backlink-faith-norgorber-ref-A-1" id="faith-norgorber-ref-A-1" data-hash-target to="faith-norgorber-A">1</InnerLink></sup>, <Link to="/domain/captivation">Captivation</Link><sup><InnerLink showBacklink="backlink-faith-norgorber-ref-A-2" id="faith-norgorber-ref-A-2" data-hash-target to="faith-norgorber-A">1</InnerLink></sup>, <Link to="/domain/daemon">Daemon</Link>, <Link to="/domain/deception">Deception</Link>, <Link to="/domain/knowledge">Espionage (Knowledge)</Link>, <Link to="/domain/trickery">Espionage (Trickery)</Link>, <Link to="/domain/greed">Greed</Link>, <Link to="/domain/memory">Memory</Link>, <Link to="/domain/murder">Murder</Link>, <Link to="/domain/death">Shadow (Death)</Link>, <Link to="/domain/thievery">Thievery</Link>, <Link to="/domain/thought">Thought</Link><br/><strong>Inquisitions</strong> <Link to="/inquisition/clandestine">Clandestine</Link>, <Link to="/inquisition/crime">Crime</Link>, <Link to="/inquisition/execution">Execution</Link>, <Link to="/inquisition/fate">Fate</Link>, <Link to="/inquisition/heresy">Heresy</Link>, <Link to="/inquisition/politics">Politics</Link>, <Link to="/inquisition/possession">Possession</Link>, <Link to="/inquisition/secrets">Secrets</Link>, <Link to="/inquisition/sedition">Sedition</Link>, <Link to="/inquisition/sin">Sin</Link>, <Link to="/inquisition/torture">Torture</Link>, <Link to="/inquisition/vengeance">Vengeance</Link><br/><strong>Realm</strong> Duskfathom, Axis<br/><strong>Allies</strong> <Link to="/faith/calistria">Calistria</Link><br/><strong>Relations</strong> Cayden Cailean (ascended brother), Iomedae (ascended sister)<br/><strong>Enemies</strong> <Link to="/faith/abadar">Abadar</Link>, <Link to="/faith/cayden_cailean">Cayden Cailean</Link>, <Link to="/faith/iomedae">Iomedae</Link>, <Link to="/faith/irori">Irori</Link>, <Link to="/faith/gorum">Gorum</Link><br/><strong>Temples</strong> hidden complexes, thieves' guilds, warehouses<br/><strong>Holy Days</strong> Ascendance Day (celebration of Norgorber's ascension to divinity, traditionally worshiped on the winter solstice)<br/><strong>Minions</strong> <Link to="/monster/jorogumo">jorogumos</Link>, <Link to="/monster/soul_eater">soul eaters</Link>, <Link to="/monster/xill">xills</Link><br/><strong>Herald</strong> <Link to="/monster/the_stabbing_beast">the Stabbing Beast</Link> (a scorpion-like humanoid)<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/short_sword">Short sword</Link><br/><strong>Symbol</strong> One-eyed mask<br/><strong>Sacred Animal(s)</strong> Spider<br/><strong>Sacred Color(s)</strong> Black, gray</p>
+<Tabular format="faithdata" a="NE" g="Unknown" d="Charm,Death,Evil,Knowledge,Trickery" s="Alchemy (Artifice)&#42;,Captivation&#42;,Daemon,Deception,Espionage (Knowledge),Espionage (Trickery),Greed,Memory,Murder,Shadow (Death),Thievery,Thought" i="Clandestine,Crime,Execution,Fate,Heresy,Politics,Possession,Secrets,Sedition,Sin,Torture,Vengeance" />
+<p><strong>Pantheon</strong> Core Deities<br/><strong>Other Pantheons</strong> Ascended Pantheon, Halfling Deities, Taldan Pantheon<br/><strong>Areas of Concern</strong> Greed, murder, poison, secrets<br/><strong>Realm</strong> Duskfathom, Axis<br/><strong>Allies</strong> <Link to="/faith/calistria">Calistria</Link><br/><strong>Relations</strong> Cayden Cailean (ascended brother), Iomedae (ascended sister)<br/><strong>Enemies</strong> <Link to="/faith/abadar">Abadar</Link>, <Link to="/faith/cayden_cailean">Cayden Cailean</Link>, <Link to="/faith/iomedae">Iomedae</Link>, <Link to="/faith/irori">Irori</Link>, <Link to="/faith/gorum">Gorum</Link><br/><strong>Temples</strong> hidden complexes, thieves' guilds, warehouses<br/><strong>Holy Days</strong> Ascendance Day (celebration of Norgorber's ascension to divinity, traditionally worshiped on the winter solstice)<br/><strong>Minions</strong> <Link to="/monster/jorogumo">jorogumos</Link>, <Link to="/monster/soul_eater">soul eaters</Link>, <Link to="/monster/xill">xills</Link><br/><strong>Herald</strong> <Link to="/monster/the_stabbing_beast">the Stabbing Beast</Link> (a scorpion-like humanoid)<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/short_sword">Short sword</Link><br/><strong>Symbol</strong> One-eyed mask<br/><strong>Sacred Animal(s)</strong> Spider<br/><strong>Sacred Color(s)</strong> Black, gray</p>
 <h3 id="faith-norgorber-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Absalom, Galt, Nex, Osirion, River Kingdoms, The Shackles, Taldor, Varisia<br/><strong>Nationality</strong> Taldan</p>
 <h2 id="faith-norgorber-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
@@ -1370,25 +1376,16 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 </ul>
 </blockquote>
 <h2 id="faith-norgorber-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 109</Link><br/>Norgorber is one of the Ascended, a mortal who triumphed in the Test of the <em>Starstone</em> and took the mantle of the god of killers and spies. Little is known of his life as a mortal, for he has concealed this information so others can't use it against him - possibly murdering those who knew him. He has wiped knowledge of his past from even the memories of the other gods, becoming an enigma to all. Only his most favored worshipers know enough about his goals to help bring his plans to fruition in the world, and sometimes he wipes the knowledge from their minds when their tasks are done to better preserve his secrets. Some sages believe that if Norgorber's true nature were discovered, he would be undone - perhaps as a side effect of his passing the Test of the <em>Starstone,</em> or perhaps as fallout from some sacrifice he made for greater power. He is subtle, devious, and cunning, a cold killer who hides in shadows and trades on his power and information. He is a master of secrets, a true gamesman, and he welcomes all into his church - for eventually, all have secrets for which they would kill.</p>
-</blockquote>
 <p>In artwork, Norgorber is most often represented only by his holy symbol: a featureless black mask, often polished to a mirror sheen. Some artists evoke his presence with a black mask-like badge or an empty black glove, and worshipers have been known to nail a black glove to a door as a warning to someone who has offended the cult. He is sometimes shown as an invisible man dressed in the garb of a thief, or a hooded, spectre-like figure with an obscured face and sinister black gloves. Those who try to paint or sculpt him as a recognizable figure, even if the image is purely from the artist's imagination and not based on any knowledge or insight, find their hands fumbling and their work increasingly erratic. If they persist, their motor control is often permanently afflicted. Wiser priests of his church say this is because if the god blotted out only accurate depictions of him, mortals could deduce his true appearance by determining what they are not allowed to paint, so instead he hinders all attempts to portray his visage. When he manifests to mortals, he appears to be a normal human dressed in brown and black, of average height and build, always with his face concealed or entirely invisible, and vaguely threatening even when speaking pleasantly.</p>
 <p>Norgorber has four aspects, all of them sinister. He is the Reaper of Reputation, god of secrets; the Gray Master, god of thieves; Blackfingers, god of poisons; and Father Skinsaw, god of murder. Members of Norgorber's cult usually align themselves with one of his four aspects, though some temples venerate all of them. The faithful are all Sons and Daughters of the Mask, and the different branches of the church might work together toward some secret plan orchestrated by the god and his direct agents, though in many respects they operate like four distinct churches of different deities. The faithful mask themselves and hide their identities from their fellow congregants as scrupulously as they do from their victims.</p>
-<section data-footnotes>
-<h3 id="faith-norgorber-label">Footnotes</h3>
-<ol>
-<li id="faith-norgorber-A">
-<p>Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait. <InnerLink id="backlink-faith-norgorber-ref-A-1" data-hash-target to="faith-norgorber-ref-A-1" aria-label="Back to reference A-1">↩</InnerLink> <InnerLink id="backlink-faith-norgorber-ref-A-2" data-hash-target to="faith-norgorber-ref-A-2" aria-label="Back to reference A-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _nulgreth = {hasJL:true,title: "Nulgreth", jsx: <><div className="jumpList" id="faith-nulgreth-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nulgreth-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nulgreth</div><div className="sub">The Blood God</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Tabular format="faithhead" w="Nulgreth" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Orc Deities<br/><strong>Areas of Concern</strong> Anger, rage, strength<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/strength">Strength</Link>, <Link to="/domain/war">War</Link><br/><strong>Subdomains</strong> <Link to="/domain/blood">Blood</Link>, <Link to="/domain/chaos">Demon (Chaos)</Link>, <Link to="/domain/evil">Demon (Evil)</Link>, <Link to="/domain/ferocity">Ferocity</Link>, <Link to="/domain/rage">Rage</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/orc_double_axe">Orc double axe</Link><br/><strong>Symbol</strong> Bloody double-axe<br/><strong>Sacred Animal(s)</strong> Wolverine<br/><strong>Sacred Color(s)</strong> Green, red</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Strength,War" s="Blood,Demon (Chaos),Demon (Evil),Ferocity,Rage" />
+<p><strong>Pantheon</strong> Orc Deities<br/><strong>Areas of Concern</strong> Anger, rage, strength<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/orc_double_axe">Orc double axe</Link><br/><strong>Symbol</strong> Bloody double-axe<br/><strong>Sacred Animal(s)</strong> Wolverine<br/><strong>Sacred Color(s)</strong> Green, red</p>
 <h2 id="faith-nulgreth-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/belkzen_hold_of_the_orc_hordes">Belkzen, Hold of the Orc Hordes pg. 29</Link><br/>Orcs believe that the essence of a creature is contained in its blood, and for the orc race, that essence is anger. The Blood God is credited with giving orcs their innate ferocity, which when kindled like an ember becomes an uncontrollable inferno of rage. Nulgreth eschews ranged combat, preferring to look his opponents in the eyes and feel their blood splatter on him as he kills them. He makes no complex schemes or long-term plans. He knows only bloodlust, and through his gifts of strength and rage, he impels orcs to wage bloody warfare across Golarion.</p>
 <p>Nulgreth is depicted as an orc barbarian with blood-red skin. Indeed, most images of Nulgreth are painted in blood; devotees color themselves so to emulate the Blood God, using red ochre when fresh blood isn't available. Nulgreth is always in the throes of rage. Though none question his prowess in battle, Nulgreth's need for immediate gratification often conflicts with the carefully considered plans of his brothers <Link to="/faith/lanishra">Lanishra</Link>, <Link to="/faith/sezelrian">Sezelrian</Link>, and <Link to="/faith/varg">Varg</Link>.</p>
@@ -1397,7 +1394,8 @@ const _nurgal = {hasJL:true,title: "Nurgal", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Tabular format="faithhead" w="Nurgal" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Deserts, senseless warfare, the sun<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/fire">Fire</Link>, <Link to="/domain/sun">Sun</Link><br/><strong>Subdomains</strong> <Link to="/domain/ash">Ash</Link>, <Link to="/domain/day">Day</Link>, <Link to="/domain/chaos">Demon (Chaos)</Link>, <Link to="/domain/evil">Demon (Evil)</Link>, <Link to="/domain/smoke">Smoke</Link>, <Link to="/domain/thirst">Thirst</Link><sup><InnerLink showBacklink="backlink-faith-nurgal-ref-A-1" id="faith-nurgal-ref-A-1" data-hash-target to="faith-nurgal-A">1</InnerLink></sup><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/heavy_mace">Heavy mace</Link><br/><strong>Symbol</strong> Lion jaws around the sun<br/><strong>Sacred Animal(s)</strong> Lion<br/><strong>Sacred Color(s)</strong> Yellow, orange</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Fire,Sun" s="Ash,Day,Demon (Chaos),Demon (Evil),Smoke,Thirst›&#42;" />
+<p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Deserts, senseless warfare, the sun<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/heavy_mace">Heavy mace</Link><br/><strong>Symbol</strong> Lion jaws around the sun<br/><strong>Sacred Animal(s)</strong> Lion<br/><strong>Sacred Color(s)</strong> Yellow, orange</p>
 <h2 id="faith-nurgal-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Offer prayers to Nurgal during an hour-long ritual of self-flagellation with a salt-encrusted whip - the ritual must end at noon. If this obedience does not take place under the light of the sun, you must end the ritual by swallowing a handful of sand and salt. Gain a +4 profane bonus on all Fortitude saving throws against effects that cause fatigue or exhaustion, or that damage, drain, or penalize ability scores.</p>
@@ -1439,24 +1437,15 @@ const _nurgal = {hasJL:true,title: "Nurgal", jsx: <><div className="jumpList" id
 </ul>
 </blockquote>
 <h2 id="faith-nurgal-description" data-hash-target>Description</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 83</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 22</Link><br/>Not all who worship the sun do so with joy and kindness in their hearts. Those who venerate the Shining Scourge do so out of fear or awe, and they view those who revere the sun out of admiration or adoration as fools. Nurgal embodies the destructive aspects of the sun, and his minions walk without fear in the full light of day. His lower body is that of a golden lion with a draconic tail. Nurgal's head is that of a lion as well, and he can use the blinding light that spews from his eyes and mouth to blind his enemies both physically and spiritually. His torso is deeply tanned and masculine, and he is rarely seen without a heavy mace, the head of which appears to be a miniature sun held in one four-fingered, taloned hand. This mace can deal horrific damage, scorching flesh and drawing moisture from the body so that those slain by the weapon instantly rise as sun-blackened undead slaves of the Shining Scourge.</p>
-</blockquote>
 <p>Nurgal's faith was quite strong in ancient Azlant, and in that era, Nurgal was more than a mere demon lord - he was a full-fledged deity whose militaristic cult held significant positions of power throughout the continent of that ancient empire. His clashes with his ultimate nemesis, the moon goddess <Link to="/faith/acavna">Acavna</Link>, were legendary. With Nurgal epitomizing the senseless brutality of warfare and Acavna personifying the necessity of defensive tactics against such onslaughts, one could not be faulted for assuming the two deities were equally balanced, one existing so the other could exist - much as how every coin has two faces, or in the way that darkness cannot exist without light. This assumption was shattered during the Eversiege of Aucharan. At its climax Acavna cut Nurgal in twain with her sword. The defeated deity howled as his unevenly bisected body tumbled into the gulf of the Maelstrom, his position of power among Azlant's gods forever destroyed. The lesser of his halves plummeted into Hell and became the infernal duke <Link to="/faith/nergal">Nergal</Link>, while the greater half, which retained the name Nurgal in its original spelling, fell into the Abyss and became a demon lord.</p>
-<section data-footnotes>
-<h3 id="faith-nurgal-label">Footnotes</h3>
-<ol>
-<li id="faith-nurgal-A">
-<p>Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait. <InnerLink id="backlink-faith-nurgal-ref-A-1" data-hash-target to="faith-nurgal-ref-A-1" aria-label="Back to reference A-1">↩</InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _nyarlathotep_black_pharaoh = {hasJL:true,title: "Nyarlathotep (Black Pharaoh)", jsx: <><div className="jumpList" id="faith-nyarlathotep_black_pharaoh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nyarlathotep_black_pharaoh-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-nyarlathotep_black_pharaoh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nyarlathotep</div><div className="sub">Black Pharaoh</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 70</Link></p>
 <Tabular format="faithhead" w="Nyarlathotep" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Conspiracies, dangerous secrets, forbidden magic<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/magic">Magic</Link>, <Link to="/domain/trickery">Trickery</Link><br/><strong>Subdomains</strong> <Link to="/domain/arcane">Arcane</Link>, <Link to="/domain/divine">Divine</Link>, <Link to="/domain/memory">Memory</Link>, <Link to="/domain/thought">Thought</Link>, plus two more associated with the Trickery domain (Ambush, Deception, Espionage, Greed, Innuendo, and Thievery)<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/quarterstaff">Quarterstaff</Link><br/><strong>Symbol</strong> Inverted ankh<br/><strong>Sacred Animal(s)</strong> Panther<br/><strong>Sacred Color(s)</strong> Black, red</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Knowledge,Magic,Trickery" s="Arcane,Divine,Memory,Thought›, plus two more associated with the Trickery domain (Ambush, Deception, Espionage, Greed, Innuendo, and Thievery)" />
+<p><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Conspiracies, dangerous secrets, forbidden magic<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/quarterstaff">Quarterstaff</Link><br/><strong>Symbol</strong> Inverted ankh<br/><strong>Sacred Animal(s)</strong> Panther<br/><strong>Sacred Color(s)</strong> Black, red</p>
 <h2 id="faith-nyarlathotep_black_pharaoh-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-nyarlathotep_black_pharaoh-feats">Feats</h3>
@@ -1479,7 +1468,8 @@ const _nyarlathotep_faceless_sphinx = {hasJL:true,title: "Nyarlathotep (Faceless
 <p><strong>Sources</strong> <Link to="/source/pathfinder_65_into_the_nightmare_rift">Pathfinder #65: Into the Nightmare Rift pg. 41</Link></p>
 <Tabular format="faithhead" w="Nyarlathotep" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Conspiracies, dangerous secrets, forbidden magic<br/><strong>Domains</strong> <Link to="/domain/air">Air</Link>, <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/magic">Magic</Link><br/><strong>Subdomains</strong> <Link to="/domain/arcane">Arcane</Link>, <Link to="/domain/cloud">Cloud</Link>, <Link to="/domain/divine">Divine</Link>, <Link to="/domain/memory">Memory</Link>, <Link to="/domain/thought">Thought</Link>, <Link to="/domain/wind">Wind</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/punching_dagger">Punching dagger</Link><br/><strong>Symbol</strong> Image of a featureless face</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Air,Chaos,Evil,Knowledge,Magic" s="Arcane,Cloud,Divine,Memory,Thought,Wind" />
+<p><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Conspiracies, dangerous secrets, forbidden magic<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/punching_dagger">Punching dagger</Link><br/><strong>Symbol</strong> Image of a featureless face</p>
 <h2 id="faith-nyarlathotep_faceless_sphinx-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-nyarlathotep_faceless_sphinx-feats">Feats</h3>
@@ -1502,7 +1492,8 @@ const _nyarlathotep_haunter_of_the_dark = {hasJL:true,title: "Nyarlathotep (Haun
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 70</Link></p>
 <Tabular format="faithhead" w="Nyarlathotep" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Conspiracies, dangerous secrets, forbidden magic<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/darkness">Darkness</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/knowledge">Knowledge</Link>, <Link to="/domain/magic">Magic</Link><br/><strong>Subdomains</strong> <Link to="/domain/arcane">Arcane</Link>, <Link to="/domain/divine">Divine</Link>, <Link to="/domain/memory">Memory</Link>, <Link to="/domain/thought">Thought</Link>, plus two more associated with the Darkness domain (Loss, Moon, Night, and Shadow)<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">Dagger</Link><br/><strong>Symbol</strong> Circle with wing-like arms<br/><strong>Sacred Animal(s)</strong> Bat<br/><strong>Sacred Color(s)</strong> Black, gold</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Evil,Knowledge,Magic" s="Arcane,Divine,Memory,Thought›, plus two more associated with the Darkness domain (Loss, Moon, Night, and Shadow)" />
+<p><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Conspiracies, dangerous secrets, forbidden magic<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/dagger">Dagger</Link><br/><strong>Symbol</strong> Circle with wing-like arms<br/><strong>Sacred Animal(s)</strong> Bat<br/><strong>Sacred Color(s)</strong> Black, gold</p>
 <h2 id="faith-nyarlathotep_haunter_of_the_dark-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-nyarlathotep_haunter_of_the_dark-feats">Feats</h3>
@@ -1525,7 +1516,8 @@ const _oaur_ooung = {hasJL:true,title: "Oaur-Ooung", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Tabular format="faithhead" w="Oaur-Ooung" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Qlippoth Lords<br/><strong>Areas of Concern</strong> Tainted oceans, vile fecundity<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/plant">Plant</Link>, <Link to="/domain/water">Water</Link><br/><strong>Subdomains</strong> <Link to="/domain/decay">Decay</Link>, <Link to="/domain/fear">Fear</Link>, <Link to="/domain/growth">Growth</Link>, <Link to="/domain/oceans">Oceans</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/trident">Trident</Link><br/><strong>Symbol</strong> Jellyfish shaped rune<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Blue</p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Plant,Water" s="Decay,Fear,Growth,Oceans" />
+<p><strong>Pantheon</strong> Qlippoth Lords<br/><strong>Areas of Concern</strong> Tainted oceans, vile fecundity<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/trident">Trident</Link><br/><strong>Symbol</strong> Jellyfish shaped rune<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Blue</p>
 <h2 id="faith-oaur_ooung-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Drink fouled water, and maintain yourself on the edge of regurgitation for an hour. Gain a +4 profane bonus on saving throws against poison effects.</p>
@@ -1543,7 +1535,8 @@ const _olheon = {hasJL:true,title: "Olheon", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Tabular format="faithhead" w="Olheon" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LG<br/><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Deservedness, nobility, rulership<br/><strong>Domains</strong> <Link to="/domain/good">Good</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/nobility">Nobility</Link>, <Link to="/domain/protection">Protection</Link><br/><strong>Subdomains</strong> <Link to="/domain/good">Archon (Good)</Link>, <Link to="/domain/law">Archon (Law)</Link>, <Link to="/domain/defense">Defense</Link>, <Link to="/domain/nobility">Hubris (Nobility)</Link><sup><InnerLink showBacklink="backlink-faith-olheon-ref-A-1" id="faith-olheon-ref-A-1" data-hash-target to="faith-olheon-A">1</InnerLink></sup>, <Link to="/domain/leadership">Leadership</Link>, <Link to="/domain/martyr">Martyr</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/halberd">Halberd</Link><br/><strong>Symbol</strong> Figure framed by branches<br/><strong>Sacred Animal(s)</strong> Wolf<br/><strong>Sacred Color(s)</strong> Blue, gold</p>
+<Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Nobility,Protection" s="Archon (Good),Archon (Law),Defense,Hubris (Nobility)&#42;,Leadership,Martyr" />
+<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Deservedness, nobility, rulership<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/halberd">Halberd</Link><br/><strong>Symbol</strong> Figure framed by branches<br/><strong>Sacred Animal(s)</strong> Wolf<br/><strong>Sacred Color(s)</strong> Blue, gold</p>
 <h2 id="faith-olheon-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
 <blockquote>
 <p>Drop hot wax onto your brow and press the spot with a signet ring - either your own or that of a legitimate authority - to show your submission to deserved rulership. For that day, so long as your brow remains uncovered, you gain a +4 sacred bonus on saving throws against charm and compulsion effects.</p>
@@ -1571,20 +1564,13 @@ const _olheon = {hasJL:true,title: "Olheon", jsx: <><div className="jumpList" id
 <p>The Just Arbiter is among the most magnificent empyreal lords to behold. Olheon stands over 16 feet tall, towering over most mortals, and her blue eyes blaze in a face of burnished gold. She wears a heavy silver breastplate and greaves, but her gauntleted hands and forearms are stained crimson, as if she had plunged her armored fists into pools of fresh blood. In one hand she carries a ruby-bladed halberd even taller than herself; in the other hand, she bears a heavy golden seal of office affirming her charge.</p>
 <p>Olheon despises tyrants and boils at the sight of legitimate rulers who, through weakness or ignorance, cause hardship and unjust living conditions for those under their dominion. She works through her subjects and divine minions to teach those who can be taught and to punish those who cannot. Officials, noble rulers, and even parents all look to Olheon for guidance, and they are in turn judged according to their actions.</p>
 <p>Olheon occupies the northern wing of the Courts of Accord, where the magical scrying mirrors hung in her vast Hall of Thrones display scenes of accession and rulership throughout the multiverse.</p>
-<section data-footnotes>
-<h3 id="faith-olheon-label">Footnotes</h3>
-<ol>
-<li id="faith-olheon-A">
-<p>Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait. <InnerLink id="backlink-faith-olheon-ref-A-1" data-hash-target to="faith-olheon-ref-A-1" aria-label="Back to reference A-1">↩</InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _omrataji = {hasJL:true,title: "Omrataji", jsx: <><div className="jumpList" id="faith-omrataji-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-omrataji-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Omrataji</div><div className="sub">The Spirit in Silver</div></div>
 <p><strong>Sources</strong> <Link to="/source/distant_shores">Distant Shores pg. 43</Link></p>
 <Tabular format="faithhead" w="Omrataji" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NG<br/><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Silver, silverwork, and silver mining<br/><strong>Domains</strong> <Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/earth">Earth</Link>, <Link to="/domain/good">Good</Link>, <Link to="/domain/nobility">Nobility</Link><br/><strong>Subdomains</strong> <Link to="/domain/friendship">Friendship</Link>, <Link to="/domain/leadership">Leadership</Link>, <Link to="/domain/metal">Metal</Link>, <Link to="/domain/toil">Toil</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/spiked_chain">Spiked chain</Link><br/><strong>Symbol</strong> A shimmering silver star<br/><strong>Sacred Animal(s)</strong> Mole</p>
+<Tabular format="faithdata" a="NG" g="Unknown" d="Artifice,Earth,Good,Nobility" s="Friendship,Leadership,Metal,Toil" />
+<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Silver, silverwork, and silver mining<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/spiked_chain">Spiked chain</Link><br/><strong>Symbol</strong> A shimmering silver star<br/><strong>Sacred Animal(s)</strong> Mole</p>
 <h3 id="faith-omrataji-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> Radripal<br/><strong>Nationality</strong> Vudra</p>
 <h2 id="faith-omrataji-description" data-hash-target>Description</h2>
@@ -1596,7 +1582,8 @@ const _onamahli = {hasJL:true,title: "Onamahli", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Tabular format="faithhead" w="Onamahli" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> LE<br/><strong>Pantheon</strong> Asura Ranas<br/><strong>Areas of Concern</strong> Beauty, double standards, self-mutalation<br/><strong>Domains</strong> <Link to="/domain/charm">Charm</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/madness">Madness</Link><br/><strong>Subdomains</strong> <Link to="/domain/fear">Fear</Link>, <Link to="/domain/insanity">Insanity</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/nightmare">Nightmare</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/urumi">Urumi</Link></p>
+<Tabular format="faithdata" a="LE" g="Unknown" d="Charm,Evil,Law,Madness" s="Fear,Insanity,Lust,Nightmare" />
+<p><strong>Pantheon</strong> Asura Ranas<br/><strong>Areas of Concern</strong> Beauty, double standards, self-mutalation<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/urumi">Urumi</Link></p>
 <h2 id="faith-onamahli-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Spend 1 hour using cosmetics, scarification, or other means to decorate the left side of your body differently from your right side. Gain a +4 profane bonus on saving throws against charm effects.</p>
@@ -1615,7 +1602,8 @@ const _ondisso = {hasJL:true,title: "Ondisso", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Tabular format="faithhead" w="Ondisso" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> NG<br/><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Elevation, incorruptibility, resisting temptation<br/><strong>Domains</strong> <Link to="/domain/good">Good</Link>, <Link to="/domain/liberation">Liberation</Link>, <Link to="/domain/protection">Protection</Link>, <Link to="/domain/strength">Strength</Link><br/><strong>Subdomains</strong> <Link to="/domain/agathion">Agathion</Link>, <Link to="/domain/defense">Defense</Link>, <Link to="/domain/purity">Purity</Link>, <Link to="/domain/resolve">Resolve</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_crossbow">Light crossbow</Link><br/><strong>Symbol</strong> Stairs rising to the sun<br/><strong>Sacred Animal(s)</strong> Bee<br/><strong>Sacred Color(s)</strong> Blue, yellow</p>
+<Tabular format="faithdata" a="NG" g="Unknown" d="Good,Liberation,Protection,Strength" s="Agathion,Defense,Purity,Resolve" />
+<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Elevation, incorruptibility, resisting temptation<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/light_crossbow">Light crossbow</Link><br/><strong>Symbol</strong> Stairs rising to the sun<br/><strong>Sacred Animal(s)</strong> Bee<br/><strong>Sacred Color(s)</strong> Blue, yellow</p>
 <h2 id="faith-ondisso-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-ondisso-feats">Feats</h3>
@@ -1634,7 +1622,8 @@ const _ongalte = {hasJL:true,title: "Ongalte", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/pathfinder_144_midwives_to_death">Pathfinder #144: Midwives to Death pg. 75-76</Link></p>
 <Tabular format="faithhead" w="Ongalte" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Iblydan Hero-Gods<br/><strong>Areas of Concern</strong> Deicide<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/death">Death</Link>, <Link to="/domain/evil">Evil</Link><br/><strong>Subdomains</strong> <Link to="/domain/entropy">Entropy</Link>, <Link to="/domain/murder">Murder</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/greataxe">greataxe</Link></p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil" s="Entropy,Murder" />
+<p><strong>Pantheon</strong> Iblydan Hero-Gods<br/><strong>Areas of Concern</strong> Deicide<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/greataxe">greataxe</Link></p>
 <h3 id="faith-ongalte-on-golarion">On Golarion</h3>
 <p><strong>Centers of Worship</strong> None<br/><strong>Nationality</strong> cyclops</p>
 <h2 id="faith-ongalte-follower-options" data-hash-target>Follower Options</h2>
@@ -1660,7 +1649,8 @@ const _onmyuza = {hasJL:true,title: "Onmyuza", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Tabular format="faithhead" w="Onmyuza" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
-<p><strong>Alignment</strong> CE<br/><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Orgies, sake, tattoos<br/><strong>Domains</strong> <Link to="/domain/chaos">Chaos</Link>, <Link to="/domain/charm">Charm</Link>, <Link to="/domain/evil">Evil</Link>, <Link to="/domain/rune">Rune</Link><br/><strong>Subdomains</strong> <Link to="/domain/language">Language</Link>, <Link to="/domain/lust">Lust</Link>, <Link to="/domain/revelry">Revelry</Link>, <Link to="/domain/wards">Wards</Link><br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/kerambit">Kerambit</Link></p>
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Charm,Evil,Rune" s="Language,Lust,Revelry,Wards" />
+<p><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Orgies, sake, tattoos<br/><strong>Favored Weapon</strong> <Link to="/eq-weapon/kerambit">Kerambit</Link></p>
 <h2 id="faith-onmyuza-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Lightly trace the lines of your tattoos with the tip of a needle dipped in sake. Gain a +4 profane bonus on saving throws against effects that cause the confused, exhausted, or fatigued condition.</p>

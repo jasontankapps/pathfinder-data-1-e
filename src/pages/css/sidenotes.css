@@ -53,6 +53,9 @@ div.sideNoteWrap.singular table :is(tbody,thead,tfoot) tr th {
 	color: var(--table-header-fg);
 	background: var(--table-header-bg);
 }
+div.sideNoteWrap table.hl :is(tbody,thead,tfoot) :is(tr th:not([rowSpan]), tr.headerRowSpan th[rowSpan]) {
+	background: var(--table-header-bg);
+}
 div.sideNoteWrap table :is(tbody,thead,tfoot) tr :is(th, td) {
 	border-width: var(--half-width);
 }
@@ -224,4 +227,29 @@ div.sideNoteWrap > ul > li + li {
 }
 div.sideNoteWrap > ul {
 	margin-block: 0.5rem;
+}
+
+/* Tabular: faithdata */
+
+td > div.chips {
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+	justify-content: space-evenly;
+	align-content: stretch;
+}
+td.subdomains > div.chipNote,
+td.subdomains > div.chipNote > a {
+	color: var(--ion-color-danger);
+	font-size: 0.8rem;
+}
+td > div.chips > div.chipNote > a {
+	text-decoration: underline;
+}
+td.subdomains > div.chipNote {
+	text-align: end;
+}
+div.chips > ion-chip {
+	margin-inline: 0.125rem;
+	font-size: 0.85rem;
 }

@@ -1,10 +1,15 @@
+import { IonChip } from '@ionic/react';
 import { FC, ReactNode, useContext } from 'react';
+import { useLocation } from 'wouter';
+import { useAppDispatch } from '../store/hooks';
+import { goTo } from '../store/historySlice';
 import ScrollContainer from './ScrollContainer';
 import Link from './Link';
 import translateGp from './translateGp';
 import { convertTextToLink } from "./convertLinks";
 import { IdContext } from './contexts';
 import { Block, Cell, Row } from './Block';
+import getLink from './getLink';
 
 interface BaseProps {
 	id?: string
@@ -37,11 +42,18 @@ interface BaseProps {
 }
 type InfoProps = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z";
 
+type Nav = (x: string) => void
+
+interface FormatterProps extends BaseProps {
+	id: string
+	navigator: Nav
+}
+
 interface FormatProps {
 	required: InfoProps[]
 	possiblyRequired?: InfoProps[][]
-	formatter: (x: BaseProps) => ReactNode
-	postFormatter?: (x: BaseProps) => ReactNode
+	formatter: (x: FormatterProps) => ReactNode
+	postFormatter?: (x: FormatterProps) => ReactNode
 	className?: string
 }
 
@@ -114,7 +126,20 @@ const category = (i: string) => {
 			return "Two-Handed Ranged";
 	}
 	return "";
-}
+};
+
+const chipMaker = (id: string, protocol: string, chips: string[], navigator: Nav) => (
+	chips.map((chip, i) => {
+		const color = chip.slice(-1) === "*" ? "danger" : "primary";
+		return (
+			<IonChip
+				color={color}
+				key={`${id}-${protocol}-${chip}-${i}`}
+				onClick={() => navigator(protocol + "/" + convertTextToLink(chip))}
+			>{chip}</IonChip>
+		);
+	})
+);
 
 const FormatObject: { [x: string]: FormatProps } = {
 	price: {
@@ -1283,8 +1308,45 @@ const FormatObject: { [x: string]: FormatProps } = {
 				</tbody></table>
 			);
 		}
+	},
+	faithdata: {
+		required: ["a","g"],
+		className: "startAlign",
+		formatter: props => {
+			const {id, a, g, d, s, i, navigator} = props;
+			const subs = String(s);
+			return (
+				<table className="hl"><tbody>
+					<tr>
+						<th id={id + "-align"}>Align&shy;ment</th>
+						<td headers={id + "-yield"}>{a}</td>
+						<th id={id + "-gender"}>Gen&shy;der</th>
+						<td headers={id + "-ppen"}>{g}</td>
+					</tr>
+					{d ? <tr>
+						<th scope="row">Do&shy;mains</th>
+						<td colSpan={3}><div className="chips">{
+							chipMaker(id, "domain", String(d).split(","), navigator)
+						}</div></td>
+					</tr> : <></>}
+					{s ? <tr>
+						<th scope="row">Sub&shy;do&shy;mains</th>
+						<td colSpan={3} className="subdomains"><div className="chips">{
+							chipMaker(id, "domain", subs.split(","), navigator)
+						}</div>{subs.includes("*") ? (
+							<div className="chipNote">* Requires the <Link to="/trait/acolyte_of_apocrypha">Acolyte of Apocrypha</Link> trait.</div>
+						) : <></>}</td>
+					</tr> : <></>}
+					{i ? <tr>
+						<th scope="row">In&shy;qui&shy;si&shy;tions</th>
+						<td colSpan={3}><div className="chips">{
+							chipMaker(id, "inquisition", String(i).split(","), navigator)
+						}</div></td>
+					</tr> : <></>}
+				</tbody></table>
+			);
+		}
 	}
-
 };
 
 type Format = keyof typeof FormatObject
@@ -1295,7 +1357,14 @@ interface TabularProps extends BaseProps {
 
 const Tabular: FC<TabularProps> = (props) => {
 	const {format, id, ...others} = props;
+	const dispatch = useAppDispatch();
+	const [, navigate] = useLocation();
 	const cId = useContext(IdContext) + "-Tabular-" + format + (id ? "-" + id : "");
+	const navigator = (to: string) => {
+		const link = "/" + getLink(to);
+		dispatch(goTo(link));
+		navigate(link);
+	};
 	const object = FormatObject[format];
 	if(!object) {
 		return <p><strong>ERROR unknown &lt;Tabular&gt; format.</strong></p>;
@@ -1317,9 +1386,9 @@ const Tabular: FC<TabularProps> = (props) => {
 	return (
 		<div className={"sideNoteWrap noIcon" + (className ? " " + className : "")}>
 			<ScrollContainer id={cId + "-scrollcontainer"}>
-				{formatter({...others, id: cId})}
+				{formatter({...others, id: cId, navigator})}
 			</ScrollContainer>
-			{postFormatter ? postFormatter({...others, id: cId}) : <></>}
+			{postFormatter ? postFormatter({...others, id: cId, navigator}) : <></>}
 		</div>
 	);
 };
