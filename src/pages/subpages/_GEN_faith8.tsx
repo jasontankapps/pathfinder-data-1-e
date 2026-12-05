@@ -2,12 +2,13 @@ import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
+import FaithInfo from '../../components/FaithInfo';
 const _shiggarreb = {hasJL:true,title: "Shiggarreb", jsx: <><div className="jumpList" id="faith-shiggarreb-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shiggarreb-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-shiggarreb-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shiggarreb</div><div className="sub">The Marauding Maw</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Shiggarreb" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Magic,War" s="Arcane,Blood,Fear,Tactics" w="Ranseur" />
-<p><strong>Pantheon</strong> Qlippoth Lords<br/><strong>Areas of Concern</strong> Forbidden magic, wartime atrocities<br/><strong>Symbol</strong> Spider shaped rune<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Yellow</p>
+<FaithInfo pan="qlip" aoc="Forbidden magic, wartime atrocities" symbol="Spider shaped rune" animal="None" color="Yellow" />
 <h2 id="faith-shiggarreb-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Study texts on the tactics of war, particularly those involving the use of powerful magic. Gain a +1 profane bonus to your Armor Class.</p>
@@ -24,9 +25,9 @@ const _shiggarreb = {hasJL:true,title: "Shiggarreb", jsx: <><div className="jump
 const _shivaska = {hasJL:true,title: "Shivaska", jsx: <><div className="jumpList" id="faith-shivaska-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shivaska-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-shivaska-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-shivaska-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shivaska</div><div className="sub">The Chained Maiden</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Shivaska" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Evil,Madness" s="Demon (Chaos),Demon (Evil),Insanity,Loss,Nightmare" w="Heavy flail" />
-<p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Aberrations, clocks, prisons<br/><strong>Symbol</strong> Clock face with 13 hours<br/><strong>Sacred Animal(s)</strong> Tarantula<br/><strong>Sacred Color(s)</strong> Brown, red</p>
+<FaithInfo pan="demon" aoc="Aberrations, clocks, prisons" symbol="Clock face with 13 hours" animal="Tarantula" color="Brown, red" />
 <h2 id="faith-shivaska-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>You must start an obedience to Shivaska at exactly the start of an hour. You must spend this hour bound with chains, rope, manacles, a straitjacket, or some similar restraint. While bound, you must recite prayers to the Chained Maiden and strain against your bindings enough to leave marks on your flesh for the remainder of the day. Gain a +4 profane bonus to your CMD.</p>
@@ -74,11 +75,9 @@ const _shivaska = {hasJL:true,title: "Shivaska", jsx: <><div className="jumpList
 const _shizuru = {hasJL:true,title: "Shizuru", jsx: <><div className="jumpList" id="faith-shizuru-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shizuru-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-shizuru-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-shizuru-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-shizuru-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shizuru</div><div className="sub">Empress of Heaven</div></div>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Floater format="faithhead" w="Shizuru" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Glory,Good,Law,Repose,Sun" s="Ancestors,Archon (Good),Archon (Law),Chivalry,Day,Heroism,Honor,Legend&#42;,Light,Revelation" w="Katana" />
-<p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Ancestors, honor, the sun, swordplay<br/><strong>Symbol</strong> Katana in front of the sun<br/><strong>Sacred Animal(s)</strong> Carp</p>
-<h3 id="faith-shizuru-on-golarion">On Golarion</h3>
-<p><strong>Centers of Worship</strong> Amanandar, Goka, Jinin, Minkai, Quain, Shokuro, Xa Hoi, Zi Ha<br/><strong>Nationality</strong> Tian-Min (Dragon)</p>
+<FaithInfo pan="tian" aoc="Ancestors, honor, the sun, swordplay" symbol="Katana in front of the sun" animal="Carp" cow="Amanandar, Goka, Jinin, Minkai, Quain, Shokuro, Xa Hoi, Zi Ha" nat="Tian-Min (Dragon)" />
 <h2 id="faith-shizuru-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
 <blockquote>
 <p>Spend an hour practicing sword forms beneath the sun. Meditate in silence as you practice, focusing on executing each form more perfectly with each repetition. At the end of your practice, make an offering to your ancestors, and vow that your deeds in the day to come will honor their memory. Gain a +2 sacred bonus to confirm critical hits with any one sword for the next 24 hours. You can use this chosen sword as your divine focus to cast divine spells.</p>
@@ -155,9 +154,9 @@ const _shizuru = {hasJL:true,title: "Shizuru", jsx: <><div className="jumpList" 
 const _shub_niggurath = {hasJL:true,title: "Shub-Niggurath", jsx: <><div className="jumpList" id="faith-shub_niggurath-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shub_niggurath-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-shub_niggurath-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shub-Niggurath</div><div className="sub">Black Goat of the Woods</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 71</Link></p>
 <Floater format="faithhead" w="Shub-Niggurath" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Plant,Void" s="Dark Tapestry,Decay,Feather,Fur,Growth,Stars,Thorns›&#42;" w="Dagger" />
-<p><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Fertility, forests, monsters<br/><strong>Symbol</strong> Radially arrayed goat heads<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Green, white</p>
+<FaithInfo pan="outer" aoc="Fertility, forests, monsters" symbol="Radially arrayed goat heads" animal="None" color="Green, white" />
 <h2 id="faith-shub_niggurath-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-shub_niggurath-feats">Feats</h3>
@@ -176,9 +175,9 @@ const _shub_niggurath = {hasJL:true,title: "Shub-Niggurath", jsx: <><div classNa
 const _shyka = {hasJL:true,title: "Shyka", jsx: <><div className="jumpList" id="faith-shyka-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shyka-fey-obedience">Fey Obedience</InnerLink></li><li><InnerLink toTop to="faith-shyka-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-shyka-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shyka</div><div className="sub">The Many</div></div>
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 34</Link></p>
 <Floater format="faithhead" w="Shyka" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Death,Destruction,Madness,Magic" s="Arcane,Catastrophe,Divine,Insanity" w="Light mace" />
-<p><strong>Pantheon</strong> <Link to="/rule/eldest">Eldest</Link><br/><strong>Areas of Concern</strong> Entropy, reincarnation, time<br/><strong>Symbol</strong> Broken hourglass<br/><strong>Sacred Animal(s)</strong> Hive animals<br/><strong>Sacred Color(s)</strong> White</p>
+<FaithInfo pan="eldest" aoc="Entropy, reincarnation, time" symbol="Broken hourglass" animal="Hive animals" color="White" />
 <h2 id="faith-shyka-fey-obedience" data-hash-target><Link to="/feat/fey_obedience">Fey Obedience</Link></h2>
 <blockquote>
 <p>Build something small and fragile - such as a house of cards, an ice sculpture, or a sand castle - while contemplating the fleeting nature of existence and the inevitability of entropy. Leave your creation to decay at its own pace. You gain a +2 sacred bonus on initiative checks.</p>
@@ -230,9 +229,9 @@ const _shyka = {hasJL:true,title: "Shyka", jsx: <><div className="jumpList" id="
 const _sicva = {hasJL:true,title: "Sicva", jsx: <><div className="jumpList" id="faith-sicva-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sicva-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sicva</div><div className="sub">Mistress of All</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_123_the_flooded_cathedral">Pathfinder #123: The Flooded Cathedral pg. 74</Link></p>
 <Floater format="faithhead" w="Sicva" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Nobility,Strength" s="Devil (Evil),Devil (Law),Ferocity,Leadership,Loyalty,Tyranny" w="Lasso" />
-<p><strong>Pantheon</strong> Azlanti Pantheon<br/><strong>Areas of Concern</strong> Domination, invasive species, and oppression<br/><strong>Symbol</strong> Virus</p>
+<FaithInfo pan="azlanti" aoc="Domination, invasive species, and oppression" symbol="Virus" />
 <h2 id="faith-sicva-description" data-hash-target>Description</h2>
 <p>Despite her parents' best efforts to raise her, Sicva ended up a terrible child. Resented her father, <Link to="/faith/elion">Elion</Link>, for his capricious nature and her mother, <Link to="/faith/myr">Myr</Link>, for her dedication to charity, she took on the worst aspects of both parents, twisting normally righteous ideals into instruments of hate and oppression. The Mistress of All represents the parts of good ideals that can be corrupted, fester, and grow into oppressive dogma.</p>
 <p>Sicva represents the boot of oppression and the domination that eventually breaks even the strongest of wills. She also champions invasive species and charges her followers to spread plants and animals to areas where they can wreak havoc on local flora and fauna.</p>
@@ -242,9 +241,9 @@ const _sicva = {hasJL:true,title: "Sicva", jsx: <><div className="jumpList" id="
 const _sifkesh = {hasJL:true,title: "Sifkesh", jsx: <><div className="jumpList" id="faith-sifkesh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sifkesh-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-sifkesh-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-sifkesh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sifkesh</div><div className="sub">The Sacred Whore</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Sifkesh" m="Sifkesh" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Madness,Trickery" s="Deception,Demon (Chaos),Demon (Evil),Loss,Nightmare,Truth›&#42;" w="War razor" />
-<p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Despair, heresy, suicide<br/><strong>Symbol</strong> Slashed feminine hands<br/><strong>Sacred Animal(s)</strong> Asp<br/><strong>Sacred Color(s)</strong> Red, white</p>
+<FaithInfo pan="demon" aoc="Despair, heresy, suicide" symbol="Slashed feminine hands" animal="Asp" color="Red, white" />
 <h2 id="faith-sifkesh-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Perform a ritualized suicide by first scribing a note lambasting your enemies and then pretending to kill yourself via strangulation or cutting. Gain a +4 profane bonus on saving throws against mind-affecting effects.</p>
@@ -292,9 +291,9 @@ const _sifkesh = {hasJL:true,title: "Sifkesh", jsx: <><div className="jumpList" 
 const _sinashakti = {hasJL:true,title: "Sinashakti", jsx: <><div className="jumpList" id="faith-sinashakti-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sinashakti-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-sinashakti-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-sinashakti-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sinashakti</div><div className="sub">Immaculate Joy</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Sinashakti" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Luck,Travel" s="Azata (Chaos),Azata (Good),Exploration,Fate,Friendship" w="Shortbow" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Journeys, joy, messengers<br/><strong>Symbol</strong> Emerald trumpet and road<br/><strong>Sacred Animal(s)</strong> Horse<br/><strong>Sacred Color(s)</strong> Green, yellow</p>
+<FaithInfo pan="empyreal" aoc="Journeys, joy, messengers" symbol="Emerald trumpet and road" animal="Horse" color="Green, yellow" />
 <h2 id="faith-sinashakti-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
 <blockquote>
 <p>Sit cross-legged at dawn and light a candle before your face. Laugh uproariously until the force of your laughter blows out the candle. When you rise, step out with your right foot first. Gain a +4 sacred bonus on saving throws against spells and effects that would hinder your movement speed.</p>
@@ -324,9 +323,9 @@ const _sinashakti = {hasJL:true,title: "Sinashakti", jsx: <><div className="jump
 const _sithhud = {hasJL:true,title: "Sithhud", jsx: <><div className="jumpList" id="faith-sithhud-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sithhud-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-sithhud-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-sithhud-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sithhud</div><div className="sub">The Frozen Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Sithhud" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Weather" s="Demon (Chaos),Demon (Evil),Ice,Storms,Undead" w="Longsword" />
-<p><strong>Pantheon</strong> Nascent Demon Lords<br/><strong>Areas of Concern</strong> Blizzards, the frozen dead<br/><strong>Symbol</strong> Icy 3-fingered bone hand<br/><strong>Sacred Animal(s)</strong> Wolf<br/><strong>Sacred Color(s)</strong> Blue, white</p>
+<FaithInfo pan="nDemon" aoc="Blizzards, the frozen dead" symbol="Icy 3-fingered bone hand" animal="Wolf" color="Blue, white" />
 <h2 id="faith-sithhud-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Meditate while carving complex runes into the flesh of a frozen creature, or while naked in freezing environs.</p>
@@ -350,11 +349,9 @@ const _sithhud = {hasJL:true,title: "Sithhud", jsx: <><div className="jumpList" 
 const _sivanah = {hasJL:true,title: "Sivanah", jsx: <><div className="jumpList" id="faith-sivanah-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sivanah-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-sivanah-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-sivanah-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sivanah</div><div className="sub">The Seventh Veil</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 83</Link></p>
 <Floater format="faithhead" w="Sivanah" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Knowledge,Madness,Magic,Rune,Trickery" s="Aeon,Deception,Innuendo,Insanity,Memory,Protean,Rites&#42;,Thought,Truth&#42;,Wards" i="Clandestine" w="Bladed scarf" />
-<p><strong>Pantheon</strong> Other Deities<br/><strong>Other Pantheons</strong> Gnomish Deities<br/><strong>Areas of Concern</strong> Illusions, mystery, reflections<br/><strong>Symbol</strong> Veils tied in a circle<br/><strong>Sacred Animal(s)</strong> Coyote<br/><strong>Sacred Color(s)</strong> Gray</p>
-<h3 id="faith-sivanah-on-golarion">On Golarion</h3>
-<p><strong>Centers of Worship</strong> Absalom, Nex, Nidal, Numeria, Razmiran<br/><strong>Nationality</strong> unknown</p>
+<FaithInfo pan="other" otherPan={["gnome"]} aoc="Illusions, mystery, reflections" symbol="Veils tied in a circle" animal="Coyote" color="Gray" cow="Absalom, Nex, Nidal, Numeria, Razmiran" nat="unknown" />
 <h2 id="faith-sivanah-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
 <blockquote>
 <p>Carry an ordinary scarf or veil and walk through a settlement, making sure you are seen and exchange pleasantries with at least one person. After you reach the settlement's edge, place the scarf or veil over your face so you aren't easily recognizable, and again speak with anyone you encountered before. If your true identity is recognized, you must deny it, providing a false name if necessary. Even if anyone you met sees through your ruse, you gain a +2 sacred or profane bonus on Disguise checks. The type of bonus depends on your alignment - if you're neither good nor evil, you must choose either sacred or profane the first time you perform your obedience, and this choice can't be changed.</p>
@@ -417,27 +414,27 @@ const _sivanah = {hasJL:true,title: "Sivanah", jsx: <><div className="jumpList" 
 const _skode = {hasJL:true,title: "Skode", jsx: <><div className="jumpList" id="faith-skode-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-skode-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Skode</div><div className="sub">The Horizon Huntress</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Skode" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Glory,Good,Sun" s="Azata (Chaos),Azata (Good),Day,Heroism,Light" w="Longbow" />
-<p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Diurnal beasts, hunting evil, trophies<br/><strong>Symbol</strong> Sun rising over ocean<br/><strong>Sacred Animal(s)</strong> Osprey<br/><strong>Sacred Color(s)</strong> Blue, yellow</p>
+<FaithInfo pan="giant" aoc="Diurnal beasts, hunting evil, trophies" symbol="Sun rising over ocean" animal="Osprey" color="Blue, yellow" />
 <h2 id="faith-skode-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/giants_revisited">Giants Revisited pg. 54</Link><br/>The storm giant demigods <Link to="/faith/aegirran">Aegirran</Link> and Skode are said to be forever wed but forever apart, separated by land and sea. Skode the huntress stalks the land with their three sons, seeking trophies but also the destruction of sinister forces that stalk the night. Aegirran is sailmaster and seadreamer, leading their nine daughters on endless voyages across and below the sea with their shell-encrusted fleet. Only at the turnings of the season may Aegirran and Skode reunite upon the shore as their children mark the changing weather. The three sons are the deadly fangs of the north wind that bite most keenly the forces of evil, and their daughters the alternately gentle and wild east, west, and south winds, bringing sun and rain to nourish the coasts and inland fields alike.</p>
 </>};
 const _skrymir = {hasJL:true,title: "Skrymir", jsx: <><div className="jumpList" id="faith-skrymir-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-skrymir-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Skrymir</div><div className="sub">The Seeker of Sunsets</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Skrymir" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Magic,Trickery" s="Azata (Chaos),Azata (Good),Deception,Divine,Whimsy" w="Rapier" />
-<p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Riddles, wanderlust, wit<br/><strong>Symbol</strong> Coastline pierced by blades<br/><strong>Sacred Animal(s)</strong> Octopus<br/><strong>Sacred Color(s)</strong> Brown, silver</p>
+<FaithInfo pan="giant" aoc="Riddles, wanderlust, wit" symbol="Coastline pierced by blades" animal="Octopus" color="Brown, silver" />
 <h2 id="faith-skrymir-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/giants_revisited">Giants Revisited pg. 54</Link><br/>Matronly <Link to="/faith/bergelmir">Bergelmir</Link> is the venerable and staid goddess of wisdom, history, family, and elders, while sly Skrymir is a witty wanderer, god of riddles, trickery, wanderlust, cleverness, and magic; the two are usually portrayed as siblings, cousins, or mother and son. Together, they represent storm giants' urge for discovery and wandering, yet also their innate roots to their families and the hearthstone.</p>
 </>};
 const _slandrais = {hasJL:true,title: "Slandrais", jsx: <><div className="jumpList" id="faith-slandrais-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-slandrais-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-slandrais-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Slandrais</div><div className="sub">The Watcher in the Walls</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Slandrais" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Darkness,Evil,Knowledge,Magic" s="Daemon,Loss,Lust,Thought" w="Shortbow" />
-<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Lechery, love potions, obsession<br/><strong>Symbol</strong> Smoking pink potion<br/><strong>Sacred Animal(s)</strong> Goat<br/><strong>Sacred Color(s)</strong> Brown, pink</p>
+<FaithInfo pan="daemon" aoc="Lechery, love potions, obsession" symbol="Smoking pink potion" animal="Goat" color="Brown, pink" />
 <h2 id="faith-slandrais-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Sleep on the grave or next to the corpse of someone you knew when the person was alive. Gain a +4 profane bonus on saving throws against charm effects.</p>
@@ -455,9 +452,9 @@ const _slandrais = {hasJL:true,title: "Slandrais", jsx: <><div className="jumpLi
 const _smiad = {hasJL:true,title: "Smiad", jsx: <><div className="jumpList" id="faith-smiad-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-smiad-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-smiad-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Smiad</div><div className="sub">The Pitiless Dragonslayer</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Smiad" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Nobility,War" s="Archon (Good),Archon (Law),Honor,Martyr,Tactics" w="Greatsword" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Dragon-hunting, honor, renown<br/><strong>Symbol</strong> Slain dragon<br/><strong>Sacred Animal(s)</strong> Heron<br/><strong>Sacred Color(s)</strong> Gold, red</p>
+<FaithInfo pan="empyreal" aoc="Dragon-hunting, honor, renown" symbol="Slain dragon" animal="Heron" color="Gold, red" />
 <h2 id="faith-smiad-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-smiad-feats">Feats</h3>
@@ -475,9 +472,9 @@ const _smiad = {hasJL:true,title: "Smiad", jsx: <><div className="jumpList" id="
 const _sobek = {hasJL:true,title: "Sobek", jsx: <><div className="jumpList" id="faith-sobek-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sobek-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sobek</div><div className="sub">The Raging Torrent</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_80_empty_graves">Pathfinder #80: Empty Graves pg. 74</Link></p>
 <Floater format="faithhead" w="Sobek" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Scalykind,Strength,War,Water" s="Blood,Ferocity,Protean,Resolve,Rivers,Saurian" w="Falchion" />
-<p><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Crocodiles, fertility, military prowess, rivers<br/><strong>Symbol</strong> Green crocodile<br/><strong>Sacred Animal(s)</strong> Crocodile</p>
+<FaithInfo pan="osirion" aoc="Crocodiles, fertility, military prowess, rivers" symbol="Green crocodile" animal="Crocodile" />
 <h2 id="faith-sobek-description" data-hash-target>Description</h2>
 <p>The crocodile god Sobek is a god of rivers, marshes, and fertility of both creatures and vegetation. Violent, aggressive, and prone to primal urges, Sobek is also a god of battle, venerated for his ferocity, strength, and military prowess.</p>
 <p>Sobek appears as a muscular man with the head of a mighty crocodile, wearing a headdress with tall plumes, curling horns, and a solar disk. He is the son of <Link to="/faith/neith">Neith</Link> and <Link to="/faith/set">Set</Link>, and while he occasionally supports his father, Sobek more often stands alone. He has no wife, but he lusts after the war goddess <Link to="/faith/sekhmet">Sekhmet</Link> and expends great effort trying to impress her with his strength and potency. Sobek sometimes accompanies <Link to="/faith/ra">Ra</Link> on his solar barge, joining the sun god in his nightly battles against <Link to="/faith/apep">Apep</Link>.</p>
@@ -486,9 +483,9 @@ const _sobek = {hasJL:true,title: "Sobek", jsx: <><div className="jumpList" id="
 const _socothbenoth = {hasJL:true,title: "Socothbenoth", jsx: <><div className="jumpList" id="faith-socothbenoth-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-socothbenoth-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-socothbenoth-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-socothbenoth-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Socothbenoth</div><div className="sub">The Silken Sin</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Socothbenoth" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Charm,Evil,Travel" s="Demon (Chaos),Demon (Evil),Exploration,Love,Lust" w="Quarterstaff" />
-<p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Perversion, pride, taboos<br/><strong>Symbol</strong> Eyeless snake and staff<br/><strong>Sacred Animal(s)</strong> Snake<br/><strong>Sacred Color(s)</strong> Pink, red</p>
+<FaithInfo pan="demon" aoc="Perversion, pride, taboos" symbol="Eyeless snake and staff" animal="Snake" color="Pink, red" />
 <h2 id="faith-socothbenoth-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
 <blockquote>
 <p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Achieve sexual release, either alone or with a partner, and then defile a page torn from the religious canon of a lawful good deity. Gain a +4 bonus on saves against enchantment effects.</p>
@@ -535,9 +532,9 @@ const _socothbenoth = {hasJL:true,title: "Socothbenoth", jsx: <><div className="
 const _soralyon = {hasJL:true,title: "Soralyon", jsx: <><div className="jumpList" id="faith-soralyon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-soralyon-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-soralyon-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-soralyon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Soralyon</div><div className="sub">The Mystic Angel</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Soralyon" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Artifice,Earth,Good,Protection" s="Caves,Construct,Defense,Petrification&#42;,Purity" w="Heavy pick" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Guardians, magic, monuments<br/><strong>Symbol</strong> Rune-covered spire<br/><strong>Sacred Animal(s)</strong> Guard dog<br/><strong>Sacred Color(s)</strong> Gray, purple</p>
+<FaithInfo pan="empyreal" aoc="Guardians, magic, monuments" symbol="Rune-covered spire" animal="Guard dog" color="Gray, purple" />
 <h2 id="faith-soralyon-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
 <blockquote>
 <p>Keep with you a 5-pound marble miniature of an existing monument. Before sleeping, trace the monument's surface with your fingers. Close your eyes with your hands resting on the monument and meditate on Soralyon's teachings until you fall asleep. Gain a +4 sacred bonus on saving throws against effects that cause slowness or magical aging and any effects that damage ability scores.</p>
@@ -572,9 +569,9 @@ const _soralyon = {hasJL:true,title: "Soralyon", jsx: <><div className="jumpList
 const _speakers_of_the_depths = {hasJL:true,title: "Speakers of the Depths", jsx: <><div className="jumpList" id="faith-speakers_of_the_depths-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-speakers_of_the_depths-description">Description</InnerLink></li></ul></div><div className="headerLike">Speakers of the Depths</div>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 188</Link></p>
 <Floater format="faithhead" w="Speakers of the Depths~Speakers%20of%20the%20Depths" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Artifice,Chaos,Destruction,Madness,Water" s="Catastrophe,Construct,Insanity,Oceans,Protean,Toil" w="Sickle" />
-<p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Chaos, creation, and destruction<br/><strong>Symbol</strong> An eyeless serpent twisted into an infinity symbol to feed upon its own tail</p>
+<FaithInfo pan="other" aoc="Chaos, creation, and destruction" symbol="An eyeless serpent twisted into an infinity symbol to feed upon its own tail" />
 <h2 id="faith-speakers_of_the_depths-description" data-hash-target>Description</h2>
 <p>The most prominent and mysterious of the Maelstrom's gods, the proteans' dualistic divinity have no discrete domain, with the entirety of the plane itself being under their sway. Some planar scholars consider the Speakers to be a manifestation of the Maelstrom as a living entity, albeit a profoundly alien one, both more and less than other gods.</p>
 <p>The Speakers of the Depths are among the most reclusive and mysterious deities of the Great Beyond, and their worshipers are rare and generally limited to proteans - who themselves do not often become clerics of the Speakers. Non-protean worshipers of the Speakers of the Depths are even rarer, but with GM permission a player could play a character who worships these deities. The Speakers of the Depths are treated as a single deity for the purpose of worship, as the concept of individuality is one of many concepts that are foreign to these inscrutable forces.</p>
@@ -582,9 +579,9 @@ const _speakers_of_the_depths = {hasJL:true,title: "Speakers of the Depths", jsx
 const _ssilameshnik = {hasJL:true,title: "Ssila'meshnik", jsx: <><div className="jumpList" id="faith-ssilameshnik-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ssilameshnik-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-ssilameshnik-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ssilameshnik-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ssila'meshnik</div><div className="sub">The Colorless Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 17</Link></p>
 <Floater format="faithhead" w="Ssila'meshnik" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Knowledge,Liberation,Trickery" w="Light hammer" />
-<p><strong>Pantheon</strong> Protean Lord<br/><strong>Areas of Concern</strong> Fate, freedom, and paradox<br/><strong>Symbol</strong> Triquetra over a white keketar head</p>
+<FaithInfo pan="protean" aoc="Fate, freedom, and paradox" symbol="Triquetra over a white keketar head" />
 <h2 id="faith-ssilameshnik-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Ritually bleach your hair and whisper prayers in protean song for an hour, naked, in public view. Gain a +4 sacred bonus on saves against the spells, spell-like abilities, and supernatural abilities of creatures with the lawful subtype.</p>
@@ -611,9 +608,9 @@ const _ssilameshnik = {hasJL:true,title: "Ssila'meshnik", jsx: <><div className=
 const _stygidvod = {hasJL:true,title: "Stygidvod", jsx: <><div className="jumpList" id="faith-stygidvod-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-stygidvod-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-stygidvod-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Stygidvod</div><div className="sub">The Charnel Child</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Stygidvod" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Artifice,Evil,Knowledge,Rune" s="Daemon,Language,Memory,Toil" w="Quarterstaff" />
-<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Fear of aging, radical routes to immortality, wills<br/><strong>Symbol</strong> Long bloody scroll<br/><strong>Sacred Animal(s)</strong> Raven<br/><strong>Sacred Color(s)</strong> Black, red</p>
+<FaithInfo pan="daemon" aoc="Fear of aging, radical routes to immortality, wills" symbol="Long bloody scroll" animal="Raven" color="Black, red" />
 <h2 id="faith-stygidvod-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Smear yourself in and drink the blood of a much younger victim. Gain a +4 profane bonus on saving throws against effects causing aging or ability damage.</p>
@@ -631,9 +628,9 @@ const _stygidvod = {hasJL:true,title: "Stygidvod", jsx: <><div className="jumpLi
 const _sugroz = {hasJL:true,title: "Sugroz", jsx: <><div className="jumpList" id="faith-sugroz-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sugroz-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-sugroz-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sugroz</div><div className="sub">The Voice in Screams</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 120</Link></p>
 <Floater format="faithhead" w="Sugroz" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Air,Evil,Law,Nobility" s="Fear,Leadership,Martyr,Wind" w="Net" />
-<p><strong>Pantheon</strong> Kyton Demagogues<br/><strong>Areas of Concern</strong> Ecstasy, fleetingness, incorporeality  </p>
+<FaithInfo pan="kyton" aoc="Ecstasy, fleetingness, incorporeality" />
 <h2 id="faith-sugroz-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Sing your name or events from your life for an hour. Gain a +4 profane bonus on saving throws to resist sonic effects.</p>
@@ -651,20 +648,18 @@ const _sugroz = {hasJL:true,title: "Sugroz", jsx: <><div className="jumpList" id
 const _sun_wukong = {hasJL:true,title: "Sun Wukong", jsx: <><div className="jumpList" id="faith-sun_wukong-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sun_wukong-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sun Wukong</div><div className="sub">The Monkey King</div></div>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Floater format="faithhead" w="Sun Wukong~Sun%20Wukong" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Animal,Chaos,Liberation,Travel,Trickery" s="Deception,Exploration,Freedom,Innuendo,Protean,Revolution,Thievery" w="Quarterstaff" />
-<p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Drunkenness, nature, trickery<br/><strong>Symbol</strong> Stone monkey<br/><strong>Sacred Animal(s)</strong> Monkey</p>
-<h3 id="faith-sun_wukong-on-golarion">On Golarion</h3>
-<p><strong>Centers of Worship</strong> Forest of Spirits, Goka, Hwanggot, Kwanlai, Minata, Quain<br/><strong>Nationality</strong> Monkey</p>
+<FaithInfo pan="tian" aoc="Drunkenness, nature, trickery" symbol="Stone monkey" animal="Monkey" cow="Forest of Spirits, Goka, Hwanggot, Kwanlai, Minata, Quain" nat="Monkey" />
 <h2 id="faith-sun_wukong-description" data-hash-target>Description</h2>
 <p>Sun Wukong, the Monkey King, is a trickster god, famous in tales throughout the Dragon Empires. Once a stone statue of a monkey given life, Sun Wukong was made the king of all monkeys, but he wanted more. He sought out the god of magic, <Link to="/faith/qi_zhong">Qi Zhong</Link>, hoping to obtain the secret of immortality. The Master of Medicine was unwilling to part with that secret, but he did teach Sun Wukong many magic powers. Eventually, Sun Wukong traveled to <Link to="/faith/pharasma">Pharasma's</Link> Boneyard and erased his name from her records, thus gaining immortality. The Monkey King is a notorious drunkard, and likes nothing more than strong alcohol, beautiful women, and wild brawls. Of all the Tian gods, Sun Wukong spends the most time wandering the Material Plane, drinking, carousing, and fighting, often in the guise of a drunken human martial artist.</p>
 </>};
 const _surpa = {hasJL:true,title: "Surpa", jsx: <><div className="jumpList" id="faith-surpa-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-surpa-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-surpa-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Surpa</div><div className="sub">Avenger</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
 <Floater format="faithhead" w="Surpa" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
-<p><strong>Pantheon</strong> Rakshasa Immortals<br/><strong>Areas of Concern</strong> N/A  </p>
+<FaithInfo pan="rakshasa" aoc="N/A" />
 <h2 id="faith-surpa-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Speak the names of one or more individuals who have wronged you or your family and describe how you will one day brutally murder them. Gain a +4 profane bonus on saving throws against fear effects.</p>
@@ -682,9 +677,9 @@ const _surpa = {hasJL:true,title: "Surpa", jsx: <><div className="jumpList" id="
 const _svarozic = {hasJL:true,title: "Svarozic", jsx: <><div className="jumpList" id="faith-svarozic-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-svarozic-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-svarozic-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Svarozic</div><div className="sub">The Face of Flame</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Svarozic" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Community,Fire,Good,Law" s="Archon (Good),Archon (Law),Cooperation,Education (Community),Family,Smoke" w="Scythe" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Ingenuity, parenthood, refinement<br/><strong>Symbol</strong> Three gears<br/><strong>Sacred Animal(s)</strong> Hare<br/><strong>Sacred Color(s)</strong> Black, white</p>
+<FaithInfo pan="empyreal" aoc="Ingenuity, parenthood, refinement" symbol="Three gears" animal="Hare" color="Black, white" />
 <h2 id="faith-svarozic-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-svarozic-feats">Feats</h3>
@@ -702,9 +697,9 @@ const _svarozic = {hasJL:true,title: "Svarozic", jsx: <><div className="jumpList
 const _szuriel = {hasJL:true,title: "Szuriel", jsx: <><div className="jumpList" id="faith-szuriel-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-szuriel-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-szuriel-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-szuriel-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Szuriel</div><div className="sub">Angel of Desolation</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Szuriel" m="Szuriel" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Evil,Fire,Strength,War" s="Blood,Daemon,Ferocity,Tactics" w="Greatsword" />
-<p><strong>Pantheon</strong> Horsemen<br/><strong>Areas of Concern</strong> War<br/><strong>Symbol</strong> Pale hand and black sword<br/><strong>Sacred Animal(s)</strong> Horse, vulture<br/><strong>Sacred Color(s)</strong> Red</p>
+<FaithInfo pan="horsemen" aoc="War" symbol="Pale hand and black sword" animal="Horse, vulture" color="Red" />
 <h2 id="faith-szuriel-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Select a target or multiple targets of your wrath, studying them for a time before either slaying them in open combat with multiple witnesses or crucifying your enemies in effigy in a public venue. Gain a +4 profane bonus on saving throws against fire-based effects.</p>
@@ -768,9 +763,9 @@ const _szuriel = {hasJL:true,title: "Szuriel", jsx: <><div className="jumpList" 
 const _tamede = {hasJL:true,title: "Tamede", jsx: <><div className="jumpList" id="faith-tamede-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tamede-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-tamede-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tamede</div><div className="sub">The Moldmother</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Tamede" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Destruction,Evil,Plant,War" s="Blood,Daemon,Decay,Growth" w="Sickle" />
-<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Fungi, infected wounds, rot<br/><strong>Symbol</strong> Mushrooms on skull<br/><strong>Sacred Animal(s)</strong> Beetle<br/><strong>Sacred Color(s)</strong> Green, red</p>
+<FaithInfo pan="daemon" aoc="Fungi, infected wounds, rot" symbol="Mushrooms on skull" animal="Beetle" color="Green, red" />
 <h2 id="faith-tamede-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Feed poisonous mushrooms to a victim, or consume them yourself. Gain a +4 profane bonus on saving throws against poison and disease.</p>
@@ -788,9 +783,9 @@ const _tamede = {hasJL:true,title: "Tamede", jsx: <><div className="jumpList" id
 const _tanagaar = {hasJL:true,title: "Tanagaar", jsx: <><div className="jumpList" id="faith-tanagaar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tanagaar-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-tanagaar-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-tanagaar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tanagaar</div><div className="sub">The Aurulent Eye</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Tanagaar" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Animal,Darkness,Good,Law" s="Archon (Good),Archon (Law),Feather,Moon,Night" w="Kukri" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Night, owls, watchfulness<br/><strong>Symbol</strong> Shadowed golden eye<br/><strong>Sacred Animal(s)</strong> Owl<br/><strong>Sacred Color(s)</strong> Black, gold</p>
+<FaithInfo pan="empyreal" aoc="Night, owls, watchfulness" symbol="Shadowed golden eye" animal="Owl" color="Black, gold" />
 <h2 id="faith-tanagaar-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
 <blockquote>
 <p>Find and observe a mouse or rat from no more than 30 feet away. Continue watching the mouse, unseen, for 100 breaths. Catch the mouse and release it in an area where owls hunt. Gain a +4 sacred bonus on saving throws against effects that would hinder your sight or hearing.</p>
@@ -822,9 +817,9 @@ const _tanagaar = {hasJL:true,title: "Tanagaar", jsx: <><div className="jumpList
 const _taraksun = {hasJL:true,title: "Taraksun", jsx: <><div className="jumpList" id="faith-taraksun-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-taraksun-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-taraksun-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Taraksun</div><div className="sub">The Awakener of Wrath</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Floater format="faithhead" w="Taraksun" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Liberation,Madness" s="Freedom,Insanity,Nightmare,Revolution" w="Warhammer" />
-<p><strong>Pantheon</strong> Asura Ranas<br/><strong>Areas of Concern</strong> Anger, dreams, shattering of bonds  </p>
+<FaithInfo pan="asura" aoc="Anger, dreams, shattering of bonds" />
 <h2 id="faith-taraksun-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Bind yourself tightly with cords of woven hair and then lull yourself into anger-filled dreams for an hour. Gain a +4 profane bonus on saving throws against paralysis and sleep effects.</p>
@@ -842,9 +837,9 @@ const _taraksun = {hasJL:true,title: "Taraksun", jsx: <><div className="jumpList
 const _teshallas = {hasJL:true,title: "Teshallas", jsx: <><div className="jumpList" id="faith-teshallas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-teshallas-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-teshallas-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-teshallas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Teshallas</div><div className="sub">The Primordial Poison</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 18</Link></p>
 <Floater format="faithhead" w="Teshallas" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Healing,Magic,Repose,Scalykind" w="Chakram" />
-<p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Aging, poison, and venomous creatures<br/><strong>Symbol</strong> Circle pierced by two vertical lines</p>
+<FaithInfo pan="psychopomp" aoc="Aging, poison, and venomous creatures" symbol="Circle pierced by two vertical lines" />
 <h2 id="faith-teshallas-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Drink a diluted preparation of poison - a single dose of poison is sufficient to prepare five such draughts, and the dilution grants you a +5 circumstance bonus on your saving throw - or allows a venomous creature to bite you. You gain an innate sense of poison, per <Link to="/spell/detect_poison">detect poison</Link>, as an extraordinary ability with a range of 20 feet.</p>
@@ -871,9 +866,9 @@ const _teshallas = {hasJL:true,title: "Teshallas", jsx: <><div className="jumpLi
 const _thamir_gixx = {hasJL:true,title: "Thamir Gixx", jsx: <><div className="jumpList" id="faith-thamir_gixx-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-thamir_gixx-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-thamir_gixx-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-thamir_gixx-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Thamir Gixx</div><div className="sub">The Silent Blade</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Thamir Gixx~Thamir%20Gixx" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Nobility,Trickery" s="Demon (Chaos),Demon (Evil),Leadership,Thievery,Whimsy" w="Dagger" />
-<p><strong>Pantheon</strong> Halfling Deities<br/><strong>Areas of Concern</strong> Greed, opportunity, thievery<br/><strong>Symbol</strong> Black dagger and circle<br/><strong>Sacred Animal(s)</strong> Raccoon<br/><strong>Sacred Color(s)</strong> Black, brown</p>
+<FaithInfo pan="halfling" aoc="Greed, opportunity, thievery" symbol="Black dagger and circle" animal="Raccoon" color="Black, brown" />
 <h2 id="faith-thamir_gixx-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
 <blockquote>
 <p>Place a gold coin in the middle of a busy street and spy on it from a hidden position. If someone picks up the coin, you must silently follow that person for 1 hour. At the end of that hour, judge that person's social standing. If the person is fortunate or wealthy, steal the coin back. If the person is destitute or downtrodden, let him keep the coin and offer a silent prayer to Thamir Gixx on his behalf. If no one picks up the coin after an hour, you must dispose of the coin in a way no one might ever find it, such as by throwing it into the sea or burying it in a hidden location. You gain a +2 profane bonus on Sleight of Hand and Stealth checks.</p>
@@ -940,9 +935,9 @@ const _thamir_gixx = {hasJL:true,title: "Thamir Gixx", jsx: <><div className="ju
 const _the_green_mother = {hasJL:true,title: "The Green Mother", jsx: <><div className="jumpList" id="faith-the_green_mother-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-the_green_mother-fey-obedience">Fey Obedience</InnerLink></li><li><InnerLink toTop to="faith-the_green_mother-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-the_green_mother-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>The Green Mother</div><div className="sub">The Feasting Flower</div></div>
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 20</Link></p>
 <Floater format="faithhead" w="The Green Mother~The%20Green%20Mother" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Charm,Earth,Evil,Plant" s="Caves,Decay,Growth,Lust,Thorns›&#42;" w="Sickle" />
-<p><strong>Pantheon</strong> <Link to="/rule/eldest">Eldest</Link><br/><strong>Areas of Concern</strong> Carnivorous plants, intrigue, seduction<br/><strong>Symbol</strong> sensual female lips wrapped in briars<br/><strong>Sacred Animal(s)</strong> None (carnivorous plants)<br/><strong>Sacred Color(s)</strong> Green, red</p>
+<FaithInfo pan="eldest" aoc="Carnivorous plants, intrigue, seduction" symbol="sensual female lips wrapped in briars" animal="None (carnivorous plants)" color="Green, red" />
 <h2 id="faith-the_green_mother-fey-obedience" data-hash-target><Link to="/feat/fey_obedience">Fey Obedience</Link></h2>
 <blockquote>
 <p>Seek out the most verdant plant life in the immediate area and achieve sexual release amidst it, either alone or accompanied. At the moment of climax, whisper a secret belonging to someone else. This secret must be different every time. You gain a +4 profane bonus on saves against mind-affecting effects.</p>
@@ -984,9 +979,9 @@ const _the_green_mother = {hasJL:true,title: "The Green Mother", jsx: <><div cla
 const _the_lantern_king = {hasJL:true,title: "The Lantern King", jsx: <><div className="jumpList" id="faith-the_lantern_king-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-the_lantern_king-fey-obedience">Fey Obedience</InnerLink></li><li><InnerLink toTop to="faith-the_lantern_king-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-the_lantern_king-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>The Lantern King</div><div className="sub">The Laughing Lie</div></div>
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 24</Link></p>
 <Floater format="faithhead" w="The Lantern King~The%20Lantern%20King" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Charm,Chaos,Madness,Trickery" s="Deception,Love,Lust,Thievery" w="Dagger" />
-<p><strong>Pantheon</strong> <Link to="/rule/eldest">Eldest</Link><br/><strong>Areas of Concern</strong> Laughter, mischief, transformation<br/><strong>Symbol</strong> Golden lantern containing colored lights<br/><strong>Sacred Animal(s)</strong> Firefly<br/><strong>Sacred Color(s)</strong> Black, gold</p>
+<FaithInfo pan="eldest" aoc="Laughter, mischief, transformation" symbol="Golden lantern containing colored lights" animal="Firefly" color="Black, gold" />
 <h2 id="faith-the_lantern_king-fey-obedience" data-hash-target><Link to="/feat/fey_obedience">Fey Obedience</Link></h2>
 <blockquote>
 <p>Light a small lantern and tell it a joke or the story of a prank you played on someone - this must be a different joke or story each time. You gain a +4 sacred bonus on saving throws versus illusions.</p>
@@ -1021,9 +1016,9 @@ const _the_lantern_king = {hasJL:true,title: "The Lantern King", jsx: <><div cla
 const _the_lost_prince = {hasJL:true,title: "The Lost Prince", jsx: <><div className="jumpList" id="faith-the_lost_prince-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-the_lost_prince-fey-obedience">Fey Obedience</InnerLink></li><li><InnerLink toTop to="faith-the_lost_prince-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-the_lost_prince-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>The Lost Prince</div><div className="sub">The Melancholy Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 26</Link></p>
 <Floater format="faithhead" w="The Lost Prince~The%20Lost%20Prince" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Knowledge,Madness,Nobility,Repose" s="Ancestors,Insanity,Martyr,Memory" w="Quarterstaff" />
-<p><strong>Pantheon</strong> <Link to="/rule/eldest">Eldest</Link><br/><strong>Areas of Concern</strong> Forgotten things, sadness, solitude<br/><strong>Symbol</strong> Crumbling black stone tower<br/><strong>Sacred Animal(s)</strong> Raven<br/><strong>Sacred Color(s)</strong> Black, gray</p>
+<FaithInfo pan="eldest" aoc="Forgotten things, sadness, solitude" symbol="Crumbling black stone tower" animal="Raven" color="Black, gray" />
 <h2 id="faith-the_lost_prince-fey-obedience" data-hash-target><Link to="/feat/fey_obedience">Fey Obedience</Link></h2>
 <blockquote>
 <p>Write down a memory on a piece of paper and then burn it. This must be a memory you've never used for this purpose or told anyone about. You gain a +4 sacred bonus to AC and CMD against attacks of opportunity provoked by moving out of a threatened space.</p>
@@ -1057,9 +1052,9 @@ const _the_lost_prince = {hasJL:true,title: "The Lost Prince", jsx: <><div class
 const _the_pale_horse = {hasJL:true,title: "The Pale Horse", jsx: <><div className="jumpList" id="faith-the_pale_horse-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-the_pale_horse-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-the_pale_horse-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-the_pale_horse-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>The Pale Horse</div><div className="sub">The Lash and the Plough</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 15</Link></p>
 <Floater format="faithhead" w="The Pale Horse~The%20Pale%20Horse" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Death,Repose,Travel,Water" w="Trident" />
-<p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Duty, revenge, and beasts of burden<br/><strong>Symbol</strong> Horizontal line with a circle and three dots at one end</p>
+<FaithInfo pan="psychopomp" aoc="Duty, revenge, and beasts of burden" symbol="Horizontal line with a circle and three dots at one end" />
 <h2 id="faith-the_pale_horse-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
 <blockquote>
 <p>Perform hard labor for at least 1 hour while focusing on your shortcomings and how to overcome them. Gain a +4 insight bonus on saves against death effects and effects that would cause you to become fatigued.</p>
@@ -1087,9 +1082,9 @@ const _the_pale_horse = {hasJL:true,title: "The Pale Horse", jsx: <><div classNa
 const _thisamet = {hasJL:true,title: "Thisamet", jsx: <><div className="jumpList" id="faith-thisamet-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-thisamet-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-thisamet-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Thisamet</div><div className="sub">The Blithe Spirit</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Thisamet" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Community,Fire,Good" s="Azata (Chaos),Azata (Good),Family,Revelry,Whimsy" w="Short sword" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Celebrations, feasts, holidays<br/><strong>Symbol</strong> Cornucopia of food<br/><strong>Sacred Animal(s)</strong> Cow<br/><strong>Sacred Color(s)</strong> Brown, green</p>
+<FaithInfo pan="empyreal" aoc="Celebrations, feasts, holidays" symbol="Cornucopia of food" animal="Cow" color="Brown, green" />
 <h2 id="faith-thisamet-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-thisamet-feats">Feats</h3>
@@ -1107,9 +1102,9 @@ const _thisamet = {hasJL:true,title: "Thisamet", jsx: <><div className="jumpList
 const _thoth = {hasJL:true,title: "Thoth", jsx: <><div className="jumpList" id="faith-thoth-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-thoth-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Thoth</div><div className="sub">Lord of Divine Words</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_80_empty_graves">Pathfinder #80: Empty Graves pg. 75</Link></p>
 <Floater format="faithhead" w="Thoth" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LN" g="Unknown" d="Darkness,Knowledge,Law,Magic,Rune" s="Arcane,Inevitable,Language,Memory,Moon,Wards" w="Sickle" />
-<p><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Magic, the moon, wisdom, writing<br/><strong>Symbol</strong> Scroll with lunar disk and crescent<br/><strong>Sacred Animal(s)</strong> Ibis</p>
+<FaithInfo pan="osirion" aoc="Magic, the moon, wisdom, writing" symbol="Scroll with lunar disk and crescent" animal="Ibis" />
 <h2 id="faith-thoth-description" data-hash-target>Description</h2>
 <p>All knowledge and wisdom comes from Thoth, the god of science, mathematics, history, philosophy, religion, and wisdom. He is also god of the moon and magic, particularly arcane magic. Thoth is also the patron of language, literature, and writing, and is said to have invented the hieroglyphs first used by Ancient Osirian scribes and that are still used, in modified form, in the modern Osiriani language. He is the reckoner of years, recording the passage of time and details of all the events of life, from the honorable reigns of kings to the simple daily lives of peasants.</p>
 <p>Thoth normally takes the form of a man with the head of an ibis, though occasionally his form is that of a seated baboon or even a man with the head of a baboon. He is the husband of <Link to="/faith/maat">Maat</Link>, the goddess of order and truth, and he serves as secretary and counselor to <Link to="/faith/ra">Ra</Link>. It was Thoth who gave <Link to="/faith/isis">Isis</Link> the magic words she used to resurrect her dead husband <Link to="/faith/osiris">Osiris</Link>. He is the scribe of the gods, and mediates between them fairly in their disputes.</p>
@@ -1118,18 +1113,18 @@ const _thoth = {hasJL:true,title: "Thoth", jsx: <><div className="jumpList" id="
 const _thremyr = {hasJL:true,title: "Thremyr", jsx: <><div className="jumpList" id="faith-thremyr-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-thremyr-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Thremyr</div><div className="sub">First Jarl</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Thremyr" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,War,Water" s="Blood,Demon (Chaos),Demon (Evil),Ice,Tactics" w="Greataxe" />
-<p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Ice, salt, tribute<br/><strong>Symbol</strong> Frozen blue gemstone<br/><strong>Sacred Animal(s)</strong> Woolly rhinoceros<br/><strong>Sacred Color(s)</strong> Ice blue, white</p>
+<FaithInfo pan="giant" aoc="Ice, salt, tribute" symbol="Frozen blue gemstone" animal="Woolly rhinoceros" color="Ice blue, white" />
 <h2 id="faith-thremyr-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/gods_and_magic">Gods and Magic pg. 50</Link><br/>This ancient being is a creature from another age and might still be sleeping to this day if the <em>Starstone's</em> impact hadn't awakened him. He looks like a colossal <Link to="/monster/frost_giant">frost giant</Link> made of ice, with a beard and hair of salt, and eyes and nails of cold blue gems. When he walks, he sheds pieces of himself that turn into <Link to="/monster/ice_troll">ice trolls</Link>, strange fey, or just thick snow. He loves treasure, especially gems, mithral, silver, and platinum, and to sleep on piles of his loot hidden from mortal eyes. He does not feel protective toward any of his children but instinctively reciprocates prayers and sacrifices with the old magic at his command.</p>
 </>};
 const _thuskchoon = {hasJL:true,title: "Thuskchoon", jsx: <><div className="jumpList" id="faith-thuskchoon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-thuskchoon-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-thuskchoon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Thuskchoon</div><div className="sub">Everglutton</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Thuskchoon" m="Thuskchoon" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Destruction,Evil,Knowledge" s="Catastrophe,Entropy,Rage,Thought" w="Greatclub" />
-<p><strong>Pantheon</strong> Qlippoth Lords<br/><strong>Areas of Concern</strong> Blinding hunger, revealed secrets<br/><strong>Symbol</strong> Triangular rune with teeth<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Green</p>
+<FaithInfo pan="qlip" aoc="Blinding hunger, revealed secrets" symbol="Triangular rune with teeth" animal="None" color="Green" />
 <h2 id="faith-thuskchoon-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Destroy something someone else created, working the whole hour to wreck the object as much as possible. Gain a +4 profane bonus on saving throws against area effects that deal hit point damage.</p>
@@ -1146,9 +1141,9 @@ const _thuskchoon = {hasJL:true,title: "Thuskchoon", jsx: <><div className="jump
 const _titivilus = {hasJL:true,title: "Titivilus", jsx: <><div className="jumpList" id="faith-titivilus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-titivilus-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-titivilus-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-titivilus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Titivilus</div><div className="sub">The Scrivening Count</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Titivilus" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Knowledge,Law,Trickery" s="Deception,Devil (Evil),Devil (Law),Language,Memory" w="Longsword" />
-<p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Lies, propaganda, rhetoric<br/><strong>Symbol</strong> Devil hand writing<br/><strong>Sacred Animal(s)</strong> Viper<br/><strong>Sacred Color(s)</strong> Black, white</p>
+<FaithInfo pan="dukes" aoc="Lies, propaganda, rhetoric" symbol="Devil hand writing" animal="Viper" color="Black, white" />
 <h2 id="faith-titivilus-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Write propaganda that insidiously promotes Titivilus and his deeds. Gain a +4 profane bonus on saving throws against mind-affecting effects.</p>
@@ -1173,18 +1168,18 @@ const _titivilus = {hasJL:true,title: "Titivilus", jsx: <><div className="jumpLi
 const _tjasse = {hasJL:true,title: "Tjasse", jsx: <><div className="jumpList" id="faith-tjasse-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tjasse-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tjasse</div><div className="sub">Lord of Talons</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Tjasse" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Air,Animal,Chaos,Destruction" s="Cloud,Feather,Rage,Wind" w="Spear" />
-<p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Giant birds, mountain peaks, pride<br/><strong>Symbol</strong> Mountain gripped by talon<br/><strong>Sacred Animal(s)</strong> Roc<br/><strong>Sacred Color(s)</strong> Gray, red</p>
+<FaithInfo pan="giant" aoc="Giant birds, mountain peaks, pride" symbol="Mountain gripped by talon" animal="Roc" color="Gray, red" />
 <h2 id="faith-tjasse-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/giants_revisited">Giants Revisited pg. 54</Link><br/>Proud Tjasse is lord of <Link to="/monster/roc">rocs</Link>, wind, and high mountain peaks. He is attributed with taming the fearsome rocs to serve <Link to="/monster/storm_giant">storm giants</Link> and is thought to be a talented shapeshifter. His arrogance is legendary as one who looks down upon all others, literally and figuratively. The only love that overcomes his pride is for his beautiful daughter, <Link to="/faith/skode">Skode</Link> the huntress. This jealous paternal affection manifests as a wild and savage protectiveness for person, possessions, and reputation alike, with Tjasse embodying the angry destructive power of the tempest as the tangible manifestation of brutal vengeance against those who would dare to cross a storm giant.</p>
 </>};
 const _tolc = {hasJL:true,title: "Tolc", jsx: <><div className="jumpList" id="faith-tolc-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tolc-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-tolc-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-tolc-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tolc</div><div className="sub">Snow-Strider</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Tolc" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Travel,Water" s="Azata (Chaos),Azata (Good),Exploration,Ice,Storms" w="Javelin" />
-<p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Cold, frozen wilds, survival<br/><strong>Symbol</strong> Antlers and ice javelin<br/><strong>Sacred Animal(s)</strong> Caribou<br/><strong>Sacred Color(s)</strong> Icy blue, ivory</p>
+<FaithInfo pan="empyreal" aoc="Cold, frozen wilds, survival" symbol="Antlers and ice javelin" animal="Caribou" color="Icy blue, ivory" />
 <h2 id="faith-tolc-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
 <blockquote>
 <p>Kneel naked outdoors at night while dipping your hands in two bowls of tepid water. Slowly raise your hands above your head and hold them there until the water from both bowls has evaporated. Gain a +4 sacred bonus on saves against cold effects.</p>
@@ -1215,11 +1210,9 @@ const _tolc = {hasJL:true,title: "Tolc", jsx: <><div className="jumpList" id="fa
 const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="faith-torag-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-torag-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-torag-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-torag-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-torag-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-torag-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-torag-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Torag</div><div className="sub">Father of Creation</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 148</Link></p>
 <Floater format="faithhead" w="Torag" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Artifice,Earth,Good,Law,Protection" s="Archon (Good),Archon (Law),Caves,Construct,Defense,Fortifications,Industry,Metal,Toil" i="Banishment,Chivalry,Heresy,Imprisonment,Tactics" w="Warhammer" />
-<p><strong>Pantheon</strong> Core Deities<br/><strong>Other Pantheons</strong> Dwarven Deities, Dwarven Deities, Gnomish Deities, The Godclaw<br/><strong>Areas of Concern</strong> Forges, protection, strategy<br/><strong>Realm</strong> Forgeheart, Heaven<br/><strong>Allies</strong> <Link to="/faith/abadar">Abadar</Link>, <Link to="/faith/cayden_cailean">Cayden Cailean</Link>, <Link to="/faith/erastil">Erastil</Link>, <Link to="/faith/iomedae">Iomedae</Link><br/><strong>Enemies</strong> <Link to="/faith/rovagug">Rovagug</Link><br/><strong>Temples</strong> cathedrals, caverns, castles, battlefields, forges, fortresses, warehouses<br/><strong>Holy Days</strong> Skylost (day of mourning for lost dwarven Sky Citadels, date varies)<br/><strong>Minions</strong> <Link to="/subtype/archon">archons</Link>, <Link to="/monster/azer">azers</Link>, constructs<br/><strong>Herald</strong> <Link to="/monster/grand_defender">Grand Defender</Link> (a massive dwarf-shaped golem)<br/><strong>Symbol</strong> Iron hammer<br/><strong>Sacred Animal(s)</strong> Badger<br/><strong>Sacred Color(s)</strong> Gold, gray</p>
-<h3 id="faith-torag-on-golarion">On Golarion</h3>
-<p><strong>Centers of Worship</strong> Druma, Five Kings Mountains, Lands of the Linnorm Kings, Mana Wastes<br/><strong>Nationality</strong> dwarf</p>
+<FaithInfo pan="core" otherPan={["dwarf","gnome","godclaw"]} aoc="Forges, protection, strategy" realm="Forgeheart, Heaven" ally={["Abadar","Cayden Cailean","Erastil","Iomedae"]} enemy={["Rovagug"]} minions={<><Link to="/subtype/archon">archons</Link>, <Link to="/monster/azer">azers</Link>, constructs</>} herald={<><Link to="/monster/grand_defender">Grand Defender</Link> (a massive dwarf-shaped golem)</>} temple="cathedrals, caverns, castles, battlefields, forges, fortresses, warehouses" days="Skylost (day of mourning for lost dwarven Sky Citadels, date varies)" symbol="Iron hammer" animal="Badger" color="Gold, gray" cow="Druma, Five Kings Mountains, Lands of the Linnorm Kings, Mana Wastes" nat="dwarf" />
 <h2 id="faith-torag-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
 <blockquote>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) to gain divine insight into defense and strategic situations for the next 24 hours. During this time, the character gains a pool of 20 defense points. She can allocate these points among any number of recipients as untyped bonuses to AC or on saving throws, to a maximum of 5 points per target (a single target can receive this bonus only to AC or to saving throws, not both). She can reallocate these points as a standard action any point during these 24 hours, but each time she does so, the total pool of defense points available for the next allocation is reduced by 5.</p>
@@ -1371,9 +1364,9 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 const _treerazer = {hasJL:true,title: "Treerazer", jsx: <><div className="jumpList" id="faith-treerazer-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-treerazer-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-treerazer-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Treerazer</div><div className="sub">Lord of the Blasted Tarn</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Treerazer" m="Treerazer" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Destruction,Evil,Plant" w="Greataxe" />
-<p><strong>Pantheon</strong> Nascent Demon Lords<br/><strong>Areas of Concern</strong> Corruption of nature, pollution<br/><strong>Symbol</strong> Axe in bleeding tree stump<br/><strong>Sacred Animal(s)</strong> Deinonychus<br/><strong>Sacred Color(s)</strong> Black, green</p>
+<FaithInfo pan="nDemon" aoc="Corruption of nature, pollution" symbol="Axe in bleeding tree stump" animal="Deinonychus" color="Black, green" />
 <h2 id="faith-treerazer-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Feast on rotting flesh infested with hallucinogenic or poisonous fungus, then meditate upon the harrowing visions they provide.</p>
@@ -1393,9 +1386,9 @@ const _treerazer = {hasJL:true,title: "Treerazer", jsx: <><div className="jumpLi
 const _trelmarixian = {hasJL:true,title: "Trelmarixian", jsx: <><div className="jumpList" id="faith-trelmarixian-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-trelmarixian-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-trelmarixian-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-trelmarixian-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Trelmarixian</div><div className="sub">The Black</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Trelmarixian" m="Trelmarixian" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Earth,Evil,Madness,Weather" s="Daemon,Decay,Insanity,Seasons" w="Spiked gauntlet" />
-<p><strong>Pantheon</strong> Horsemen<br/><strong>Other Pantheons</strong> Kobold Deities<br/><strong>Areas of Concern</strong> Famine<br/><strong>Symbol</strong> Jackal skull and eclipse<br/><strong>Sacred Animal(s)</strong> Horse, jackal<br/><strong>Sacred Color(s)</strong> Black</p>
+<FaithInfo pan="horsemen" otherPan={["kobold"]} aoc="Famine" symbol="Jackal skull and eclipse" animal="Horse, jackal" color="Black" />
 <h2 id="faith-trelmarixian-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Abstain from eating or drinking until you experience the bitter pangs of hunger. Meditate in this state for just under an hour, and then gorge yourself upon any available substance regardless of its suitability as food, such as sand, ashes, or flesh. Gain a +4 profane bonus on saving throws against effects that cause exhaustion, fatigue, nausea, or sickness.</p>
@@ -1447,9 +1440,9 @@ const _trelmarixian = {hasJL:true,title: "Trelmarixian", jsx: <><div className="
 const _tresmalvos = {hasJL:true,title: "Tresmalvos", jsx: <><div className="jumpList" id="faith-tresmalvos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tresmalvos-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-tresmalvos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tresmalvos</div><div className="sub">The Cistern Queen</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Tresmalvos" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Darkness,Evil,Water" s="Daemon,Flotsam,Fur,Loss" w="Halberd" />
-<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Cesspools, rat catchers, sewers<br/><strong>Symbol</strong> Rat skull with crown<br/><strong>Sacred Animal(s)</strong> Rat<br/><strong>Sacred Color(s)</strong> Black, red</p>
+<FaithInfo pan="daemon" aoc="Cesspools, rat catchers, sewers" symbol="Rat skull with crown" animal="Rat" color="Black, red" />
 <h2 id="faith-tresmalvos-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Drown a warm-blooded animal no smaller than a rat, and then consume the corpse while it still drips with water. Gain a +4 profane bonus on saving throws against disease effects.</p>
@@ -1467,9 +1460,9 @@ const _tresmalvos = {hasJL:true,title: "Tresmalvos", jsx: <><div className="jump
 const _trudd = {hasJL:true,title: "Trudd", jsx: <><div className="jumpList" id="faith-trudd-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-trudd-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-trudd-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-trudd-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Trudd</div><div className="sub">The Mighty</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Trudd" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Good,Nobility,Protection,Strength" s="Agathion,Competition,Defense,Martyr,Resolve" w="Warhammer" />
-<p><strong>Pantheon</strong> Dwarven Deities<br/><strong>Areas of Concern</strong> Bravery, defense, strength<br/><strong>Symbol</strong> Rune-carved stone throne<br/><strong>Sacred Animal(s)</strong> Bear<br/><strong>Sacred Color(s)</strong> Brown, gray</p>
+<FaithInfo pan="dwarf" aoc="Bravery, defense, strength" symbol="Rune-carved stone throne" animal="Bear" color="Brown, gray" />
 <h2 id="faith-trudd-paladin-code" data-hash-target>Paladin Code</h2>
 <blockquote>
 <p>The paladins of Trudd are stalwart protectors of the dwarven people and their greatest treasures. The tenets of Trudd's paladins include the following affirmations.</p>
@@ -1505,9 +1498,9 @@ const _trudd = {hasJL:true,title: "Trudd", jsx: <><div className="jumpList" id="
 const _tsathoggua = {hasJL:true,title: "Tsathoggua", jsx: <><div className="jumpList" id="faith-tsathoggua-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tsathoggua-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-tsathoggua-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tsathoggua</div><div className="sub">Father of Night</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 72</Link></p>
 <Floater format="faithhead" w="Tsathoggua" m="Tsathoggua" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Knowledge,Magic" s="Arcane,Divine,Thought,Whimsy" w="Short sword" />
-<p><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Magic, outcasts, the underworld<br/><strong>Symbol</strong> Crouching eyeless toad</p>
+<FaithInfo pan="old" aoc="Magic, outcasts, the underworld" symbol="Crouching eyeless toad" />
 <h2 id="faith-tsathoggua-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-tsathoggua-feats">Feats</h3>
@@ -1531,11 +1524,9 @@ const _tsathoggua = {hasJL:true,title: "Tsathoggua", jsx: <><div className="jump
 const _tsukiyo = {hasJL:true,title: "Tsukiyo", jsx: <><div className="jumpList" id="faith-tsukiyo-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-tsukiyo-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-tsukiyo-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-tsukiyo-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-tsukiyo-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Tsukiyo</div><div className="sub">Prince of the Moon</div></div>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Floater format="faithhead" w="Tsukiyo" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Darkness,Good,Law,Madness,Repose" s="Ancestors,Archon (Good),Archon (Law),Insanity,Moon,Night,Souls" w="Longspear" />
-<p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Jade, the moon, spirits<br/><strong>Symbol</strong> Jade crescent moon<br/><strong>Sacred Animal(s)</strong> Hare</p>
-<h3 id="faith-tsukiyo-on-golarion">On Golarion</h3>
-<p><strong>Centers of Worship</strong> Goka, Jinin, Minkai, Nagajor, Tianjing, Wall of Heaven, Zi Ha<br/><strong>Nationality</strong> Tian-Min</p>
+<FaithInfo pan="tian" aoc="Jade, the moon, spirits" symbol="Jade crescent moon" animal="Hare" cow="Goka, Jinin, Minkai, Nagajor, Tianjing, Wall of Heaven, Zi Ha" nat="Tian-Min" />
 <h2 id="faith-tsukiyo-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
 <blockquote>
 <p>Find a quiet place from which to study the moon. Contemplate its transition from full to half to crescent to nothing at all, then back again, comparing its transformation to your own accomplishments. If unable to study the moon clearly, seek a quiet place and spend 1 hour studying a jade trinket while mentally retelling one of Tsukiyo's parables that pertains to your recent experiences. Gain a +4 sacred bonus on saving throws against effects that cause the confused or fascinated condition or that deal either <Link to="/rule/wisdom_drain">Wisdom damage or Wisdom drain</Link>.</p>
@@ -1607,9 +1598,9 @@ const _tsukiyo = {hasJL:true,title: "Tsukiyo", jsx: <><div className="jumpList" 
 const _uaransaph = {hasJL:true,title: "Uaransaph", jsx: <><div className="jumpList" id="faith-uaransaph-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-uaransaph-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-uaransaph-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Uaransaph</div><div className="sub">The Creeping Pit</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Uaransaph" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Air,Evil,Luck,Void" s="Daemon,Fate,Isolation,Wind" w="Repeating&lt;_light&gt; crossbow" />
-<p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Falling, nonmagical flight, projectiles<br/><strong>Symbol</strong> Smoke rising from a pit<br/><strong>Sacred Animal(s)</strong> Trap-door spider<br/><strong>Sacred Color(s)</strong> Black, brown</p>
+<FaithInfo pan="daemon" aoc="Falling, nonmagical flight, projectiles" symbol="Smoke rising from a pit" animal="Trap-door spider" color="Black, brown" />
 <h2 id="faith-uaransaph-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Shoot a creature from the sky, or push one to its death from a great height. Gain a +4 profane bonus on attack rolls against flying creatures.</p>
@@ -1627,9 +1618,9 @@ const _uaransaph = {hasJL:true,title: "Uaransaph", jsx: <><div className="jumpLi
 const _ulon = {hasJL:true,title: "Ulon", jsx: <><div className="jumpList" id="faith-ulon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ulon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ulon</div><div className="sub">The Web</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_123_the_flooded_cathedral">Pathfinder #123: The Flooded Cathedral pg. 75</Link></p>
 <Floater format="faithhead" w="Ulon" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Charm,Community,Evil,Knowledge,Trickery" s="Cooperation,Daemon,Deception,Lust,Memory,Thought" w="Hand crossbow" />
-<p><strong>Pantheon</strong> Azlanti Pantheon<br/><strong>Areas of Concern</strong> Conspiracy, isolation, and manipulation<br/><strong>Symbol</strong> Black pentagon within a purple circle</p>
+<FaithInfo pan="azlanti" aoc="Conspiracy, isolation, and manipulation" symbol="Black pentagon within a purple circle" />
 <h2 id="faith-ulon-description" data-hash-target>Description</h2>
 <p>Ulon is a mysterious figure, so much so that some who follow the ways of the Web don't actually believe a deity is the source of the faith's power. Ulon finds this perfectly acceptable, as the deity isn't interested in sycophants, instead thriving where conspiracy threads its way into society. Ulon is a distraction from the evil that goes on. They are a motivation for people to fight. They are a reason to question. Ulon is the ever-seeking truth.</p>
 <p>Lies abound, and only by exposing those lies can truth be told. However, Ulon teaches that truth and lies are both manufactured in similar ways, so one must be careful how they pick apart the web. Ulon was almost unknown in Azlanti society except as an urban myth, sometimes whispered about as a way to the All-Truth. Despite this obscurity, many who operated in the shadows of society heard the name Ulon with great frequency, and sought to learn more.</p>
@@ -1638,11 +1629,9 @@ const _ulon = {hasJL:true,title: "Ulon", jsx: <><div className="jumpList" id="fa
 const _upion_and_warrik = {hasJL:true,title: "Upion and Warrik", jsx: <><div className="jumpList" id="faith-upion_and_warrik-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-upion_and_warrik-other-rules">Other Rules</InnerLink></li><li><InnerLink toTop to="faith-upion_and_warrik-description">Description</InnerLink></li></ul></div><div className="headerLike">Upion and Warrik</div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_144_midwives_to_death">Pathfinder #144: Midwives to Death pg. 74</Link></p>
 <Floater format="faithhead" w="Upion and Warrik~Upion%20and%20Warrik" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Charm,Good,Protection" s="Friendship,Love" v="v" w="none" />
-<p><strong>Pantheon</strong> Iblydan Hero-Gods<br/><strong>Areas of Concern</strong> Promises, shield-bearers</p>
-<h3 id="faith-upion_and_warrik-on-golarion">On Golarion</h3>
-<p><strong>Nationality</strong> Iblydan</p>
+<FaithInfo pan="iblydan" aoc="Promises, shield-bearers" nat="Iblydan" />
 <h2 id="faith-upion_and_warrik-other-rules" data-hash-target>Other Rules</h2>
 <ul>
 <li>Upion and Warrik can grant up to 4th-level spells.</li>
@@ -1653,9 +1642,9 @@ const _upion_and_warrik = {hasJL:true,title: "Upion and Warrik", jsx: <><div cla
 const _urazra = {hasJL:true,title: "Urazra", jsx: <><div className="jumpList" id="faith-urazra-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-urazra-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-urazra-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Urazra</div><div className="sub">Breaker of Bones</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Urazra" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Strength,War" s="Blood,Demon (Chaos),Demon (Evil),Ferocity,Fur,Resolve,Tactics" w="Spiked gauntlet" />
-<p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Battle, brutality, strength<br/><strong>Symbol</strong> Bear totem<br/><strong>Sacred Animal(s)</strong> Grizzly bear<br/><strong>Sacred Color(s)</strong> Brown, red</p>
+<FaithInfo pan="giant" aoc="Battle, brutality, strength" symbol="Bear totem" animal="Grizzly bear" color="Brown, red" />
 <h2 id="faith-urazra-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-urazra-archetypes">Archetypes</h3>
@@ -1673,11 +1662,9 @@ const _urazra = {hasJL:true,title: "Urazra", jsx: <><div className="jumpList" id
 const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList" id="faith-urgathoa-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-urgathoa-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Urgathoa</div><div className="sub">The Pallid Princess</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 156</Link></p>
 <Floater format="faithhead" w="Urgathoa" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Magic,Strength,War" s="Blood,Cannibalism,Corruption,Daemon,Divine,Ferocity,Murder,Plague (Death),Plague (Evil),Self-Realization (Strength)&#42;,Shadow (Death),Undead" i="Heresy,Persistence,Possession,Sin,Vengeance" w="Scythe" />
-<p><strong>Pantheon</strong> Core Deities<br/><strong>Areas of Concern</strong> Disease, gluttony, undeath<br/><strong>Realm</strong> Bloodrot, Abaddon<br/><strong>Allies</strong> <Link to="/faith/zon_kuthon">Zon-Kuthon</Link><br/><strong>Enemies</strong> <Link to="/faith/erastil">Erastil</Link>, <Link to="/faith/gorum">Gorum</Link>, <Link to="/faith/gozreh">Gozreh</Link>, <Link to="/faith/pharasma">Pharasma</Link>, <Link to="/faith/sarenrae">Sarenrae</Link>, <Link to="/faith/shelyn">Shelyn</Link><br/><strong>Temples</strong> cathedrals, feast halls, graveyards<br/><strong>Holy Days</strong> Night of the Pale (night of morbid revelry and hauntings, December 31), various regional holidays<br/><strong>Minions</strong> <Link to="/subtype/daemon">daemons</Link>, disease carriers, undead<br/><strong>Herald</strong> <Link to="/monster/mothers_maw">Mother's Maw</Link> (giant winged vampire skull)<br/><strong>Symbol</strong> Skull-decorated fly<br/><strong>Sacred Animal(s)</strong> Fly<br/><strong>Sacred Color(s)</strong> Red, green</p>
-<h3 id="faith-urgathoa-on-golarion">On Golarion</h3>
-<p><strong>Centers of Worship</strong> Darklands, Geb, Osirion, Ustalav, Varisia<br/><strong>Nationality</strong> Varisian</p>
+<FaithInfo pan="core" aoc="Disease, gluttony, undeath" realm="Bloodrot, Abaddon" ally={["Zon-Kuthon"]} enemy={["Erastil","Gorum","Gozreh","Pharasma","Sarenrae","Shelyn"]} minions={<><Link to="/subtype/daemon">daemons</Link>, disease carriers, undead</>} herald={<><Link to="/monster/mothers_maw">Mother's Maw</Link> (giant winged vampire skull)</>} temple="cathedrals, feast halls, graveyards" days="Night of the Pale (night of morbid revelry and hauntings, December 31), various regional holidays" symbol="Skull-decorated fly" animal="Fly" color="Red, green" cow="Darklands, Geb, Osirion, Ustalav, Varisia" nat="Varisian" />
 <h2 id="faith-urgathoa-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
 <blockquote>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/>The recipient dies and rises at the next sunset (or after 12 hours have passed, whichever comes first, but never in a situation that would result in the gift being granted during the day) as a <Link to="/template/vampire">vampire</Link>. (At the GM's discretion, other vampire templates, such as jiang-shi or nosferatu, can be applied rather than the standard vampire template.) If the character is already a vampire, he does not suffer any of the traditional vampire weaknesses (such as sunlight or running water) for 24 hours.</p>
@@ -1850,9 +1837,9 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 const _uruskreil = {hasJL:true,title: "Uruskreil", jsx: <><div className="jumpList" id="faith-uruskreil-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-uruskreil-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-uruskreil-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-uruskreil-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Uruskreil</div><div className="sub">The Metal Wing</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Uruskreil" />
-<div style={{clear:"both"}}></div><h3>Details</h3>
+<div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Glory,Law,Strength" s="Devil (Evil),Devil (Law),Honor,Resolve,Tyranny" w="Falchion" />
-<p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Armor, mercilessness, revelation<br/><strong>Symbol</strong> Metallic wings and flame<br/><strong>Sacred Animal(s)</strong> Stag beetle<br/><strong>Sacred Color(s)</strong> Brown, iron gray</p>
+<FaithInfo pan="dukes" aoc="Armor, mercilessness, revelation" symbol="Metallic wings and flame" animal="Stag beetle" color="Brown, iron gray" />
 <h2 id="faith-uruskreil-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
 <blockquote>
 <p>Use your weapon to utterly destroy something fragile. Gain a +4 profane bonus on saving throws against spells and abilities that deal ability damage or drain.</p>

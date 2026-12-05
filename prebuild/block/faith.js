@@ -1,10 +1,9 @@
 const makeFaithBlock = ({marked2, convertEncodedInfo, maybeClear, attrs, logError, float}) => {
 	const {
 		pan, otherPan, aoc, realm,
-		ally, rel, enemy,
-		temple, days, minions,
-		symbol, animal, color,
-		cow, nat, ...etc
+		ally, rel, enemy, minions, herald,
+		temple, days, symbol, animal, color,
+		cow, nat
 	} = attrs;
 	const parse = x => marked2.parseInline(convertEncodedInfo(x));
 	//
@@ -34,12 +33,12 @@ const makeFaithBlock = ({marked2, convertEncodedInfo, maybeClear, attrs, logErro
 	//
 	realm && output.push(`realm="${realm}"`);
 	ally && output.push(`ally={${JSON.stringify(ally.split("~"))}}`);
-	rel && output.push(`rel={${parse(rel)}}`);
+	rel && output.push(`rel={<>${parse(rel)}</>}`);
 	enemy && output.push(`enemy={${JSON.stringify(enemy.split("~"))}}`);
-	days && output.push(`days="${days}"`);
+	minions && output.push(`minions={<>${parse(minions)}</>}`);
+	herald && output.push(`herald={<>${parse(herald)}</>}`);
 	temple && output.push(`temple="${temple}"`);
 	days && output.push(`days="${days}"`);
-	minions && output.push(`minions={${parse(rel)}}`);
 	symbol && output.push(`symbol="${symbol}"`);
 	animal && output.push(`animal="${animal}"`);
 	color && output.push(`color="${color}"`);

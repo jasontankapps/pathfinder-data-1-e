@@ -77,6 +77,9 @@ blockquote.hanging {
 *.striped p:nth-child(odd) {
 	background: var(--ion-color-step-100);
 }
+*.stripedAlternate p:nth-child(even) {
+	background: var(--ion-color-step-100);
+}
 :is(blockquote,div).hanging.striped p {
 	margin-block: 0;
 	padding-block: 0.4rem;

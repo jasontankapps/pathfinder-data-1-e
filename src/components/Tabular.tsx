@@ -1288,7 +1288,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 	},
 	faithdata: {
 		required: ["a","g"],
-		className: "startAlign",
+		className: "startAlign constrained",
 		formatter: props => {
 			const {id, a, g, d, s, i, w, v, navigator} = props;
 			// a=alignment, g=gender, d=domains,comma,separated

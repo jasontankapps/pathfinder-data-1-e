@@ -255,7 +255,7 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 				return makeTabularBlock({marked2, flags, convertEncodedInfo, maybeClear, text, attrs, logError, float: true});
 			} else if (n === "faith") {
 				// Faith
-				churn(n, attrs, ["clear", "pan", "otherPan", "aoc", "realm", "ally", "rel", "enemy", "temple", "days", "minions", "symbol", "animal", "color", "cow", "nat"], logError);
+				churn(n, attrs, ["clear", "pan", "otherPan", "aoc", "realm", "ally", "rel", "enemy", "temple", "days", "minions", "herald", "symbol", "animal", "color", "cow", "nat"], [], logError);
 				const marked2 = makeNewMarkedInstance();
 				flags.faith = true;
 				return makeFaithBlock({marked2, flags, convertEncodedInfo, maybeClear, text, attrs, logError, float: true});
