@@ -1288,7 +1288,7 @@ const FormatObject: { [x: string]: FormatProps } = {
 	},
 	faithdata: {
 		required: ["a","g"],
-		className: "startAlign constrained",
+		className: "startAlign",
 		formatter: props => {
 			const {id, a, g, d, s, i, w, v, navigator} = props;
 			// a=alignment, g=gender, d=domains,comma,separated
@@ -1370,7 +1370,7 @@ const Tabular: FC<TabularProps> = (props) => {
 		return <p><strong>ERROR &lt;Tabular&gt; element missing required prop(s).</strong></p>;
 	}
 	return (
-		<div className={"sideNoteWrap roundish noIcon" + (className ? " " + className : "")}>
+		<div className={"sideNoteWrap roundish constrained noIcon" + (className ? " " + className : "")}>
 			<ScrollContainer id={cId + "-scrollcontainer"}>
 				{formatter({...others, id: cId, navigator})}
 			</ScrollContainer>

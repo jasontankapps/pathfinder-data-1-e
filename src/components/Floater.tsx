@@ -115,7 +115,7 @@ const Floater: FC<FloaterProps> = (props) => {
 		return <p><strong>ERROR &lt;Floater&gt; element missing required prop(s).</strong></p>;
 	}
 	return (
-		<div className={"roundish floater" + (className ? " " + className : "")}>
+		<div className={"roundish floater constrained" + (className ? " " + className : "")}>
 			<ScrollContainer id={cId + "-scrollcontainer"}>
 				{formatter({...others, id: cId, navigator})}
 			</ScrollContainer>
