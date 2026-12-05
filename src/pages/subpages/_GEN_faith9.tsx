@@ -2,9 +2,10 @@ import Link from '../../components/Link';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
+import Floater from '../../components/Floater';
 const _urxehl = {hasJL:true,title: "Urxehl", jsx: <><div className="jumpList" id="faith-urxehl-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-urxehl-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-urxehl-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-urxehl-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Urxehl</div><div className="sub">Trollfather</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
-<Tabular format="faithhead" w="Urxehl" />
+<Floater format="faithhead" w="Urxehl" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Fire,Weather" s="Ash,Catastrophe,Demon (Chaos),Demon (Evil),Storms" w="Greatclub" />
 <p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Natural disasters, storms, trolls<br/><strong>Symbol</strong> Storm cloud with lightning<br/><strong>Sacred Animal(s)</strong> Bear<br/><strong>Sacred Color(s)</strong> Brown, greed</p>
@@ -66,7 +67,7 @@ const _urxehl = {hasJL:true,title: "Urxehl", jsx: <><div className="jumpList" id
 </>};
 const _ushitora = {hasJL:true,title: "Ushitora", jsx: <><div className="jumpList" id="faith-ushitora-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ushitora-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-ushitora-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ushitora</div><div className="sub">Keeper of the Oni Gate</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
-<Tabular format="faithhead" w="Ushitora" />
+<Floater format="faithhead" w="Ushitora" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Destruction,Earth,Evil" s="Catastrophe,Entropy,Metal,Rage" w="Tetsubo" />
 <p><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Earthquakes, Keys, Sabotage  </p>
@@ -86,7 +87,7 @@ const _ushitora = {hasJL:true,title: "Ushitora", jsx: <><div className="jumpList
 </>};
 const _uskyeria = {hasJL:true,title: "Uskyeria", jsx: <><div className="jumpList" id="faith-uskyeria-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-uskyeria-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-uskyeria-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Uskyeria</div><div className="sub">The Saintly Slumberer</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Uskyeria" />
+<Floater format="faithhead" w="Uskyeria" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Animal,Good,Repose,Strength" s="Agathion,Feather,Ferocity,Fur" w="Scimitar" />
 <p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Hunting, prudence, slumber<br/><strong>Symbol</strong> Crossed scimitars<br/><strong>Sacred Animal(s)</strong> Bear<br/><strong>Sacred Color(s)</strong> Brown, red</p>
@@ -106,7 +107,7 @@ const _uskyeria = {hasJL:true,title: "Uskyeria", jsx: <><div className="jumpList
 </>};
 const _uzumae = {hasJL:true,title: "Uzumae", jsx: <><div className="jumpList" id="faith-uzumae-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-uzumae-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-uzumae-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Uzumae</div><div className="sub">Daimyo of the North</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
-<Tabular format="faithhead" w="Uzumae" />
+<Floater format="faithhead" w="Uzumae" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,Water" s="Fear,Ice,Murder,Undead" w="Urumi" />
 <p><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Blizzards, frozen ghosts, starvation  </p>
@@ -126,7 +127,7 @@ const _uzumae = {hasJL:true,title: "Uzumae", jsx: <><div className="jumpList" id
 </>};
 const _valani = {hasJL:true,title: "Valani", jsx: <><div className="jumpList" id="faith-valani-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-valani-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-valani-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-valani-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Valani</div><div className="sub">Fireshaker</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Valani" />
+<Floater format="faithhead" w="Valani" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Earth,Good,Weather" s="Azata (Chaos),Azata (Good),Growth,Seasons,Storms" w="Club" />
 <p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Change, growth, primal forces<br/><strong>Symbol</strong> Volcano with gold lava<br/><strong>Sacred Animal(s)</strong> Dinosaur<br/><strong>Sacred Color(s)</strong> Brown, gold</p>
@@ -158,7 +159,7 @@ const _valani = {hasJL:true,title: "Valani", jsx: <><div className="jumpList" id
 </>};
 const _vale = {hasJL:true,title: "Vale", jsx: <><div className="jumpList" id="faith-vale-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vale-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-vale-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-vale-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vale</div><div className="sub">The Court of Ancestors</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 18</Link></p>
-<Tabular format="faithhead" w="Vale" />
+<Floater format="faithhead" w="Vale" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="N" g="Unknown" d="Community,Knowledge,Nobility,Repose" w="Heavy flail" />
 <p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Consequence, superstition, and tradition<br/><strong>Symbol</strong> Three circles bisected by a horizontal line</p>
@@ -187,7 +188,7 @@ const _vale = {hasJL:true,title: "Vale", jsx: <><div className="jumpList" id="fa
 </>};
 const _valmallos = {hasJL:true,title: "Valmallos", jsx: <><div className="jumpList" id="faith-valmallos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-valmallos-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-valmallos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-valmallos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Valmallos</div><div className="sub">The Answering Rite</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 19</Link></p>
-<Tabular format="faithhead" w="Valmallos" />
+<Floater format="faithhead" w="Valmallos" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LN" g="Unknown" d="Law,Magic,Rune,Water" w="Kukri" />
 <p><strong>Pantheon</strong> Primal Inevitable<br/><strong>Areas of Concern</strong> Ceremonies, magic, and preparation<br/><strong>Symbol</strong> Scroll twisting upon itself</p>
@@ -224,7 +225,7 @@ const _valmallos = {hasJL:true,title: "Valmallos", jsx: <><div className="jumpLi
 </>};
 const _vapula = {hasJL:true,title: "Vapula", jsx: <><div className="jumpList" id="faith-vapula-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vapula-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-vapula-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-vapula-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vapula</div><div className="sub">Keeper of the Pyrite Vault</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Vapula" />
+<Floater format="faithhead" w="Vapula" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Knowledge,Law,Liberation" s="Devil (Evil),Devil (Law),Language,Memory,Thought" w="Quarterstaff" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Discovery, hubris, scholarship<br/><strong>Symbol</strong> Rearing griffon<br/><strong>Sacred Animal(s)</strong> Lion<br/><strong>Sacred Color(s)</strong> White, yellow</p>
@@ -251,7 +252,7 @@ const _vapula = {hasJL:true,title: "Vapula", jsx: <><div className="jumpList" id
 </>};
 const _varg = {hasJL:true,title: "Varg", jsx: <><div className="jumpList" id="faith-varg-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-varg-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-varg-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Varg</div><div className="sub">The Iron Warrior</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
-<Tabular format="faithhead" w="Varg" />
+<Floater format="faithhead" w="Varg" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Earth,Evil,War" s="Demon (Chaos),Demon (Evil),Fear,Metal,Tactics" w="Greataxe" />
 <p><strong>Pantheon</strong> Orc Deities<br/><strong>Areas of Concern</strong> Iron, siege engines, war<br/><strong>Symbol</strong> Crumbling, smoking tower<br/><strong>Sacred Animal(s)</strong> Woolly rhinoceros<br/><strong>Sacred Color(s)</strong> Green, iron gray</p>
@@ -268,7 +269,7 @@ const _varg = {hasJL:true,title: "Varg", jsx: <><div className="jumpList" id="fa
 </>};
 const _vavaalrav = {hasJL:true,title: "Vavaalrav", jsx: <><div className="jumpList" id="faith-vavaalrav-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vavaalrav-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-vavaalrav-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-vavaalrav-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vavaalrav</div><div className="sub">The Steeple's Skull</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 20</Link></p>
-<Tabular format="faithhead" w="Vavaalrav" />
+<Floater format="faithhead" w="Vavaalrav" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="N" g="Unknown" d="Darkness,Earth,Protection,Repose" w="Shortbow" />
 <p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Gargoyles, holy ground, and rest<br/><strong>Symbol</strong> Vertical line with a shorter horizontal crossbar near the top, and a circle around the overlap</p>
@@ -297,7 +298,7 @@ const _vavaalrav = {hasJL:true,title: "Vavaalrav", jsx: <><div className="jumpLi
 </>};
 const _velgaas = {hasJL:true,title: "Velgaas", jsx: <><div className="jumpList" id="faith-velgaas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-velgaas-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-velgaas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Velgaas</div><div className="sub">Minds in the Dark</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
-<Tabular format="faithhead" w="Velgaas" />
+<Floater format="faithhead" w="Velgaas" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Charm,Evil,Knowledge,Void" s="Corruption,Fear,Memory,Sahkil,Thought" w="Spiked chain" />
 <p><strong>Pantheon</strong> Sahkil Tormentors<br/><strong>Areas of Concern</strong> Emotional manipulation, emptiness, ignorance  </p>
@@ -316,7 +317,7 @@ const _velgaas = {hasJL:true,title: "Velgaas", jsx: <><div className="jumpList" 
 </>};
 const _venkelvore = {hasJL:true,title: "Venkelvore", jsx: <><div className="jumpList" id="faith-venkelvore-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-venkelvore-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-venkelvore-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Venkelvore</div><div className="sub">Most Glorious Neverfull</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Venkelvore" />
+<Floater format="faithhead" w="Venkelvore" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Destruction,Earth,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Spear" />
 <p><strong>Pantheon</strong> Goblin Hero-Gods<br/><strong>Areas of Concern</strong> Famine, graves, torture<br/><strong>Symbol</strong> Half-eaten piece of food<br/><strong>Sacred Animal(s)</strong> Crow<br/><strong>Sacred Color(s)</strong> Gray, green</p>
@@ -337,7 +338,7 @@ const _venkelvore = {hasJL:true,title: "Venkelvore", jsx: <><div className="jump
 </>};
 const _verex = {hasJL:true,title: "Verex", jsx: <><div className="jumpList" id="faith-verex-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-verex-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Verex</div><div className="sub">The Despoiler</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
-<Tabular format="faithhead" w="Verex" />
+<Floater format="faithhead" w="Verex" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Charm,Evil,Trickery" s="Deception,Lust,Thievery" w="Battleaxe" />
 <p><strong>Pantheon</strong> Orc Deities<br/><strong>Areas of Concern</strong> Lust, pillage, plunder<br/><strong>Symbol</strong> Rat with gold coin<br/><strong>Sacred Animal(s)</strong> Dire rat<br/><strong>Sacred Color(s)</strong> Gold, green</p>
@@ -347,7 +348,7 @@ const _verex = {hasJL:true,title: "Verex", jsx: <><div className="jumpList" id="
 </>};
 const _vermilion_mother = {hasJL:true,title: "Vermilion Mother", jsx: <><div className="jumpList" id="faith-vermilion_mother-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vermilion_mother-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-vermilion_mother-description">Description</InnerLink></li></ul></div><div className="headerLike">Vermilion Mother</div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
-<Tabular format="faithhead" w="Vermilion Mother~Vermilion%20Mother" />
+<Floater format="faithhead" w="Vermilion Mother~Vermilion%20Mother" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Charm,Evil,Plant,Weather" s="Decay,Fear,Growth,Lust,Sahkil" w="Scythe" />
 <p><strong>Pantheon</strong> Sahkil Tormentors<br/><strong>Areas of Concern</strong> Fecundity, overgrown places, psychoactive plants  </p>
@@ -366,7 +367,7 @@ const _vermilion_mother = {hasJL:true,title: "Vermilion Mother", jsx: <><div cla
 </>};
 const _vevelor = {hasJL:true,title: "Vevelor", jsx: <><div className="jumpList" id="faith-vevelor-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vevelor-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-vevelor-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vevelor</div><div className="sub">The Broken Dream</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 120</Link></p>
-<Tabular format="faithhead" w="Vevelor" />
+<Floater format="faithhead" w="Vevelor" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Destruction,Evil,Law,Liberation" s="Freedom,Revolution,Slavery,Torture" w="Whip" />
 <p><strong>Pantheon</strong> Kyton Demagogues<br/><strong>Areas of Concern</strong> Illusion of freedom, potential, transcendence  </p>
@@ -386,7 +387,7 @@ const _vevelor = {hasJL:true,title: "Vevelor", jsx: <><div className="jumpList" 
 </>};
 const _vibhishah = {hasJL:true,title: "Vibhishah", jsx: <><div className="jumpList" id="faith-vibhishah-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vibhishah-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-vibhishah-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vibhishah</div><div className="sub">Seeker</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
-<Tabular format="faithhead" w="Vibhishah" />
+<Floater format="faithhead" w="Vibhishah" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <p><strong>Pantheon</strong> Rakshasa Immortals<br/><strong>Areas of Concern</strong> N/A  </p>
@@ -406,7 +407,7 @@ const _vibhishah = {hasJL:true,title: "Vibhishah", jsx: <><div className="jumpLi
 </>};
 const _vildeis = {hasJL:true,title: "Vildeis", jsx: <><div className="jumpList" id="faith-vildeis-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vildeis-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-vildeis-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-vildeis-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-vildeis-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vildeis</div><div className="sub">The Cardinal Martyr</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Vildeis" m="Vildeis" />
+<Floater format="faithhead" w="Vildeis" m="Vildeis" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Destruction,Good,Healing,Law" s="Archon (Good),Archon (Law),Martyr,Rage,Resurrection" w="Dagger" />
 <p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Devotion, sacrifice, scars<br/><strong>Symbol</strong> Scarred gold breastplate<br/><strong>Sacred Animal(s)</strong> Eagle<br/><strong>Sacred Color(s)</strong> Red, white</p>
@@ -455,7 +456,7 @@ const _vildeis = {hasJL:true,title: "Vildeis", jsx: <><div className="jumpList" 
 </>};
 const _vois = {hasJL:true,title: "Vois", jsx: <><div className="jumpList" id="faith-vois-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vois-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-vois-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-vois-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vois</div><div className="sub">The Croaking Count</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Vois" />
+<Floater format="faithhead" w="Vois" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Scalykind,Weather" s="Devil (Evil),Devil (Law),Seasons,Storms,Venom" w="Greatclub" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Pollution, swamps, toads<br/><strong>Symbol</strong> Smoking swamp pool<br/><strong>Sacred Animal(s)</strong> Toad<br/><strong>Sacred Color(s)</strong> Brown, green</p>
@@ -482,7 +483,7 @@ const _vois = {hasJL:true,title: "Vois", jsx: <><div className="jumpList" id="fa
 </>};
 const _vonymos = {hasJL:true,title: "Vonymos", jsx: <><div className="jumpList" id="faith-vonymos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vonymos-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-vonymos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-vonymos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vonymos</div><div className="sub">The Mourning Storm</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 20</Link></p>
-<Tabular format="faithhead" w="Vonymos" />
+<Floater format="faithhead" w="Vonymos" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="N" g="Unknown" d="Fire,Glory,Repose,Weather" w="Scythe" />
 <p><strong>Pantheon</strong> Psychopomp Usher<br/><strong>Areas of Concern</strong> Catastrophes, last stands, and suicides<br/><strong>Symbol</strong> Hollow circle with three trailing lines curling clockwise from it</p>
@@ -511,7 +512,7 @@ const _vonymos = {hasJL:true,title: "Vonymos", jsx: <><div className="jumpList" 
 </>};
 const _vorasha = {hasJL:true,title: "Vorasha", jsx: <><div className="jumpList" id="faith-vorasha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-vorasha-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-vorasha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Vorasha</div><div className="sub">The Ophidian</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
-<Tabular format="faithhead" w="Vorasha" />
+<Floater format="faithhead" w="Vorasha" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Evil,Magic,Scalykind,Water" s="Daemon,Decay,Fear,Venom" w="Spiked chain" />
 <p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Incurable afflictions, poison, toxicity<br/><strong>Symbol</strong> Ouroboros and jackal head<br/><strong>Sacred Animal(s)</strong> Viper<br/><strong>Sacred Color(s)</strong> Green, yellow</p>
@@ -531,7 +532,7 @@ const _vorasha = {hasJL:true,title: "Vorasha", jsx: <><div className="jumpList" 
 </>};
 const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id="faith-wadjet-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-wadjet-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-wadjet-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-wadjet-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Wadjet</div><div className="sub">The Green Empress</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_80_empty_graves">Pathfinder #80: Empty Graves pg. 75</Link></p>
-<Tabular format="faithhead" w="Wadjet" />
+<Floater format="faithhead" w="Wadjet" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Protection,Travel,Water" s="Archon (Good),Archon (Law),Defense,Exploration,Purity,Rivers,Trade" w="Light mace" />
 <p><strong>Pantheon</strong> Deities of Ancient Osirion<br/><strong>Areas of Concern</strong> Good serpents, the River Sphinx, wisdom<br/><strong>Symbol</strong> Uraeus<br/><strong>Sacred Animal(s)</strong> Uraeus</p>
@@ -561,7 +562,7 @@ const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id
 </>};
 const _wendo = {hasJL:true,title: "Wendo (JuJu)", jsx: <><div className="jumpList" id="faith-wendo-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-wendo-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-wendo-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Wendo</div><div className="sub">Juju: A Ritualistic Tradition of Spirit Worship</div></div>
 <p><strong>Sources</strong> <Link to="/source/faiths_and_philosophies">Faiths and Philosophies pg. 14</Link></p>
-<Tabular format="faithhead" w="Juju" />
+<Floater format="faithhead" w="Juju" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="Varies" g="Varies" v="v" w="Varies" />
 <p><strong>Pantheon</strong> Other Deities/Faiths<br/><strong>Areas of Concern</strong> Varies
@@ -670,7 +671,7 @@ const _wendo = {hasJL:true,title: "Wendo (JuJu)", jsx: <><div className="jumpLis
 </>};
 const _winlas = {hasJL:true,title: "Winlas", jsx: <><div className="jumpList" id="faith-winlas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-winlas-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-winlas-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-winlas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Winlas</div><div className="sub">The Elder of Divinity</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Winlas" />
+<Floater format="faithhead" w="Winlas" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Knowledge,Law,Protection" s="Archon (Good),Archon (Law),Defense,Legislation (Law),Loyalty,Purity" w="Heavy mace" />
 <p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Ceremonies, religiousness, service<br/><strong>Symbol</strong> Censer and mace<br/><strong>Sacred Animal(s)</strong> Egret<br/><strong>Sacred Color(s)</strong> Green, silver</p>
@@ -703,7 +704,7 @@ const _winlas = {hasJL:true,title: "Winlas", jsx: <><div className="jumpList" id
 </>};
 const _wylgart = {hasJL:true,title: "Wylgart", jsx: <><div className="jumpList" id="faith-wylgart-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-wylgart-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-wylgart-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-wylgart-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Wylgart</div><div className="sub">The Unbroken Word</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Wylgart" />
+<Floater format="faithhead" w="Wylgart" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Earth,Evil,Law,Protection" s="Defense,Devil (Evil),Devil (Law),Metal,Tyranny" w="Sling" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Condemnation, judges, revision<br/><strong>Symbol</strong> Iron-plated gavel<br/><strong>Sacred Animal(s)</strong> Owl<br/><strong>Sacred Color(s)</strong> Black, white</p>
@@ -730,7 +731,7 @@ const _wylgart = {hasJL:true,title: "Wylgart", jsx: <><div className="jumpList" 
 </>};
 const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jumpList" id="faith-xhamen_dor-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-xhamen_dor-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-xhamen_dor-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-xhamen_dor-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Xhamen-Dor</div><div className="sub">The Inmost Blot</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_113_what_grows_within">Pathfinder #113: What Grows Within pg. 65</Link></p>
-<Tabular format="faithhead" w="Xhamen-Dor" />
+<Floater format="faithhead" w="Xhamen-Dor" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Plant,Trickery" s="Decay,Deception,Murder,Undead" w="Spear" />
 <p><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Decay, parasites, transformation<br/><strong>Symbol</strong> Sphere of tendrils<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Black, dark green</p>
@@ -802,7 +803,7 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 </>};
 const _xhasnaphar = {hasJL:true,title: "Xhasnaphar", jsx: <><div className="jumpList" id="faith-xhasnaphar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-xhasnaphar-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-xhasnaphar-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-xhasnaphar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Xhasnaphar</div><div className="sub">The Faceless Truth</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Xhasnaphar" />
+<Floater format="faithhead" w="Xhasnaphar" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Liberation,Protection" s="Devil (Evil),Devil (Law),Fear,Freedom,Revolution" w="Hand crossbow" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Masks, ugliness, volition<br/><strong>Symbol</strong> Hideous leather mask<br/><strong>Sacred Animal(s)</strong> Sloth<br/><strong>Sacred Color(s)</strong> Brown, red</p>
@@ -829,7 +830,7 @@ const _xhasnaphar = {hasJL:true,title: "Xhasnaphar", jsx: <><div className="jump
 </>};
 const _xiquiripat = {hasJL:true,title: "Xiquiripat", jsx: <><div className="jumpList" id="faith-xiquiripat-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-xiquiripat-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-xiquiripat-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Xiquiripat</div><div className="sub">The Flying Scab</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
-<Tabular format="faithhead" w="Xiquiripat" />
+<Floater format="faithhead" w="Xiquiripat" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Air,Destruction,Evil,War" s="Blood,Fear,Rage,Sahkil,Wind" w="Terbutje" />
 <p><strong>Pantheon</strong> Sahkil Tormentors<br/><strong>Areas of Concern</strong> Evisceration, fatal falls, genocide  </p>
@@ -848,7 +849,7 @@ const _xiquiripat = {hasJL:true,title: "Xiquiripat", jsx: <><div className="jump
 </>};
 const _xoveron = {hasJL:true,title: "Xoveron", jsx: <><div className="jumpList" id="faith-xoveron-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-xoveron-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-xoveron-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-xoveron-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Xoveron</div><div className="sub">The Horned Prince</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
-<Tabular format="faithhead" w="Xoveron" m="Xoveron" />
+<Floater format="faithhead" w="Xoveron" m="Xoveron" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Earth,Evil,Strength" s="Caves,Demon (Chaos),Demon (Evil),Entropy,Ferocity,Petrification›&#42;" w="Ranseur" />
 <p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Gargoyles, gluttony, ruins<br/><strong>Symbol</strong> 5-horned gargoyle skull<br/><strong>Sacred Animal(s)</strong> Boar<br/><strong>Sacred Color(s)</strong> Black, brown</p>
@@ -910,7 +911,7 @@ const _xoveron = {hasJL:true,title: "Xoveron", jsx: <><div className="jumpList" 
 </>};
 const _xsistaid = {hasJL:true,title: "Xsistaid", jsx: <><div className="jumpList" id="faith-xsistaid-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-xsistaid-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-xsistaid-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Xsistaid</div><div className="sub">The Wriggling Wound</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
-<Tabular format="faithhead" w="Xsistaid" />
+<Floater format="faithhead" w="Xsistaid" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Charm,Destruction,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Dart" />
 <p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Maggots, myiasis, parasites<br/><strong>Symbol</strong> Mouthful of maggots<br/><strong>Sacred Animal(s)</strong> Botfly<br/><strong>Sacred Color(s)</strong> Brown, white</p>
@@ -930,7 +931,7 @@ const _xsistaid = {hasJL:true,title: "Xsistaid", jsx: <><div className="jumpList
 </>};
 const _yabu = {hasJL:true,title: "Yabu", jsx: <><div className="jumpList" id="faith-yabu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yabu-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-yabu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yabu</div><div className="sub">Lord of the Kazan Caldera</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
-<Tabular format="faithhead" w="Yabu" />
+<Floater format="faithhead" w="Yabu" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Destruction,Evil,Fire,Luck" s="Ash,Catastrophe,Curse,Smoke" w="Meteor hammer" />
 <p><strong>Pantheon</strong> Oni Daimyo<br/><strong>Areas of Concern</strong> Curses, promises, volcanoes  </p>
@@ -950,7 +951,7 @@ const _yabu = {hasJL:true,title: "Yabu", jsx: <><div className="jumpList" id="fa
 </>};
 const _yaezhing = {hasJL:true,title: "Yaezhing", jsx: <><div className="jumpList" id="faith-yaezhing-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yaezhing-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yaezhing</div><div className="sub">Minister of Blood</div></div>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
-<Tabular format="faithhead" w="Yaezhing" />
+<Floater format="faithhead" w="Yaezhing" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Artifice,Death,Evil,Law,Trickery" s="Construct,Deception,Demodand (Evil),Devil (Evil),Devil (Law),Murder,Toil,Undead" w="Shuriken" />
 <p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Harsh justice, murder, punishment<br/><strong>Symbol</strong> Bloody shuriken<br/><strong>Sacred Animal(s)</strong> Tiger</p>
@@ -961,7 +962,7 @@ const _yaezhing = {hasJL:true,title: "Yaezhing", jsx: <><div className="jumpList
 </>};
 const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList" id="faith-yamasoth-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yamasoth-deificdemonic-obedience">Deific/Demonic Obedience</InnerLink></li><li><InnerLink toTop to="faith-yamasoth-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-yamasoth-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yamasoth</div><div className="sub">The Polymorph Plague</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
-<Tabular format="faithhead" w="Yamasoth" m="Yamasoth" />
+<Floater format="faithhead" w="Yamasoth" m="Yamasoth" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Artifice,Chaos,Earth,Evil" s="Caves,Construct,Toil,Torture" w="Halberd" />
 <p><strong>Pantheon</strong> Qlippoth Lords<br/><strong>Areas of Concern</strong> Cursed kingdoms, vile experiments<br/><strong>Symbol</strong> Circular rune with eyes<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Red</p>
@@ -1038,7 +1039,7 @@ const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList
 </>};
 const _yamatsumi = {hasJL:true,title: "Yamatsumi", jsx: <><div className="jumpList" id="faith-yamatsumi-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yamatsumi-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yamatsumi</div><div className="sub">The Mountain Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
-<Tabular format="faithhead" w="Yamatsumi" />
+<Floater format="faithhead" w="Yamatsumi" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="N" g="Unknown" d="Earth,Fire,Protection,Strength,Water" s="Ash,Caves,Defense,Fist,Flowing,Ice,Resolve,Smoke,Solitude" w="Tetsubo" />
 <p><strong>Pantheon</strong> Deities of Tian Xia<br/><strong>Areas of Concern</strong> Mountains, volcanoes, winter<br/><strong>Symbol</strong> Snow-capped erupting volcano<br/><strong>Sacred Animal(s)</strong> Ram</p>
@@ -1049,7 +1050,7 @@ const _yamatsumi = {hasJL:true,title: "Yamatsumi", jsx: <><div className="jumpLi
 </>};
 const _yan_gant_y_tan = {hasJL:true,title: "Yan-gant-y-tan", jsx: <><div className="jumpList" id="faith-yan_gant_y_tan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yan_gant_y_tan-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-yan_gant_y_tan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-yan_gant_y_tan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yan-gant-y-tan</div><div className="sub">The Wandering</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Yan-gant-y-tan" />
+<Floater format="faithhead" w="Yan-gant-y-tan" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Darkness,Evil,Law,Weather" s="Devil (Evil),Devil (Law),Moon,Night,Storms" w="Guisarme" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Hellspawn, misdirection, night<br/><strong>Symbol</strong> Burning moon<br/><strong>Sacred Animal(s)</strong> Bat<br/><strong>Sacred Color(s)</strong> Black, orange</p>
@@ -1076,7 +1077,7 @@ const _yan_gant_y_tan = {hasJL:true,title: "Yan-gant-y-tan", jsx: <><div classNa
 </>};
 const _ydajisk = {hasJL:true,title: "Ydajisk", jsx: <><div className="jumpList" id="faith-ydajisk-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ydajisk-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-ydajisk-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ydajisk-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ydajisk</div><div className="sub">The Mother of Tongues</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 21</Link></p>
-<Tabular format="faithhead" w="Ydajisk" />
+<Floater format="faithhead" w="Ydajisk" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Knowledge,Rune,Trickery" v="v" w={<>Bite or <Link to="/eq-weapon/greatclub">greatclub</Link></>} />
 <p><strong>Pantheon</strong> Protean Lord<br/><strong>Areas of Concern</strong> Language evolution, lost words, and slang<br/><strong>Symbol</strong> Yawning maw drawn in lines of protean poetry</p>
@@ -1104,7 +1105,7 @@ const _ydajisk = {hasJL:true,title: "Ydajisk", jsx: <><div className="jumpList" 
 </>};
 const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList" id="faith-ydersius-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ydersius-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ydersius-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ydersius</div><div className="sub">The Headless King</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 192</Link></p>
-<Tabular format="faithhead" w="Ydersius" />
+<Floater format="faithhead" w="Ydersius" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Nobility,Scalykind,War" s="Demon (Chaos),Demon (Evil),Hubris (Nobility)&#42;,Leadership,Martyr,Saurian,Tactics" w="Dagger" />
 <p><strong>Pantheon</strong> Other Deities<br/><strong>Other Pantheons</strong> Scalefolk Deities<br/><strong>Areas of Concern</strong> Serpentfolk, immortality, poison<br/><strong>Symbol</strong> Snake skull and ouroboros<br/><strong>Sacred Animal(s)</strong> Snake<br/><strong>Sacred Color(s)</strong> Green, red</p>
@@ -1168,7 +1169,7 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 </>};
 const _yhidothrus = {hasJL:true,title: "Yhidothrus", jsx: <><div className="jumpList" id="faith-yhidothrus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yhidothrus-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-yhidothrus-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-yhidothrus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yhidothrus</div><div className="sub">The Ravager Worm</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
-<Tabular format="faithhead" w="Yhidothrus" />
+<Floater format="faithhead" w="Yhidothrus" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Repose" s="Ancestors,Demon (Chaos),Demon (Evil),Entropy,Murder" w="Spiked chain" />
 <p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Age, time, worms<br/><strong>Symbol</strong> Worm-filled hourglass<br/><strong>Sacred Animal(s)</strong> Worm<br/><strong>Sacred Color(s)</strong> Black, pale yellow</p>
@@ -1218,7 +1219,7 @@ const _yhidothrus = {hasJL:true,title: "Yhidothrus", jsx: <><div className="jump
 </>};
 const _yig = {hasJL:true,title: "Yig", jsx: <><div className="jumpList" id="faith-yig-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yig-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-yig-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yig</div><div className="sub">Father of Serpents</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 73</Link></p>
-<Tabular format="faithhead" w="Yig" m="Yig" />
+<Floater format="faithhead" w="Yig" m="Yig" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Community,Protection,Scalykind" s="Defense,Dragon,Revelry,Venom" w="Punching dagger" />
 <p><strong>Pantheon</strong> Great Old Ones<br/><strong>Areas of Concern</strong> Cycles, procreation, serpents<br/><strong>Symbol</strong> Coiled serpent with a crescent mark on its head</p>
@@ -1244,7 +1245,7 @@ const _yig = {hasJL:true,title: "Yig", jsx: <><div className="jumpList" id="fait
 </>};
 const _ylimancha = {hasJL:true,title: "Ylimancha", jsx: <><div className="jumpList" id="faith-ylimancha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ylimancha-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-ylimancha-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ylimancha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ylimancha</div><div className="sub">Harborwing</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Ylimancha" />
+<Floater format="faithhead" w="Ylimancha" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Air,Animal,Good,Water" s="Agathion,Feather,Oceans,Wind" w="Longbow" />
 <p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Coastal waters, fisherfolk, flying creatures<br/><strong>Symbol</strong> Golden seagull<br/><strong>Sacred Animal(s)</strong> Seagull<br/><strong>Sacred Color(s)</strong> Blue, gold</p>
@@ -1280,7 +1281,7 @@ const _ylimancha = {hasJL:true,title: "Ylimancha", jsx: <><div className="jumpLi
 </>};
 const _ymeri = {hasJL:true,title: "Ymeri", jsx: <><div className="jumpList" id="faith-ymeri-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ymeri-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ymeri-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ymeri</div><div className="sub">Queen of the Inferno</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
-<Tabular format="faithhead" w="Ymeri" m="Ymeri" />
+<Floater format="faithhead" w="Ymeri" m="Ymeri" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Destruction,Evil,Fire,War" s="Ash,Catastrophe,Fear,Tactics" w="Longsword" />
 <p><strong>Pantheon</strong> Elemental Lords<br/><strong>Areas of Concern</strong> Deserts, fire, volcanoes<br/><strong>Symbol</strong> Four flaming swords<br/><strong>Sacred Animal(s)</strong> Megalania<br/><strong>Sacred Color(s)</strong> Orange, yellow</p>
@@ -1300,7 +1301,7 @@ const _ymeri = {hasJL:true,title: "Ymeri", jsx: <><div className="jumpList" id="
 </>};
 const _yog_sothoth = {hasJL:true,title: "Yog-Sothoth", jsx: <><div className="jumpList" id="faith-yog_sothoth-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yog_sothoth-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-yog_sothoth-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yog-Sothoth</div><div className="sub">Lurker at the Threshold</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 73</Link></p>
-<Tabular format="faithhead" w="Yog-Sothoth" />
+<Floater format="faithhead" w="Yog-Sothoth" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Darkness,Chaos,Knowledge,Travel,Void" s="Dark Tapestry,Exploration,Memory,Night,Portal&#42;,Stars,Thought" w="Dagger" />
 <p><strong>Pantheon</strong> Outer Gods<br/><strong>Areas of Concern</strong> Gates, space, time<br/><strong>Symbol</strong> Black spiral<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> None</p>
@@ -1321,7 +1322,7 @@ const _yog_sothoth = {hasJL:true,title: "Yog-Sothoth", jsx: <><div className="ju
 </>};
 const _yuelral = {hasJL:true,title: "Yuelral", jsx: <><div className="jumpList" id="faith-yuelral-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yuelral-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-yuelral-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-yuelral-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yuelral</div><div className="sub">The Wise</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
-<Tabular format="faithhead" w="Yuelral" />
+<Floater format="faithhead" w="Yuelral" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Artifice,Earth,Good,Knowledge,Magic" s="Arcane,Azata (Good),Caves,Construct,Divine,Memory" w="Dagger" />
 <p><strong>Pantheon</strong> Elven Deities<br/><strong>Areas of Concern</strong> Crystals, jewelers, magic<br/><strong>Symbol</strong> Three overlapping crystals<br/><strong>Sacred Animal(s)</strong> Panther<br/><strong>Sacred Color(s)</strong> Blue, green, red</p>
@@ -1348,7 +1349,7 @@ const _yuelral = {hasJL:true,title: "Yuelral", jsx: <><div className="jumpList" 
 </>};
 const _zabha = {hasJL:true,title: "Zabha", jsx: <><div className="jumpList" id="faith-zabha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zabha-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zabha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zabha</div><div className="sub">Desecrator</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
-<Tabular format="faithhead" w="Zabha" />
+<Floater format="faithhead" w="Zabha" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <p><strong>Pantheon</strong> Rakshasa Immortals<br/><strong>Areas of Concern</strong> N/A  </p>
@@ -1368,7 +1369,7 @@ const _zabha = {hasJL:true,title: "Zabha", jsx: <><div className="jumpList" id="
 </>};
 const _zaebos = {hasJL:true,title: "Zaebos", jsx: <><div className="jumpList" id="faith-zaebos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zaebos-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zaebos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zaebos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zaebos</div><div className="sub">The Prince of Broken Glass</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Zaebos" />
+<Floater format="faithhead" w="Zaebos" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Destruction,Evil,Law,Nobility" s="Devil (Evil),Devil (Law),Leadership,Martyr,Torture" w="light_&gt;Flail" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Arrogance, nobility, sexual perversion<br/><strong>Symbol</strong> Glass shards cutting flesh<br/><strong>Sacred Animal(s)</strong> Crocodile<br/><strong>Sacred Color(s)</strong> Black, green</p>
@@ -1395,7 +1396,7 @@ const _zaebos = {hasJL:true,title: "Zaebos", jsx: <><div className="jumpList" id
 </>};
 const _zagresh = {hasJL:true,title: "Zagresh", jsx: <><div className="jumpList" id="faith-zagresh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zagresh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zagresh</div><div className="sub">The Destroyer</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
-<Tabular format="faithhead" w="Zagresh" />
+<Floater format="faithhead" w="Zagresh" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Destruction,Evil" s="Catastrophe,Demon (Chaos),Demon (Evil),Murder,Undead" w="Greatclub" />
 <p><strong>Pantheon</strong> Orc Deities<br/><strong>Areas of Concern</strong> Death, destruction, disaster<br/><strong>Symbol</strong> Stack of severed heads<br/><strong>Sacred Animal(s)</strong> Cave bear<br/><strong>Sacred Color(s)</strong> Black, green</p>
@@ -1405,7 +1406,7 @@ const _zagresh = {hasJL:true,title: "Zagresh", jsx: <><div className="jumpList" 
 </>};
 const _zaigasnar = {hasJL:true,title: "Zaigasnar", jsx: <><div className="jumpList" id="faith-zaigasnar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zaigasnar-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zaigasnar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zaigasnar</div><div className="sub">The Bladebride</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
-<Tabular format="faithhead" w="Zaigasnar" />
+<Floater format="faithhead" w="Zaigasnar" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Charm,Destruction,Evil,Liberation" s="Daemon,Freedom,Lust,Torture" w="Javelin" />
 <p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Body modification, destructive vanity, pins<br/><strong>Symbol</strong> Stitched together fingers<br/><strong>Sacred Animal(s)</strong> None<br/><strong>Sacred Color(s)</strong> Iron gray, red</p>
@@ -1425,7 +1426,7 @@ const _zaigasnar = {hasJL:true,title: "Zaigasnar", jsx: <><div className="jumpLi
 </>};
 const _zarongel = {hasJL:true,title: "Zarongel", jsx: <><div className="jumpList" id="faith-zarongel-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zarongel-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zarongel-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zarongel</div><div className="sub">Bark Breaker</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Zarongel" />
+<Floater format="faithhead" w="Zarongel" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Evil,Fire,Travel" s="Arson,Daemon,Fur,Smoke" w="Dogslicer" />
 <p><strong>Pantheon</strong> Goblin Hero-Gods<br/><strong>Areas of Concern</strong> Dog killing, fire, mounted combat<br/><strong>Symbol</strong> Severed dog's paw<br/><strong>Sacred Animal(s)</strong> Goblin dog<br/><strong>Sacred Color(s)</strong> Orange, yellow</p>
@@ -1445,7 +1446,7 @@ const _zarongel = {hasJL:true,title: "Zarongel", jsx: <><div className="jumpList
 </>};
 const _zelishkar = {hasJL:true,title: "Zelishkar", jsx: <><div className="jumpList" id="faith-zelishkar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zelishkar-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zelishkar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zelishkar</div><div className="sub">The Bitter Flame</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
-<Tabular format="faithhead" w="Zelishkar" />
+<Floater format="faithhead" w="Zelishkar" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Evil,Fire,War" s="Arson,Ash,Daemon,Tactics" w="Ranseur" />
 <p><strong>Pantheon</strong> Daemon Harbingers<br/><strong>Areas of Concern</strong> Arson, burning alive, cremation<br/><strong>Symbol</strong> Crossed pikes over a pyre<br/><strong>Sacred Animal(s)</strong> Tiger<br/><strong>Sacred Color(s)</strong> Orange, red</p>
@@ -1465,7 +1466,7 @@ const _zelishkar = {hasJL:true,title: "Zelishkar", jsx: <><div className="jumpLi
 </>};
 const _zepar = {hasJL:true,title: "Zepar", jsx: <><div className="jumpList" id="faith-zepar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zepar-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zepar-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zepar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zepar</div><div className="sub">The Forever Sire</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
-<Tabular format="faithhead" w="Zepar" />
+<Floater format="faithhead" w="Zepar" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Charm,Evil,Law,Trickery" s="Devil (Evil),Devil (Law),Fear,Lust,Torture" w="Bolas" />
 <p><strong>Pantheon</strong> Infernal Dukes<br/><strong>Areas of Concern</strong> Abduction, rape, transformation<br/><strong>Symbol</strong> Leering goat face<br/><strong>Sacred Animal(s)</strong> Goat<br/><strong>Sacred Color(s)</strong> Pink, white</p>
@@ -1492,7 +1493,7 @@ const _zepar = {hasJL:true,title: "Zepar", jsx: <><div className="jumpList" id="
 </>};
 const _zevgavizeb = {hasJL:true,title: "Zevgavizeb", jsx: <><div className="jumpList" id="faith-zevgavizeb-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zevgavizeb-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zevgavizeb-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zevgavizeb-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zevgavizeb</div><div className="sub">God of the Troglodytes</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
-<Tabular format="faithhead" w="Zevgavizeb" />
+<Floater format="faithhead" w="Zevgavizeb" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Strength" s="Demon (Chaos),Demon (Evil),Ferocity,Resolve,Saurian" w="Spiked gauntlet" />
 <p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Caverns, reptiles, troglodytes<br/><strong>Symbol</strong> Twisted, taloned tentacle<br/><strong>Sacred Animal(s)</strong> Dinosaur<br/><strong>Sacred Color(s)</strong> Black, green</p>
@@ -1554,7 +1555,7 @@ const _zevgavizeb = {hasJL:true,title: "Zevgavizeb", jsx: <><div className="jump
 </>};
 const _zipacna = {hasJL:true,title: "Zipacna", jsx: <><div className="jumpList" id="faith-zipacna-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zipacna-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zipacna-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zipacna</div><div className="sub">The Mountain Below</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
-<Tabular format="faithhead" w="Zipacna" />
+<Floater format="faithhead" w="Zipacna" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Earth,Evil,Fire,Strength" s="Ash,Corruption,Fear,Ferocity,Sahkil" w="Tepoztopilli" />
 <p><strong>Pantheon</strong> Sahkil Tormentors<br/><strong>Areas of Concern</strong> Avoiding responsibility, shifting earth, violence  </p>
@@ -1573,7 +1574,7 @@ const _zipacna = {hasJL:true,title: "Zipacna", jsx: <><div className="jumpList" 
 </>};
 const _zogmugot = {hasJL:true,title: "Zogmugot", jsx: <><div className="jumpList" id="faith-zogmugot-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zogmugot-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zogmugot-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zogmugot</div><div className="sub">Lady Lastbreath</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Zogmugot" />
+<Floater format="faithhead" w="Zogmugot" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Trickery,Water" s="Demon (Chaos),Demon (Evil),Flotsam,Oceans,Thievery" w="Sickle" />
 <p><strong>Pantheon</strong> Goblin Hero-Gods<br/><strong>Areas of Concern</strong> Drowning, flotsam, scavenging<br/><strong>Symbol</strong> Seaweed draped chest<br/><strong>Sacred Animal(s)</strong> Crab<br/><strong>Sacred Color(s)</strong> Blue, brown</p>
@@ -1593,7 +1594,7 @@ const _zogmugot = {hasJL:true,title: "Zogmugot", jsx: <><div className="jumpList
 </>};
 const _zohls = {hasJL:true,title: "Zohls", jsx: <><div className="jumpList" id="faith-zohls-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zohls-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-zohls-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zohls-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zohls</div><div className="sub">Verity</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
-<Tabular format="faithhead" w="Zohls" />
+<Floater format="faithhead" w="Zohls" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Knowledge,Law,Travel" s="Archon (Good),Archon (Law),Exploration,Judgment,Thought" w="Heavy crossbow" />
 <p><strong>Pantheon</strong> Empyreal Lords<br/><strong>Areas of Concern</strong> Determination, investigation, truth<br/><strong>Symbol</strong> Book with checkered page<br/><strong>Sacred Animal(s)</strong> Wren<br/><strong>Sacred Color(s)</strong> Black, white</p>
@@ -1627,7 +1628,7 @@ const _zohls = {hasJL:true,title: "Zohls", jsx: <><div className="jumpList" id="
 </>};
 const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jumpList" id="faith-zon_kuthon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zon_kuthon-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zon-Kuthon</div><div className="sub">The Midnight Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 164</Link></p>
-<Tabular format="faithhead" w="Zon-Kuthon" />
+<Floater format="faithhead" w="Zon-Kuthon" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Darkness,Death,Destruction,Evil,Law" s="Catastrophe,Devil (Evil),Devil (Law),Kyton (Evil),Kyton (Law),Loss,Murder,Night,Shadow (Darkness),Shadow (Death),Sovereignty,Undead" i="Damnation,Heresy,Oblivion,Sin,Torture" w="Spiked chain" />
 <p><strong>Pantheon</strong> Core Deities<br/><strong>Areas of Concern</strong> Darkness, envy, loss, pain<br/><strong>Realm</strong> Xovaikain, the Shadow Plane<br/><strong>Allies</strong> <Link to="/faith/urgathoa">Urgathoa</Link><br/><strong>Relations</strong> Shelyn (sister)<br/><strong>Enemies</strong> <Link to="/faith/desna">Desna</Link>, <Link to="/faith/rovagug">Rovagug</Link>, <Link to="/faith/shelyn">Shelyn</Link><br/><strong>Temples</strong> abandoned graveyards, cathedrals, caverns, haunted woodland clearings, laboratories, ruined city squares, torture chambers<br/><strong>Holy Days</strong> Joymaking (day of amputations and body modifications applied to willing volunteers and captives alike, date varies), Eternal Kiss (sacrifice of a prisoner who was first pampered for several days, first new moon of the year)<br/><strong>Minions</strong> <Link to="/family/kyton">kytons</Link>, shadow creatures, undead<br/><strong>Herald</strong> <Link to="/monster/the_prince_in_chains">the Prince in Chains</Link> (chain-shrouded wolf)<br/><strong>Symbol</strong> Chained skull<br/><strong>Sacred Animal(s)</strong> Bat<br/><strong>Sacred Color(s)</strong> Dark gray, red</p>
@@ -1776,7 +1777,7 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 </>};
 const _zura = {hasJL:true,title: "Zura", jsx: <><div className="jumpList" id="faith-zura-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zura-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zura-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zura-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zura</div><div className="sub">The Vampire Queen</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
-<Tabular format="faithhead" w="Zura" />
+<Floater format="faithhead" w="Zura" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Madness" s="Blood,Demon (Chaos),Demon (Evil),Murder,Undead" w="Rapier" />
 <p><strong>Pantheon</strong> Demon Lords<br/><strong>Areas of Concern</strong> Blood, cannibalism, vampires<br/><strong>Symbol</strong> Crimson fanged skull rune<br/><strong>Sacred Animal(s)</strong> Vampire bat<br/><strong>Sacred Color(s)</strong> Red</p>
@@ -1827,7 +1828,7 @@ const _zura = {hasJL:true,title: "Zura", jsx: <><div className="jumpList" id="fa
 </>};
 const _zurapadyn = {hasJL:true,title: "Zurapadyn", jsx: <><div className="jumpList" id="faith-zurapadyn-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zurapadyn-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-zurapadyn-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zurapadyn</div><div className="sub">Beast Who Waits in Smoke</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
-<Tabular format="faithhead" w="Zurapadyn" />
+<Floater format="faithhead" w="Zurapadyn" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Destruction,Evil,Fire,Law" s="Arson,Ash,Catastrophe,Rage" w="Kukri" />
 <p><strong>Pantheon</strong> Asura Ranas<br/><strong>Areas of Concern</strong> Fire, injustice, vendetts  </p>
@@ -1847,7 +1848,7 @@ const _zurapadyn = {hasJL:true,title: "Zurapadyn", jsx: <><div className="jumpLi
 </>};
 const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jumpList" id="faith-zursvaater-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zursvaater-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-zursvaater-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zursvaater-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zursvaater</div><div className="sub">Prince of Steel</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_95_anvil_of_fire">Pathfinder #95: Anvil of Fire pg. 66</Link></p>
-<Tabular format="faithhead" w="Zursvaater" />
+<Floater format="faithhead" w="Zursvaater" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Fire,Law,Trickery,War" s="Ash,Blood,Slavery,Tyranny" w="Greatsword" />
 <p><strong>Pantheon</strong> Giant Deities<br/><strong>Areas of Concern</strong> Conquest, slavery, weapons<br/><strong>Symbol</strong> Helm with huge fangs<br/><strong>Sacred Animal(s)</strong> Saber-toothed tiger<br/><strong>Sacred Color(s)</strong> Black, orange</p>
@@ -1910,7 +1911,7 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 </>};
 const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id="faith-zyphus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zyphus-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-zyphus-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-zyphus-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-zyphus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zyphus</div><div className="sub">The Grim Harvestman</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 89</Link></p>
-<Tabular format="faithhead" w="Zyphus" />
+<Floater format="faithhead" w="Zyphus" />
 <div style={{clear:"both"}}></div><h3>Details</h3>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Destruction,Evil,Plant,War" s="Blood,Catastrophe,Daemon,Decay,Murder,Thorns&#42;,Undead" w="Heavy pick" />
 <p><strong>Pantheon</strong> Other Deities<br/><strong>Areas of Concern</strong> Accidental death, graveyards, tragedy<br/><strong>Symbol</strong> Pick axe made of bones<br/><strong>Sacred Animal(s)</strong> Vulture<br/><strong>Sacred Color(s)</strong> Ivory, red</p>

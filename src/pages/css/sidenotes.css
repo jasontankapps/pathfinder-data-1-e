@@ -260,3 +260,10 @@ div.chips > ion-chip {
 	margin-inline: 0.125rem;
 	font-size: 0.85rem;
 }
+
+/* Floater */
+
+div.floater {
+	float: inline-end;
+	inline-size: min-content;
+}

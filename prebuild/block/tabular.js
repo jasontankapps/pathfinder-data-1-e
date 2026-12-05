@@ -1,4 +1,4 @@
-const makeTabularBlock = ({marked2, convertEncodedInfo, maybeClear, attrs, logError}) => {
+const makeTabularBlock = ({marked2, convertEncodedInfo, maybeClear, attrs, logError, float}) => {
 	const {
 		format, id = "", ...etc
 	} = attrs;
@@ -6,7 +6,7 @@ const makeTabularBlock = ({marked2, convertEncodedInfo, maybeClear, attrs, logEr
 	// START CODE
 	//
 	const output = [
-		`${maybeClear}<Tabular`
+		`${maybeClear}<${float ? "Floater" : "Tabular"}`
 	];
 	//
 	// SAVE FORMAT AND ID

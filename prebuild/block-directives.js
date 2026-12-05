@@ -23,6 +23,7 @@ import makeRacialTraitsBlock from './block/rtraits.js';
 import makeKineticTalentBlock from './block/kinetic.js';
 import noteTags from './noteTags.js';
 import makeTabularBlock from './block/tabular.js';
+import makeFaithBlock from './block/faith.js';
 
 const churn = (n, attrs, list, regex, logError) => {
 	const found = [];
@@ -246,6 +247,18 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 				const marked2 = makeNewMarkedInstance();
 				flags.tabular = true;
 				return makeTabularBlock({marked2, flags, convertEncodedInfo, maybeClear, text, attrs, logError});
+			} else if (n === "floater") {
+				// Floater
+				churn(n, attrs, ["clear", "format", "id"], [ /^[a-z]$/ ], logError);
+				const marked2 = makeNewMarkedInstance();
+				flags.floater = true;
+				return makeTabularBlock({marked2, flags, convertEncodedInfo, maybeClear, text, attrs, logError, float: true});
+			} else if (n === "faith") {
+				// Faith
+				churn(n, attrs, ["clear", "pan", "otherPan", "aoc", "realm", "ally", "rel", "enemy", "temple", "days", "minions", "symbol", "animal", "color", "cow", "nat"], logError);
+				const marked2 = makeNewMarkedInstance();
+				flags.faith = true;
+				return makeFaithBlock({marked2, flags, convertEncodedInfo, maybeClear, text, attrs, logError, float: true});
 			} else if (n === "drug") {
 				// Drug
 				churn(n, attrs, [

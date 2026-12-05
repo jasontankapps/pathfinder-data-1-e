@@ -1193,6 +1193,8 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	groupFlags.meco && imports.push(`import Ecology from '../../components/monsters/Ecology';`);
 	groupFlags.drug && imports.push(`import DrugInfo from '../../components/DrugInfo';`);
 	groupFlags.tabular && imports.push(`import Tabular from '../../components/Tabular';`);
+	groupFlags.floater && imports.push(`import Floater from '../../components/Floater';`);
+	groupFlags.faith && imports.push(`import FaithInfo from '../../components/FaithInfo';`);
 	groupFlags.aff && imports.push(`import AffInfo from '../../components/AfflictionInfo';`);
 	groupFlags.trap && imports.push(`import TrapInfo from '../../components/TrapInfo';`);
 	groupFlags.haunt && imports.push(`import HauntInfo from '../../components/HauntInfo';`);

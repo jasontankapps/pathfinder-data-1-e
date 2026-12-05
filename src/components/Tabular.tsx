@@ -1286,29 +1286,6 @@ const FormatObject: { [x: string]: FormatProps } = {
 			);
 		}
 	},
-	faithhead: {
-		required: ["w"],
-		className: "lessRound backOnly",
-		formatter: (props) => {
-			const {w, m} = props;
-			const [deity, link] = String(w).split("~");
-			const [monster, mLink] = (m ? String(m) : "").split("~");
-			return (
-				<table className="hl"><tbody>
-					<tr>
-						<th scope="row">Pathfinder Wiki</th>
-						<td><a href={
-							"https://www.pathfinderwiki.com/wiki/" + (link || deity)
-						} data-outgoing>{deity}</a></td>
-					</tr>
-					{m ? <tr>
-						<th scope="row">Monster Link</th>
-						<td><Link to={"/monster/" + (mLink || monster).toLowerCase()}>{monster}</Link></td>
-					</tr> : <></>}
-				</tbody></table>
-			);
-		}
-	},
 	faithdata: {
 		required: ["a","g"],
 		className: "startAlign",
