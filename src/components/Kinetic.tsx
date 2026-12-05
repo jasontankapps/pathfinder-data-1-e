@@ -36,7 +36,7 @@ export const Kinetic: FC<KineticProps> = (props) => {
 	});
 
 	return (
-		<div className="sideNoteWrap noIcon startAlign capTds"><ScrollContainer id={cId + "-kinetic-scrollwrap"}>
+		<div className="sideNoteWrap roundish noIcon startAlign capTds"><ScrollContainer id={cId + "-kinetic-scrollwrap"}>
 			<table><tbody>
 				<tr><th scope="row">Source</th><td colSpan={3}>{sourcetext}</td></tr>
 				<tr>

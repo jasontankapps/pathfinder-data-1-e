@@ -131,7 +131,7 @@ const _mask_of_the_living_god = {title: "Mask of the Living God", jsx: <><h2 id=
 </>};
 const _petal_ninja = {title: "Petal Ninja", jsx: <><h2 id="arc-ninja-petal_ninja-petal-ninja">Petal Ninja</h2>
 <p><strong>Sources</strong> <Link to="/source/wilderness_origins">Wilderness Origins pg. 13</Link><br/>Petal ninjas are a secretive clan of <Link to="/race/ghoran">ghoran</Link> infiltrators, in touch with their plant-like nature to the point where they can change their forms, allowing them access into places that were previously impossible to reach.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ninja-petal_ninja--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ghoran">Ghoran</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ninja-petal_ninja--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ghoran">Ghoran</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/heal">Heal</Link> (WIS)</Pair>
 <Pair title="Removed Skills">Appraise</Pair></Ability>

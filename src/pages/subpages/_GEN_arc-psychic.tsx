@@ -507,7 +507,7 @@ const _psychic_marauder = {title: "Psychic Marauder", jsx: <><h2 id="arc-psychic
 </>};
 const _terror_weaver = {title: "Terror Weaver", jsx: <><h2 id="arc-psychic-terror_weaver-terror-weaver">Terror Weaver</h2>
 <p><strong>Sources</strong> <Link to="/source/heroes_from_the_fringe">Heroes from the Fringe pg. 26</Link><br/>A number of exceptional Darklands half-orcs have developed potent psychic abilities, unlocked by generations of exposure to a specific combination of mind-altering fungi and radiation. Powerful half-orc manipulators often rule smaller Darklands tribes from the shadows, but with few orcs able to match their mental acuity, their only limit is their own ambition.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-psychic-terror_weaver--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/half_orc">Half-orc (Gloomkin)</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="manipulation-sp" icon={["magic","learn"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-psychic-terror_weaver--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/half_orc">Half-orc (Gloomkin)</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="manipulation-sp" icon={["magic","learn"]}>
 <Pair single id="manipulation-sp">Manipulation (Sp)</Pair>
 <Pair hl title="Replaces">Detect thoughts</Pair>
 <Pair title="Gained">At 2nd Level</Pair>

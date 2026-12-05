@@ -7,7 +7,7 @@ import AffInfo from '../../components/AfflictionInfo';
 import TrapInfo from '../../components/TrapInfo';
 const _herbalist = {title: "Herbalist", jsx: <><h2 id="arc-alchemist-herbalist-herbalist">Herbalist</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_wilderness">Ultimate Wilderness pg. 22</Link><br/>Vine leshys who study the physical and spiritual composition of their own bodies have discovered a strange herbal alchemy all their own.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-herbalist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vine_leshy">Vine Leshy</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="herbalism-su" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-herbalist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vine_leshy">Vine Leshy</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="herbalism-su" icon={["power"]}>
 <Pair single id="herbalism-su">Herbalism (Su)</Pair>
 <Pair hl title="Alters">Alchemy, the alchemist's key ability score</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -443,7 +443,7 @@ const _perfumer = {title: "Perfumer", jsx: <><h2 id="arc-alchemist-perfumer-perf
 </>};
 const _plague_bringer = {title: "Plague Bringer", jsx: <><h2 id="arc-alchemist-plague_bringer-plague-bringer">Plague Bringer</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 153</Link><br/>The plague bringer sees disease as the ultimate weapon, and has worked tirelessly to master new diseases and disease-delivery systems. A plague bringer feels no more remorse at unleashing his armaments on his enemies than an archer does when firing an arrow in the heat of battle. Disease is a tool, and the plague bringer is its master. A plague bringer has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-plague_bringer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ratfolk">Ratfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="plague-vial-su" icon={["power","melee"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-plague_bringer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ratfolk">Ratfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="plague-vial-su" icon={["power","melee"]}>
 <Pair single id="plague-vial-su" flavor="A plague bringer can create a plague vial, an alchemically grown and concentrated disease sample.">Plague Vial (Su)</Pair>
 <Pair hl title="Replaces">Mutagen</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -908,7 +908,7 @@ const _royal_alchemist = {title: "Royal Alchemist", jsx: <><h2 id="arc-alchemist
 </>};
 const _saboteur = {title: "Saboteur", jsx: <><h2 id="arc-alchemist-saboteur-saboteur">Saboteur</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 36</Link><br/>The saboteur is an alchemist who specializes in destroying the plans, materials, and allies of his enemies. A saboteur has focused his alchemical research toward new ways to conceal his presence, sow confusion, and blow up large structures.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-saboteur--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/gnome">Gnome</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-saboteur--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/gnome">Gnome</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/knowledge_engineering">Knowledge (engineering)</Link> (INT)</Pair>
 <Pair title="Removed Skills">Knowledge (nature)</Pair></Ability>
@@ -956,7 +956,7 @@ const _saboteur = {title: "Saboteur", jsx: <><h2 id="arc-alchemist-saboteur-sabo
 </>};
 const _sacrament_alchemist = {title: "Sacrament Alchemist", jsx: <><h2 id="arc-alchemist-sacrament_alchemist-sacrament-alchemist">Sacrament Alchemist</h2>
 <p><strong>Sources</strong> <Link to="/source/healers_handbook">Healer's Handbook pg. 11</Link><br/>Sacrament alchemists serve in a great variety of priestly roles for their deities. A sacrament alchemist is often invaluable even to like-minded allies who are not adherents of the alchemist's religion but who nonetheless rely on his divine abilities.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-sacrament_alchemist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Like a cleric, a sacrament alchemist must worship a deity, and must be within one step of his deity's alignment.</td></tr></tbody></table></ScrollContainer></div><Ability id="sacramental-cognatogen-su" icon={["power","down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-sacrament_alchemist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Like a cleric, a sacrament alchemist must worship a deity, and must be within one step of his deity's alignment.</td></tr></tbody></table></ScrollContainer></div><Ability id="sacramental-cognatogen-su" icon={["power","down"]}>
 <Pair single id="sacramental-cognatogen-su">Sacramental Cognatogen (Su)</Pair>
 <Pair hl title="Replaces">Mutagen</Pair>
 <Pair title="Info">A sacrament alchemist can anoint himself as his deity's servant using his own special version of a mutagen called a sacramental cognatogen. This is brewed, imbibed, maintained, and can nauseate non-alchemists in the same way as a mutagen. While a sacramental cognatogen is in effect, the sacrament alchemist takes a -2 penalty to Dexterity.</Pair>
@@ -1191,7 +1191,7 @@ const _wasteland_blightbreaker = {title: "Wasteland Blightbreaker", jsx: <><h2 i
 </>};
 const _winged_marauder = {title: "Winged Marauder", jsx: <><h2 id="arc-alchemist-winged_marauder-winged-marauder">Winged Marauder</h2>
 <p><strong>Sources</strong> <Link to="/source/monster_codex">Monster Codex pg. 104</Link><br/>Goblin alchemists have created a mixture of pheromones that they use to manipulate and entice giant vultures or dire bats to do their bidding. These goblins strap harnesses to the chests of these flying animals and hang beneath them, dropping flaming alchemical solutions on the helpless folks below.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-winged_marauder--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/goblin">Goblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-winged_marauder--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/goblin">Goblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/acrobatics">Acrobatics</Link> (DEX), <Link to="/skill/handle_animal">Handle Animal</Link> (CHA), <Link to="/skill/ride">Ride</Link> (DEX)</Pair>
 <Pair title="Removed Skills">Disable Device, Sleight of Hand, Use Magic Device</Pair></Ability>

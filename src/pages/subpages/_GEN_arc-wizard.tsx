@@ -189,7 +189,7 @@ const _clocksmith = {title: "Clocksmith", jsx: <><h2 id="arc-wizard-clocksmith-c
 </>};
 const _cruoromancer = {title: "Cruoromancer", jsx: <><h2 id="arc-wizard-cruoromancer-cruoromancer">Cruoromancer</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 98</Link><br/>To those who know how to manipulate it, the blood of a dhampir can be a powerful component to magic. A cruoromancer infuses his necromantic magic with the power of his unique mixture of living blood and undead ichor. As his power increases in this strange arcane art, a cruoromancer finds potent ways to infuse his unique blood with necromancy spells. A cruoromancer has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-wizard-cruoromancer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/dhampir">Dhampir</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="blood-infusion-su" extraClasses="hasSubs" icon={["boost","down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-wizard-cruoromancer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/dhampir">Dhampir</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="blood-infusion-su" extraClasses="hasSubs" icon={["boost","down"]}>
 <Pair single id="blood-infusion-su">Blood Infusion (Su)</Pair>
 <Pair title="Gained">At 1st Level</Pair>
 <Pair title="Swift Action">When a cruoromancer casts a spell of the necromancy school, he can opt to infuse that spell with his undead-tainted blood, choosing a <em>blood infusion</em> that he knows.</Pair>
@@ -240,7 +240,7 @@ const _cruoromancer = {title: "Cruoromancer", jsx: <><h2 id="arc-wizard-cruoroma
 </>};
 const _elder_mythos_scholar = {title: "Elder Mythos Scholar", jsx: <><h2 id="arc-wizard-elder_mythos_scholar-elder-mythos-scholar">Elder Mythos Scholar</h2>
 <p><strong>Sources</strong> <Link to="/source/horror_adventures">Horror Adventures pg. 74</Link><br/>Elder Mythos scholars risk their sanity to seek knowledge of alien and awful entities from beyond the stars.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-wizard-elder_mythos_scholar--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must have a 1st-level arcane school ability which is normally used a number of times per day equal to 3 + the wizard's Intelligence modifier.</td></tr></tbody></table></ScrollContainer></div><Ability id="arcane-bond" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-wizard-elder_mythos_scholar--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must have a 1st-level arcane school ability which is normally used a number of times per day equal to 3 + the wizard's Intelligence modifier.</td></tr></tbody></table></ScrollContainer></div><Ability id="arcane-bond" icon={["down"]}>
 <Pair single id="arcane-bond">Arcane Bond</Pair>
 <Pair hl title="Alters">Arcane bond</Pair>
 <Pair title="Info">An Elder Mythos scholar must choose to bond with an object, inscribing that object with eldritch runes.</Pair>
@@ -676,7 +676,7 @@ const _spell_sage = {title: "Spell Sage", jsx: <><h2 id="arc-wizard-spell_sage-s
 </>};
 const _spellbinder = {title: "Spellbinder", jsx: <><h2 id="arc-wizard-spellbinder-spellbinder">Spellbinder</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 25</Link><br/>A spellbinder is an elven wizard who forges an arcane bond between himself and one or more wizard spells. These spells become so well understood by the spellbinder that he can prepare them in spell slots that already have other spells prepared in them.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-wizard-spellbinder--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/elf">Elf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="spell-bond-su" icon={["magic"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-wizard-spellbinder--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/elf">Elf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="spell-bond-su" icon={["magic"]}>
 <Pair single id="spell-bond-su">Spell Bond (Su)</Pair>
 <Pair hl title="Replaces">Arcane bond</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -869,7 +869,7 @@ const _undead_master = {title: "Undead Master", jsx: <><h2 id="arc-wizard-undead
 </>};
 const _wind_listener = {title: "Wind Listener", jsx: <><h2 id="arc-wizard-wind_listener-wind-listener">Wind Listener</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 158</Link><br/>The wind listener takes a sylph's natural curiosity to the extreme, enhancing his natural skill at subterfuge and eavesdropping with potent arcane magic. A wind listener has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-wizard-wind_listener--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/sylph">Sylph</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-wizard-wind_listener--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/sylph">Sylph</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/perception">Perception</Link> (WIS)</Pair></Ability>
 <Ability id="arcane-school" icon={["down"]}>

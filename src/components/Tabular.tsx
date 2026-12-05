@@ -1393,7 +1393,7 @@ const Tabular: FC<TabularProps> = (props) => {
 		return <p><strong>ERROR &lt;Tabular&gt; element missing required prop(s).</strong></p>;
 	}
 	return (
-		<div className={"sideNoteWrap noIcon" + (className ? " " + className : "")}>
+		<div className={"sideNoteWrap roundish noIcon" + (className ? " " + className : "")}>
 			<ScrollContainer id={cId + "-scrollcontainer"}>
 				{formatter({...others, id: cId, navigator})}
 			</ScrollContainer>

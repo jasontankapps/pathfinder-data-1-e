@@ -31,7 +31,7 @@ export const TrapInfo: FC<PropsWithChildren<TrapInfoProps>> = (props) => {
 	const reset = automatic ? "automatic" : (repair ? "repair" : (manual ? "manual" : "none"));
 	const skill = fake ? "Sense Motive" : "Disable Device";
 	return (
-		<div className={"sideNoteWrap" + (start ? " startAlign" : "")}><ScrollContainer id={cId + "-trap-scrollwrap"}>
+		<div className={"sideNoteWrap roundish" + (start ? " startAlign" : "")}><ScrollContainer id={cId + "-trap-scrollwrap"}>
 			<table><tbody>
 				{children ? <tr>{icon}<th colSpan={4} scope="col" className="title">{children}</th></tr> : ""}
 				<tr>{children ? "" : icon}

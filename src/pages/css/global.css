@@ -253,7 +253,7 @@ section[data-footnotes] ol li p {
 
 .hlBlock :is(b,strong),
 :is(strong,b,div).hl,
-div.sideNoteWrap table.hl > :is(tbody,thead,tfoot) > tr > th:not(.normal),
+div:is(.sideNoteWrap,.roundish) table.hl > :is(tbody,thead,tfoot) > tr > th:not(.normal),
 :is(strong,b,span).bigHl {
 	color: var(--ion-color-tertiary);
 }
@@ -267,7 +267,7 @@ div.sideNoteWrap table.hl > :is(tbody,thead,tfoot) > tr > th:not(.normal),
 
 .hlBlock :is(b,strong) a,
 :is(strong, b, div, th, td).hl a,
-div.sideNoteWrap table.hl > :is(tbody,thead,tfoot) > tr > th:not(.normal) a,
+div:is(.sideNoteWrap,.roundish) table.hl > :is(tbody,thead,tfoot) > tr > th:not(.normal) a,
 a[data-outgoing] {
 	color: var(--ion-color-secondary);
 }

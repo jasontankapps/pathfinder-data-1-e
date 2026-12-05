@@ -126,7 +126,7 @@ const _castellan = {title: "Castellan", jsx: <><h2 id="arc-cavalier-castellan-ca
 </>};
 const _charger = {title: "Charger", jsx: <><h2 id="arc-cavalier-charger-charger">Charger</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_monster_codex">Inner Sea Monster Codex pg. 5</Link><br/>No warrior better epitomizes the centaur's devastating martial power than the charger. Born to the swiftest and most powerful of their kind, these natural cavaliers can achieve unparalleled feats of equestrian combat. Chargers rush headlong into the heart of any conflict to swiftly close on and smash into their enemies, channeling their power into their lances.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-cavalier-charger--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/monster/centaur">Centaur</Link> (or any tauric creature at the GM's discretion).</td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-cavalier-charger--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/monster/centaur">Centaur</Link> (or any tauric creature at the GM's discretion).</td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/acrobatics">Acrobatics</Link> (DEX), <Link to="/skill/knowledge_nature">Knowledge (nature)</Link> (INT), <Link to="/skill/survival">Survival</Link> (WIS)</Pair>
 <Pair title="Removed Skills">Climb, Handle Animal, Ride</Pair></Ability>
@@ -506,7 +506,7 @@ const _esquire = {title: "Esquire", jsx: <><h2 id="arc-cavalier-esquire-esquire"
 </>};
 const _fell_rider = {title: "Fell Rider", jsx: <><h2 id="arc-cavalier-fell_rider-fell-rider">Fell Rider</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 122</Link><br/>The fell rider rides a bestial steed, a mount mastered by him alone. He tramples his enemies down, leaving twisted bodies in his wake, and fear rides with him.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-cavalier-fell_rider--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/hobgoblin">Hobgoblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="brute-steed-ex" icon={["boost","down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-cavalier-fell_rider--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/hobgoblin">Hobgoblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="brute-steed-ex" icon={["boost","down"]}>
 <Pair single id="brute-steed-ex">Brute Steed (Ex)</Pair>
 <Pair hl title="Alters">Mount</Pair>
 <Pair title="Passive Ability">A fell rider's mount is unusually large and fierce. It gains a +2 bonus to Strength, but takes a -2 penalty to Dexterity.</Pair>
@@ -1014,7 +1014,7 @@ const _oceanrider = {title: "Oceanrider", jsx: <><h2 id="arc-cavalier-oceanrider
 </>};
 const _qabarat_outrider = {title: "Qabarat Outrider", jsx: <><h2 id="arc-cavalier-qabarat_outrider-qabarat-outrider">Qabarat Outrider</h2>
 <p><strong>Sources</strong> <Link to="/source/people_of_the_stars">People of the Stars pg. 11</Link><br/>The war colleges of the Castrovelian city-state of Qabarat produce a distinctive breed of cavalier known as the Qabarat outrider. In defense of the lashunta city-states, outriders lead small units of regular troops, the members of which can link minds with one another to form bonds in battle few can match.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-cavalier-qabarat_outrider--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/lashunta">Lashunta</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="armor-proficiency" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-cavalier-qabarat_outrider--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/lashunta">Lashunta</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="armor-proficiency" icon={["down"]}>
 <Pair single id="armor-proficiency">Armor Proficiency</Pair>
 <Pair title="Info">A Qabarat outrider does not gain proficiency with heavy armor.</Pair>
 </Ability>

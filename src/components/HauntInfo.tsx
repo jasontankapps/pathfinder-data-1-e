@@ -22,7 +22,7 @@ export const HauntInfo: FC<PropsWithChildren<HauntInfoProps>> = (props) => {
 	const icon = <ThLink scope="row" rowSpan={rows} to="/rule/elements_of_a_haunt"><IonIcon aria-label="Haunt" icon="/icons/ghost.svg" /></ThLink>;
 	const cId = useContext(IdContext) + id;
 	return (
-		<div className={"sideNoteWrap" + (start ? " startAlign" : "")}><ScrollContainer id={cId + "-haunt-scrollwrap"}>
+		<div className={"sideNoteWrap roundish" + (start ? " startAlign" : "")}><ScrollContainer id={cId + "-haunt-scrollwrap"}>
 			<table><tbody>
 				{children ? <tr>{icon}<th colSpan={4} scope="col" className="title">{children}</th></tr> : ""}
 				<tr>{children ? "" : icon}<th scope="row" colSpan={2}>Notice</th><td colSpan={3}>{notice}</td></tr>

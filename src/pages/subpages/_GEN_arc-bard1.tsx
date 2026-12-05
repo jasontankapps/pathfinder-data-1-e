@@ -548,7 +548,7 @@ const _chelish_diva = {title: "Chelish Diva", jsx: <><h2 id="arc-bard-chelish_di
 const _chronicler_of_worlds = {title: "Chronicler of Worlds", jsx: <><h2 id="arc-bard-chronicler_of_worlds-chronicler-of-worlds">Chronicler of Worlds</h2>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 11</Link><br/>In eons past, the angel Tabris was tasked with cataloging all knowledge of the Great Beyond, only to eventually be cast from Heaven for penning the <Link to="/magic-artifact/book_of_the_damned">Book of the Damned</Link>, the perfect catalog of all planar evil. His dedication and sacrifice to the task have inspired some to follow his example; these bards are known as the chroniclers of worlds.</p>
 <p>A chronicler of worlds forsakes morality in service of understanding; she is both warrior and mystic, scholar and soldier. Some chroniclers congregate in <Link to="/rule/axis">Axis</Link> to share their discoveries and theories, but the majority wander the planes, steadfastly pushing the boundaries of what is known.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-bard-chronicler_of_worlds--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must have an alignment with at least one neutral component</td></tr></tbody></table></ScrollContainer></div><Ability id="wanderers-insight" icon={["info"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-bard-chronicler_of_worlds--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must have an alignment with at least one neutral component</td></tr></tbody></table></ScrollContainer></div><Ability id="wanderers-insight" icon={["info"]}>
 <Pair single id="wanderers-insight">Wanderer's Insight</Pair>
 <Pair title="Info">A chronicler of worlds gains power not from her personality but from an analytical understanding of existence. She uses Intelligence instead of Charisma to determine the effects of bard class features, including spellcasting and bardic performance.</Pair>
 </Ability>
@@ -1010,7 +1010,7 @@ const _dirge_bard = {title: "Dirge Bard", jsx: <><h2 id="arc-bard-dirge_bard-dir
 </>};
 const _disciple_of_the_forked_tongue = {title: "Disciple of the Forked Tongue", jsx: <><h2 id="arc-bard-disciple_of_the_forked_tongue-disciple-of-the-forked-tongue">Disciple of the Forked Tongue</h2>
 <p><strong>Sources</strong> <Link to="/source/potions_and_poisons">Potions and Poisons pg. 7</Link><br/>Studied in venomous words as well as venomous blood, a disciple of the forked tongue knows just the right phrase to slowly poison the soul. His voice can sink deep into his victims' hearts, destroying friendships and devouring the mind.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-bard-disciple_of_the_forked_tongue--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vishkanya">Vishkanya</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bardic-performance" extraClasses="hasSubs" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-bard-disciple_of_the_forked_tongue--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vishkanya">Vishkanya</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bardic-performance" extraClasses="hasSubs" icon={["power"]}>
 <Pair single id="bardic-performance">Bardic Performance</Pair>
 <Pair title="Info">A disciple of the forked tongue gains the following bardic performances.</Pair>
 </Ability>
@@ -1043,7 +1043,7 @@ const _disciple_of_the_forked_tongue = {title: "Disciple of the Forked Tongue", 
 </>};
 const _dragon_herald = {title: "Dragon Herald", jsx: <><h2 id="arc-bard-dragon_herald-dragon-herald">Dragon Herald</h2>
 <p><strong>Sources</strong> <Link to="/source/kobolds_of_golarion">Kobolds of Golarion pg. 22</Link><br/>Dragon heralds are messengers and evangelists of true dragonkind. They carry the word of their dragon patrons far and wide, whether that's a message of peace or a declaration of war. A kobold whose scales already associate her with a revered dragon is often trained as her tribe's dragon herald.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-bard-dragon_herald--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-bard-dragon_herald--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair title="Ability">The dragon herald is proficient with simple weapons and light armor, but not with shields. Dragon heralds are messengers, not warriors. Like other bards, dragon heralds don't incur the normal arcane spell failure chance from wearing light armor.</Pair>
 </Ability>
@@ -1106,7 +1106,7 @@ const _dragon_herald = {title: "Dragon Herald", jsx: <><h2 id="arc-bard-dragon_h
 </>};
 const _dragon_yapper = {title: "Dragon Yapper", jsx: <><h2 id="arc-bard-dragon_yapper-dragon-yapper">Dragon Yapper</h2>
 <p><strong>Sources</strong> <Link to="/source/monster_codex">Monster Codex pg. 128</Link><br/>Kobolds' yammering songs distract opponents in combat, hindering their ability to attack.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-bard-dragon_yapper--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bardic-performance" extraClasses="hasSubs" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-bard-dragon_yapper--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bardic-performance" extraClasses="hasSubs" icon={["power"]}>
 <Pair single id="bardic-performance">Bardic Performance</Pair>
 <Pair title="Info">A dragon yapper gains the following types of bardic performance.</Pair>
 </Ability>
@@ -1168,7 +1168,7 @@ const _duettist = {title: "Duettist", jsx: <><h2 id="arc-bard-duettist-duettist"
 </>};
 const _dwarven_scholar = {title: "Dwarven Scholar", jsx: <><h2 id="arc-bard-dwarven_scholar-dwarven-scholar">Dwarven Scholar</h2>
 <p><strong>Sources</strong> <Link to="/source/blood_of_the_ancients">Blood of the Ancients pg. 30</Link><br/>A dwarven scholar researches the lineage of the kings of the old dwarven empires and learns their ancient tactics. She keeps these ancient traditions alive by sharing them with her allies.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-bard-dwarven_scholar--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>This archetype appears to be intended for <Link to="/race/dwarves">dwarves</Link> only, but that limitation is never explicitly stated.</td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["power","down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-bard-dwarven_scholar--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>This archetype appears to be intended for <Link to="/race/dwarves">dwarves</Link> only, but that limitation is never explicitly stated.</td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["power","down"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair hl title="Alters">Weapon and armor proficiency</Pair>
 <Pair title="Info">A dwarven scholar is proficient with one weapon of her choosing with the word "dwarven" in its name, in addition to her normal weapon proficiencies. She is not proficient with shields.</Pair>
@@ -1216,7 +1216,7 @@ const _faith_singer = {title: "Faith Singer", jsx: <><h2 id="arc-bard-faith_sing
 </>};
 const _fey_courtier = {title: "Fey Courtier", jsx: <><h2 id="arc-bard-fey_courtier-fey-courtier">Fey Courtier</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_wilderness">Ultimate Wilderness pg. 11</Link><br/>Fey who associate with courts often become bards skilled at navigating the inhuman societies of the trackless wilds.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-bard-fey_courtier--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/gathlain">Gathlain</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bardic-performance" extraClasses="hasSubs" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-bard-fey_courtier--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/gathlain">Gathlain</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bardic-performance" extraClasses="hasSubs" icon={["power"]}>
 <Pair single id="bardic-performance">Bardic Performance</Pair>
 <Pair title="Info">The fey courtier has access to the following bardic performances.</Pair>
 </Ability>

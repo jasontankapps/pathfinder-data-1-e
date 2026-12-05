@@ -379,7 +379,7 @@ const _elemental_purist = {title: "Elemental Purist", jsx: <><h2 id="arc-kinetic
 </>};
 const _elysiokineticist = {title: "Elysiokineticist", jsx: <><h2 id="arc-kineticist-elysiokineticist-elysiokineticist">Elysiokineticist</h2>
 <p><strong>Sources</strong> <Link to="/source/people_of_the_wastes">People of the Wastes pg. 18</Link><br/>Similar to how phytokineticists draw their power from the First World, elysiokineticists trace their abilities to the riotous wilderness of the plane known as Elysium. Many such kineticists vow to fight against evil planar intrusions into the Material Plane, particularly the Worldwound.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-kineticist-elysiokineticist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must be chaotic good</td></tr></tbody></table></ScrollContainer></div><Ability id="elysiums-soul" icon={["aura","info","warning"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-kineticist-elysiokineticist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must be chaotic good</td></tr></tbody></table></ScrollContainer></div><Ability id="elysiums-soul" icon={["aura","info","warning"]}>
 <Pair single id="elysiums-soul">Elysium's Soul</Pair>
 <Pair hl title="Replaces">Expanded element</Pair>
 <Pair hl title="Alters">Elemental focus</Pair>
@@ -562,7 +562,7 @@ const _kinetic_knight = {title: "Kinetic Knight", jsx: <><h2 id="arc-kineticist-
 </>};
 const _leshykineticist = {title: "Leshykineticist", jsx: <><h2 id="arc-kineticist-leshykineticist-leshykineticist">Leshykineticist</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_wilderness">Ultimate Wilderness pg. 23</Link><br/>Of all those who pursue the path of a kineticist, only leshykineticists are both made of plant matter and born of nature spirits. These curious creatures wield ancient powers unknown to any other kineticists.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-kineticist-leshykineticist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vine_leshy">Vine leshy</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="leshy-element" icon={["info"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-kineticist-leshykineticist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vine_leshy">Vine leshy</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="leshy-element" icon={["info"]}>
 <Pair single id="leshy-element">Leshy Element</Pair>
 <Pair hl title="Replaces">6th- and 10th-level utility wild talents, maximize metakinesis</Pair>
 <Pair hl title="Alters">Element, expanded element</Pair>

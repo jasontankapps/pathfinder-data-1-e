@@ -153,7 +153,7 @@ const _sword_saint = {title: "Sword Saint", jsx: <><h2 id="arc-samurai-sword_sai
 </>};
 const _ward_speaker = {title: "Ward Speaker", jsx: <><h2 id="arc-samurai-ward_speaker-ward-speaker">Ward Speaker</h2>
 <p><strong>Sources</strong> <Link to="/source/disciples_doctrine">Disciple's Doctrine pg. 26</Link><br/>The ward speaker draws power from simple rituals to honor the spirits found throughout the world so that he might better protect those entrusted to his care.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-samurai-ward_speaker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Nonevil alignment</td></tr></tbody></table></ScrollContainer></div><Ability id="propitiation-ex-su-sp" extraClasses="hasSubs" icon={["power","roll"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-samurai-ward_speaker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Nonevil alignment</td></tr></tbody></table></ScrollContainer></div><Ability id="propitiation-ex-su-sp" extraClasses="hasSubs" icon={["power","roll"]}>
 <Pair single id="propitiation-ex-su-sp">Propitiation (Ex, Su, Sp)</Pair>
 <Pair hl title="Replaces">Resolve, greater resolve, true resolve</Pair>
 <Pair title="Usage">1 time/day + 1 per three samurai levels beyond 1st<ByLevelPop levels={[[1,1],[4,2],[7,3],[10,4],[13,5],[16,6],[19,7]]} unit="time" postText="/day" /></Pair>

@@ -6,7 +6,7 @@ import ScrollContainer from '../../components/ScrollContainer';
 import ByLevelPop from '../../components/ByLevelPop';
 const _opportunist = {title: "Opportunist", jsx: <><h2 id="arc-fighter-opportunist-opportunist">Opportunist</h2>
 <p><strong>Sources</strong> <Link to="/source/blood_of_the_beast">Blood of the Beast pg. 20</Link><br/>Opportunists believe every battle is one of wits rather than arms. The ratfolk enforcers who protect Goka's infamous Deepmarket embrace this philosophy, unleashing a disorienting mix of martial skill and alchemical weaponry.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-opportunist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ratfolk">Ratfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="duplicitous-ex" icon={["skill"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-opportunist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ratfolk">Ratfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="duplicitous-ex" icon={["skill"]}>
 <Pair single id="duplicitous-ex">Duplicitous (Ex)</Pair>
 <Pair hl title="Replaces">Bravery</Pair>
 <Pair hl title="Alters">Class skills</Pair>
@@ -775,7 +775,7 @@ const _steelbound_fighter = {title: "Steelbound Fighter", jsx: <><h2 id="arc-fig
 </>};
 const _swarm_fighter = {title: "Swarm Fighter", jsx: <><h2 id="arc-fighter-swarm_fighter-swarm-fighter">Swarm Fighter</h2>
 <p><strong>Sources</strong> <Link to="/source/kobolds_of_golarion">Kobolds of Golarion pg. 23</Link><br/>Kobolds know there's strength in numbers, and they rarely send fewer than two kobolds out on patrol. This reliance on one another extends to combat tactics too - overwhelming numbers and tight quarters are the <Link to="/race/kobold">kobold</Link> fighter's friends. Scuttling between the legs of friend and foe alike, the swarm fighter is an unshakable combatant.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-swarm_fighter--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-swarm_fighter--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair hl title="Alters">Weapon and armor proficiencies</Pair>
 <Pair title="Info">A swarm fighter is proficient with all simple and martial weapons. She is proficient with light and medium armor, but not with shields.</Pair>
@@ -1394,7 +1394,7 @@ const _varisian_free_style_fighter = {title: "Varisian Free-Style Fighter", jsx:
 </>};
 const _venomblade = {title: "Venomblade", jsx: <><h2 id="arc-fighter-venomblade-venomblade">Venomblade</h2>
 <p><strong>Sources</strong> <Link to="/source/potions_and_poisons">Potions and Poisons pg. 5</Link><br/>The venomblade has learned to take full advantage of his toxic spittle, blinding his targets and then rushing in to cut them down where they stand.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-venomblade--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/nagaji">Nagaji</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="venom-projection-ex" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-venomblade--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/nagaji">Nagaji</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="venom-projection-ex" icon={["power"]}>
 <Pair single id="venom-projection-ex">Venom Projection (Ex)</Pair>
 <Pair hl title="Replaces">Bravery</Pair>
 <Pair hl title="Alters">Bonus feat gained at 1st level</Pair>

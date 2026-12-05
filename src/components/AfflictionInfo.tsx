@@ -116,7 +116,7 @@ const AffInfo: FC<PropsWithChildren<AffInfoProps>> = (props) => {
 	);
 	const id = `${cId}-${supertype.toLowerCase().replace(/[^-a-z_0-9]/g, "")}-scrollwrap`;
 	return (
-		<div className={"sideNoteWrap" + (start ? " startAlign" : "")}><ScrollContainer id={id}>
+		<div className={"sideNoteWrap roundish" + (start ? " startAlign" : "")}><ScrollContainer id={id}>
 			<table><tbody>
 				{children ? <tr>{iconLine}<th colSpan={4} scope="col" className="title">{children}</th></tr> : ""}
 				<tr>{children ? "" : iconLine}<th scope="row">Type</th><td colSpan={3}>{supertype}</td></tr>

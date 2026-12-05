@@ -84,7 +84,7 @@ const makePrerequisiteBlock = ({marked2, flags, maybeClear, attrs, convertEncode
 	}
 	// PREPARE OUTPUT
 	const output = [
-		`${maybeClear}<div className="sideNoteWrap startAlign singular delist">`,
+		`${maybeClear}<div className="sideNoteWrap roundish startAlign singular delist">`,
 		`<table><tbody><tr>`
 	];
 	//

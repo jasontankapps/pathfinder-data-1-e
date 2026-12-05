@@ -663,7 +663,7 @@ const _psychodermist = {title: "Psychodermist", jsx: <><h2 id="arc-occultist-psy
 </>};
 const _reliquarian = {title: "Reliquarian", jsx: <><h2 id="arc-occultist-reliquarian-reliquarian">Reliquarian</h2>
 <p><strong>Sources</strong> <Link to="/source/occult_origins">Occult Origins pg. 14</Link><br/>Not all occultists derive their power from psychic impressions left on objects. Some find faith first, and draw out the divine potential in religious relics. Many see these religious scholars as eccentrics or heretics who pilfer holy magic with their bizarre rituals.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-occultist-reliquarian--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must worship a deity, and must be within one step of her deity's alignment, along either the law/chaos axis or the good/evil axis.</td></tr></tbody></table></ScrollContainer></div><Ability id="faithful" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-occultist-reliquarian--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must worship a deity, and must be within one step of her deity's alignment, along either the law/chaos axis or the good/evil axis.</td></tr></tbody></table></ScrollContainer></div><Ability id="faithful" icon={["power"]}>
 <Pair single id="faithful">Faithful</Pair>
 <Pair title="Info">A reliquarian is proficient with her deity's favored weapon in addition to her normal weapon and armor proficiencies.</Pair>
 </Ability>

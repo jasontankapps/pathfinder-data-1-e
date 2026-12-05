@@ -1515,7 +1515,7 @@ const _spirit_master = {title: "Spirit Master", jsx: <><h2 id="arc-monk-spirit_m
 </>};
 const _student_of_stone = {title: "Student of Stone", jsx: <><h2 id="arc-monk-student_of_stone-student-of-stone">Student of Stone</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 146</Link><br/>By following the path of the stone, students of stone give up much of monks' mobility in favor of sheer resilience. A student of stone has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-student_of_stone--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/oread">Oread</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="hard-as-stone-ex" icon={["def"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-student_of_stone--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/oread">Oread</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="hard-as-stone-ex" icon={["def"]}>
 <Pair single id="hard-as-stone-ex">Hard as Stone (Ex)</Pair>
 <Pair hl title="Replaces">Evasion</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
@@ -1668,7 +1668,7 @@ const _tetori = {title: "Tetori", jsx: <><h2 id="arc-monk-tetori-tetori">Tetori<
 </>};
 const _treetop_monk = {title: "Treetop Monk", jsx: <><h2 id="arc-monk-treetop_monk-treetop-monk">Treetop Monk</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 206</Link><br/>While many vanaras follow traditional monastic training and traditions, others learn to blend exotic combat and the mysterious forces of ki with the natural world, allowing them to move through trees and overgrowth to deliver devastating attacks. A treetop monk has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-treetop_monk--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vanara">Vanara</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="branch-runner-ex" icon={["boost"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-treetop_monk--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/vanara">Vanara</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="branch-runner-ex" icon={["boost"]}>
 <Pair single id="branch-runner-ex">Branch Runner (Ex)</Pair>
 <Pair hl title="Replaces">Still mind</Pair>
 <Pair title="Gained">At 3rd Level</Pair>
@@ -1690,7 +1690,7 @@ const _treetop_monk = {title: "Treetop Monk", jsx: <><h2 id="arc-monk-treetop_mo
 </>};
 const _underfoot_adept = {title: "Underfoot Adept", jsx: <><h2 id="arc-monk-underfoot_adept-underfoot-adept">Underfoot Adept</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 65</Link><br/>An underfoot adept turns his diminutive stature and unorthodox footwork into a powerful weapon. Effortlessly moving across the battlefield, he ducks under the legs of larger creatures and then topples them with surprising attacks. An underfoot adept has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-underfoot_adept--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/halfling">Halfling</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="underfoot-grace-ex" icon={["def"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-underfoot_adept--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/halfling">Halfling</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="underfoot-grace-ex" icon={["def"]}>
 <Pair single id="underfoot-grace-ex" flavor="An underfoot adept uses his size and grace to avoid the attacks of those he passes.">Underfoot Grace (Ex)</Pair>
 <Pair hl title="Replaces">Bonus feat gained at 1st level</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -1716,7 +1716,7 @@ const _underfoot_adept = {title: "Underfoot Adept", jsx: <><h2 id="arc-monk-unde
 </>};
 const _wanderer = {title: "Wanderer", jsx: <><h2 id="arc-monk-wanderer-wanderer">Wanderer</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 76</Link><br/>Some monks wander the world in humility to learn and to share wisdom and philosophy from their teachers with those they meet, often aiding those who are in need. A wanderer has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-wanderer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/human">Human</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-wanderer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/human">Human</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/diplomacy">Diplomacy</Link> (CHA), <Link to="/skill/knowledge_geography">Knowledge (geography)</Link> (INT), <Link to="/skill/knowledge_local">Knowledge (local)</Link> (INT), <Link to="/skill/linguistics">Linguistics</Link> (INT), <Link to="/skill/survival">Survival</Link> (WIS)</Pair></Ability>
 <Ability id="far-traveler-ex" icon={["power"]}>

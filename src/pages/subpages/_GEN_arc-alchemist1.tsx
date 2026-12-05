@@ -95,7 +95,7 @@ const _alchemical_sapper = {title: "Alchemical Sapper", jsx: <><h2 id="arc-alche
 </>};
 const _alchemical_trapper = {title: "Alchemical Trapper", jsx: <><h2 id="arc-alchemist-alchemical_trapper-alchemical-trapper">Alchemical Trapper</h2>
 <p><strong>Sources</strong> <Link to="/source/monster_codex">Monster Codex pg. 128</Link><br/>Because kobolds rely on <Link to="/rule/traps">traps</Link> to soften up enemies, kobold alchemists learn to turn bombs into traps. When such alchemists are preparing defenses against larger creatures that might enter their tunnels and attempt to exterminate them, their skills mean the difference between life and death.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-alchemical_trapper--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bomb-trap-su" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-alchemical_trapper--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="bomb-trap-su" icon={["power"]}>
 <Pair single id="bomb-trap-su">Bomb Trap (Su)</Pair>
 <Pair hl title="Replaces">The discovery at 2nd level</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
@@ -315,7 +315,7 @@ const _blood_alchemist = {title: "Blood Alchemist", jsx: <><h2 id="arc-alchemist
 </>};
 const _bogborn_alchemist = {title: "Bogborn Alchemist", jsx: <><h2 id="arc-alchemist-bogborn_alchemist-bogborn-alchemist">Bogborn Alchemist</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 191</Link><br/>Some grippli alchemists are particularly attuned to the swamps and the dangerous creatures that inhabit them; these serve as their laboratories and research subjects, respectively. These bogborn alchemists have the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-bogborn_alchemist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/grippli">Grippli</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-bogborn_alchemist--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/grippli">Grippli</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/swim">Swim</Link> (STR)</Pair></Ability>
 <Ability id="amphibious-mutagen-ex" icon={["power"]}>
@@ -333,7 +333,7 @@ const _bogborn_alchemist = {title: "Bogborn Alchemist", jsx: <><h2 id="arc-alche
 </>};
 const _bramble_brewer = {title: "Bramble Brewer", jsx: <><h2 id="arc-alchemist-bramble_brewer-bramble-brewer">Bramble Brewer</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 44</Link><br/>Some half-elven alchemists merge human curiosity with their elven link to nature. Such alchemists can manipulate the forces of alchemy to create bombs that reshape terrain and defoliate swaths of vegetation or to create mutagens that bestow the resilience of oak or the tenacity of bamboo. A bramble brewer has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-bramble_brewer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/half_elf">Half-Elf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="dendrite-mutagen-su" icon={["boost"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-bramble_brewer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/half_elf">Half-Elf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="dendrite-mutagen-su" icon={["boost"]}>
 <Pair single id="dendrite-mutagen-su">Dendrite Mutagen (Su)</Pair>
 <Pair hl title="Replaces">Mutagen</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -586,7 +586,7 @@ const _crypt_breaker = {title: "Crypt Breaker", jsx: <><h2 id="arc-alchemist-cry
 </>};
 const _deep_bomber = {title: "Deep Bomber", jsx: <><h2 id="arc-alchemist-deep_bomber-deep-bomber">Deep Bomber</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 205</Link><br/>Consumed with keeping hidden from the horrors below the surface, svirfneblin use their racial proclivity for alchemy and their inherent talent for obfuscation to strike their enemies from the darkness and retreat unseen. A deep bomber has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-deep_bomber--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/svirfneblin">Svirfneblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="silent-bomb" icon={["boost"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-deep_bomber--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/svirfneblin">Svirfneblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="silent-bomb" icon={["boost"]}>
 <Pair single id="silent-bomb">Silent Bomb</Pair>
 <Pair hl title="Replaces">Poison use</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
@@ -941,7 +941,7 @@ const _fermenter = {title: "Fermenter", jsx: <><h2 id="arc-alchemist-fermenter-f
 </>};
 const _fire_bomber = {title: "Fire Bomber", jsx: <><h2 id="arc-alchemist-fire_bomber-fire-bomber">Fire Bomber</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 117</Link><br/>Fire bombers are exceptionally good at using bombs to burn creatures and blow things up, but are not quite as good at creating other types of bombs or extracts. A fire bomber has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-alchemist-fire_bomber--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/goblin">Goblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["melee"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-alchemist-fire_bomber--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/goblin">Goblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["melee"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair title="Gained">At 1st Level</Pair>
 <Pair title="Passive Ability">A fire bomber treats <Link to="/eq-misc/torch">torches</Link> as a simple weapon.</Pair>

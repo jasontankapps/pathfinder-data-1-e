@@ -320,7 +320,7 @@ const _fearsome_defender = {title: "Fearsome Defender", jsx: <><h2 id="arc-barba
 </>};
 const _feral_gnasher = {title: "Feral Gnasher", jsx: <><h2 id="arc-barbarian-feral_gnasher-feral-gnasher">Feral Gnasher</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 116</Link><br/>Feral gnashers grow up in the wild, either raised by animals or scraping by on their own, and soon learn to fend for themselves. These barbarians often utilize pieced-together armor and fight with their sharp teeth and whatever improvised weapons are within reach. A feral gnasher has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-barbarian-feral_gnasher--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/goblin">Goblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-barbarian-feral_gnasher--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/goblin">Goblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair title="Passive Ability">A feral gnasher loses all martial weapon proficiencies except for <Link to="/eq-weapon/greatclub">greatclub</Link> and loses proficiency with medium armor.</Pair>
 </Ability>
@@ -610,7 +610,7 @@ const _mad_dog = {title: "Mad Dog", jsx: <><h2 id="arc-barbarian-mad_dog-mad-dog
 </>};
 const _mooncursed = {title: "Mooncursed", jsx: <><h2 id="arc-barbarian-mooncursed-mooncursed">Mooncursed</h2>
 <p><strong>Sources</strong> <Link to="/source/horror_adventures">Horror Adventures pg. 47</Link><br/>Some barbarians exhibit an unusual form of lycanthropy powered by their fury. Such a character transforms willfully but can maintain her animal or hybrid forms only while raging.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-barbarian-mooncursed--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>A mooncursed must either be a <Link to="/type/humanoid">humanoid</Link> or <Link to="/type/monstrous_humanoid">monstrous humanoid</Link>.</td></tr></tbody></table></ScrollContainer></div><Ability id="shifting-rage-su" icon={["power","magic"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-barbarian-mooncursed--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>A mooncursed must either be a <Link to="/type/humanoid">humanoid</Link> or <Link to="/type/monstrous_humanoid">monstrous humanoid</Link>.</td></tr></tbody></table></ScrollContainer></div><Ability id="shifting-rage-su" icon={["power","magic"]}>
 <Pair single id="shifting-rage-su" flavor="A mooncursed can call upon an animal totem or inner curse, transforming her into a savage beast.">Shifting Rage (Su)</Pair>
 <Pair hl title="Alters">Rage</Pair>
 <Pair title="Gained">At 1st Level</Pair>

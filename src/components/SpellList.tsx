@@ -21,7 +21,7 @@ export const SpellInfo: FC<PropsWithChildren<SpellInfoProps>> = (props) => {
 	} = props;
 	const cId = useContext(IdContext) + id + (count ? `-${count}` : "");
 	return (
-		<div className="sideNoteWrap startAlign noIcon"><ScrollContainer id={cId + "-spelllist-scrollwrap"}>
+		<div className="sideNoteWrap roundish startAlign noIcon"><ScrollContainer id={cId + "-spelllist-scrollwrap"}>
 			<table><tbody>
 				{children ? <tr><th colSpan={2} scope="col" className="title">{children}</th></tr> : ""}
 				{links.map(info => {

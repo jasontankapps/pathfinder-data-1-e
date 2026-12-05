@@ -46,7 +46,7 @@ const _aerial_assaulter = {title: "Aerial Assaulter", jsx: <><h2 id="arc-fighter
 </>};
 const _airborne_ambusher = {title: "Airborne Ambusher", jsx: <><h2 id="arc-fighter-airborne_ambusher-airborne-ambusher">Airborne Ambusher</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 201</Link><br/>Driven by suspicion and hatred, <Link to="/race/strix">strix</Link> doggedly guard their territories, making deadly use of their flight. Using swift strikes from above, strix plummet onto their foes with lethal force.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-airborne_ambusher--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/strix">Strix</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-airborne_ambusher--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/strix">Strix</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair title="Info">An airborne ambusher is not proficient with heavy armor or tower shields.</Pair>
 </Ability>
@@ -464,7 +464,7 @@ const _calistrian_hunter = {title: "Calistrian Hunter", jsx: <><h2 id="arc-fight
 </>};
 const _cavern_sniper = {title: "Cavern Sniper", jsx: <><h2 id="arc-fighter-cavern_sniper-cavern-sniper">Cavern Sniper</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 104</Link><br/>Perfectly at home in the darkness, the cavern sniper capitalizes on stealth and ranged attacks imbued with his spell-like abilities to harass his opponents. The cavern sniper focuses on surprise, his innate magical abilities, and poison to take down unwary foes. The cavern sniper has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-cavern_sniper--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/drow">Drow</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-cavern_sniper--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/drow">Drow</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/stealth">Stealth</Link> (DEX)</Pair>
 <Pair title="Removed Skills">Intimidate</Pair></Ability>
@@ -849,7 +849,7 @@ const _cyber_soldier = {title: "Cyber-Soldier", jsx: <><h2 id="arc-fighter-cyber
 </>};
 const _dirty_fighter = {title: "Dirty Fighter", jsx: <><h2 id="arc-fighter-dirty_fighter-dirty-fighter">Dirty Fighter</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 140</Link><br/>The dirty fighter laughs at concepts like honor and fair play. He cares only for victory, no matter how he achieves it, and spends as much time mastering sneaky combat maneuvers as he does drilling with weapons or learning how to wear armor. A dirty fighter has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-dirty_fighter--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/orc">Orc</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="sidestep-ex" icon={["def"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-dirty_fighter--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/orc">Orc</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="sidestep-ex" icon={["def"]}>
 <Pair single id="sidestep-ex" flavor="A dirty fighter learns how to evade his enemies when they react to his combat maneuvers.">Sidestep (Ex)</Pair>
 <Pair hl title="Replaces">Bravery</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
@@ -1179,7 +1179,7 @@ const _eldritch_guardian = {title: "Eldritch Guardian", jsx: <><h2 id="arc-fight
 </>};
 const _foehammer = {title: "Foehammer", jsx: <><h2 id="arc-fighter-foehammer-foehammer">Foehammer</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 14</Link><br/>While the axe is the most famous dwarven weapon, the hammer is at the heart of dwarves' heritage as forgemasters and warriors alike.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-fighter-foehammer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/dwarf">Dwarf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="sledgehammer-ex" icon={["boost"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-fighter-foehammer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/dwarf">Dwarf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="sledgehammer-ex" icon={["boost"]}>
 <Pair single id="sledgehammer-ex">Sledgehammer (Ex)</Pair>
 <Pair hl title="Replaces">Armor training 1</Pair>
 <Pair title="Gained">At 3rd Level</Pair>

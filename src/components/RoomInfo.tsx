@@ -88,6 +88,9 @@ const parseEarnings = (input: Earn1) => {
 	eLabor && earn.push("Labor");
 	eMagic && earn.push("Magic");
 	eGp && earn.push("gp");
+	if(earn.length === 0) {
+		return "";
+	}
 	const pop = earn.pop()!;
 	earn.push(`${earn.length ? "or " : ""}${pop} +${e}`);
 	return earn.join(earn.length === 2 ? " " :", ");
@@ -117,10 +120,10 @@ export const RoomInfo: FC<PropsWithChildren<RoomInfoProps>> = (props) => {
 	const costs = create || parseCreation({c: c!, cGoods, cInf, cLabor, cMagic});
 	const sizing = size || s ? (s === 1 ? "1 person" : `${s} people`) : (`${s1}-${s2} squares`);
 	return (
-		<div className="sideNoteWrap startAlign noIcon"><ScrollContainer id={cId + "-room-scrollwrap"}>
+		<div className="sideNoteWrap roundish startAlign noIcon"><ScrollContainer id={cId + "-room-scrollwrap"}>
 			<table><tbody>
 				{children ? <tr><th colSpan={4} scope="col" className="title">{children}</th></tr> : ""}
-				<tr><th scope="row">Earnings</th><td colSpan={3}>{earn}</td></tr>
+				{ earn ? <tr><th scope="row">Earnings</th><td colSpan={3}>{earn}</td></tr> : ""}
 				{ benefit ? <tr><th scope="row">Benefit</th><td colSpan={3}>{benefit}</td></tr> : ""}
 				<tr><th scope="row">Create</th><td colSpan={3}>{costs}</td></tr>
 				<tr>

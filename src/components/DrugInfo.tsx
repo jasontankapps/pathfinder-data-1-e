@@ -35,7 +35,7 @@ export const DrugInfo: FC<PropsWithChildren<DrugInfoProps>> = (props) => {
 	const rows = 3 + (eff1 ? 1 : 0) + (eff2 ? 1 : 0) + (children ? 1 : 0);
 	const icon = <ThLink scope="row" rowSpan={rows} to="/rule/drugs"><IonIcon aria-label="Drug" icon="/icons/syringe.svg" /></ThLink>;
 	return (
-		<div className={"sideNoteWrap" + (start ? " startAlign" : "")}><ScrollContainer id={id + "-drug-scrollwrap"}>
+		<div className={"sideNoteWrap roundish" + (start ? " startAlign" : "")}><ScrollContainer id={id + "-drug-scrollwrap"}>
 			<table><tbody>
 				{children ? <tr>{icon}<th colSpan={4} scope="col" className="title">{children}</th></tr> : ""}
 				<tr>{children ? "" : icon}<th id={id + "type"}>Type</th><td headers={id + "type"}>{type}</td><th id={id + "addict"}>Addiction</th><td headers={id + "addict"}>{addict}, Fortitude DC {dc}</td></tr>

@@ -856,7 +856,7 @@ const _elemental_ally = {title: "Elemental Ally", jsx: <><h2 id="arc-druid-eleme
 </>};
 const _feral_child = {title: "Feral Child", jsx: <><h2 id="arc-druid-feral_child-feral-child">Feral Child</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 74</Link><br/>Some youths, abandoned in the wilderness and then raised by animals, are so connected with their adoptive home and family that they become feral. Suspicious of civilized society, these foundlings often choose allegiance to the wild over their human forebears. A feral child has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-druid-feral_child--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/human">Human</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-druid-feral_child--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/human">Human</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="weapon-and-armor-proficiency" icon={["down"]}>
 <Pair single id="weapon-and-armor-proficiency">Weapon and Armor Proficiency</Pair>
 <Pair title="Info">A feral child loses proficiency with the scimitar, scythe, and sickle and with shields.</Pair>
 </Ability>
@@ -1394,7 +1394,7 @@ const _lion_shaman = {title: "Lion Shaman", jsx: <><h2 id="arc-druid-lion_shaman
 </>};
 const _mantella = {title: "Mantella", jsx: <><h2 id="arc-druid-mantella-mantella">Mantella</h2>
 <p><strong>Sources</strong> <Link to="/source/potions_and_poisons">Potions and Poisons pg. 4</Link><br/>A mantella focuses on exploring her poisonous heritage, whether or not it has manifested in her own personal biology.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-druid-mantella--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/grippli">Grippli</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="poison-affinity-su" icon={["boost","down"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-druid-mantella--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/grippli">Grippli</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="poison-affinity-su" icon={["boost","down"]}>
 <Pair single id="poison-affinity-su">Poison Affinity (Su)</Pair>
 <Pair hl title="Alters">Wild shape</Pair>
 <Pair title="Gained">At 4th Level</Pair>

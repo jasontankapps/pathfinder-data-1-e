@@ -150,7 +150,7 @@ const _bolt_ace = {title: "Bolt Ace", jsx: <><h2 id="arc-gunslinger-bolt_ace-bol
 </>};
 const _buccaneer = {title: "Buccaneer", jsx: <><h2 id="arc-gunslinger-buccaneer-buccaneer">Buccaneer</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 73</Link><br/>Freebooters who cling to the convoluted codes that rule independent ships, the buccaneer is a gunslinger of the high seas. Their exploits are fueled by the thrill of danger and often by the temporary courage provided by grog. A buccaneer has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-gunslinger-buccaneer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/human">Human</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="deeds" extraClasses="hasSubs" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-gunslinger-buccaneer--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/human">Human</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="deeds" extraClasses="hasSubs" icon={["power"]}>
 <Pair single id="deeds">Deeds</Pair>
 <Pair title="Info">A buccaneer swaps four of the normal gunslinger deeds for the following deeds.</Pair>
 </Ability>
@@ -228,7 +228,7 @@ const _buccaneer = {title: "Buccaneer", jsx: <><h2 id="arc-gunslinger-buccaneer-
 </>};
 const _bushwhacker = {title: "Bushwhacker", jsx: <><h2 id="arc-gunslinger-bushwhacker-bushwhacker">Bushwhacker</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 134</Link><br/>The bushwhacker specializes in the art of the ambush. For her, gunplay works best when it comes from a concealed position and is directed against a target that falls with the very first volley and is dead before the smoke clears. A bushwhacker has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-gunslinger-bushwhacker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="trembling-grit-ex" icon={["down","power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-gunslinger-bushwhacker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kobold">Kobold</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="trembling-grit-ex" icon={["down","power"]}>
 <Pair single id="trembling-grit-ex">Trembling Grit (Ex)</Pair>
 <Pair hl title="Alters">Grit</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -323,7 +323,7 @@ const _commando = {title: "Commando", jsx: <><h2 id="arc-gunslinger-commando-com
 </>};
 const _experimental_gunsmith = {title: "Experimental Gunsmith", jsx: <><h2 id="arc-gunslinger-experimental_gunsmith-experimental-gunsmith">Experimental Gunsmith</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 34</Link><br/>The experimental gunsmith is obsessed with creating the ultimate firearm, and is willing to take risks to work the kinks out of her design. An experimental gunsmith has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-gunslinger-experimental_gunsmith--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/gnome">Gnome</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="experimental-firearm-ex" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-gunslinger-experimental_gunsmith--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/gnome">Gnome</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="experimental-firearm-ex" icon={["power"]}>
 <Pair single id="experimental-firearm-ex">Experimental Firearm (Ex)</Pair>
 <Pair hl title="Replaces">Gunsmith</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -453,7 +453,7 @@ const _graveslinger = {title: "Graveslinger", jsx: <><h2 id="arc-gunslinger-grav
 </>};
 const _gulch_gunner = {title: "Gulch Gunner", jsx: <><h2 id="arc-gunslinger-gulch_gunner-gulch-gunner">Gulch Gunner</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 152</Link><br/>Ratfolk warfare often occurs in cramped, claustrophobic spaces such as the ratfolk's own underground warrens and heavily trapped gulch fortresses, or the subterranean tunnels of goblins and similar foes. Since these battlegrounds often have tight corners and few areas with long lines of sight, those ratfolk who seek to master the use of firearms almost inevitably become experts in close-quarters combat. These gulch gunners often specialize in proficiency with a single pistol (easily handled in tight spaces) and wander from warren to warren selling their tunnel-shooting skills to the highest bidder. A gulch gunner has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-gunslinger-gulch_gunner--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ratfolk">Ratfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-gunslinger-gulch_gunner--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/ratfolk">Ratfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/disable_device">Disable Device</Link> (DEX), <Link to="/skill/escape_artist">Escape Artist</Link> (DEX), <Link to="/skill/knowledge_dungeoneering">Knowledge (dungeoneering)</Link> (INT)</Pair>
 <Pair title="Removed Skills">Knowledge (local), Ride, Swim</Pair></Ability>

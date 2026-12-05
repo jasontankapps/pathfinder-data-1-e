@@ -170,7 +170,7 @@ const _blightwarden = {title: "Blightwarden", jsx: <><h2 id="arc-ranger-blightwa
 </>};
 const _bow_nomad = {title: "Bow Nomad", jsx: <><h2 id="arc-ranger-bow_nomad-bow-nomad">Bow Nomad</h2>
 <p><strong>Sources</strong> <Link to="/source/people_of_the_stars">People of the Stars pg. 8</Link><br/>Thanks to their four arms, kasathas can master a combat form native to their home world and rarely witnessed on Golarion - wielding two bows at once. This archetype is available to kasathas (and to other races with four or more arms at the GM's discretion).</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ranger-bow_nomad--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kasatha">Kasatha</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="twin-bows-ex" icon={["ranged"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ranger-bow_nomad--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/kasatha">Kasatha</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="twin-bows-ex" icon={["ranged"]}>
 <Pair single id="twin-bows-ex">Twin Bows (Ex)</Pair>
 <Pair hl title="Replaces">Wild empathy</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -436,7 +436,7 @@ const _deep_walker = {title: "Deep Walker", jsx: <><h2 id="arc-ranger-deep_walke
 </>};
 const _divine_tracker = {title: "Divine Tracker", jsx: <><h2 id="arc-ranger-divine_tracker-divine-tracker">Divine Tracker</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_class_guide">Advanced Class Guide pg. 108</Link><br/>Blessed by his deity, a divine tracker hunts down those he deems deserving of his retribution. His weapon is likely to find purchase in his <em>favored enemy.</em></p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ranger-divine_tracker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>A divine tracker's alignment must be within one step of his deity's, along either the law/chaos axis or the good/evil axis</td></tr></tbody></table></ScrollContainer></div><Ability id="favored-weapon" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ranger-divine_tracker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>A divine tracker's alignment must be within one step of his deity's, along either the law/chaos axis or the good/evil axis</td></tr></tbody></table></ScrollContainer></div><Ability id="favored-weapon" icon={["power"]}>
 <Pair single id="favored-weapon">Favored Weapon</Pair>
 <Pair hl title="Replaces">Wild empathy</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -546,7 +546,7 @@ const _dungeon_rover = {title: "Dungeon Rover", jsx: <><h2 id="arc-ranger-dungeo
 </>};
 const _dusk_stalker = {title: "Dusk Stalker", jsx: <><h2 id="arc-ranger-dusk_stalker-dusk-stalker">Dusk Stalker</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 110</Link><br/>Hunters and guides through the Shadow Plane, dusk stalkers are rangers that thrive in shadow. Adept at hunting in dusk, darkness, and twilight, these rangers excel at manipulating shadows.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ranger-dusk_stalker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/fetchling">Fetchling</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ranger-dusk_stalker--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/fetchling">Fetchling</Link></td></tr></tbody></table></ScrollContainer></div><Ability icon={["skill"]} id="class-skills">
 <Pair id="class-skills" single>Class Skills</Pair>
 <Pair title="Alters" hl>Class skills</Pair><Pair title="New Class Skills"><Link to="/skill/knowledge_planes">Knowledge (planes)</Link> (INT)</Pair>
 <Pair title="Removed Skills">Knowledge (nature)</Pair></Ability>
@@ -1352,7 +1352,7 @@ const _planar_scout = {title: "Planar Scout", jsx: <><h2 id="arc-ranger-planar_s
 </>};
 const _poison_darter = {title: "Poison Darter", jsx: <><h2 id="arc-ranger-poison_darter-poison-darter">Poison Darter</h2>
 <p><strong>Sources</strong> <Link to="/source/blood_of_the_beast">Blood of the Beast pg. 9</Link><br/>In dense jungles, foliage and tight spaces hinder all but the most deceptively humble weapons: <Link to="/eq-weapon/blowgun">blowguns</Link> and poison.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ranger-poison_darter--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/grippli">Grippli</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="debilitating-venom-ex" icon={["power"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ranger-poison_darter--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/grippli">Grippli</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="debilitating-venom-ex" icon={["power"]}>
 <Pair single id="debilitating-venom-ex" flavor="A poison darter can concoct potent toxins that he can apply to his weapons.">Debilitating Venom (Ex)</Pair>
 <Pair hl title="Replaces">Favored enemy, master hunter</Pair>
 <Pair title="Usage">A number of times/day equal to <Link to="/misc/half">half</Link> his ranger level + his Wisdom modifier</Pair>
@@ -2204,7 +2204,7 @@ const _warden = {title: "Warden", jsx: <><h2 id="arc-ranger-warden-warden">Warde
 </>};
 const _wave_warden = {title: "Wave Warden", jsx: <><h2 id="arc-ranger-wave_warden-wave-warden">Wave Warden</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 194</Link><br/>The wave warden patrols beneath the sea, preserving the safety and secrets of merfolk communities. Though he fares best beneath the water, dry land is no haven to his quarry.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ranger-wave_warden--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/merfolk">Merfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="deep-sentinel-ex" icon={["boost"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ranger-wave_warden--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/merfolk">Merfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="deep-sentinel-ex" icon={["boost"]}>
 <Pair single id="deep-sentinel-ex">Deep Sentinel (Ex)</Pair>
 <Pair hl title="Replaces">Track</Pair>
 <Pair title="Passive Ability">A wave warden adds half his level (minimum +1) on Perception checks made to notice creatures underwater.</Pair>
@@ -2264,7 +2264,7 @@ const _wild_hunter = {title: "Wild Hunter", jsx: <><h2 id="arc-ranger-wild_hunte
 </>};
 const _wild_shadow = {title: "Wild Shadow", jsx: <><h2 id="arc-ranger-wild_shadow-wild-shadow">Wild Shadow</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 45</Link><br/>The isolation that some <Link to="/race/half_elves">half-elves</Link> feel leads them to live a life of isolation amid the wild places of the world. Such rangers stalk the wild like shadows, creating close bonds with the wild itself instead of seeking the solace and aid of companions. While ill at ease within cities and other urban areas, they are adept at using the terrain to tactical advantage; they dart through brambles and rough terrain with uncommon grace and use the land itself to lock down enemies. A wild shadow has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-ranger-wild_shadow--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/half_elf">Half-elf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="wild-at-heart-ex" icon={["down","boost"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-ranger-wild_shadow--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/half_elf">Half-elf</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="wild-at-heart-ex" icon={["down","boost"]}>
 <Pair single id="wild-at-heart-ex">Wild at Heart (Ex)</Pair>
 <Pair hl title="Alters">Track, wild empathy</Pair>
 <Pair title="Gained">At 1st Level</Pair>

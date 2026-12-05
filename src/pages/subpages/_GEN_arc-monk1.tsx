@@ -430,7 +430,7 @@ const _flowing_monk = {title: "Flowing Monk", jsx: <><h2 id="arc-monk-flowing_mo
 </>};
 const _gray_disciple = {title: "Gray Disciple", jsx: <><h2 id="arc-monk-gray_disciple-gray-disciple">Gray Disciple</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 187</Link><br/>The gray disciple contemplates the inner voice of duergar magic and the silent eternity of stone, mastering these dual mysteries and combining them to deadly effect.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-gray_disciple--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/duergar">Duergar</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="fade-from-sight-sp" icon={["magic"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-gray_disciple--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/duergar">Duergar</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="fade-from-sight-sp" icon={["magic"]}>
 <Pair single id="fade-from-sight-sp">Fade from Sight (Sp)</Pair>
 <Pair hl title="Replaces">Slow fall, still mind</Pair>
 <Pair title="Gained">At 4th Level</Pair>
@@ -1333,7 +1333,7 @@ const _invested_regent_uc = {hasJL:true,title: "Invested Regent (Unchained)", to
 </>};
 const _ironskin_monk = {title: "Ironskin Monk", jsx: <><h2 id="arc-monk-ironskin_monk-ironskin-monk">Ironskin Monk</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 122</Link><br/>Through discipline and training, an ironskin monk hardens his body to withstand punishing blows. Though slow on his feet, his calloused hands and feet can shatter stone and stagger foes.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-ironskin_monk--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/hobgoblin">Hobgoblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="iron-skin-ex" icon={["def"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-ironskin_monk--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/hobgoblin">Hobgoblin</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="iron-skin-ex" icon={["def"]}>
 <Pair single id="iron-skin-ex">Iron Skin (Ex)</Pair>
 <Pair hl title="Replaces">AC bonus, the ability to add his Wisdom bonus to his AC</Pair>
 <Pair title="Gained">At 1st Level</Pair>
@@ -2057,7 +2057,7 @@ const _monk_of_the_seven_forms = {title: "Monk of the Seven Forms", jsx: <><h2 i
 </>};
 const _nimble_guardian = {title: "Nimble Guardian", jsx: <><h2 id="arc-monk-nimble_guardian-nimble-guardian">Nimble Guardian</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_race_guide">Advanced Race Guide pg. 92</Link><br/>Some catfolk monks dedicate their graceful prowess to the defense of others, especially those dedicated to a similar ethos or who prove themselves as stalwart allies of the monk's cause. A nimble guardian has the following class features.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-nimble_guardian--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/catfolk">Catfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="defensive-aid-ex" icon={["protect"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-nimble_guardian--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/catfolk">Catfolk</Link></td></tr></tbody></table></ScrollContainer></div><Ability id="defensive-aid-ex" icon={["protect"]}>
 <Pair single id="defensive-aid-ex" flavor="A nimble guardian can interpose herself between one adjacent ally and an attack or damage dealt in an area of effect.">Defensive Aid (Ex)</Pair>
 <Pair hl title="Replaces">Evasion</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
@@ -2146,7 +2146,7 @@ const _nornkith = {title: "Nornkith", jsx: <><h2 id="arc-monk-nornkith-nornkith"
 </>};
 const _ouat = {title: "Ouat", jsx: <><h2 id="arc-monk-ouat-ouat">Ouat</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_combat">Inner Sea Combat pg. 41</Link><br/>The ascetic, desert-dwelling dwarves known as the Ouat have eschewed dwarven traditions, whose unchanging rigidity, they believe, shackles their people to the past and inhibits self-improvement. Shaving their heads, living under the open sky, and practicing arts unfamiliar to the typical <Link to="/race/dwarf">dwarf</Link>, the Ouat follow in the footsteps of Irori and Nethys by aspiring to awaken the divine essence that lives within each creature.</p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="arc-monk-ouat--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/dwarf">Dwarf</Link> with the <em>greed, hatred, defensive training, stonecunning,</em> and <em>weapon familiarity</em> racial traits.</td></tr></tbody></table></ScrollContainer></div><Ability id="awaken-divinity-su" icon={["power","protect","roll"]}>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="arc-monk-ouat--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td><Link to="/race/dwarf">Dwarf</Link> with the <em>greed, hatred, defensive training, stonecunning,</em> and <em>weapon familiarity</em> racial traits.</td></tr></tbody></table></ScrollContainer></div><Ability id="awaken-divinity-su" icon={["power","protect","roll"]}>
 <Pair single id="awaken-divinity-su">Awaken Divinity (Su)</Pair>
 <Pair hl title="Replaces">Stunning fist, and the <strong>greed</strong> and <strong>hatred</strong> dwarf racial traits</Pair>
 <Pair title="At 1st Level">As a <strong className="hl">standard action</strong>, an Ouat can touch a creature to grant it a temporary ki point until the beginning of the Ouat's next turn. In addition to any other ways in which the target can use ki, it can expend the ki point as a <strong className="hl">swift action</strong> in order to either gain a +2 dodge bonus to AC for 1 round or increase its base speed by 20 feet for 1 round. The Ouat can target himself with this ability as a <strong className="hl">swift action</strong>, but doing so costs 2 uses of the ability.</Pair>

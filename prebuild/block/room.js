@@ -44,7 +44,6 @@ const makeRoomBlock = ({marked2, convertEncodedInfo, id, maybeClear, text, attrs
 	//
 	// CONFIGURE CREATION COSTS
 	//
-	const costs = [];
 	if(create) {
 		output.push(`create="${create}"`)
 	} else if (!c) {
