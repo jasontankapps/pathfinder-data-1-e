@@ -1,12 +1,21 @@
 import Link from '../../components/Link';
+import InnerLink from '../../components/InnerLink';
 const _not_found = {title: "Unknown", jsx: <><h2 id="magic-altar-not_found-error">Error</h2>
 <p>Unable to find the requested magic altar.</p>
 </>};
 const _altar_of_pharasma = {title: "Altar of Pharasma", jsx: <><h2 id="magic-altar-altar_of_pharasma-altar-of-pharasma">Altar of Pharasma</h2>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 249</Link><br/><strong>Aura</strong> moderate abjuration and conjuration; <strong>CL</strong> 7th<br/><strong>Slot</strong> none; <strong>Price</strong> 5,380 gp; <strong>Weight</strong> 1,000 lbs.</p>
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 249</Link><br/><strong>Aura</strong> moderate abjuration and conjuration; <strong>CL</strong> 7th<br/><strong>Slot</strong> none; <strong>Price</strong> 5,380 gp;<sup><InnerLink showBacklink="backlink-magic-altar-altar_of_pharasma-ref-N-1" id="magic-altar-altar_of_pharasma-ref-N-1" data-hash-target to="magic-altar-altar_of_pharasma-N">1</InnerLink></sup> <strong>Weight</strong> 1,000 lbs.</p>
 <p>This altar is an ornate marble memorial to the dead and unborn, featuring abstract sculptures of the Lady of Graves in each of her aspects as midwife, prophet, and judge of souls. Instead of a <em>magic circle,</em> it is warded by a <em>hallow</em> effect. Praying at the altar grants a +2 circumstance bonus on Heal and Knowledge (religion) checks, as well as the undead-<Link to="/magic-enh/bane">bane</Link> magic weapon special ability to one weapon carried or wielded by the worshiper; this effect is suppressed if the weapon leaves the worshiper's grasp but resumes if the weapon is returned to the worshiper.</p>
 <h3 id="magic-altar-altar_of_pharasma-construction">Construction</h3>
-<p><strong>Requirements</strong> <Link to="/feat/craft_wondrous_item">Craft Wondrous Item</Link>, <Link to="/spell/hallow">hallow</Link>, <Link to="/spell/summon_monster_i">summon monster I</Link>, creator must worship <Link to="/faith/pharasma">Pharasma</Link>; <strong>Cost</strong> 5,000 gp</p>
+<p><strong>Requirements</strong> <Link to="/feat/craft_wondrous_item">Craft Wondrous Item</Link>, <Link to="/spell/hallow">hallow</Link>, <Link to="/spell/summon_monster_i">summon monster I</Link>, creator must worship <Link to="/faith/pharasma">Pharasma</Link>; <strong>Cost</strong> 5,000 gp<sup><InnerLink showBacklink="backlink-magic-altar-altar_of_pharasma-ref-N-2" id="magic-altar-altar_of_pharasma-ref-N-2" data-hash-target to="magic-altar-altar_of_pharasma-N">1</InnerLink></sup></p>
+<section data-footnotes>
+<h3 id="magic-altar-altar_of_pharasma-label">Footnotes</h3>
+<ol>
+<li id="magic-altar-altar_of_pharasma-N">
+<p>Either the price of the altar or its creation cost are wrong. No errata was printed. Given the other altars printed in the sourcebook, it's likely that the full price should be 10,000 gp. As always, consult your GM for a final ruling. <InnerLink id="backlink-magic-altar-altar_of_pharasma-ref-N-1" data-hash-target to="magic-altar-altar_of_pharasma-ref-N-1" aria-label="Back to reference N-1">↩</InnerLink> <InnerLink id="backlink-magic-altar-altar_of_pharasma-ref-N-2" data-hash-target to="magic-altar-altar_of_pharasma-ref-N-2" aria-label="Back to reference N-2">↩<sup>2</sup></InnerLink></p>
+</li>
+</ol>
+</section>
 </>};
 const _altar_of_cayden_cailean = {title: "Altar of Cayden Cailean", jsx: <><h2 id="magic-altar-altar_of_cayden_cailean-altar-of-cayden-cailean">Altar of Cayden Cailean</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 246</Link><br/><strong>Aura</strong> moderate abjuration [chaotic, good]; <strong>CL</strong> 10th<br/><strong>Slot</strong> none; <strong>Price</strong> 8,000 gp; <strong>Weight</strong> 150 lbs.</p>

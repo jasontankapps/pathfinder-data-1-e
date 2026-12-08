@@ -960,7 +960,7 @@ const _glorious_blaze = {title: "Glorious Blaze", jsx: <><h2 id="feat-glorious_b
 </>};
 const _glorious_heat = {title: "Glorious Heat", jsx: <><h2 id="feat-glorious_heat-glorious-heat">Glorious Heat</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 212</Link>, <Link to="/source/faiths_of_purity">Faiths of Purity pg. 25</Link></p>
-<p>When you cast divine fire spells, their heat empowers nearby allies.<br/><strong>Prerequisites:</strong> Ability to cast divine spells, caster level 5th, worshiper of <Link to="/faith/sarenrae">Sarenrae</Link>.<br/><strong>Benefit:</strong> Whenever you cast a divine spell with the fire descriptor, choose a single ally within 30 feet that you can see. That ally heals a number of hit points equal to half your level and gains a +1 morale bonus on attack rolls until the end of its next turn.</p>
+<p>When you cast divine fire spells, their heat empowers nearby allies.<br/><strong>Prerequisites:</strong> Ability to cast divine spells, caster level 5th, worshiper of <Link to="/faith/sarenrae">Sarenrae</Link>.<br/><strong>Benefit:</strong> Whenever you cast a divine spell with the fire descriptor, choose a single ally within 30 feet that you can see. That ally heals a number of hit points equal to the level of the spell and gains a +1 morale bonus on attack rolls until the end of its next turn.</p>
 </>};
 const _gluttonous_gobbler = {title: "Gluttonous Gobbler", jsx: <><h2 id="feat-gluttonous_gobbler-gluttonous-gobbler">Gluttonous Gobbler</h2>
 <p><strong>Sources</strong> <Link to="/source/monster_codex">Monster Codex pg. 152</Link></p>
