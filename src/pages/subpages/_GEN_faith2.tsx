@@ -3,23 +3,12 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
-const _atropos = {hasJL:true,title: "Atropos", jsx: <><div className="jumpList" id="faith-atropos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-atropos-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-atropos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-atropos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Atropos</div><div className="sub">The Last Sister</div></div>
+const _atropos = {hasJL:true,title: "Atropos", jsx: <><div className="jumpList" id="faith-atropos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-atropos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-atropos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Atropos</div><div className="sub">The Last Sister</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 6</Link></p>
 <Floater format="faithhead" w="Atropos" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Darkness,Death,Luck,Repose" w="Dagger" />
 <FaithInfo pan="psychopomp" aoc="Fate, sleep, and youth" symbol="Six overlapping lines arranged in a hexagon" />
-<h2 id="faith-atropos-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
-<blockquote>
-<p>Assemble a careful list of each activity you will undertake in the day to come and keep a careful accounting of what you fail to accomplish and why. As part of this, select three different specific checks you expect to perform that day, such as "a Perception check to find a hidden passage," "a Reflex save to dodge a fireball" or "a Heal check to treat a disease." Once during that day, you can gain a +4 insight bonus on one of these three specified checks.</p>
-<h3 id="faith-atropos-boons">Boons</h3>
-<p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 6</Link></p>
-<ol>
-<li><strong>Fruitful Dreams (Sp)</strong> <Link to="/spell/sleep">sleep</Link> 3/day, <Link to="/spell/augury">augury</Link> 2/day, or <Link to="/spell/catatonia">catatonia</Link> 1/day</li>
-<li><strong>Childlike Grace (Su)</strong> Once per day as a full-round action, you can revert to a childlike form, which grants you fresh insight and new perspective. This functions as a reduce person spell with a range of personal and a duration of 1 hour per Hit Die. In this form, you gain a +2 insight bonus on Perception and Sense Motive checks and Will saving throws, but you take a -2 penalty on Intelligence-based skill checks and Fortitude saving throws.</li>
-<li><strong>Insight into Fate (Sp)</strong> You can cast <Link to="/spell/moment_of_prescience">moment of prescience</Link> 1/day.</li>
-</ol>
-</blockquote>
 <h2 id="faith-atropos-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-atropos-prestige-classes">Prestige Classes</h3>
@@ -74,37 +63,12 @@ const _azathoth = {hasJL:true,title: "Azathoth", jsx: <><div className="jumpList
 <p>Azathoth is attended by an unknown number of other gods that orbit it as a solar system's planets orbit an angry star. Referred to in eldritch tomes as Azathoth's Court, these lesser gods are themselves powerful beings, their insane song and eerie piping a constant accompaniment to Azathoth's chaotic babblings and thunderous explosions. Many worshipers of Azathoth liken the entities of Azathoth's court to the true manifestation of their god's conscious will. Although lesser than Azathoth, these gods are themselves quite powerful, and the greatest of them is none other than <Link to="/faith/nyarlathotep">Nyarlathotep, the Crawling Chaos</Link>.</p>
 <p>Said to lie at the center of the universe, Azathoth is believed by some to be the source of all existence, the primal truth that created the Material Plane. Cultists of the Primal Chaos often seek to harness their blind god's power for their own destructive ends, yet such attempts are fraught with peril, for the tiniest ripple caused by Azathoth's thrashings can lay entire planets to waste. The Shory are said to have developed ways to harness this power, but it seems just as likely that tampering with such forces may have played a key role in that empire's mysterious fall so long ago. Azathoth is referenced as the "Daemon Sultan" in some ancient texts, but this appellation does not imply any connection to the fiends known as <Link to="/family/daemon">daemons</Link>, for Azathoth has as little interest in matters of the Great Beyond as it does anything else.</p>
 </>};
-const _baalzebul = {hasJL:true,title: "Baalzebul", jsx: <><div className="jumpList" id="faith-baalzebul-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-baalzebul-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-baalzebul-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-baalzebul-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Baalzebul</div><div className="sub">Lord of Flies</div></div>
+const _baalzebul = {hasJL:true,title: "Baalzebul", jsx: <><div className="jumpList" id="faith-baalzebul-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-baalzebul-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-baalzebul-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Baalzebul</div><div className="sub">Lord of Flies</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Baalzebul" m="Baalzebul" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Air,Death,Evil,Law" s="Devil (Evil),Devil (Law),Murder,Undead,Wind" w="Spear" />
 <FaithInfo pan="devil" aoc="Arrogance, flies, lies" symbol="Iron crown and diamond" animal="Fly" color="Black, white" />
-<h2 id="faith-baalzebul-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Cover your hands and arms in a paste made from rotten fruit, spoiled meat, or any other malodorous organic material you create as an offering to Baalzebul, and sit perfectly still with your palms held upward. Wait for flies to gather on your limbs, and let them gorge themselves on the offering while you recount the mighty battles that the Lord of Flies has won in Asmodeus's name. Gain a +4 profane bonus on saves against mind-affecting effects.</p>
-<h3 id="faith-baalzebul-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 28</Link></p>
-<ol>
-<li><strong>Cocytus's Deception (Sp)</strong> <Link to="/spell/lesser_confusion">lesser confusion</Link> 3/day, <Link to="/spell/misdirection">misdirection</Link> 2/day, or <Link to="/spell/glibness">glibness</Link> 1/day</li>
-<li><strong>White Angel of Hell (Sp, Su)</strong> Baalzebul knows, perhaps a little self-deceptively, that he is the mightiest creature the Prince of Hell has ever created, and from this profane knowledge Baalzebul draws great power. Likewise, in your dark heart you know that you are one of Baalzebul's favored servants, and this knowledge invests you with authority. Whenever a creature senses your aura, such as with <Link to="/spell/detect_evil">detect evil</Link> or similar spells, you radiate an aura as if you had 20 Hit Dice. A number of times per day equal to 3 + your Wisdom modifier, you gain a +20 bonus on Intimidate checks when you flaunt your association with Hell as part of the check. Additionally, you can cast <Link to="/spell/greater_command">greater command</Link> twice per day as a spell-like ability.</li>
-<li><strong>Lies of the Son (Sp)</strong> Like the Lord of Flies, you can weave a tapestry of lies so convincing that it can wipe the very identity from individuals' minds, and you can cleverly use this ability to your advantage. Once per day, you can cast <Link to="/spell/communal_mind_blank">communal mind blank</Link> as a spell-like ability.</li>
-</ol>
-<h3 id="faith-baalzebul-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 28</Link></p>
-<ol>
-<li><strong>Flies of the Seventh (Sp)</strong> <Link to="/spell/decompose_corpse">decompose corpse</Link> 3/day, <Link to="/spell/haunting_mists">haunting mists</Link> 2/day, <Link to="/spell/distracting_cacophony">distracting cacophony</Link> 1/day</li>
-<li><strong>Master of the Multitudes (Sp)</strong> The Lord of Flies happily lends you his hellish servants to further your unholy cause and, of course, his own glory. Once per day, you can summon a swarm of blood-sucking flies to consume your enemies. This functions as per <Link to="/spell/summon_monster_vii">summon monster VII</Link>, except you can summon only a single swarm of blood-draining flies. Treat this swarm as a <Link to="/monster/tick_swarm">tick swarm</Link> with the <Link to="/template/fiendish">fiendish</Link> template and a fly speed of 50 feet (perfect maneuverability).</li>
-<li><strong>Consume Divine Flesh (Su)</strong> You relish the thought of the dying Azhia hanging in Baalzebul's home, hellish flies feasting on the forgotten god's flesh for eternity. Your obsession with this macabre act has imbued you with mind-warping abilities to make Baalzebul proud. Three times per day as a standard action, you can target a single living creature within 60 feet. If this creature fails a Will saving throw (DC = 10 + half your Hit Dice + your Wisdom modifier), it believes that flies and maggots are infesting its flesh, and it can take no actions for a full round as it claws at its flesh in terror. The imagined pain deals an amount of damage equal to 1d6 per Hit Die you have (maximum 20d6). The target can negate this effect with a successful Will saving throw. This is a mind-affecting effect. This ability has no effect on creatures that don't have flesh.</li>
-</ol>
-<h3 id="faith-baalzebul-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 28</Link></p>
-<ol>
-<li><strong>Dark Prince's Son (Sp)</strong> <Link to="/spell/murderous_command">murderous command</Link> 3/day, <Link to="/spell/blur">blur</Link> 2/day, <Link to="/spell/burst_of_speed">burst of speed</Link> 1/day</li>
-<li><strong>Heir of Hell (Su)</strong> Even if your companions refuse to acknowledge it, you know that your infernal devotion to and sacrifices for Baalzebul have earned you a place at the side of the greatest fiends of Cocytus, just as the Lord of Flies knows he deserves a place at the side of his dark father. Once per day as a standard action, you can declare your infernal birthright to inspire shock and awe in your enemies. Creatures within 30 feet that hear and oppose you must each attempt a Will saving throw (DC = 10 + half your Hit Dice + your Wisdom modifier) or be <Link to="/misc/stunned">stunned</Link> for 1 round and then <Link to="/misc/shaken">shaken</Link> for a number of rounds equal to your Hit Dice while contemplating your unholy power. Creatures that succeed at their saving throws are instead shaken for 1d4 rounds. This is a mind-affecting fear effect.</li>
-<li><strong>Baalzebul's Vengeance (Sp)</strong> You can briefly call upon the unfathomable, unholy power of the Lord of Flies to bring down a mighty storm upon those who would oppose you, just as Baalzebul will one day crush all those who stand against him, Hell's servant or not. Once per day as a spell-like ability, you can cast <Link to="/spell/storm_of_vengeance">storm of vengeance</Link>.</li>
-</ol>
-</blockquote>
 <h2 id="faith-baalzebul-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-baalzebul-feats">Feats</h3>
@@ -121,37 +85,12 @@ const _baalzebul = {hasJL:true,title: "Baalzebul", jsx: <><div className="jumpLi
 <p>One of the first beings created by the earliest gods, Baalzebul was once held as the son of Asmodeus and called Lord of That Which Flies - he was possibly the first creature to have an angelic form. When war came to the gods, Baalzebul's allegiance was unquestioned, and it was he who led his master's legions and trained the newly made generals <Link to="/faith/belial">Belial</Link>, <Link to="/faith/dispater">Dispater</Link>, <Link to="/faith/moloch">Moloch</Link>, and Nybbas. As Asmodeus's champion, he won his lord countless victories and, when the time came for Exodus, he led those who followed in the Prince of Darkness's path. In Hell, he expected to rule at his creator's side, but such was not to be. The creation of <Link to="/faith/mephistopheles">Mephistopheles</Link> and the distribution of Hell's rule among the archdevils infuriated Baalzebul, who had expected a far greater reward for his service. Forgetting himself, the Lord of That Which Flies railed against his maker, demanding a realm far greater than those granted to fiends created after him. Bemused, Asmodeus asked why Baalzebul deserved these things, whereupon the great warrior recounted the innumerable feats he had performed in his lord's name.</p>
 <p>Unstirred, the Prince of Darkness responded, "You are as I made you and have done only as I have willed. Yet, if you imagine yourself lord of the multitudes, so be it." With that, Asmodeus stripped Baalzebul of his magnificent form, fusing him instead with millions of biting flies. Horrified but cowed, Baalzebul fled back to Cocytus, the realm newly granted to him, taking his throne as the Lord of Flies.</p>
 </>};
-const _baphomet = {hasJL:true,title: "Baphomet", jsx: <><div className="jumpList" id="faith-baphomet-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-baphomet-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-baphomet-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-baphomet-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Baphomet</div><div className="sub">Lord of the Minotaurs</div></div>
+const _baphomet = {hasJL:true,title: "Baphomet", jsx: <><div className="jumpList" id="faith-baphomet-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-baphomet-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-baphomet-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Baphomet</div><div className="sub">Lord of the Minotaurs</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Baphomet" m="Baphomet" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Strength" s="Demon (Chaos),Demon (Evil),Ferocity,Fur,Resolve" w="Glaive" />
 <FaithInfo pan="demon" aoc="Beasts, labyrinths, minotaurs" symbol="Brass minotaur head" animal="Aurochs" color="Gold, red" />
-<h2 id="faith-baphomet-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
-<blockquote>
-<p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Remain motionless for 55 minutes, and then spend the last 5 minutes speaking 50 observations regarding your surroundings into a hollowed-out bull's horn. Gain immunity to <Link to="/spell/maze">maze</Link> and a +4 profane bonus on saving throws against confusion and insanity effects.</p>
-<h3 id="faith-baphomet-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 30</Link></p>
-<ol>
-<li><strong>Walk among the Herd (Sp)</strong> <Link to="/spell/pass_without_trace">pass without trace</Link> 3/day, <Link to="/spell/undetectable_alignment">undetectable alignment</Link> 2/day, or <Link to="/spell/clairaudience_clairvoyance">clairaudience/clairvoyance</Link> 1/day</li>
-<li><strong>Unquestioned Influence (Sp)</strong> As a reward for your devotion to him, Baphomet grants you the power to make pawns of the weak willed and spread your influence among the ignorant masses. Three times per day, you can cast <Link to="/spell/mass_suggestion">mass suggestion</Link> as a spell-like ability.</li>
-<li><strong>Invoke Tempter (Sp)</strong> You can conjure an agent of the Abyss to spread demonic intrigues and tempt the foolish. Once per day as a standard action, you can conjure a <Link to="/monster/glabrezu">glabrezu</Link> to your location. The glabrezu remains for 1 minute per Hit Die you have before returning to the Abyss. This is a <Link to="/spelldef/calling">calling</Link> effect, and the glabrezu is not under your control, although it generally aids you and follows your directives. This glabrezu is loath to employ its <em>wish</em> ability for your use, preferring instead to offer it to others as a bargaining chip on your behalf or to tempt foolish mortals. This ability always calls the same glabrezu; if the glabrezu conjured this way is slain, you cannot use this boon for 1 month (at which point you can call a new glabrezu).</li>
-</ol>
-<h3 id="faith-baphomet-boons-exalted-or-demonic-obedience">Boons: Exalted or Demonic Obedience</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 30</Link></p>
-<ol>
-<li><strong>Conspirator's Whisper (Sp)</strong> <Link to="/spell/summon_monster_i">summon monster I</Link> 3/day, <Link to="/spell/misdirection">misdirection</Link> 2/day, or <Link to="/spell/beast_shape_i">beast shape I</Link> 1/day</li>
-<li><strong>Minotaur Form (Su)</strong> Once per day, you can <Link to="/umr/change_shape">change shape</Link> into a minotaur for 1 hour. When you do so, you gain a +4 size bonus to Strength and take a -2 penalty to Charisma. If you are already a minotaur, this ability instead allows you to assume a Small, Medium, or Large humanoid form at will (this change of form does not alter your ability scores). This is a polymorph effect.</li>
-<li><strong>Maze of Madness (Sp)</strong> You can cast <Link to="/spell/maze">maze</Link> with the benefits of the <Link to="/feat/extend_spell">Extend Spell</Link> feat as a spell-like ability once per day.</li>
-</ol>
-<h3 id="faith-baphomet-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 30</Link></p>
-<ol>
-<li><strong>Might of the Labyrinth (Sp)</strong> <Link to="/spell/enlarge_person">enlarge person</Link> 3/day, <Link to="/spell/bulls_strength">bull's strength</Link> 2/day, or <Link to="/spell/nondetection">nondetection</Link> 1/day</li>
-<li><strong>Devouring Beast (Ex)</strong> To aid in your profane crusade against the cult's many enemies, Baphomet sends one of the flesh-eating bulls of the Ivory Labyrinth to slaughter and feed at your side. You gain an <Link to="/companion/aurochs">aurochs</Link> <Link to="/sidekick/animal_companion">animal companion</Link> as a druid of a level equal to your Hit Dice - 4, in addition to any animal companions you already have. This animal companion possesses the <Link to="/template/fiendish">fiendish</Link> template and the extraplanar subtype, along with a bite attack that inflicts 1d6 points of damage. Any day on which you fail to perform your obedience, this beast vanishes back to the Ivory Labyrinth; if returned to the Abyss, whether by this or by other means, it returns to you when you next perform your obedience (along with any gear it was equipped with).</li>
-<li><strong>Invocation of the Gorgon (Su)</strong> You gain the change shape universal monster ability, allowing you to assume the form of an ivory-colored <Link to="/monster/gorgon">gorgon</Link> as per <Link to="/spell/beast_shape_iv">beast shape IV</Link>. Although you can activate this ability only once per day, the new form lasts indefinitely. If you lose access to this boon by failing to perform your obedience, you cannot change forms or return to your true form until you perform the obedience again or the effect is otherwise ended.</li>
-</ol>
-</blockquote>
 <h2 id="faith-baphomet-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-baphomet-feats">Feats</h3>
@@ -208,22 +147,12 @@ const _baphomet = {hasJL:true,title: "Baphomet", jsx: <><div className="jumpList
 <p>Minotaurs themselves worship Baphomet in a different way; they are less secretive about their faith and value Baphomet as the epitome of their kind. A minotaur that worships Baphomet typically sets aside a portion of its maze lair as sacred to Baphomet, where the walls are carved with prayers and only the devout are allowed to tread without fear of triggering magical traps.</p>
 <p>Baphomet appears as a lanky humanoid with a demonic goat's head; he is only rarely depicted without his cruel glaive in hand (a weapon said to be able to cause particularly horrid and painful wounds to good-aligned targets). As the Lord of the Minotaurs, Baphomet can summon powerful members of this race to his side with a brief thought. Incredibly intelligent, Baphomet can make use of any language and utilize magic from scrolls with utmost skill. He is served by <Link to="/monster/glabrezu">glabrezu</Link> demons, who often act as advisors to his Templars and seed new cults in cities not yet tainted by his word.</p>
 </>};
-const _barbariccia = {hasJL:true,title: "Barbariccia", jsx: <><div className="jumpList" id="faith-barbariccia-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barbariccia-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-barbariccia-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-barbariccia-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barbariccia</div><div className="sub">The Fearsome Father</div></div>
+const _barbariccia = {hasJL:true,title: "Barbariccia", jsx: <><div className="jumpList" id="faith-barbariccia-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barbariccia-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-barbariccia-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barbariccia</div><div className="sub">The Fearsome Father</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Barbariccia" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Plant" s="Devil (Evil),Devil (Law),Fear,Fur,Growth" w="Spiked gauntlet" />
 <FaithInfo pan="malebranche" aoc="Fecundity, predators, slaughter" symbol="Predator jaws" animal="Leopard" color="Black, orange" />
-<h2 id="faith-barbariccia-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Use the harvested teeth or claws of a fearsome predator to shred the flesh of a creature you recently killed. Gain a +4 profane bonus on saving throws against force effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 123</Link><br/>Malebranche are horned devils transformed so as to conquer a mortal world in Hell's name. Many malebranche exist in Hell's ranks, and they occupy a tier of power just below infernal dukes. All malebranche are lawful evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/summon_natures_ally_ii">summon nature's ally II</Link></li>
-<li><Link to="/spell/summon_natures_ally_iv">summon nature's ally IV</Link></li>
-<li><Link to="/spell/summon_natures_ally_vi">summon nature's ally VI</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-barbariccia-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-barbariccia-feats">Feats</h3>
@@ -234,37 +163,12 @@ const _barbariccia = {hasJL:true,title: "Barbariccia", jsx: <><div className="ju
 <h2 id="faith-barbariccia-description" data-hash-target>Description</h2>
 <p>An ancient and unpredictable fiend, the Fearsome Father is said to be the sire of an entire army of evil creatures with their sights set on conquering various natural places.</p>
 </>};
-const _barbatos = {hasJL:true,title: "Barbatos", jsx: <><div className="jumpList" id="faith-barbatos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barbatos-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-barbatos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-barbatos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barbatos</div><div className="sub">The Bearded Lord</div></div>
+const _barbatos = {hasJL:true,title: "Barbatos", jsx: <><div className="jumpList" id="faith-barbatos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barbatos-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-barbatos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barbatos</div><div className="sub">The Bearded Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Barbatos" m="Barbatos" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Magic,Travel" s="Arcane,Devil (Evil),Devil (Law),Divine,Portal&#42;,Trade" w="Quarterstaff" />
 <FaithInfo pan="devil" aoc="Animals, corruption, gateways" symbol="Three-eyed beard" animal="Raven" color="Gray, red" />
-<h2 id="faith-barbatos-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Build a small, tree-shaped shrine to Barbatos out of broken branches, moss-covered stones, viscous mud, or any other sort of naturally occurring material. While pacing around the shrine, spatter it with fresh blood - either your own or that of a companion or an enemy - and speak 21 words of allegiance to the Bearded Lord. Gain a +4 profane bonus on Knowledge (arcana, planes, and religion) checks concerning evil-aligned planes, evil faiths, or evil magic.</p>
-<h3 id="faith-barbatos-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 32</Link></p>
-<ol>
-<li><strong>Taint of the Promised Land (Sp)</strong> <Link to="/spell/ill_omen">ill omen</Link> 3/day, <Link to="/spell/blindness_deafness">blindness/deafness</Link> 2/day, or <Link to="/spell/howling_agony">howling agony</Link> 1/day</li>
-<li><strong>Defile the Sacred (Su)</strong> You can project the terrible mysteries of Barbatos's true form into an opponent's body, infusing it with a mere iota of the Bearded Lord's horrors. Once per day as a standard action, you can target a living good-aligned or neutral creature with a touch attack that briefly transforms its body into a mass of quivering worms and undulating flesh. This deals an amount of damage equal to 10 points per Hit Die you have (maximum 150 points of damage) and <Link to="/misc/nauseated">nauseates</Link> the target for 1 round. A target that succeeds at a Fortitude saving throw (DC = 10 + half your Hit Dice + your Charisma modifier) takes only half damage and negates the nauseated effect. If the creature you target is evil-aligned, this ability has no effect and is wasted for the day.</li>
-<li><strong>Faces of the Wise (Su)</strong> You are keenly aware of the million possible visages that might lurk under Barbatos's hood and can project those images into an enemy's mind. Once per day as a standard action, you can target any creature within 100 feet. If the target fails a Will saving throw (DC = 10 + half your Hit Dice + your Charisma modifier), it is <Link to="/misc/stunned">stunned</Link> for 1 round and then <Link to="/rule/paralyzed">paralyzed</Link> for a number of rounds equal to your Hit Dice. Each round on its turn while it is paralyzed, the target can attempt a new saving throw to end the paralyzing effect; this is a full-round action that does not provoke attacks of opportunity. A creature that recovers from this effect early after being affected by it for at least 2 rounds is <Link to="/misc/staggered">staggered</Link> for 2d4 rounds. A creature that succeeds at its initial saving throw against this effect is merely staggered for 1 round. This is a mind-affecting fear effect.</li>
-</ol>
-<h3 id="faith-barbatos-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 33</Link></p>
-<ol>
-<li><strong>Beasts of the First (Sp)</strong> <Link to="/spell/magic_fang">magic fang</Link> 3/day, <Link to="/spell/foxs_cunning">fox's cunning</Link> 2/day, or <Link to="/spell/stench_of_prey">stench of prey</Link> 1/day</li>
-<li><strong>Gnashing of Brutish Teeth (Su)</strong> You are intimately familiar with the guttural sounds of hellbeasts and can imitate their cacophonies to the detriment of your foes. Once per day as a standard action, you can unleash this clamor, forcing all enemies within 30 feet of you to attempt a Will saving throw (DC = 10 + half your Hit Dice + your Charisma modifier). Those who fail are <Link to="/misc/frightened">frightened</Link> for a number of rounds equal to your Hit Dice and take an amount of sonic damage equal to 1d6 per Hit Die you have (maximum 20d6). Creatures that succeed at their saving throws take half damage and are instead <Link to="/misc/shaken">shaken</Link> for this effect's duration. This is a mind-affecting fear effect.</li>
-<li><strong>Bearded Lord's Aspect (Sp)</strong> Once per day, you can assume an imitation of one of the many forms Barbatos prefers when traveling in the mortal realms. This functions as <Link to="/spell/frightful_aspect">frightful aspect</Link>, using your Hit Dice as your caster level, except you also gain darkvision with a range of 90 feet, scent, and a bite attack. Treat the bite attack as a primary attack made with your full base attack bonus; it deals an amount of damage equal to 3d6 plus 1-1/2 times your Strength modifier.</li>
-</ol>
-<h3 id="faith-barbatos-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 33</Link></p>
-<ol>
-<li><strong>No Passage (Sp)</strong> <Link to="/spell/bungle">bungle</Link> 3/day, <Link to="/spell/piercing_shriek">piercing shriek</Link> 2/day, or <Link to="/spell/glyph_of_warding">glyph of warding</Link> 1/day</li>
-<li><strong>From Whence You Came (Sp)</strong> The Bearded Lord has untold knowledge of not only fiends and their places in Hell and beyond but also all outsiders, and you can periodically harness this confounding reality to your advantage. Three times per day, you can cast <Link to="/spell/dismissal">dismissal</Link> as a spell-like ability. When you do, you are immediately affected by <Link to="/spell/protection_from_good">protection from good</Link> if the dismissed outsider was good-aligned, or <Link to="/spell/protection_from_evil">protection from evil</Link> if the outsider was evil-aligned, for a number of minutes equal to your Hit Dice.</li>
-<li><strong>Avernus's Iron Gates (Sp)</strong> You have an unholy tie to Barbatos's demesne. Once per day, you can open a gate to Avernus, as per the spell <Link to="/spell/gate">gate</Link>, and use it either for planar travel or to call a <Link to="/monster/pit_fiend">pit fiend</Link> to your service. If you use it to call a pit fiend, this functions like the gate spell's calling creatures effect, but you are not required to pay the 10,000 gp material cost. If the pit fiend has more Hit Dice than you, you can't control it (as normal), but pit fiends tend to gladly obey the requests of powerful minions of Barbatos.</li>
-</ol>
-</blockquote>
 <h2 id="faith-barbatos-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-barbatos-feats">Feats</h3>
@@ -280,57 +184,21 @@ const _barbatos = {hasJL:true,title: "Barbatos", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 33</Link><br/>Few dare speak Barbatos's name, as legend says he is the most likely of Hell's archdevils to hear. Of <Link to="/faith/asmodeus">Asmodeus's</Link> lieutenants, the mysterious lord of Avernus has held his station for the shortest time - a term measured in millennia, but still a tenure too short for Hell's elite to embrace the newcomer. The aloofness of the other archdevils stems not entirely from Barbatos's relatively short reign but rather from his fundamental nature, as he is not a <Link to="/family/devil">devil</Link> at all. In fact, Barbatos's true nature remains one of Hell's greatest mysteries: a secret supposedly known by Asmodeus alone, and some say not even by him.</p>
 <p>Barbatos appears as a strange humanoid wrapped in robes. From the sleeves of his rags stretch withered hands whose total number of fingers seems strangely fluid. Although a veil of gloom often hides his features, points of bilious light pierce the shadows of his hood, forming a pyramid of luminous, alien eyes. From beneath these strange orbs spills the archdevil's most recognizable feature: a beard of thin, greasy tendrils that fall in a squirming cascade. In one hand, he clutches a tall staff made from yew, studded with blinking, animalistic eyes, while in the other he sometimes carries a black orb that reveals the location, crimes, and deepest secrets of every soul in Avernus.</p>
 </>};
-const _barravoclair = {hasJL:true,title: "Barravoclair", jsx: <><div className="jumpList" id="faith-barravoclair-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barravoclair-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-barravoclair-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barravoclair</div><div className="sub">The Lady of the Final Gasp</div></div>
+const _barravoclair = {hasJL:true,title: "Barravoclair", jsx: <><div className="jumpList" id="faith-barravoclair-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barravoclair-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barravoclair</div><div className="sub">The Lady of the Final Gasp</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 120</Link></p>
 <Floater format="faithhead" w="Barravoclair" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Healing,Law" s="Murder,Restoration,Resurrection,Undead" w="War razor" />
 <FaithInfo pan="kyton" aoc="The elderly, fatalistic insights, resurrection" />
-<h2 id="faith-barravoclair-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Practice breath control, holding your breath until you nearly pass out. Gain a +4 profane bonus on checks to resist drowning and on saves against inhaled poisons.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 121</Link><br/>The principals of the <Link to="/family/kyton">kyton</Link> race number among the planes' most audacious explorers, artistes, and scientists. Constrained by neither morals nor taboos, kyton demagogues pursue perfection in myriad profane fields. Lost limbs and lives mean little to the kyton demagogue - only the next boundary to shatter and the promise of what could be. The kyton demagogues are legion, but nine of those best known to Golarion's cultic scholars are presented here.</p>
-<p>Kyton demagogues are far less likely than other fiendish demigods to flaunt their power. All kyton demagogues are lawful evil and range in power from CR 26 to CR 30. The boons they grant are less complex than those granted by other fiendish demigods, manifesting as spell-like abilities each usable once per day.</p>
-<ol>
-<li><Link to="/spell/speak_with_dead">speak with dead</Link></li>
-<li><Link to="/spell/resurrection">resurrection</Link></li>
-<li><Link to="/spell/soul_bind">soul bind</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-barravoclair-description" data-hash-target>Description</h2>
 <p>The Lady of the Final Gasp has stretched her last breath into an eternity. Stealing years of life from countless mortals, Barravoclair seeks triumph in the moment of expiration, merging exaltation with the parting of spirit and flesh.</p>
 </>};
-const _barzahk = {hasJL:true,title: "Barzahk", jsx: <><div className="jumpList" id="faith-barzahk-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barzahk-deificmonitor-obedience">Deific/Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-barzahk-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-barzahk-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barzahk</div><div className="sub">The Passage</div></div>
+const _barzahk = {hasJL:true,title: "Barzahk", jsx: <><div className="jumpList" id="faith-barzahk-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-barzahk-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-barzahk-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Barzahk</div><div className="sub">The Passage</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 6</Link></p>
 <Floater format="faithhead" w="Barzahk" m="Barzahk" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Knowledge,Protection,Repose,Travel" w="Club" />
 <FaithInfo pan="psychopomp" aoc="Compasses, travelers, and vigils" symbol="Two straight lines that converge vertically through a circle" />
-<h2 id="faith-barzahk-deificmonitor-obedience" data-hash-target>Deific/Monitor Obedience</h2>
-<blockquote>
-<p><em><Link to="/feat/deific_obedience">Deific Obedience</Link> and <Link to="/feat/monitor_obedience">Monitor Obedience</Link> have the same obedience:</em><br/>Walk a road for an hour and keep a constant eye out for signs of fallen travelers or roadside graves. Tend to any of either you find. Gain a +4 insight bonus on Survival and Knowledge (geography) checks to find locations and avoid becoming lost, as well as on saving throws against magic effects that would force you to become lost (such as the <Link to="/spell/maze">maze</Link> spell).</p>
-<h3 id="faith-barzahk-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_143_borne_by_the_suns_grace">Pathfinder #143: Borne by the Sun's Grace pg. 79</Link></p>
-<ol>
-<li><strong>Know Who Passed (Sp)</strong> <Link to="/spell/alarm">alarm</Link> 3/day, <Link to="/spell/perceive_cues">perceive cues</Link> 2/day, or <Link to="/spell/speak_with_dead">speak with dead</Link> 1/day</li>
-<li><strong>Wings of the Wanderer (Su)</strong> As a standard action, you can assume the form of a <Link to="/monster/giant_raven">giant raven</Link> as if using the spell <Link to="/spell/beast_shape_ii">beast shape II</Link>. While in this form, you gain the raven's scavenger extraordinary ability, a +2 insight bonus to AC, and a +3 insight bonus on Perception checks. You can retain this form for 1 hour per HD you have; this time does not need to be consecutive, but it must be used in 1-hour increments. While in raven form, you can increase or decrease your size as a standard action, as if you had cast <Link to="/spell/reduce_person">reduce person</Link> or <Link to="/spell/enlarge_person">enlarge person</Link> (self only); these spells have their normal duration, treating your Hit Dice as your caster level, but casting either consumes 1 hour of your daily shapeshifting allotment.</li>
-<li><strong>Terrain Dominance (Sp, Su, Ex)</strong> Your passage is rarely impeded by landscapes or weather. For every 5 HD you have, you gain one terrain dominance as if you were a <Link to="/pclass/horizon_walker">horizon walker</Link>; you do not need to have the terrain mastery class feature to select a terrain dominance. If you do not have a <Link to="/ability/favored_terrain">favored terrain</Link> bonus from another source, treat your favored terrain bonus as +2 when dealing with creatures native to the terrains over which you have dominance; you do not otherwise gain the benefits of favored terrain.</li>
-</ol>
-<h3 id="faith-barzahk-boons-exalted-or-monitor-obedience">Boons: Exalted or Monitor Obedience</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_143_borne_by_the_suns_grace">Pathfinder #143: Borne by the Sun's Grace pg. 79</Link></p>
-<ol>
-<li><strong>Prepared Traveler (Sp)</strong> <Link to="/spell/abjuring_step">abjuring step</Link> 3/day, <Link to="/spell/animal_messenger">animal messenger</Link> 2/day, or <Link to="/spell/phantom_steed">phantom steed</Link> 1/day</li>
-<li><strong>Seasoned Traveler (Ex)</strong> You no longer take nonlethal damage from moving at a hustle overland. You gain <Link to="/feat/endurance">Endurance</Link> and <Link to="/feat/nimble_moves">Nimble Moves</Link> as bonus feats.</li>
-<li><strong>Into the Dead Roads (Su)</strong> Once per day as a full-round action, you can open a door to the Dead Roads and guide others with you to cross huge distances or travel the planes. This duplicates the effects of a <Link to="/spell/shadow_walk">shadow walk</Link> or <Link to="/spell/plane_shift">plane shift</Link> spell, with a caster level equal to twice your Hit Dice. In the case of a <em>plane shift</em> spell, the effect is not instantaneous, instead requiring 2d6 hours of travel by foot to arrive at a random point on the target plane.</li>
-</ol>
-<h3 id="faith-barzahk-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_143_borne_by_the_suns_grace">Pathfinder #143: Borne by the Sun's Grace pg. 79</Link></p>
-<ol>
-<li><strong>Find the Lost (Sp)</strong> <Link to="/spell/tireless_pursuit">tireless pursuit</Link> 3/day, <Link to="/spell/locate_object">locate object</Link> 2/day, or <Link to="/spell/follow_aura">follow aura</Link> 1/day</li>
-<li><strong>Studied Hunter (Ex)</strong> You are adept at tracking, understanding, and assisting a specific kind of creature. Select a creature type from the ranger's list of <Link to="/ability/favored_enemies">favored enemies</Link>. You gain a +2 bonus on Survival checks to track creatures of this type or subtype, and on Diplomacy, Heal, Knowledge, and Sense Motive checks regarding them. You also gain a +1 dodge bonus to AC against attacks from creatures of this type. For every 5 Hit Dice you have, you can select one additional type or subtype to apply these bonuses to, and at each such interval, the bonus gained regarding any one studied type or subtype increases by 2 for skill checks and by 1 for AC.</li>
-<li><strong>Warden of the Ways (Su)</strong> You no longer need to drink, eat, or sleep to survive, though you must still rest with only light activity for at least 2 hours a day to renew your spells. While on a road, pathway, or tunnel, you gain DR 4/-; your GM has final approval over what qualifies as a road, pathway, or tunnel.</li>
-</ol>
-</blockquote>
 <h2 id="faith-barzahk-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-barzahk-prestige-classes">Prestige Classes</h3>
@@ -377,37 +245,12 @@ const _bastet = {hasJL:true,title: "Bastet", jsx: <><div className="jumpList" id
 <p>Bastet is the daughter of <Link to="/faith/ra">Ra</Link>, and the sister of Hathor, <Link to="/faith/maat">Maat</Link>, and <Link to="/faith/sekhmet">Sekhmet</Link>. Normally indolent and relaxed, Bastet can be fierce when roused to anger, and she has often faced off against the great serpent <Link to="/faith/apep">Apep</Link> on behalf of Ra. A promiscuous goddess, Bastet has no mate, but numerous stories detail her liaisons with other deities.</p>
 <p>Bastet is a popular goddess among bards and women of all classes, and she is the patron of spies, rogues, and thieves. Most of her clerics are women, though men are welcome in the priesthood, and both genders work as sacred prostitutes in Bastet's temples, which host elaborate festivals, replete with dancing, drinking, and revelry. Devotees of Bastet often keep cats as pets, and these sacred animals are reverently mummified and buried alongside their masters upon death.</p>
 </>};
-const _belial = {hasJL:true,title: "Belial", jsx: <><div className="jumpList" id="faith-belial-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-belial-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-belial-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-belial-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Belial</div><div className="sub">The Pale Kiss</div></div>
+const _belial = {hasJL:true,title: "Belial", jsx: <><div className="jumpList" id="faith-belial-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-belial-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-belial-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Belial</div><div className="sub">The Pale Kiss</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Belial" m="Belial" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Charm,Destruction,Evil,Law" s="Catastrophe,Devil (Evil),Devil (Law),Lust,Rage" w="Ranseur" />
 <FaithInfo pan="devil" aoc="Adultery, deception, desire" symbol="Two-toned devil mask" animal="Goat" color="Red, white" />
-<h2 id="faith-belial-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Fill a chalice, cup, or other small receptacle with pure, clean water, then despoil it with 13 drops of bodily fluid of any nature. Hold the spoiled concoction in your hands, envision the most sexually enticing image imaginable, and pray aloud to Belial until your throat is parched. Then, drink from the receptacle until it is empty. Gain a +4 profane bonus on saving throws to resist charm effects and spells with the charm descriptor.</p>
-<h3 id="faith-belial-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 34</Link></p>
-<ol>
-<li><strong>Sins of the Flesh (Sp)</strong> <Link to="/spell/erase">erase</Link> 3/day, <Link to="/spell/acute_senses">acute senses</Link> 2/day, or <Link to="/spell/nondetection">nondetection</Link> 1/day</li>
-<li><strong>Idolisque's Apogee (Su)</strong> The Pale Kiss delights in painful acts of carnal desire, and you share this sense of glee when others so suffer. Once per day as a standard action, you can target a single creature within 60 feet with a number of Hit Dice less than or equal to twice your own. If that creature fails a Will saving throw (DC = 10 + half your Hit Dice + your Charisma modifier), it feels the emotional anguish of a beloved's betrayal. The creature drops all held items and, beginning on the round it is targeted by this ability, deals 1d8 points of damage to itself each round (no saving throw) as a full-round action as it tries to grapple with its emotions. The creature can take no other actions while it is affected by this ability. A creature that is restrained with a successful grapple or otherwise rendered immobile cannot damage itself for that round. This ability lasts for a number of rounds equal to your Hit Dice. Each round a creature is affected, it can attempt a new saving throw to end this effect. This is an emotion mind-affecting effect.</li>
-<li><strong>Thorny Caress (Su)</strong> The pinnacle of the Thorned Caress's worship has taught you how to couple being desirous to others with the ability to inflict great pain upon those you entice. For a number of minutes per day equal to your Hit Dice, anyone who touches your skin (such as with a successful natural weapon attack, touch attack, or unarmed strike) takes 4d6 points of <Link to="/rule/bleed">bleed</Link> damage. You cannot deal this bleed damage to others by touching them yourself. Activating this ability is a standard action, and dismissing it is a free action. This effect's duration need not be used all at once, but it must be used in 1-minute increments.</li>
-</ol>
-<h3 id="faith-belial-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 34</Link></p>
-<ol>
-<li><strong>Desires of Mortals (Sp)</strong> <Link to="/spell/charm_person">charm person</Link> 3/day, <Link to="/spell/unnatural_lust">unnatural lust</Link> 2/day, or <Link to="/spell/seek_thoughts">seek thoughts</Link> 1/day</li>
-<li><strong>The Palest Kiss (Su)</strong> Like Belial, you can offer great pleasures at an even greater price. Twice per day when you lure a creature into an act of passion, such as a kiss, as a standard action you can bestow a <Link to="/rule/negative_level">negative level</Link> on the creature and cause it to be <Link to="/misc/exhausted">exhausted</Link> for a number of rounds equal to half your Hit Dice. You can affect an unwilling creature, but that creature must be grappled for you to use this ability. A creature can negate the negative level and exhaustion effect with a successful Will saving throw (DC = 10 + half your Hit Dice + your Charisma modifier).</li>
-<li><strong>Skeletal Palace (Sp)</strong> Deep understanding of the Pale Kiss has taught you how to lure chattel to your side with sweet promises of pleasure, lulling them into a sense of complacency before they realize they can never escape your iron grasp. Once per day, you can cast <Link to="/spell/mass_hold_monster">mass hold monster</Link> as a spell-like ability, assaulting potential victims' minds with promises of pleasures.</li>
-</ol>
-<h3 id="faith-belial-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 34</Link></p>
-<ol>
-<li><strong>Great Deceiver (Sp)</strong> <Link to="/spell/disguise_self">disguise self</Link> 3/day, <Link to="/spell/alter_self">alter self</Link> 2/day, or <Link to="/spell/glibness">glibness</Link> 1/day</li>
-<li><strong>Infernal Shapeshifter (Su)</strong> Studying and worshiping the inscrutable ways of Belial, the Duke of Many Forms, has taught you how to imitate the appearances of many creatures. Three times per day as a standard action, for a number of minutes equal to your Hit Dice, you can take on the appearance of any outsider with a number of Hit Dice equal to or fewer than your own. If the outsider has a fly speed, you gain its fly speed while this ability is in effect, and you similarly gain any of the outsider's resistances and immunities. You do not gain any of this outsider's other statistics or abilities, and you only superficially appear to be the outsider, but you gain a bonus equal to twice your Hit Dice on Bluff checks to convince others that you are the outsider. Any creature that interacts with you can attempt a Will saving throw to disbelieve your illusion (DC = 10 + half your Hit Dice + your Charisma modifier). This effect's duration need not be used all at once, but must be used in 1-minute increments.</li>
-<li><strong>Phlegethon's Forges (Su)</strong> You embody the might of the forges of Belial's realm. For a number of rounds equal to your Hit Dice each day, you gain DR 15/good and silver, immunity to fire and poison, and SR equal to 11 plus your Hit Dice. You also gain <Link to="/umr/fast_healing">fast healing</Link> 5, and all your weapons count as evil and lawful for the purpose of overcoming damage reduction. Activating this ability is a swift action, and dismissing it is a free action. This effect's duration need not be used all at once, but it must be used in 1-round increments.</li>
-</ol>
-</blockquote>
 <h2 id="faith-belial-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-belial-feats">Feats</h3>
@@ -464,37 +307,12 @@ const _bes = {hasJL:true,title: "Bes", jsx: <><div className="jumpList" id="fait
 <p>Bes appears as an ugly, bandy-legged dwarf, with a large head, big eyes, a full beard, and an open mouth with a comically protruding tongue. He wears a headdress of ostrich feathers and a lion skin cloak. In contrast to the other gods of Ancient Osirion, who were usually shown in profile, Bes was always depicted facing forward. Bes is friendly with most of the other Ancient Osirian gods, but always keeps a watchful eye out for <Link to="/faith/apep">Apep</Link> and <Link to="/faith/set">Set</Link> and their servants.</p>
 <p>Bes has few temples and ordained priests, but his joviality makes him popular among bards, professional performers, and serving boys and girls, who also view him as a patron of music, dance, and sexual pleasure, and such worshipers frequently wear small tattoos of Bes for protection and luck. Pregnant women and new mothers also pray to him to watch over their children. Though Bes has few proper temples, simple shrines to the Guardian Fool can be found in many Osirian cities, particularly in entertainment districts.</p>
 </>};
-const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" id="faith-besmara-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-besmara-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-besmara-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-besmara-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-besmara-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Besmara</div><div className="sub">The Pirate Queen</div></div>
+const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" id="faith-besmara-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-besmara-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-besmara-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-besmara-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Besmara</div><div className="sub">The Pirate Queen</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 23</Link></p>
 <Floater format="faithhead" w="Besmara" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Trickery,War,Water,Weather" s="Deception,Duels,Innuendo,Oceans,Protean,Storms,Tactics,Thievery" w="Rapier" />
 <FaithInfo pan="other" aoc="Piracy, sea monsters, strife" symbol="Skull and crossbones" animal="Parrot" color="Black, white" cow="Garund, Ilizmagorti, The Shackles" nat="Kellid" />
-<h2 id="faith-besmara-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
-<blockquote>
-<p>Steal a gold coin or alcoholic drink by force or trickery. Then, while recounting your latest or most impressive act of piracy and blessing Besmara's name for all to hear, offer your stolen item to her by throwing it into water at least 4 feet deep. Alternatively, you can recount your most impressive or recent act of piracy to someone unaware of it, although you are free to hide the fact that the act was yours. You then gain a +2 sacred or profane bonus to AC against attacks of opportunity. The type of bonus depends on your alignment - if you're neither good nor evil, you must choose either sacred or profane the first time you perform your obedience, and this choice can't be changed.</p>
-<h3 id="faith-besmara-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 23</Link></p>
-<ol>
-<li><strong>Tricky Adversary (Sp)</strong> <Link to="/spell/illusion_of_calm">illusion of calm</Link> 3/day, <Link to="/spell/daze_monster">daze monster</Link> 2/day, or <Link to="/spell/twilight_knife">twilight knife</Link> 1/day</li>
-<li><strong>Coerce Service (Su)</strong> You understand and can exhibit the blatantly charismatic pull of your goddess, convincing others to aid you even if they normally might not. Once per day, when you attempt a Diplomacy check to bribe a target (treat as if you are attempting to improve an NPC's attitude toward you by one step) or an Intimidate check to coerce a target, you can use this ability to gain Besmara's blessing to ensure further cooperation. You gain a +4 sacred or profane bonus (of the same type as that provided by your obedience) on the Diplomacy or Intimidate check, and if you succeed, the target is immediately subject to a <Link to="/spell/geas_quest">geas/quest</Link> effect. For as long as the effect lasts, you can concentrate as a standard action and learn whether the target is actively undertaking your orders or actively defying them.</li>
-<li><strong>Bribed Sea Monster (Sp)</strong> The sea monsters at Besmara's behest follow your call at the goddess's command. Once per day as a standard action, you can summon one of the monsters Besmara has bribed or intimidated into aiding her followers. You must choose the monster from among the following list: <Link to="/monster/adult_sea_dragon">adult sea dragon</Link>, <Link to="/monster/sea_serpent">sea serpent</Link>, or <Link to="/monster/vouivre">vouivre</Link>. The monster appears as if summoned via <Link to="/spell/summon_monster">summon monster</Link>, and you must summon it into an appropriately watery environment. It follows your commands perfectly for 1 round per Hit Die you possess before vanishing. The monster doesn't follow commands that contravene Besmara's interests, such as blocking waterways or giving a navy better control of a sea region; issuing such untenable instructions, if they're egregious, could cause the monster to attack you.</li>
-</ol>
-<h3 id="faith-besmara-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 23</Link></p>
-<ol>
-<li><strong>Captain's Bluster (Sp)</strong> <Link to="/spell/command">command</Link> 3/day, <Link to="/spell/aggressive_thundercloud">aggressive thundercloud</Link> 2/day, or <Link to="/spell/wind_wall">wind wall</Link> 1/day</li>
-<li><strong>Treacherous Mirage (Sp)</strong> Besmara's blessing allows you to hide the truth once per day. This ability takes the form of either <Link to="/spell/false_vision">false vision</Link> or <Link to="/spell/mirage_arcana">mirage arcana</Link>. You can change the illusion by spending a move action in concentration. The illusion lasts until you create a new one or dismiss this effect as a swift action.</li>
-<li><strong>Rally Crew (Su)</strong> The Pirate Queen lends you her divine panache, which fills all of your allies with courage and pride in their service to you. Once per day as a standard action, you can inspire all allies within 60 feet to greater speed and might. They each gain a 10-foot bonus to their speed and the benefits of <Link to="/spell/heroism">heroism</Link>. On any attack rolls, saving throws, or skill checks benefiting from this morale bonus, your allies take no penalties due to the effects of water or weather. The bonus lasts for 1 hour per Hit Die you possess. As an immediate action, you can cause any number of creatures who disobey your orders to lose this bonus.</li>
-</ol>
-<h3 id="faith-besmara-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 23</Link></p>
-<ol>
-<li><strong>Fearsome Boast (Sp)</strong> <Link to="/spell/monkey_fish">monkey fish</Link> 3/day, <Link to="/spell/slipstream">slipstream</Link> 2/day, or <Link to="/spell/water_breathing">water breathing</Link> 1/day</li>
-<li><strong>Doom of Sailors (Sp)</strong> You can immobilize ships or scatter a fleet with a wave of your hand. Once per day, you can cast either <Link to="/spell/control_water">control water</Link> or <Link to="/spell/control_winds">control winds</Link>.</li>
-<li><strong>Pirate Queen's Curse (Su)</strong> You know that the Pirate Queen's enemies are destined to suffer, and you can deliver her wrath personally. Three times per day, you can channel a curse through your weapon. You must declare your use of this ability before you make the attack roll. On a hit, the target is cursed unless it succeeds at a Will saving throw to negate the effect (DC = 10 + 1/2 your Hit Dice + your Charisma modifier). The curse causes the target to be <Link to="/misc/sickened">sickened</Link> for a number of days equal to your Hit Dice; furthermore, during this period, any creatures <Link to="/rule/flanking">flanking</Link> the target or against which it is denied its Dexterity bonus to AC deal an additional 1d6 points of damage with every successful hit. This extra damage applies to the attack that delivers the curse. In addition, all creatures with a swim speed have a starting attitude of hostile toward the target. This is a 7th-level curse effect. The curse cannot be dispelled, but it can be removed through <Link to="/spell/break_enchantment">break enchantment</Link>, <Link to="/spell/limited_wish">limited wish</Link>, <Link to="/spell/miracle">miracle</Link>, <Link to="/spell/remove_curse">remove curse</Link>, or <Link to="/spell/wish">wish</Link>.</li>
-</ol>
-</blockquote>
 <h2 id="faith-besmara-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <blockquote>
 <p>Antipaladins of Besmara are cutthroat pirates, freely roaming where they will and seizing whatever interests them. They primarily emulate their goddess's violent aspects, but different antipaladins focus on varied aspects of Besmara's code. The code of Besmara's antipaladins includes the following adages.</p>
@@ -579,23 +397,12 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 </ol>
 </section>
 </>};
-const _bharnarol = {hasJL:true,title: "Bharnarol", jsx: <><div className="jumpList" id="faith-bharnarol-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bharnarol-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-bharnarol-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-bharnarol-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bharnarol</div><div className="sub">The Tempered Inventor</div></div>
+const _bharnarol = {hasJL:true,title: "Bharnarol", jsx: <><div className="jumpList" id="faith-bharnarol-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bharnarol-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-bharnarol-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bharnarol</div><div className="sub">The Tempered Inventor</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Bharnarol" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Artifice,Community,Good,Knowledge" s="Agathion,Construct,Cooperation,Education (Community),Education (Knowledge),Thought" w="Sickle" />
 <FaithInfo pan="empyreal" aoc="Creativity, invention, persistence" symbol="Two mixing potions" animal="Elephant" color="Blue, red" />
-<h2 id="faith-bharnarol-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
-<blockquote>
-<p>Perform the motions of your preferred method of creation while letting your mind center on the teachings of Bharnarol. Follow any creative thoughts that arise to their conclusion. Gain a +4 sacred bonus to AC against attacks made by constructs and a +4 sacred bonus on saves against spells and effects cast by constructs.</p>
-<h3 id="faith-bharnarol-mystery-cultist">Mystery Cultist</h3>
-<p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 8</Link></p>
-<ol>
-<li><strong>Inventor's Tools (Sp)</strong> <Link to="/spell/grease">grease</Link> 3/day, <Link to="/spell/foxs_cunning">fox's cunning</Link> 2/day, or <Link to="/spell/secret_page">secret page</Link> 1/day</li>
-<li><strong>Improve Item (Su)</strong> Three times per day, you can enhance the effects of a magic item that either is consumed during use or has charges. As a swift action, you can enhance a held expendable item's effects as if using either the <Link to="/feat/empower_spell">Empower Spell</Link>, <Link to="/feat/enlarge_spell">Enlarge Spell</Link>, or <Link to="/feat/extend_spell">Extend Spell</Link> metamagic feat. You must use the item during the same round you improve it in order to gain the benefits of the selected metamagic feat.</li>
-<li><strong>Transmogrify (Sp)</strong> You can cast <Link to="/feat/extended">extended</Link> <Link to="/spell/polymorph_any_object">polymorph any object</Link> once per day.</li>
-</ol>
-</blockquote>
 <h2 id="faith-bharnarol-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-bharnarol-feats">Feats</h3>
@@ -611,23 +418,12 @@ const _bharnarol = {hasJL:true,title: "Bharnarol", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 8</Link><br/>Bharnarol is a powerful figure with muscular arms for stoking forges and hammering metal. His head is that of an elephant, with silver skin, wise eyes, and ivory tusks. He wears a neat leather apron embossed with images of industry and invention: anvils, books, flasks, forges, honeycombs, kilns, pulleys, and water wheels. With his razor-sharp sickle, the Tempered Inventor precisely tends to his garden of carefully cultivated miniature trees.</p>
 <p>The Tempered Inventor prefers spending time in his workshop, but occasionally he visits a gifted crafter in person - usually if the crafter is at risk of releasing a dangerous invention into the world. Bharnarol prefers guiding artists through discourse, but may resort to force if necessary. No matter how foul the object or how evil its creator's intent, though, Bharnarol cannot bring himself to destroy any invention. Instead, he steals such inventions away and locks them up in the Unflawed Vault below his workshop. The Tempered Inventor's workshop itself stands among the foothills of the Dragonmane Mountains in Nirvana. A grand tunnel leads from the workshop to the Caverns of Molten Sunlight beneath the mountains, where Bharnarol can work his metallurgic wonders in the living golden heat of his blessed forge.</p>
 </>};
-const _bifrons = {hasJL:true,title: "Bifrons", jsx: <><div className="jumpList" id="faith-bifrons-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bifrons-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-bifrons-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-bifrons-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bifrons</div><div className="sub">The Second Fate</div></div>
+const _bifrons = {hasJL:true,title: "Bifrons", jsx: <><div className="jumpList" id="faith-bifrons-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bifrons-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-bifrons-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bifrons</div><div className="sub">The Second Fate</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Bifrons" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Artifice,Evil,Law,Rune" s="Devil (Evil),Devil (Law),Language,Toil,Wards" w="Dire flail" />
 <FaithInfo pan="dukes" aoc="Fate, luck, patterns" symbol="Two-faced devil head" animal="Fox" color="Black, white" />
-<h2 id="faith-bifrons-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Recite a pattern that occurred the previous day that foretells some horrendous doom. Gain a +4 profane bonus on saving throws against curse spells and effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 118</Link><br/>The Lords of Hell, the Dukes of Perdition, and the Princes of Damnation are all names for the infamous nobility of the Pit: the elite caste of devilkind known as the infernal dukes.</p>
-<p>All infernal dukes are lawful evil and range in power from CR 26 to CR 27. The boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable once per day each.</p>
-<ol>
-<li><Link to="/spell/arcane_sight">arcane sight</Link></li>
-<li><Link to="/spell/greater_scrying">greater scrying</Link></li>
-<li><Link to="/spell/foresight">foresight</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-bifrons-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-bifrons-feats">Feats</h3>
@@ -638,23 +434,12 @@ const _bifrons = {hasJL:true,title: "Bifrons", jsx: <><div className="jumpList" 
 <h2 id="faith-bifrons-description" data-hash-target>Description</h2>
 <p>The so-called Second Fate is said to have been one of the archdevils who originally entombed <Link to="/faith/mammon">Mammon</Link>. Through the millennia, Bifrons has fed off his liege's power.</p>
 </>};
-const _black_butterfly = {hasJL:true,title: "Black Butterfly", jsx: <><div className="jumpList" id="faith-black_butterfly-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-black_butterfly-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-black_butterfly-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-black_butterfly-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Black Butterfly</div><div className="sub">The Silence Between</div></div>
+const _black_butterfly = {hasJL:true,title: "Black Butterfly", jsx: <><div className="jumpList" id="faith-black_butterfly-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-black_butterfly-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-black_butterfly-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Black Butterfly</div><div className="sub">The Silence Between</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Black Butterfly~Black%20Butterfly" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Liberation,Void" s="Azata (Chaos),Azata (Good),Freedom,Revolution,Stars" w="Starknife" />
 <FaithInfo pan="empyreal" aoc="Distance, silence, space" symbol="Black butterfly with star" animal="Butterfly" color="Black, silver" />
-<h2 id="faith-black_butterfly-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
-<blockquote>
-<p>Perform an anonymous act of charity without speaking to or gazing upon whoever will benefit from your act. If you accidentally see or speak to the person you help, spend an hour blindfolded and praying in silence, then tithe to a temple of the Black Butterfly (or another good god, giving preference to <Link to="/faith/desna">Desna</Link>). Gain a +4 sacred bonus on saving throws against gaze and sonic attacks.</p>
-<h3 id="faith-black_butterfly-mystery-cultist">Mystery Cultist</h3>
-<p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 9</Link></p>
-<ol>
-<li><strong>Nullity (Sp)</strong> <Link to="/spell/obscuring_mist">obscuring mist</Link> 3/day, <Link to="/spell/silence">silence</Link> 2/day, or <Link to="/spell/deeper_darkness">deeper darkness</Link> 1/day</li>
-<li><strong>Silent Darkness (Sp)</strong> You can cast <Link to="/feat/quickened">quickened</Link> <Link to="/spell/blindness_deafness">blindness/deafness</Link> once per day, and only a <Link to="/spell/break_enchantment">break enchantment</Link>, <Link to="/spell/limited_wish">limited wish</Link>, <Link to="/spell/miracle">miracle</Link>, or <Link to="/spell/wish">wish</Link> spell can restore the subject's sight or hearing.</li>
-<li><strong>Purblind (Su)</strong> Your form grows shadowed and indistinct. You gain a +6 sacred bonus on Stealth checks. In any condition of illumination other than full daylight, physical attacks against you have a 20% miss chance. If an attacker can see ethereal or invisible creatures, the miss chance is negated. At will, you can manifest a pair of shadowy butterfly wings that allow you to fly with a speed of 60 feet (normal maneuverability).</li>
-</ol>
-</blockquote>
 <h2 id="faith-black_butterfly-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-black_butterfly-feats">Feats</h3>
@@ -673,23 +458,12 @@ const _black_butterfly = {hasJL:true,title: "Black Butterfly", jsx: <><div class
 <p>Discordant noises and grotesque colors disorient the Black Butterfly. While she despises all the forces of evil, she holds particular enmity for the entities of the Dark Tapestry, and it is said she possesses great knowledge about the Dark Tapestry to which she refuses to give voice.</p>
 <p>Few can say with any certainty where the Black Butterfly resides in the multiverse. Desna's own palace, Cynosure, is said to be found by following the Stair of Stars, and the realm of the Silence Between is thought to hide somewhere in the dark spaces between this constellation.</p>
 </>};
-const _bohga = {hasJL:true,title: "Bohga", jsx: <><div className="jumpList" id="faith-bohga-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bohga-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-bohga-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bohga</div><div className="sub">The Treasurer</div></div>
+const _bohga = {hasJL:true,title: "Bohga", jsx: <><div className="jumpList" id="faith-bohga-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bohga-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bohga</div><div className="sub">The Treasurer</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Floater format="faithhead" w="Bohga" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Protection,Strength" s="Defense,Ferocity,Resolve,Tyranny" w="Halberd" />
 <FaithInfo pan="asura" aoc="Avarice, meditation, vigilance" />
-<h2 id="faith-bohga-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Spend 1 hour recording reasons you deserve another's treasured heirloom and devising ways to steal it for yourself. Gain a +4 profane bonus to your CMD against disarm and steal combat maneuvers.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 111</Link><br/>Over time, the mightiest of the asuras complete enough cycles of reincarnation and build upon the atrocities committed over multiple lives to incarnate into the most powerful of their kind: the asura ranas.</p>
-<p>Asura ranas are lawful evil demigods that range in power from CR 26 to CR 30. Each asura rana detailed below is given an obedience, but the boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable once per day each.</p>
-<ol>
-<li><Link to="/spell/clairaudience_clairvoyance">clairaudience/clairvoyance</Link></li>
-<li><Link to="/spell/greater_scrying">greater scrying</Link></li>
-<li><Link to="/spell/foresight">foresight</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-bohga-description" data-hash-target>Description</h2>
 <p>Bohga looted hundreds of abandoned monasteries and temples in the aftermath of the rampage of the spawn of <Link to="/faith/rovagug">Rovagug</Link> known as Kothogaz, but after a millennium meditating upon the stolen goods, she attained perfection and came to be known as the Treasurer. She appears as a beautiful but faceless woman made of gold and gems.</p>
 </>};
@@ -745,57 +519,21 @@ const _bolka = {hasJL:true,title: "Bolka", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/dwarves_of_golarion">Dwarves of Golarion pg. 29</Link><br/>Daughter of <Link to="/faith/torag">Torag</Link> and <Link to="/faith/folgrit">Folgrit</Link>, this happy goddess has long blonde hair and a figure that would make even the most reserved dwarf catch his breath. She makes arranged marriages blossom into love and inspires confirmed bachelors to decide to seek a wife.</p>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 182</Link><br/>Bolka bestows love on arranged unions and encourages the unwed to seek companionship. Newlyweds place gold under their pillows to invoke her blessing, and miners who uncover perfectly symmetrical gemstones are said to have her favor.</p>
 </>};
-const _braismois = {hasJL:true,title: "Braismois", jsx: <><div className="jumpList" id="faith-braismois-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-braismois-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-braismois-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Braismois</div><div className="sub">The Toxic Quill</div></div>
+const _braismois = {hasJL:true,title: "Braismois", jsx: <><div className="jumpList" id="faith-braismois-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-braismois-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Braismois</div><div className="sub">The Toxic Quill</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Braismois" m="Braismois" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Evil,Knowledge,Rune,Trickery" s="Daemon,Deception,Language,Memory" w="Light mace" />
 <FaithInfo pan="daemon" aoc="Broken deals, fine print, unfair bargains" symbol="Poison-dripping quill" animal="Weasel" color="Black, green" />
-<h2 id="faith-braismois-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Craft a one-sided contract. Gain a +4 profane bonus on saving throws against mind-affecting effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 115</Link><br/>Abaddon's unique <Link to="/family/daemon">daemons</Link> take on a host of titles, customized to their methods and vanity. These harbingers enjoy sweeping influence among daemons as favored advisors, and they work to cultivate their own cults on Abaddon and beyond.</p>
-<p>Daemon harbingers are neutral evil demigods that range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by the Horsemen themselves, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/detect_thoughts">detect thoughts</Link></li>
-<li><Link to="/spell/charm_monster">charm monster</Link></li>
-<li><Link to="/spell/geas_quest">geas/quest</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-braismois-description" data-hash-target>Description</h2>
 <p>Braismois, the Silent Quill, rules a domain known as the Silent Nation at the bottom of a glacier in Abaddon.</p>
 </>};
-const _brigh = {hasJL:true,title: "Brigh", jsx: <><div className="jumpList" id="faith-brigh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-brigh-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-brigh-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-brigh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Brigh</div><div className="sub">The Whisper in the Bronze</div></div>
+const _brigh = {hasJL:true,title: "Brigh", jsx: <><div className="jumpList" id="faith-brigh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-brigh-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-brigh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Brigh</div><div className="sub">The Whisper in the Bronze</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 29</Link></p>
 <Floater format="faithhead" w="Brigh" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Artifice,Earth,Fire,Knowledge" s="Alchemy (Artifice)&#42;,Construct,Industry,Metal,Smoke,Thought" w="Light hammer" />
 <FaithInfo pan="other" otherPan={["gnome"]} aoc="Clockwork, invention, time" symbol="Mask with forehead rune" animal="Termite" color="Bronze, silver" cow="Absalom, Druma, Mana Wastes, Nex" nat="Taldan" />
-<h2 id="faith-brigh-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
-<blockquote>
-<p>While reciting formulas from Logic of Design, you must craft a new creation, continue work on an elaborate device or object, or disassemble an existing creation to see how it works. Favored projects among the church include useful gear, magic items, innovative toys, and contraptions invented primarily to see if they would work rather than to solve a specific problem. Share the knowledge you discover while working on this project. If no people are around to hear or read your observations, or you are incapable of communicating with anyone, instead write down notes about your work to publish or otherwise share with others later. If you can share these notes with someone but choose not to, your obedience is unfulfilled; the requirement to share a set of these notes needs only be met once for that set of notes. You gain a +4 sacred or profane bonus on Disable Device checks. The type of bonus depends on your alignment - if you're neither good nor evil, you must choose either sacred or profane the first time you perform your obedience, and this choice can't be changed.</p>
-<h3 id="faith-brigh-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 29</Link></p>
-<ol>
-<li><strong>Voice of Bronze (Sp)</strong> <Link to="/spell/jury_rig">jury rig</Link> 3/day, <Link to="/spell/foxs_cunning">fox's cunning</Link> 2/day, <Link to="/spell/sands_of_time">sands of time</Link> 1/day</li>
-<li><strong>Living Construct (Su)</strong> The Whisper in the Bronze is the patron of constructs, and through the teachings of her faith, you have learned how to sense the animating spirits within such mechanical entities. You can affect constructs with magic as if they were living creatures. Once per day, you can target a construct with a spell or spell-like ability, and the spell resolves as if the construct's creature type were humanoid. This can bypass intelligent constructs' immunity to mind-affecting effects, but mindless constructs remain unaffected.</li>
-<li><strong>Time Bounce (Sp)</strong> Time is simply a construct, and as such, it can be understood and manipulated. You gain the ability to perceive the flow of time and alter it around yourself, giving you the ability to bounce through time-space from one place to another. Once per day, you can use <Link to="/spell/dimensional_bounce">dimensional bounce</Link> as a spell-like ability.</li>
-</ol>
-<h3 id="faith-brigh-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 29</Link></p>
-<ol>
-<li><strong>Creator (Sp)</strong> <Link to="/spell/crafters_fortune">crafter's fortune</Link> 3/day, <Link to="/spell/make_whole">make whole</Link> 2/day, <Link to="/spell/minor_creation">minor creation</Link> 1/day</li>
-<li><strong>Protected by the Machine (Su)</strong> Your body gains a bit of the resistance of a construct, perhaps appearing as bronze plates shielding vital organs or bronze gears on your limbs to help push them past their limits, much as Brigh's own clockwork armor is said to change form to suit her needs. You gain a +2 sacred or profane bonus (of the same type as that provided by your obedience) on saving throws against effects that cause ability damage, ability drain, energy drain, exhaustion, fatigue, or nonlethal damage.</li>
-<li><strong>Inspired Crafting (Su)</strong> The quest for discovery and innovation never stops. By applying Brigh's deep insights into efficient time management and technical innovation, you can craft items in spare moments squeezed in while adventuring or otherwise serving your god's ideals. When crafting magic items while adventuring, you can devote 4 hours each day to creation and take advantage of the full amount of time spent crafting instead of netting only 2 hours' worth of work. In addition, you can use <Link to="/spell/fabricate">fabricate</Link> once per day as a spell-like ability. Although you can't create magic items with the fabricate spell, you can use it to create items that you later enhance magically.</li>
-</ol>
-<h3 id="faith-brigh-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 29</Link></p>
-<ol>
-<li><strong>Bronze Warrior (Sp)</strong> <Link to="/spell/crafters_curse">crafter's curse</Link> 3/day, <Link to="/spell/heat_metal">heat metal</Link> 2/day, <Link to="/spell/haste">haste</Link> 1/day</li>
-<li><strong>Constructed Form (Su)</strong> Brigh is fond of adjusting, adding, and removing devices from her internal mechanical workings to constantly improve her design, and she blesses you with a trace of this ability. As a swift action, you can alter your body to incorporate construct-like features that protect you from physical damage. The transformation is subtle, such as adding metal reinforcements along your bones or small, auxiliary clockwork counterparts to your vital organs. The transformation grants you DR 3/- and lasts for a number of rounds per day equal to your Hit Dice. These rounds need not be consecutive. Dismissing the effect is a free action.</li>
-<li><strong>Call to Battle (Su)</strong> Brigh's mechanical servants answer your call to defend inventions, innocent constructs, and the victims of misguided inventions. Once per day as a full-round action, you can summon a clockwork golem. It has the extraplanar subtype but is otherwise a typical golem of its kind. The golem follows your commands perfectly for 1 round per Hit Die you possess before vanishing.</li>
-</ol>
-</blockquote>
 <h2 id="faith-brigh-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-brigh-archetypes">Archetypes</h3>
@@ -852,62 +590,30 @@ const _brigh = {hasJL:true,title: "Brigh", jsx: <><div className="jumpList" id="
 <p>Brigh's past is so mysterious that her own priests have several theories regarding her origin. Some preach she was originally a created being that moved beyond the faculties of a normal construct and gained a spark of life and divinity. Others believe she was once a living person, a talented prodigy studying alchemy and clockwork who spent centuries working in isolation. By uniting disparate theories of natural life and construct creation, she was able to seamlessly fuse mechanical parts with her body to attain incredible powers of strength, agility, and mental calculation, eventually perfecting herself into something on the border between mortal and god.</p>
 <p>Brigh sometimes manifests as a slender human woman made of bronze clockwork. Other times she appears as a humanoid woman with perfectly symmetrical features wearing clockwork armor (parts of which she can split off and transform into clockwork weapons) and a bronze skullcap. It is unclear which of these is her actual form, or whether both are aspects of her true self. In her clockwork form, Brigh can open a cavity in her chest and draw out perfectly crafted mechanisms she then bestows on other creatures or releases to operate as independent creatures.</p>
 </>};
-const _bundha = {hasJL:true,title: "Bundha", jsx: <><div className="jumpList" id="faith-bundha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bundha-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-bundha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bundha</div><div className="sub">Singing Butcher</div></div>
+const _bundha = {hasJL:true,title: "Bundha", jsx: <><div className="jumpList" id="faith-bundha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bundha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bundha</div><div className="sub">Singing Butcher</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
 <Floater format="faithhead" w="Bundha" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
-<h2 id="faith-bundha-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Filet a slab of raw meat and then eat the slices one by one, being sure to sing while your mouth is full. Gain a +4 profane bonus on saving throws against disease.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 131</Link><br/>Once in a great while, a <Link to="/monster/rakshasa">rakshasa</Link> achieves a purity of evil that allows it to break free from the cycle of death and reincarnation and transcend its own mortality. The power of such rakshasas approaches that of the gods they think they are.</p>
-<p>The rakshasa immortals do not present themselves as having traditional areas of concern, for each of these immortals is concerned primarily with its own glory and power. And while each rakshasa immortal has its own unique appearance and personality, they have little interest in diversification among their faithful. All rakshasa immortals are lawful evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by other fiendish demigods, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/bulls_strength">bull's strength</Link></li>
-<li><Link to="/spell/inflict_critical_wounds">inflict critical wounds</Link></li>
-<li><Link to="/spell/blade_barrier">blade barrier</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-bundha-description" data-hash-target>Description</h2>
 <p>The Singing Butcher is an obscenely rotund, boar-headed rakshasa immortal with six tusks and four ears. Every day he eats nearly his weight in the raw meat of his enemies, preferring to butcher his victims alive while singing in his rich, unnerving baritone.</p>
 </>};
-const _caera = {hasJL:true,title: "Caera", jsx: <><div className="jumpList" id="faith-caera-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-caera-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-caera-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Caera</div><div className="sub">The Blood Bather</div></div>
+const _caera = {hasJL:true,title: "Caera", jsx: <><div className="jumpList" id="faith-caera-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-caera-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Caera</div><div className="sub">The Blood Bather</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
 <Floater format="faithhead" w="Caera" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
-<h2 id="faith-caera-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Pour a large amount of any sort of blood over your face and let it dry in natural rivulets. Gain a +4 profane bonus on saving throws against pain effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 131</Link><br/>Once in a great while, a <Link to="/monster/rakshasa">rakshasa</Link> achieves a purity of evil that allows it to break free from the cycle of death and reincarnation and transcend its own mortality. The power of such rakshasas approaches that of the gods they think they are.</p>
-<p>The rakshasa immortals do not present themselves as having traditional areas of concern, for each of these immortals is concerned primarily with its own glory and power. And while each rakshasa immortal has its own unique appearance and personality, they have little interest in diversification among their faithful. All rakshasa immortals are lawful evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by other fiendish demigods, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/bloodbath">bloodbath</Link></li>
-<li><Link to="/spell/phantasmal_killer">phantasmal killer</Link></li>
-<li><Link to="/spell/harm">harm</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-caera-description" data-hash-target>Description</h2>
 <p>Caera the Blood Bather has the head of a skinless, black-eyed wolf. According to legend, she lost her fur and skin in the same great battle in which she ultimately earned her immortality, but she must bathe in the blood of the innocent to keep her body from withering.</p>
 </>};
-const _cagnazzo = {hasJL:true,title: "Cagnazzo", jsx: <><div className="jumpList" id="faith-cagnazzo-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cagnazzo-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-cagnazzo-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cagnazzo-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cagnazzo</div><div className="sub">Hunter of Souls</div></div>
+const _cagnazzo = {hasJL:true,title: "Cagnazzo", jsx: <><div className="jumpList" id="faith-cagnazzo-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cagnazzo-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cagnazzo-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cagnazzo</div><div className="sub">Hunter of Souls</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Cagnazzo" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,Travel" s="Devil (Evil),Devil (Law),Murder,Souls,Trade" w="Short sword" />
 <FaithInfo pan="malebranche" aoc="Elusiveness, fear, murder" symbol="Tormented soul" animal="Hound" color="Black, red" />
-<h2 id="faith-cagnazzo-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Swear a lengthy blood oath against an enemy. Gain a +4 profane bonus on saving throws against fear effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 123</Link><br/>Malebranche are horned devils transformed so as to conquer a mortal world in Hell's name. Many malebranche exist in Hell's ranks, and they occupy a tier of power just below infernal dukes. All malebranche are lawful evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/death_knell">death knell</Link></li>
-<li><Link to="/spell/fear">fear</Link></li>
-<li><Link to="/spell/harm">harm</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-cagnazzo-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-cagnazzo-feats">Feats</h3>
@@ -918,22 +624,12 @@ const _cagnazzo = {hasJL:true,title: "Cagnazzo", jsx: <><div className="jumpList
 <h2 id="faith-cagnazzo-description" data-hash-target>Description</h2>
 <p>The Hunter of Souls races across mortal worlds, slaughtering those who oppose his and Hell's plans of bloody conquest.</p>
 </>};
-const _calcabrina = {hasJL:true,title: "Calcabrina", jsx: <><div className="jumpList" id="faith-calcabrina-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-calcabrina-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-calcabrina-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-calcabrina-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Calcabrina</div><div className="sub">Mistress of Twilight</div></div>
+const _calcabrina = {hasJL:true,title: "Calcabrina", jsx: <><div className="jumpList" id="faith-calcabrina-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-calcabrina-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-calcabrina-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Calcabrina</div><div className="sub">Mistress of Twilight</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Calcabrina" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Knowledge,Law,Madness" s="Devil (Evil),Devil (Law),Insanity,Memory,Nightmare" w="Kukri" />
 <FaithInfo pan="malebranche" aoc="Dreams, insanity, mystery" symbol="Tower backlit by sunset" animal="Moth" color="Dark blue, orange" />
-<h2 id="faith-calcabrina-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Inscribe a heinous nightmare you have had, and leave the note in a public place for another to find. Gain a +4 profane bonus on saving throws against phantasms.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 123</Link><br/>Malebranche are horned devils transformed so as to conquer a mortal world in Hell's name. Many malebranche exist in Hell's ranks, and they occupy a tier of power just below infernal dukes. All malebranche are lawful evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/misdirection">misdirection</Link></li>
-<li><Link to="/spell/confusion">confusion</Link></li>
-<li><Link to="/spell/veil">veil</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-calcabrina-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-calcabrina-feats">Feats</h3>
@@ -944,7 +640,7 @@ const _calcabrina = {hasJL:true,title: "Calcabrina", jsx: <><div className="jump
 <h2 id="faith-calcabrina-description" data-hash-target>Description</h2>
 <p>The Mistress of Twilight leads her armies in acts of manipulation rather than physical aggression. She has great power over dreams.</p>
 </>};
-const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpList" id="faith-calistria-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-calistria-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-calistria-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-calistria-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-calistria-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-calistria-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-calistria-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Calistria</div><div className="sub">The Savored Sting</div></div>
+const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpList" id="faith-calistria-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-calistria-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-calistria-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-calistria-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-calistria-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-calistria-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Calistria</div><div className="sub">The Savored Sting</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 28</Link></p>
 <Floater format="faithhead" w="Calistria" />
 <div style={{clear:"both"}}></div>
@@ -953,31 +649,6 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 <h2 id="faith-calistria-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
 <blockquote>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>The character can cast quickened <Link to="/spell/dominate_person">dominate person</Link> (CL 20th). If the target is someone whom the character seeks revenge against for a past humiliation or injury visited on her, she can increase the save DC of this spell-like ability by an amount equal to her Charisma modifier.</p>
-</blockquote>
-<h2 id="faith-calistria-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
-<blockquote>
-<p>Engage in sexual activity with another individual in exchange for money, information, or another valuable resource. This must be a willing act on both your parts; you should not endanger yourself or otherwise enter a situation that makes you uncomfortable. Pray aloud to Calistria before and after the act, and encourage your partner to do the same. If no suitable partner is available, wrap yourself in yellow silk and hold your holy symbol against your chest. Meditate on the teachings of Calistria and fantasize about taking vengeance against one who wronged you. Gain a +4 sacred or profane bonus on Charisma checks and Charisma-based skill checks when interacting with an intelligent creature that could be sexually attracted to you. The type of bonus depends on your alignment - if you're neither good nor evil, you must choose either sacred or profane the first time you perform your obedience. Once made, this choice can't be changed.</p>
-<h3 id="faith-calistria-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 28</Link></p>
-<ol>
-<li><strong>Warpsong (Sp)</strong> <Link to="/spell/saving_finale">saving finale</Link> 3/day, <Link to="/spell/piercing_shriek">piercing shriek</Link> 2/day, or <Link to="/spell/sculpt_sound">sculpt sound</Link> 1/day</li>
-<li><strong>Shimmering Sting (Sp)</strong> Once per day, you can cast <Link to="/spell/rainbow_pattern">rainbow pattern</Link>. Rather than appearing as a multitude of colors, this spell manifests as a swarm of shimmering wasps. The wasps shine as brightly as gold and fly in an intricate, mesmerizing pattern. The saving throw DC for this ability is Charisma-based.</li>
-<li><strong>Vengeful Song (Su)</strong> You can reflect a spell targeted against you back at its source with a blast of scornful music. Once per day when you have been specifically targeted by a spell, you may attempt a Perform check as an immediate action. If your Perform check equals or exceeds the spell's save DC, the spell returns immediately to its caster, who must suffer its effects. The caster can attempt a saving throw as normal to negate the returned spell's effects. If the spell normally allows no saving throw, calculate the Perform DC as if the spell did allow a save, taking into account any feats or special abilities the caster may have that would affect the DC. If the spell had multiple targets (for example, a <Link to="/spell/magic_missile">magic missile</Link> with three bolts, one of which was targeted at you), you reflect only the portion of the spell targeting you. This ability has no effect on area spells or any spells whose description has no Target entry.</li>
-</ol>
-<h3 id="faith-calistria-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 28</Link></p>
-<ol>
-<li><strong>Calistria's Tongue (Sp)</strong> <Link to="/spell/charm_person">charm person</Link> 3/day, <Link to="/spell/eagles_splendor">eagle's splendor</Link> 2/day, or <Link to="/spell/suggestion">suggestion</Link> 1/day</li>
-<li><strong>Stunning Touch (Su)</strong> When using the dazing touch power granted by the <Link to="/domain/charm">Charm</Link> domain, you can cause the creature touched to become <Link to="/misc/stunned">stunned</Link> for 1 round instead of <Link to="/misc/dazed">dazed</Link>. If you don't have access to the Charm domain, you instead gain the ability to use the dazing touch power a number of times per day equal to 3 + your Wisdom modifier, as listed in the ability; however, you only daze your opponents instead of stunning them.</li>
-<li><strong>Protective Grace (Ex)</strong> You may add your Charisma bonus to your AC while wearing light or no armor. This bonus applies against touch attacks. Any condition that would cause you to lose your Dexterity bonus to AC also causes you to lose your Charisma bonus to AC.</li>
-</ol>
-<h3 id="faith-calistria-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 28</Link></p>
-<ol>
-<li><strong>Lucky Strike (Sp)</strong> <Link to="/spell/divine_favor">divine favor</Link> 1/day, <Link to="/spell/align_weapon">align weapon</Link> (chaotic only) 2/day, or <Link to="/spell/keen_edge">keen edge</Link> 1/day</li>
-<li><strong>Winsome Lash (Su)</strong> You can lash out with your melee weapon as if it were a whip, no matter what the weapon's type truly is. Your melee weapon elongates and grows flexible, gaining an extra 5 feet of reach while still maintaining its ability to strike targets adjacent to you (provided the weapon could normally do so). Using this ability does not provoke attacks of opportunity, and you can apply this ability only to melee weapons. You can use this ability a number of rounds per day equal to 1 + 1 for every 4 Hit Dice you possess (maximum 6 rounds). The rounds don't need to be consecutive, and activating and deactivating the ability is a free action.</li>
-<li><strong>Sting Like a Wasp (Ex)</strong> For a number of rounds per day equal to your Charisma bonus, you can ignore attacks of opportunity you would otherwise provoke due to your movement. Using this ability is a free action, and the rounds in which you use it don't need to be consecutive. You still provoke attacks of opportunity normally for actions other than moving.</li>
-</ol>
 </blockquote>
 <h2 id="faith-calistria-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <blockquote>
@@ -1143,7 +814,7 @@ const _camazotz = {hasJL:true,title: "Camazotz", jsx: <><div className="jumpList
 <p>Following their deity's example, the cult of Camazotz seeks to spread fear and undermine the comforts of civilization. They revel in the night and revere nocturnal predators, especially bats in all of their gigantic varieties, though jaguars, vultures, spiders, and wolves are also venerated. Ceremonies to the bat god always involve blood sacrifices - preferably drawn by the fangs of living beasts - that are offered or directly fed to fearful statues or icons of Camazotz.</p>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 203</Link><br/>Although the god of bats and blood is not widely worshiped in the Inner Sea region, Camazotz is noteworthy in that he maintains not one but three different divine realms - one known as Argahoz in <Link to="/rule/the_abyss">the Abyss</Link>, the House of the Bat in the demiplane of Xibalba, and a region in the Darklands beneath Arcadia on Golarion called the Land of the Eleven Deaths.</p>
 </>};
-const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div className="jumpList" id="faith-cayden_cailean-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cayden_cailean-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cayden Cailean</div><div className="sub">The Drunken Hero</div></div>
+const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div className="jumpList" id="faith-cayden_cailean-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cayden_cailean-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cayden Cailean</div><div className="sub">The Drunken Hero</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 36</Link></p>
 <Floater format="faithhead" w="Cayden Cailean~Cayden%20Cailean" />
 <div style={{clear:"both"}}></div>
@@ -1152,31 +823,6 @@ const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div classNa
 <h2 id="faith-cayden_cailean-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
 <blockquote>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 75</Link><br/>When the character is affected by an effect that <Link to="/spell/freedom">freedom</Link> can prevent, he can immediately avoid that effect. He must choose to use this gift the instant the effect occurs; if he opts not to use the gift to avoid such a fate, he can save it for use against a future immobilization effect, but he cannot use it to escape the ongoing effect he chose not to avoid.</p>
-</blockquote>
-<h2 id="faith-cayden_cailean-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
-<blockquote>
-<p>Sing a song in praise of freedom, bravery, and your god's glory (and good looks). The song must be audible to those nearby - friend or foe. Between stanzas, you must pause to drink from a full mug of ale, wine, or other spirits. When the song is done, drink the remaining alcohol while mentally composing the song you will sing on the morrow. If a creature is attracted by your song, do your best to engage it in conversation about the merits of Cayden Cailean. If hostilities become inevitable, leap boldly into the fight without hesitation. Gain a +4 sacred bonus on saving throws against poison effects.</p>
-<h3 id="faith-cayden_cailean-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 36</Link></p>
-<ol>
-<li><strong>Liberation (Sp)</strong> <Link to="/spell/liberating_command">liberating command</Link> 3/day, <Link to="/spell/knock">knock</Link> 2/day, or <Link to="/spell/dispel_magic">dispel magic</Link> 1/day</li>
-<li><strong>Drinking Buddy (Su)</strong> Once per day as a standard action, you can create an illusory double of yourself that appears in a square adjacent to you. Your double acts on your initiative count, and can move up to your speed each round. It always attempts to <Link to="/rule/flank">flank</Link> with you against a single target you designate. If it must use Acrobatics to avoid an attack of opportunity during this movement, your double uses your bonus. Though your double can't attack, it is treated as threatening adjacent squares for the purposes of flanking with you. Anyone attacking your double or otherwise physically interacting with it can attempt a Will save (DC 25) to recognize the double as an illusion. The double has your AC, and if any hit would deal damage to it, the double dissipates. An opponent who recognizes your double as an illusion can't be flanked by it. The double lasts 1 round for every Hit Die you possess or until it is hit with an attack, whichever comes first.</li>
-<li><strong>Intoxicating Strike (Su)</strong> Once per day, you can declare one of your attacks an intoxicating strike. You must declare your use of this ability before you attempt the attack roll. If your attack hits and you deal damage, your target immediately becomes intoxicated for 1 round for every Hit Die you possess. An intoxicated creature takes a -4 penalty to AC, on attack rolls, and on skill checks, and its movement is reduced by 10 feet.</li>
-</ol>
-<h3 id="faith-cayden_cailean-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 36</Link></p>
-<ol>
-<li><strong>Libations (Sp)</strong> <Link to="/spell/bless_water">bless water</Link> 3/day, <Link to="/spell/delay_poison">delay poison</Link> 2/day, or <Link to="/spell/create_food_and_water">create food and water</Link> 1/day</li>
-<li><strong>Freedom's Ally (Sp)</strong> Once per day as a standard action, you can summon a pair of <Link to="/monster/bralani">bralani</Link> azatas to aid you. You gain telepathy with the bralanis to a range of 100 feet. The bralanis follow your commands perfectly for 1 minute for every Hit Die you possess before vanishing back to their home in Elysium. The bralanis don't follow commands that would cause them to commit evil acts or restrict freedom solely for the sake of law. Such commands not only earn refusal and scorn from the bralanis, but could cause the bralanis to attack you if the command is particularly egregious.</li>
-<li><strong>Wine to Water (Su)</strong> As a full-round action, you transform a single serving of an alcoholic beverage into either potent <Link to="/eq-weapon/holy_water">holy water</Link> or a potion of <Link to="/spell/cure_serious_wounds">cure serious wounds</Link>. A potion created in this way heals 3d8 points of damage plus 1 point of damage for every Hit Die you possess (to a maximum of 3d8+15). The holy water you create is more potent than usual, dealing 4d4 points of damage to an undead creature or evil outsider, and 2d4 points of splash damage to each such creature within 5 feet of the point where the flask hits. Holy water and potions created in this way last for 1 hour. You can use this ability a number of times per day equal to your Charisma bonus (minimum 1).</li>
-</ol>
-<h3 id="faith-cayden_cailean-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 36</Link></p>
-<ol>
-<li><strong>Devastating Duelist (Sp)</strong> <Link to="/spell/bless_weapon">bless weapon</Link> 3/day, <Link to="/spell/brow_gasher">brow gasher</Link> 2/day, or <Link to="/spell/greater_magic_weapon">greater magic weapon</Link> 1/day</li>
-<li><strong>Light Weapon Master (Ex)</strong> Whenever you fight with a <Link to="/eq-weapon/dagger">dagger</Link>, <Link to="/eq-weapon/kama">kama</Link>, <Link to="/eq-weapon/kukri">kukri</Link>, <Link to="/eq-weapon/rapier">rapier</Link>, <Link to="/eq-weapon/sickle">sickle</Link>, <Link to="/eq-weapon/short_sword">short sword</Link>, or <Link to="/eq-weapon/starknife">starknife</Link>, you also gain a +2 deflection bonus to AC, provided you have the weapon training (light blades) class feature. If you don't have that class feature, you instead gain a +1 sacred bonus on attack rolls when using weapons from the light blades <Link to="/ability/weapon_groups">weapon group</Link>.</li>
-<li><strong>Critical Luck (Ex)</strong> Keep a record of every time you roll a natural 1 on an attack roll, to a maximum number equal to your Charisma bonus. Anytime you roll a critical threat on an attack roll, you can trade in one of your tallied natural 1s to automatically confirm the critical hit. This tally resets to 0 every day, and any tallied natural 1s from the day before are lost.</li>
-</ol>
 </blockquote>
 <h2 id="faith-cayden_cailean-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
@@ -1320,23 +966,12 @@ const _cernunnos = {hasJL:true,title: "Cernunnos", jsx: <><div className="jumpLi
 <h2 id="faith-cernunnos-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 54</Link><br/>An unpredictable and elusive lord of the wild, Cernunnos travels the forested paths of the multiverse, setting natural balances to right and indulging his fiery passions.</p>
 </>};
-const _ceyannan = {hasJL:true,title: "Ceyannan", jsx: <><div className="jumpList" id="faith-ceyannan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ceyannan-monitor-obedience">Monitor Obedience</InnerLink></li><li><InnerLink toTop to="faith-ceyannan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ceyannan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ceyannan</div><div className="sub">The Shepherd</div></div>
+const _ceyannan = {hasJL:true,title: "Ceyannan", jsx: <><div className="jumpList" id="faith-ceyannan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ceyannan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ceyannan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ceyannan</div><div className="sub">The Shepherd</div></div>
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 7</Link></p>
 <Floater format="faithhead" w="Ceyannan" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="N" g="Unknown" d="Community,Repose,Protection,Strength" w="Quarterstaff" />
 <FaithInfo pan="psychopomp" aoc="Final words, lost souls, and searches" symbol="Two concentric circles bisected by a horizontal line" />
-<h2 id="faith-ceyannan-monitor-obedience" data-hash-target><Link to="/feat/monitor_obedience">Monitor Obedience</Link></h2>
-<blockquote>
-<p>Seclude yourself somewhere silent and begin a prayer that causes blood to weep from your nose or existing wounds. Reflect for 1 hour on the isolation and the sound of blood dripping. Gain a +4 insight bonus on Diplomacy checks to gather information and Survival checks when tracking.</p>
-<h3 id="faith-ceyannan-boons">Boons</h3>
-<p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 7</Link></p>
-<ol>
-<li><strong>Death's Hound (Sp)</strong> <Link to="/spell/tireless_pursuit">tireless pursuit</Link> 3/day, <Link to="/spell/whispering_wind">whispering wind</Link> 2/day, or <Link to="/spell/countless_eyes">countless eyes</Link> 1/day</li>
-<li><strong>Smell of Death (Ex)</strong> You gain the <Link to="/umr/scent">scent</Link> ability. Your sense of smell is particularly acute in regard to undead, granting you <Link to="/umr/blindsense">blindsense</Link> (30 feet) for the purposes of detecting all forms of undead.</li>
-<li><strong>Soul Lock (Su)</strong> Once per day as a full-round action, you can trap the soul of a sentient creature that has died in the last minute, creating a soul gem. This is a death effect. A soul gem is a Fine object with 1 hit point and hardness 2. You can destroy a soul gem you created as a standard action to free the soul within, though this doesn't return the deceased creature to life. Any attempt to resurrect a body whose soul is trapped in a soul gem requires a caster level check (DC = 10 + half your Hit Dice + your Charisma modifier). Failure results in the spell having no effect, while on a success, the soul gem shatters and the creature returns to life as normal. If the soul gem rests in an unholy location, such as that created by the spell <Link to="/spell/unhallow">unhallow</Link>, the DC of this caster level check increases by 2. You can maintain a number of soul gems at one time equal to your Charisma modifier (minimum 1).</li>
-</ol>
-</blockquote>
 <h2 id="faith-ceyannan-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-ceyannan-prestige-classes">Prestige Classes</h3>
@@ -1349,23 +984,12 @@ const _ceyannan = {hasJL:true,title: "Ceyannan", jsx: <><div className="jumpList
 <p>Ceyannan first arose from the eddies and foam within the River of Souls created by mortals' resistance to death, and a piece of the Shepherd resides in every mortal heart, allowing this monitor demigod to sense those who flee death's embrace. Always seeking to recover these lost fragments, Ceyannan gathers wayward souls - the lost, the stolen, and the stubborn - and returns them to the Boneyard. Rumor holds that when the last mortal dies and the Shepherd is whole, Ceyannan will finally embrace death themself. Until that peace comes, Ceyannan relentlessly hunts missing souls, reserving a special hatred for those who would destroy souls or pervert them into undeath. As the patron of lost souls, they are also responsible for containing those souls that pose an existential threat to the cosmos.</p>
 <p>Ceyannan's flesh is maggot-white and impossibly beautiful, and their otherwise humanoid frame sports a pair of wings covered in the oily, black feathers of a carrion bird. They often appear clutching the <em>Apostasy,</em> a simple shepherd's crook capable of dragging out the faith any mortal soul holds for a god. They claim no realm, instead wandering the Material Plane and the River of Souls in search of their lost portions.</p>
 </>};
-const _chadali = {hasJL:true,title: "Chadali", jsx: <><div className="jumpList" id="faith-chadali-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chadali-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-chadali-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-chadali-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chadali</div><div className="sub">The Serendipitous Path</div></div>
+const _chadali = {hasJL:true,title: "Chadali", jsx: <><div className="jumpList" id="faith-chadali-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chadali-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-chadali-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chadali</div><div className="sub">The Serendipitous Path</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Chadali" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Luck,Protection" s="Azata (Chaos),Azata (Good),Defense,Fate,Purity" w="Net" />
 <FaithInfo pan="empyreal" aoc="Fate, safety, serendipity" symbol="Symmetrical water lily" animal="Gecko" color="Orange, yellow" />
-<h2 id="faith-chadali-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
-<blockquote>
-<p>Deliberately lose yourself in a strange place. If there is nowhere for you to lose yourself, blindfold yourself and wander boldly for 200 steps. Gain a +4 sacred bonus to AC against attacks of opportunity provoked by casting spells or using spell-like abilities.</p>
-<h3 id="faith-chadali-mystery-cultist">Mystery Cultist</h3>
-<p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 10</Link></p>
-<ol>
-<li><strong>Confident Step (Sp)</strong> <Link to="/spell/pass_without_trace">pass without trace</Link> 3/day, <Link to="/spell/aid">aid</Link> 2/day, or <Link to="/spell/protection_from_energy">protection from energy</Link> 1/day</li>
-<li><strong>Serendipitous Reaction (Su)</strong> Three times per day, you can knock aside a ranged attack that would have otherwise hit you, as if you had the <Link to="/feat/deflect_arrows">Deflect Arrows</Link> feat. You need not be aware of the attack to use this ability. If you already have Deflect Arrows, you may use this feat an unlimited number of times per day, and can use it even if you are unaware of an attack.</li>
-<li><strong>Quickstep (Su)</strong> Once per day, when you would be reduced to 0 or fewer hit points for any reason, you can choose to ignore up to 10 points of damage from the attack or effect that so damaged you, possibly putting you back above 0 hit points.</li>
-</ol>
-</blockquote>
 <h2 id="faith-chadali-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-chadali-feats">Feats</h3>
@@ -1383,23 +1007,12 @@ const _chadali = {hasJL:true,title: "Chadali", jsx: <><div className="jumpList" 
 <p>The Serendipitous Path teaches that fate is beautiful in its unpredictability. Seemingly insignificant events can determine the course of an entire life. Her agents visit those who are afraid to take chances and encourage them to step out into the world and trust fate. The greatest evil, in Chadali's eyes, is rigidly structuring one's life to prevent unexpected events from happening.</p>
 <p>Chadali lives in the Pavilion of Serendipity, a structure of glimmering light on the coast of the Boundless Azure Ocean in Elysium.</p>
 </>};
-const _chaldira_zuzaristan = {hasJL:true,title: "Chaldira Zuzaristan", jsx: <><div className="jumpList" id="faith-chaldira_zuzaristan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chaldira_zuzaristan-deific-obedience">Deific Obedience</InnerLink></li><li><InnerLink toTop to="faith-chaldira_zuzaristan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-chaldira_zuzaristan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chaldira Zuzaristan</div><div className="sub">The Calamitous Turn</div></div>
+const _chaldira_zuzaristan = {hasJL:true,title: "Chaldira Zuzaristan", jsx: <><div className="jumpList" id="faith-chaldira_zuzaristan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chaldira_zuzaristan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-chaldira_zuzaristan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chaldira Zuzaristan</div><div className="sub">The Calamitous Turn</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Chaldira" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Good,Luck,Trickery,War" s="Agathion,Fate,Friendship,Tactics" w="Short sword" />
 <FaithInfo pan="halfling" aoc="Battle, luck, mischief" symbol="Shortsword with 3 notches" animal="Lizard" color="Green, red" cow="Absalom, Cheliax, Nidal, River Kingdoms, Varisia" nat="halfling" />
-<h2 id="faith-chaldira_zuzaristan-deific-obedience" data-hash-target><Link to="/feat/deific_obedience">Deific Obedience</Link></h2>
-<blockquote>
-<p>Steal a coin or button from someone that isn't likely to miss it or need it. While unobserved, balance the coin or button on the edge of a weapon, flip it into the air, and call out how it will land. If you are right, find someone else to give the coin or button to - perhaps even its original owner - and explain how the token will bring good fortune. Gain a +2 sacred bonus on attack rolls with the type of weapon (for example, short swords) you used to balance the object. If you can't find someone to take the coin or button after an hour, or if you were wrong in calling how it will land, hide it somewhere where it will be found and where the finder might deem himself lucky for discovering it. In this case, you gain only a +1 sacred bonus on attack rolls with the weapon type.</p>
-<h3 id="faith-chaldira_zuzaristan-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 5</Link></p>
-<ol>
-<li><strong>Lucky Berries (Sp)</strong> <Link to="/spell/goodberry">goodberry</Link> 3/day, <Link to="/spell/tree_shape">tree shape (Small berry bush only)</Link> 2/day, or <Link to="/spell/speak_with_plants">speak with plants</Link> 1/day</li>
-<li><strong>Confident Gambler (Su)</strong> While many creatures rely on their luck, your faith allows you to control your luck to a small degree. Except when performing Chaldira's obedience, you can determine as a free action how an ordinary coin you flip or ordinary die you toss will land. If you use this ability for your own personal gain to the detriment of someone who is innocent or less fortunate than you are, you are likely to incur Chaldira's disfavor and lose the use of this boon until you atone, as set forth in the <Link to="/spell/atonement">atonement</Link> spell. When used to recover the use of this boon, an <em>atonement</em> spell has an additional monetary cost equal to the amount you gained due to the misuse of this ability. If you instead return the amount you gained to the person you acquired it from (or to the person's family, community, friends, or other appropriate connection) and provide a genuine apology, then the <em>atonement</em> spell has no additional cost.</li>
-<li><strong>Auspicious Accuracy (Su)</strong> Your ability to control your luck expands to desperate situations of life and death. A number of times per day equal to your Charisma modifier (minimum once per day), when you would normally roll a miss chance percentage, you can instead choose whether or not to hit. This ability manifests as a lucky turn of the blade or an awkward lunge that appears to be an overcorrection but actually places your attack right where it needs to be. Observers are likely to consider you exceptionally fortunate in your attacks, rather than suspect that you are supernaturally guided to bypass effects that would cause you to miss.</li>
-</ol>
-</blockquote>
 <h2 id="faith-chaldira_zuzaristan-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-chaldira_zuzaristan-unique-spell-rules">Unique Spell Rules</h3>
@@ -1415,41 +1028,21 @@ const _chaldira_zuzaristan = {hasJL:true,title: "Chaldira Zuzaristan", jsx: <><d
 <p>Chaldira wanders the planes, looking for opportunities to fight oppression or simply accompany her friends on their travels. She takes a very expansive view of friendship, in that anyone who is not evil is a friend and will be actively treated as such. Divinities such as Desna accept this attitude easily, as they consider Chaldira to be a pleasant and stalwart companion, but more staid divinities such as <Link to="/faith/irori">Irori</Link> and <Link to="/faith/pharasma">Pharasma</Link> don't look forward to the times Chaldira decides to "help" them.</p>
 <p>Chaldira's depictions vary, with her taking on the same appearance as the local halfling communities that worship her in different regions, but she almost always has dense curly hair, freckles, and a patchwork red-and-green coat that is held together with buttons.</p>
 </>};
-const _chamiaholom = {hasJL:true,title: "Chamiaholom", jsx: <><div className="jumpList" id="faith-chamiaholom-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chamiaholom-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-chamiaholom-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chamiaholom</div><div className="sub">Skull Staff</div></div>
+const _chamiaholom = {hasJL:true,title: "Chamiaholom", jsx: <><div className="jumpList" id="faith-chamiaholom-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chamiaholom-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chamiaholom</div><div className="sub">Skull Staff</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Chamiaholom" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Death,Evil,Magic,Repose" s="Fear,Murder,Sahkil,Souls,Undead" w="Quarterstaff" />
 <FaithInfo pan="sahkil" aoc="Domination, hopelessness, mortality" />
-<h2 id="faith-chamiaholom-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Pray while performing a false divination for a stranger in which you reveal the person's death. Gain a +1 profane bonus to the DC of your enchantment spells and abilities.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 133</Link><br/><Link to="/family/sahkil">Sahkil</Link> tormentors hold dominion over mortal fears and suffering. All are chaotic evil and range in power from CR 21 to CR 25. Their boons are less complex than those of other demigods, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/grasping_corpse">grasping corpse</Link></li>
-<li><Link to="/spell/animate_dead">animate dead</Link></li>
-<li><Link to="/spell/create_undead">create undead</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-chamiaholom-description" data-hash-target>Description</h2>
 <p>Chamiaholom lords over the fear of death and sends his wicked minions to remind mortals that their day will come. A gaunt, skeletal tormentor, Skull Staff stands twice the height of the tallest human and carries a staff made of the skulls of those he's killed.</p>
 </>};
-const _charg = {hasJL:true,title: "Charg", jsx: <><div className="jumpList" id="faith-charg-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-charg-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-charg-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-charg-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Charg</div><div className="sub">The Typhon Wheel</div></div>
+const _charg = {hasJL:true,title: "Charg", jsx: <><div className="jumpList" id="faith-charg-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-charg-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-charg-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Charg</div><div className="sub">The Typhon Wheel</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Charg" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Destruction,Evil,Madness,Strength" s="Catastrophe,Fear,Ferocity,Nightmare,Sahkil" w="Falchion" />
 <FaithInfo pan="sahkil" aoc="Catastrophic decline, detrimental complacency, monsters" />
-<h2 id="faith-charg-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Meditate on the hunting habits of a dangerous animal. The duration of your conjuration spells and spell-like abilities increases by 2 rounds.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 133</Link><br/><Link to="/family/sahkil">Sahkil</Link> tormentors hold dominion over mortal fears and suffering. All are chaotic evil and range in power from CR 21 to CR 25. Their boons are less complex than those of other demigods, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/touch_of_idiocy">touch of idiocy</Link></li>
-<li><Link to="/feat/extended">extended</Link> <Link to="/spell/sands_of_time">sands of time</Link></li>
-<li><Link to="/spell/summon_monster_vi">summon monster VI</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-charg-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-charg-traits">Traits</h3>
@@ -1460,37 +1053,12 @@ const _charg = {hasJL:true,title: "Charg", jsx: <><div className="jumpList" id="
 <h2 id="faith-charg-description" data-hash-target>Description</h2>
 <p>The Typhon Wheel is a conglomeration of swirling heads, organs, and limbs both humanoid and monstrous.</p>
 </>};
-const _charon = {hasJL:true,title: "Charon", jsx: <><div className="jumpList" id="faith-charon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-charon-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-charon-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-charon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Charon</div><div className="sub">The Boatman</div></div>
+const _charon = {hasJL:true,title: "Charon", jsx: <><div className="jumpList" id="faith-charon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-charon-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-charon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Charon</div><div className="sub">The Boatman</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Charon" m="Charon" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Knowledge,Water" s="Daemon,Ice,Memory,Undead" w="Quarterstaff" />
 <FaithInfo pan="horsemen" aoc="Death" symbol="Skull with coins on eyes" animal="Horse, raven" color="Pale green" />
-<h2 id="faith-charon-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Meditate upon your infirmities and the slow, inevitable progression of physical and mental decay inherent to the ravages of time. Mimic this progression by immersing yourself or a victim in icy water until nearly unconscious, or by consuming alcohol or drugs that dull memory and mental faculties. Gain a +4 profane bonus on saving throws against necromancy and negative energy effects.</p>
-<h3 id="faith-charon-boons-evangelist">Boons: Evangelist</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 36</Link></p>
-<ol>
-<li><strong>Death's Blessing (Sp)</strong> <Link to="/spell/memory_lapse">memory lapse</Link> 3/day, <Link to="/spell/catatonia">catatonia</Link> 2/day, or <Link to="/spell/create_soul_gem">create soul gem</Link> 1/day</li>
-<li><strong>Soul Crush (Su)</strong> As a standard action, you can crush a soul gem (such as one you create via <em>create soul gem</em> or one created by a <Link to="/monster/cacodaemon">cacodaemon</Link>) to gain <Link to="/umr/fast_healing">fast healing</Link> 15 for a number of rounds equal to your Hit Dice. This action condemns the crushed soul to Abaddon; resurrecting this victim requires a successful DC 28 caster level check.</li>
-<li><strong>Death's Clutches (Sp)</strong> You can use <Link to="/spell/soul_bind">soul bind</Link> as a spell-like ability once per day.</li>
-</ol>
-<h3 id="faith-charon-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 36</Link></p>
-<ol>
-<li><strong>Death's Grace (Sp)</strong> <Link to="/spell/ray_of_enfeeblement">ray of enfeeblement</Link> 3/day, <Link to="/spell/death_knell">death knell</Link> 2/day, or <Link to="/spell/sands_of_time">sands of time</Link> 1/day</li>
-<li><strong>Hunger of the Styx (Su)</strong> By channeling the memory-sapping ability of the River Styx, you can stun foes with a sudden but temporary loss of all memory. You can use this ability three times per day, activating it as a swift action when you strike a foe in combat with a melee weapon. The creature struck is <Link to="/misc/stunned">stunned</Link> for 1 round and then <Link to="/misc/staggered">staggered</Link> for an additional 1d4+1 rounds if it fails a Will save (DC = 10 + half your Hit Dice + your Charisma modifier). On a successful save, the creature is instead staggered for 1 round. This is a mind-affecting effect.</li>
-<li><strong>Grasp of the Styx (Sp)</strong> Once per day as a standard action, you can call upon the waters of the Styx to bubble up and manifest as an immense, skeletal talon of mud and black water. This effect duplicates the effects of <Link to="/spell/grasping_hand">grasping hand</Link>, except any creature that is grappled by the hand must also succeed at a Fortitude save against the spell or gain 1 <Link to="/rule/negative_level">negative level</Link>.</li>
-</ol>
-<h3 id="faith-charon-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 36</Link></p>
-<ol>
-<li><strong>Death's Crusader (Sp)</strong> <Link to="/spell/mount">mount</Link> 3/day, <Link to="/spell/wartrain_mount">wartrain mount</Link> 2/day, or <Link to="/spell/phantom_steed">phantom steed</Link> 1/day</li>
-<li><strong>On a Pale Horse (Su)</strong> You gain the ability to invoke the power of the Pale Horse. As a swift action, you cause a flickering image of the Pale Horse to appear in a 10-foot square adjacent to you. It then moves up to 120 feet as you mentally direct its movement (doing so is a move action that requires concentration). The image of the Pale Horse ignores <Link to="/rule/difficult_terrain">difficult terrain</Link> and can walk over water or other surfaces that would normally not bear a creature's weight, but it cannot fly. Any creature whose space the image of the Pale Horse passes through must succeed at a Fortitude save or take a -6 penalty to Strength, Dexterity, and Constitution, as if it had suddenly <Link to="/rule/age">aged</Link> to become venerable. Creatures (like dragons) that normally gain benefits from aging do not gain any benefits, and they instead take the ability score penalties described above. These penalties do not stack with themselves or with existing penalties from aging. A creature can resist the effects of the Pale Horse with a successful Fortitude save (DC = 10 + half your Hit Dice + your Charisma modifier). A creature can be affected by the Pale Horse only once per round, regardless of how many times the Pale Horse moves through its space. This is an aging curse effect.</li>
-<li><strong>Death's Call (Sp)</strong> Once per day, you can call upon Charon's power to wither your enemies into dust. This ability functions as <Link to="/spell/wail_of_the_banshee">wail of the banshee</Link>, except it lacks a sonic component.</li>
-</ol>
-</blockquote>
 <h2 id="faith-charon-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-charon-archetypes">Archetypes</h3>
@@ -1540,42 +1108,21 @@ const _chaugnar_faugn = {hasJL:true,title: "Chaugnar Faugn", jsx: <><div classNa
 <p>Chaugnar Faugn's faithful adopt the Great Old One's patience. They are violent and eager for blood, yet they wait generations before acting on plans for vengeance or raids. Many times, the cultists' enemies have believed them to have been exterminated after a brutal conflict, but each and every time, this was a misconception. The worshipers of the Horror from the Hills were merely content to wait for a proper chance at revenge. In those rare occasions when Chaugnar Faugn does wake, though, worship does nothing to deter his hunger; he feeds on zealots and unbelievers with equal disdain.</p>
 <p>Chaugnar Faugn is vaguely humanoid in form, yet his head is that of a distorted, nightmarish elephant with vast veined ears, enormous curved tusks, and a trunk that ends in a large disk through which he drains the blood of those who draw too near.</p>
 </>};
-const _chavazvug = {hasJL:true,title: "Chavazvug", jsx: <><div className="jumpList" id="faith-chavazvug-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chavazvug-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-chavazvug-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chavazvug</div><div className="sub">The Crawling Inferno</div></div>
+const _chavazvug = {hasJL:true,title: "Chavazvug", jsx: <><div className="jumpList" id="faith-chavazvug-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chavazvug-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chavazvug</div><div className="sub">The Crawling Inferno</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Chavazvug" m="Chavazvug" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Fire,Repose" s="Ash,Entropy,Smoke,Souls" w="Heavy flail" />
 <FaithInfo pan="qlip" aoc="Fiery consumption, monstrous recursion" symbol="Burning tentacled rune" animal="None" color="Orange" />
-<h2 id="faith-chavazvug-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Torture a living creature with red-hot brands or small fires, and meditate on the cries of pain and scent of scorched flesh. Gain a +4 profane bonus on saving throws against fire-based effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 129</Link><br/>Qlippoth lords are always chaotic evil and range in power from CR 21 to CR 25. It's quite likely that more powerful creatures akin to demigods in stature may still exist in the deepest parts of the Abyss, but such qlippoth demigods remain theoretical for now, and they do not maintain active cults on mortal worlds. The boons qlippoth lords grant are less complex than those granted by fiendish demigods, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/scorching_ray">scorching ray</Link></li>
-<li><Link to="/spell/pyrotechnic_eruption">pyrotechnic eruption</Link></li>
-<li><Link to="/spell/contagious_flame">contagious flame</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-chavazvug-description" data-hash-target>Description</h2>
 <p>Chavazvug appears as a towering tangle of fire-drooling digestive organs that stumbles and crawls on impossibly long, thin legs. He is unusual among the qlippoth in that his hatred is not of mortal life but of demonic life. He often invades demonic realms with armies of minions to wage war, content in the knowledge that if slain, he can grow a new body from one of thousands of boiling lakes of bile in his hidden lair.</p>
 </>};
-const _chimon = {hasJL:true,title: "Chimon", jsx: <><div className="jumpList" id="faith-chimon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chimon-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-chimon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chimon</div><div className="sub">Hunter of Blood</div></div>
+const _chimon = {hasJL:true,title: "Chimon", jsx: <><div className="jumpList" id="faith-chimon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chimon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chimon</div><div className="sub">Hunter of Blood</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Floater format="faithhead" w="Chimon" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Artifice,Evil,Travel,Trickery" s="Deception,Exploration,Toil" w="Longbow" />
 <FaithInfo pan="oni" aoc="Ambushes, hunting, traps" />
-<h2 id="faith-chimon-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Draft plans for a complex ambush or trap using blood as ink. Gain a +2 profane bonus on Initiative checks.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 127</Link><br/>The most powerful <Link to="/family/oni">oni</Link>, the oni daimyo, hold their domains in isolated regions of the Material Plane. While they have transcended their lesser incarnations to become something close to demigods in stature, they do not flaunt their power and prefer to dwell in remote corners of the massive land of Tian Xia.</p>
-<p>Oni daimyo are always evil in alignment but can be chaotic, lawful, or neutral. They range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by fiendish demigods, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/find_traps">find traps</Link></li>
-<li><Link to="/spell/greater_invisibility">greater invisibility</Link></li>
-<li><Link to="/spell/blade_barrier">blade barrier</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-chimon-description" data-hash-target>Description</h2>
 <p>The Hunter of Blood is a cunning stalker of prey, master of ambushes, and skilled trapper. He stalks the vast expanse of the Forest of Spirits, appearing as a flensed <Link to="/monster/ogre_mage">ogre mage</Link> whose arrow-perforated body constantly weeps blood.</p>
 </>};
@@ -1625,23 +1172,12 @@ const _chinostes_good_aspect = {hasJL:true,title: "Chinostes (Good Aspect)", jsx
 <p>Chinostes perished while hunting a nocturnal beast that he identified too late as a <Link to="/template/vampire">vampire</Link>, and shepherds found and returned his bloodless body to his temple a day later. That night, the hero-god awoke, granted new life and fresh hunger. He killed several of his followers and fled with more in tow. Ever since, Chinostes (male mythic vampire swashbuckler 12) has haunted Reanpharos, occasionally preying on people while also defending his city from more brazen threats. Preferring the rare disappearance or murder to anything worse that might fill the vacuum, the populace has largely accepted this situation.</p>
 <p>Despite his transformation, Chinostes continues to grant spells to both the good-aligned followers of his old teachings as well as the evil disciples of his new religion. His evil followers embrace the dark tragedy of his transformation and see this as a just sacrifice to safeguard all they hold dear. His good-aligned priests insist that Chinostes still struggles against vampirism. To them, the greatest service they can perform to their hero-god is to kill him, and each acolyte trains for this eventuality.</p>
 </>};
-const _chucaro = {hasJL:true,title: "Chucaro", jsx: <><div className="jumpList" id="faith-chucaro-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chucaro-celestial-obedience">Celestial Obedience</InnerLink></li><li><InnerLink toTop to="faith-chucaro-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-chucaro-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chucaro</div><div className="sub">Maiden of Haze and Whimsy</div></div>
+const _chucaro = {hasJL:true,title: "Chucaro", jsx: <><div className="jumpList" id="faith-chucaro-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chucaro-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-chucaro-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chucaro</div><div className="sub">Maiden of Haze and Whimsy</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Chucaro" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Good,Madness,Magic" s="Azata (Chaos),Azata (Good),Insanity,Revelry,Whimsy" w="Morningstar" />
 <FaithInfo pan="empyreal" aoc="Dreams, hallucinations, mists" symbol="Eye with rainbow iris" animal="Bird of paradise" color="White" />
-<h2 id="faith-chucaro-celestial-obedience" data-hash-target><Link to="/feat/celestial_obedience">Celestial Obedience</Link></h2>
-<blockquote>
-<p>Drape yourself in gauze and eat hallucinogenic mushrooms or fungi while meditating on the teachings of Chucaro. Gain a +4 sacred bonus on saving throws against poison.</p>
-<h3 id="faith-chucaro-mystery-cultist">Mystery Cultist</h3>
-<p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 10</Link></p>
-<ol>
-<li><strong>Kaleidoscopic Images (Sp)</strong> <Link to="/spell/color_spray">color spray</Link> 3/day, <Link to="/spell/hypnotic_pattern">hypnotic pattern</Link> 2/day, or <Link to="/spell/gaseous_form">gaseous form</Link> 1/day</li>
-<li><strong>Wispy Form (Su)</strong> Your body becomes misty when you are under attack, diluting the damage of edged weapons. Though outwardly you appear the same, you gain DR 5/bludgeoning.</li>
-<li><strong>Terrible Reverie (Sp)</strong> You can cast <Link to="/spell/weird">weird</Link> once per day.</li>
-</ol>
-</blockquote>
 <h2 id="faith-chucaro-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-chucaro-feats">Feats</h3>
@@ -1659,43 +1195,21 @@ const _chucaro = {hasJL:true,title: "Chucaro", jsx: <><div className="jumpList" 
 <p>The Maiden of Haze and Whimsy brings comfort to those afflicted with mad delusions. She soothes their fevers and helps them make sense of the strange images that plague their minds. To her dedicated followers she brings bright, lucid dreams every night. She frowns on those who use harsh drugs to induce visions at the cost of their physical health; Chucaro's agents strive to bring such broken individuals back to health and teach them to draw phantasmagoria from within rather than through the use of external implements.</p>
 <p>Chucaro can often be found in a delicate house of iridescent pearl in the silver-gray lowlands of Elysium.</p>
 </>};
-const _chugarra = {hasJL:true,title: "Chugarra", jsx: <><div className="jumpList" id="faith-chugarra-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chugarra-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-chugarra-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chugarra</div><div className="sub">The Guru of Butchers</div></div>
+const _chugarra = {hasJL:true,title: "Chugarra", jsx: <><div className="jumpList" id="faith-chugarra-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chugarra-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chugarra</div><div className="sub">The Guru of Butchers</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Floater format="faithhead" w="Chugarra" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,War" s="Blood,Fear,Murder,Undead" w="Handaxe" />
 <FaithInfo pan="asura" aoc="Blood, butchers, leather" />
-<h2 id="faith-chugarra-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Either butcher an animal or work on the crafting of a leather garment. Gain immunity to bleed effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 111</Link><br/>Over time, the mightiest of the asuras complete enough cycles of reincarnation and build upon the atrocities committed over multiple lives to incarnate into the most powerful of their kind: the asura ranas.</p>
-<p>Asura ranas are lawful evil demigods that range in power from CR 26 to CR 30. Each asura rana detailed below is given an obedience, but the boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable once per day each.</p>
-<ol>
-<li><Link to="/spell/blood_biography">blood biography</Link></li>
-<li><Link to="/spell/finger_of_death">finger of death</Link></li>
-<li><Link to="/feat/quickened">quickened</Link> <Link to="/spell/slough">slough</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-chugarra-description" data-hash-target>Description</h2>
 <p>Chugarra appears as a skinless, obese butcher who wears a bloodstained leather apron and carries a cleaver-like axe in each hand. Those who fall to his axes find portions of their flesh temporarily added to his body.</p>
 </>};
-const _chupurvagasti = {hasJL:true,title: "Chupurvagasti", jsx: <><div className="jumpList" id="faith-chupurvagasti-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chupurvagasti-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-chupurvagasti-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chupurvagasti</div><div className="sub">The Lady of Poison Mist</div></div>
+const _chupurvagasti = {hasJL:true,title: "Chupurvagasti", jsx: <><div className="jumpList" id="faith-chupurvagasti-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-chupurvagasti-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Chupurvagasti</div><div className="sub">The Lady of Poison Mist</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Floater format="faithhead" w="Chupurvagasti" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Air,Evil,Law,Trickery" s="Cloud,Deception,Fear,Wind" w="Handaxe" />
 <FaithInfo pan="asura" aoc="Mist, poison, veils" />
-<h2 id="faith-chupurvagasti-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Meditate while wearing a veil soaked in acrid, toxic chemicals that induce minor rashes. Gain a +4 profane bonus on saving throws against poison effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 111</Link><br/>Over time, the mightiest of the asuras complete enough cycles of reincarnation and build upon the atrocities committed over multiple lives to incarnate into the most powerful of their kind: the asura ranas.</p>
-<p>Asura ranas are lawful evil demigods that range in power from CR 26 to CR 30. Each asura rana detailed below is given an obedience, but the boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable once per day each.</p>
-<ol>
-<li><Link to="/spell/displacement">displacement</Link></li>
-<li><Link to="/feat/quickened">quickened</Link> <Link to="/spell/stinking_cloud">stinking cloud</Link></li>
-<li>quickened <Link to="/spell/cloudkill">cloudkill</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-chupurvagasti-description" data-hash-target>Description</h2>
 <p>The Lady of Poison Mist brings a cloying miasma of lung-scarring toxic fumes wherever she travels. She is said to have been born from a spurned deity's wrath that resulted in an entire world being shrouded in a poison cloud.</p>
 </>};
@@ -1708,22 +1222,12 @@ const _cihua_couatl = {hasJL:true,title: "Cihua Couatl", jsx: <><div className="
 <h2 id="faith-cihua_couatl-description" data-hash-target>Description</h2>
 <p>Cihua Couatl, a dual being of two individual couatls joined in their divinity, are the patron god of those who defend others in the name of righteous causes. Cihua Couatl take the form of a <Link to="/monster/chicome_couatl">chicome couatl</Link> and a <Link to="/monster/tletli_couatl">tletli couatl</Link> that share one body. Each has a distinct head and tail, but the two share a pair of arms, one holding a shortspear and the other holding a shield. These items represent the combative and protective aspects of the god. Cihua Couatl teach that conflict is an inevitability, and that one must be ready to defend those who cannot defend themselves. This can take the form of teaching kindness, to encourage helping those in need, or taking arms against those who would cause harm to innocents. They encourage quick and decisive action in combat, and their warrior priests are masters of strategy and tactics. This prowess allows Cihua Couatl's followers to efficiently bring an end to combat while limiting the number of injuries and fatalities on both sides of a conflict. Outside of combat, Cihua Couatl teach that to care for one's self and others only makes everyone stronger. They also serve as a patron god of midwives, encouraging their followers to learn how to care for children. The two couatls are of fluid gender and constantly shift between roles as attacker and defender, symbolizing Cihua Couatl's message that anyone can care for others and rise to defend them when needed. Their common servitors are healers, warriors, and all types of couatls.</p>
 </>};
-const _circiatto = {hasJL:true,title: "Circiatto", jsx: <><div className="jumpList" id="faith-circiatto-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-circiatto-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-circiatto-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-circiatto-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Circiatto</div><div className="sub">The Glutton Slaver</div></div>
+const _circiatto = {hasJL:true,title: "Circiatto", jsx: <><div className="jumpList" id="faith-circiatto-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-circiatto-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-circiatto-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Circiatto</div><div className="sub">The Glutton Slaver</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Circiatto" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,Magic" s="Devil (Evil),Devil (Law),Fear,Slavery,Undead" w="Warhammer" />
 <FaithInfo pan="malebranche" aoc="Gluttony, greed, undead" symbol="Rotten food on gold platter" animal="Boar" color="Gold, silver" />
-<h2 id="faith-circiatto-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Consume rotten or spoiled food, then vomit it up where as many people as possible will find it. Gain a +4 profane bonus on saving throws against disease.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 123</Link><br/>Malebranche are horned devils transformed so as to conquer a mortal world in Hell's name. Many malebranche exist in Hell's ranks, and they occupy a tier of power just below infernal dukes. All malebranche are lawful evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/command_undead">command undead</Link></li>
-<li><Link to="/spell/animate_dead">animate dead</Link></li>
-<li><Link to="/spell/create_undead">create undead</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-circiatto-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-circiatto-feats">Feats</h3>
@@ -1734,23 +1238,12 @@ const _circiatto = {hasJL:true,title: "Circiatto", jsx: <><div className="jumpLi
 <h2 id="faith-circiatto-description" data-hash-target>Description</h2>
 <p>Circiatto is an exceptionally gluttonous and ruthless fiend who consumes all enemies who stand in his way. Worse, the Glutton Slaver then vomits them back up as undead servants.</p>
 </>};
-const _cixyron = {hasJL:true,title: "Cixyron", jsx: <><div className="jumpList" id="faith-cixyron-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cixyron-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-cixyron-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cixyron-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cixyron</div><div className="sub">The Furious Thunder</div></div>
+const _cixyron = {hasJL:true,title: "Cixyron", jsx: <><div className="jumpList" id="faith-cixyron-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cixyron-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cixyron-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cixyron</div><div className="sub">The Furious Thunder</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Cixyron" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Artifice,Earth,Evil,Knowledge" s="Construct,Daemon,Metal,Toil" w="Musket" />
 <FaithInfo pan="daemon" aoc="Electricity, gunpowder, poisonous metals" symbol="Explosion of electricity" animal="Ant" color="Red, yellow" />
-<h2 id="faith-cixyron-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Pray atop a hill at night, preferably during a thunderstorm. Gain a +4 profane bonus on saving throws against lightning effects.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 115</Link><br/>Abaddon's unique <Link to="/family/daemon">daemons</Link> take on a host of titles, customized to their methods and vanity. These harbingers enjoy sweeping influence among daemons as favored advisors, and they work to cultivate their own cults on Abaddon and beyond.</p>
-<p>Daemon harbingers are neutral evil demigods that range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by the Horsemen themselves, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/thunder_fire">thunder fire</Link></li>
-<li><Link to="/spell/ball_lightning">ball lightning</Link></li>
-<li><Link to="/spell/chain_lightning">chain lightning</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-cixyron-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-cixyron-archetypes">Archetypes</h3>
@@ -1761,43 +1254,21 @@ const _cixyron = {hasJL:true,title: "Cixyron", jsx: <><div className="jumpList" 
 <h2 id="faith-cixyron-description" data-hash-target>Description</h2>
 <p>Cixyron, the Furious Thunder, appears as a metallic, raven-headed skeleton crackling with electrical discharge.</p>
 </>};
-const _corosbel = {hasJL:true,title: "Corosbel", jsx: <><div className="jumpList" id="faith-corosbel-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-corosbel-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-corosbel-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Corosbel</div><div className="sub">The Silent Saint</div></div>
+const _corosbel = {hasJL:true,title: "Corosbel", jsx: <><div className="jumpList" id="faith-corosbel-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-corosbel-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Corosbel</div><div className="sub">The Silent Saint</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Corosbel" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Repose,Trickery" s="Daemon,Deception,Murder,Souls" w="Dagger" />
 <FaithInfo pan="daemon" aoc="Failed martyrdom, false worship, ritual death" symbol="Hand with broken fingers" animal="Calf" color="Red, white" />
-<h2 id="faith-corosbel-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Offer a sacrifice to a dead or non-existent god in the temple of a nonevil deity. Gain a +4 profane bonus on saving throws against divine spells.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 115</Link><br/>Abaddon's unique <Link to="/family/daemon">daemons</Link> take on a host of titles, customized to their methods and vanity. These harbingers enjoy sweeping influence among daemons as favored advisors, and they work to cultivate their own cults on Abaddon and beyond.</p>
-<p>Daemon harbingers are neutral evil demigods that range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by the Horsemen themselves, manifesting as spell-like abilities usable twice per day each.</p>
-<ol>
-<li><Link to="/spell/death_knell">death knell</Link></li>
-<li><Link to="/spell/phantasmal_killer">phantasmal killer</Link></li>
-<li><Link to="/spell/mass_suggestion">mass suggestion</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-corosbel-description" data-hash-target>Description</h2>
 <p>Corosbel, the Silent Saint, rules over a realm of debased temples. He takes the form of an athletic, six-armed man.</p>
 </>};
-const _count_ranalc = {hasJL:true,title: "Count Ranalc", jsx: <><div className="jumpList" id="faith-count_ranalc-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-count_ranalc-fey-obedience">Fey Obedience</InnerLink></li><li><InnerLink toTop to="faith-count_ranalc-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-count_ranalc-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Count Ranalc</div><div className="sub">The Traitor</div></div>
+const _count_ranalc = {hasJL:true,title: "Count Ranalc", jsx: <><div className="jumpList" id="faith-count_ranalc-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-count_ranalc-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-count_ranalc-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Count Ranalc</div><div className="sub">The Traitor</div></div>
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 18</Link></p>
 <Floater format="faithhead" w="Count Ranalc~Count%20Ranalc" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Darkness,Nobility,Travel" s="Exploration,Loss,Martyr,Night" w="Rapier" />
 <FaithInfo pan="eldest" aoc="Betrayal, exiles, shadows" symbol="Eye with crescent moon pupil, usually crying a single black tear" animal="Bat" color="Black, gray" />
-<h2 id="faith-count_ranalc-fey-obedience" data-hash-target><Link to="/feat/fey_obedience">Fey Obedience</Link></h2>
-<blockquote>
-<p>Find or create an area of shadow. While sitting within it, whisper the name of someone you intend to betray or who has betrayed you, and what you wish to do to them. You gain a +4 sacred bonus to AC against attacks whenever you are denied your Dexterity bonus (such as in a surprise round or when paralyzed).</p>
-<h3 id="faith-count_ranalc-feysworn">Feysworn</h3>
-<p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 18</Link></p>
-<ol>
-<li><strong>Dark Seeds (Sp)</strong> <Link to="/spell/shadow_weapon">shadow weapon</Link> 3/day, <Link to="/spell/death_knell">death knell</Link> 2/day, or <Link to="/spell/deeper_darkness">deeper darkness</Link> 1/day</li>
-<li><strong>Shadow Travel (Sp)</strong> You are one with the shadows, using magic to move easily through the daylight world. You gain the ability to cast <Link to="/spell/shadow_step">shadow step</Link> three times per day, as well as <Link to="/spell/shadow_walk">shadow walk</Link> one per day.</li>
-<li><strong>Shadow Army (Sp)</strong> Once per day, you can cast <Link to="/spell/shades">shades</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-count_ranalc-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-count_ranalc-archetypes">Archetypes</h3>
@@ -1819,23 +1290,12 @@ const _count_ranalc = {hasJL:true,title: "Count Ranalc", jsx: <><div className="
 <p>The creature known as Ranalc - or more often Count Ranalc, for reasons long lost to history - first rose to power in the early days of the multiverse as a physical embodiment of primal darkness and the chaos of creation. Tall and gaunt, constantly wrapped in inky shadow, he was always difficult for the other fey lords to work with, his arrogance born from both power and the knowledge that, in the end, his domain of darkness would consume all things. Still, the other Eldest respected his strength and the necessity of chaos in fueling the fires of existence, which makes it all the more surprising that they eventually banded together to exile him from the plane entirely.</p>
 <p>What Ranalc did to rouse the ire - or self-preservation - of the other Eldest remains one of the First World's greatest mysteries, but it was at that point, millennia ago, that he was first given the appellation "the Traitor." Cast out onto the Shadow Plane, Ranalc shocked the others by refusing to be beaten, instead creating a stronghold within the darkness and embracing his new role as lord of exiles and betrayal. From his darkened realm, he continued to grant power to his followers and influence both the First World and Material Plane.</p>
 </>};
-const _crocell = {hasJL:true,title: "Crocell", jsx: <><div className="jumpList" id="faith-crocell-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-crocell-fiendish-obedience">Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-crocell-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-crocell-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Crocell</div><div className="sub">The Soothing Sin</div></div>
+const _crocell = {hasJL:true,title: "Crocell", jsx: <><div className="jumpList" id="faith-crocell-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-crocell-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-crocell-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Crocell</div><div className="sub">The Soothing Sin</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Crocell" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Knowledge,Law,Water" s="Devil (Evil),Devil (Law),Memory,Oceans,Rivers" w="Glaive" />
 <FaithInfo pan="dukes" aoc="Hidden waters, illusion, language" symbol="Dark whirlpool" animal="Octopus" color="Dark blue, red" />
-<h2 id="faith-crocell-fiendish-obedience" data-hash-target><Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h2>
-<blockquote>
-<p>Dissect a rat or another vermin, and carve the patterns you see in its bared viscera. Gain a +4 profane bonus on saving throws against illusions.</p>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 118</Link><br/>The Lords of Hell, the Dukes of Perdition, and the Princes of Damnation are all names for the infamous nobility of the Pit: the elite caste of devilkind known as the infernal dukes.</p>
-<p>All infernal dukes are lawful evil and range in power from CR 26 to CR 27. The boons they grant are less complex than those granted by archdevils, manifesting as spell-like abilities usable once per day each.</p>
-<ol>
-<li><Link to="/spell/major_image">major image</Link></li>
-<li><Link to="/spell/prismatic_spray">prismatic spray</Link></li>
-<li><Link to="/spell/world_wave">world wave</Link></li>
-</ol>
-</blockquote>
 <h2 id="faith-crocell-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-crocell-feats">Feats</h3>
@@ -1872,45 +1332,12 @@ const _cthulhu = {hasJL:true,title: "Cthulhu", jsx: <><div className="jumpList" 
 <p>Cthulhu's cults are secretive, based in remote swamplands, dense forests, and sprawling sewers under the world's greatest cities. They know that one day the stars shall align and their master's city will rise again above the waves on that distant, doomed planet, at which point it is merely a matter of time before they are rewarded with the arrival of their terrible deity upon Golarion as he wipes entire worlds clean in preparation for the return of all of the Outer Gods.</p>
 <p>Cthulhu is a massive creature, roughly humanoid in shape but hideously inhuman in many regards, with an octopoid face, immense wings, and foul protoplasmic flesh that writhes in ways no flesh should. While imprisoned, his mad thoughts can touch only a dreaming few, but once awake, his alien mind will spread like a virus of insanity through all thinking souls.</p>
 </>};
-const _cyth_vsug = {hasJL:true,title: "Cyth-V'sug", jsx: <><div className="jumpList" id="faith-cyth_vsug-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cyth_vsug-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-cyth_vsug-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cyth_vsug-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cyth-V'sug</div><div className="sub">Prince of the Blasted Heath</div></div>
+const _cyth_vsug = {hasJL:true,title: "Cyth-V'sug", jsx: <><div className="jumpList" id="faith-cyth_vsug-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cyth_vsug-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-cyth_vsug-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cyth-V'sug</div><div className="sub">Prince of the Blasted Heath</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_119_prisoners_of_the_blight">Pathfinder #119: Prisoners of the Blight pg. 71</Link></p>
 <Floater format="faithhead" w="Cyth-V'sug" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Earth,Evil,Plant" s="Caves,Decay,Demon (Chaos),Demon (Evil),Growth" w="Scimitar" />
 <FaithInfo pan="demon" aoc="Disease, fungus, parasites" symbol="Moldy spiraling tentacle" animal="Centipede" color="Green, yellow" />
-<h2 id="faith-cyth_vsug-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
-<blockquote>
-<p>Eat moldering flesh rife with parasitic worms and drink putrid alcohol distilled from strange fungi during a 1-hour feast. You gain a +4 profane bonus on saving throws against diseases and effects that cause the nauseated condition.</p>
-</blockquote>
-<h3 id="faith-cyth_vsug-boons-demonic-obedience">Boons: <Link to="/feat/demonic_obedience">Demonic Obedience</Link></h3>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 13</Link></p>
-<ol>
-<li><strong>Sickness Within (Sp)</strong> <Link to="/spell/ray_of_enfeeblement">ray of enfeeblement</Link> 3/day, <Link to="/spell/warp_wood">warp wood</Link> 2/day, or <Link to="/spell/contagion">contagion</Link> 1/day</li>
-<li><strong>Parasitic Link (Su)</strong> Once per day with a successful touch attack, you can infest a living creature with tiny worms and gnawing mites unless the target makes a Fortitude save (DC 10 + 1/2 your HD + your Constitution modifier). These parasites retain an unholy link to you, draining that creature's energy and transferring it to you. This infestation persists for 10 rounds, during which you act as if <Link to="/spell/haste">hasted</Link> and the infested victim is <Link to="/misc/staggered">staggered</Link>. As a swift action, you can quicken the parasitic infestation - this reduces the remaining duration by 1 round, but causes the parasites to chew and feed at an accelerated rate, dealing 1d2 points of <Link to="/rule/constitution_damage">Constitution damage</Link> to the target. You can only maintain a parasitic link with one creature at a time. These parasites count as a disease effect.</li>
-<li><strong>Fungal Ruin (Sp)</strong> Once per day, you may target a creature with a <Link to="/spell/destruction">destruction</Link> spell. A creature slain by this effect crumbles into a mound of <Link to="/monster/vegepygmy">russet mold</Link> that immediately releases a cloud of spores in a 20-foot-radius burst. This ability functions as a 9th-level spell.</li>
-</ol>
-</blockquote>
-<h3 id="faith-cyth_vsug-boons-fiendish-obedience">Boons: <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link></h3>
-<blockquote>
-<h4 id="faith-cyth_vsug-boons-evangelist">Boons: Evangelist</h4>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 38</Link></p>
-<ol>
-<li><strong>Contamination (Sp)</strong> <Link to="/spell/ray_of_sickening">ray of sickening</Link> 3/day, <Link to="/spell/pox_pustules">pox pustules</Link> 2/day, or <Link to="/spell/fungal_infestation">fungal infestation</Link> 1/day</li>
-<li><strong>Cloud of Toxicity (Su)</strong> As a standard action, you can exhale a 20-foot cone of a disgusting miasma that exacerbates disease. Each diseased creature in the cone must attempt a Fortitude saving throw (DC = 10 + half your Hit Dice + your Charisma modifier); if it fails, it immediately takes damage as though it had failed its Fortitude saves against all of its diseases, and any remaining onset times for these diseases end. You can use this ability a number of times per day equal to your Charisma modifier.</li>
-<li><strong>Ravaging Harm (Su)</strong> Three times per day with a successful touch attack, you can weaken a living creature's immune system unless the target succeeds at a Fortitude saving throw (DC = 10 + half your Hit Dice + your Charisma modifier). For the next 24 hours, when a creature that failed its save takes ability damage, 1 point of that damage becomes permanent ability drain instead. This is a curse effect, and it can be removed with a <Link to="/spell/remove_curse">remove curse</Link> spell (treat your total Hit Dice as the caster level).</li>
-</ol>
-<h4 id="faith-cyth_vsug-boons-exalted">Boons: Exalted</h4>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 38</Link></p>
-<p>The Exalted boons are exactly the same as the boons granted by Demonic Obedience, above.</p>
-<h4 id="faith-cyth_vsug-boons-sentinel">Boons: Sentinel</h4>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 38</Link></p>
-<ol>
-<li><strong>Deadly Nature (Sp)</strong> <Link to="/spell/thorn_javelin">thorn javelin</Link> 3/day, <Link to="/spell/sickening_entanglement">sickening entanglement</Link> 2/day, or <Link to="/spell/command_plants">command plants</Link> 1/day</li>
-<li><strong>Vicious Thorns (Su)</strong> As a standard action, you can cause the ground in a 5-foot-radius burst centered on you to sprout twisting, thorny vines. Creatures moving through the area must travel at half speed or take <Link to="/rule/bleed">bleed</Link> damage equal to half your character level; if you activate this ability in an area with numerous plants (grass, trees, weeds, etc.), the area also becomes <Link to="/rule/difficult_terrain">difficult terrain</Link>. These effects last for 1 minute, after which the vines crumble to dust. Creatures able to move through natural undergrowth unhindered ignore the effects of this ability. You can use this ability a number of times per day equal to 3 + your Charisma modifier.</li>
-<li><strong>Shambling Form (Su)</strong> Once per day as a move action, you can assume the form of a Huge <Link to="/monster/shambling_mound">shambling mound</Link>. You gain a +8 size bonus to Strength, a -2 penalty to Dexterity, a +4 size bonus to Constitution, and a +6 natural armor bonus. You gain a <Link to="/umr/constrict">constrict</Link> special attack and two slam attacks that each deal 2d8 points of damage plus your Strength modifier and have the grab special attack. You gain darkvision (60 feet) and resistance 20 to electricity and fire. In addition, if you are struck with an attack that deals an amount of electricity damage that is less than your resistance, you gain <Link to="/rule/temporary_hit_points">temporary hit points</Link> equal to your level. You lose these temporary hit points after 1 hour. You return to your true form after 10 minutes or when you take a free action to dismiss this ability, whichever comes first.</li>
-</ol>
-</blockquote>
 <h2 id="faith-cyth_vsug-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-cyth_vsug-feats">Feats</h3>
