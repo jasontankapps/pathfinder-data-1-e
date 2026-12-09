@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Concordance of Rivals" sourcePage={16} basicObedience={"Spend an hour creating something from the dead. Most worshipers weave jewelry from the hair of the departed, but more macabre faithful may instead use bones, teeth, or flesh. Others may embalm or mummify the corpse."} basicBenefit={"Gain a +2 insight bonus on saving throws against divine magic."} benefitIcons={["def"]} monitor={{simple:{boon1:"**Creator's Whispers (Sp)** ‹spell/crafter's fortune› 3/day, ‹spell/object reading› 2/day, or ‹spell/detect anxieties› 1/day",boon2:"**Evader of Consequence (Sp)** You can cast ‹spell/reincarnate› or ‹spell/mindwipe› once per day. You must select which when you perform the obedience for that day.",boon3:"**Though Only Breath (Ex)** You gain deep insights into crafting a lasting legacy. Select a single Craft, Perform, or Profession skill. You gain a +10 insight bonus on checks to craft permanent materials, such as carving a statue, writing a play, or drafting meaningful legislation. A check result of 40 or higher indicates a piece that will remain in the public consciousness for generations to come. This bonus does not apply to skill checks to earn money."}}} />;
+};
+
+export default Info;

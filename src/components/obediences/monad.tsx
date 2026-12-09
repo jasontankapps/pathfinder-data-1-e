@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Concordance of Rivals" sourcePage={11} basicObedience={"Spend 30 minutes in meditation, clearing your mind of needs and prejudices. Then briefly wander and observe your surroundings, seeking a source of excess, accomplishment, or emptiness. Spend at least 30 minutes counteracting that phenomenon in some way, such as by creating something where nothing exists, providing comfort to a morose stranger, or thinning the excess population of ants in a field."} basicBenefit={"Upon completing this obedience, choose two ‹skill/Knowledge› skills; you gain a +4 sacred or profane bonus on checks with those skills."} benefitIcons={["boost"]} monitor={{simple:{boon1:"**Aeon Arbiter (Sp)** ‹spell/unseen servant› 3/day, ‹spell/spectral hand› 2/day, or ‹spell/gaseous form› 1/day",boon2:"**Immaterial Flesh (Su)** You gain the constant benefits of the ‹magic-enh/moderate fortification› armor special ability. If you already have a similar defensive ability, you increase that ability's chance to negate the additional damage by 10%.",boon3:"**Creative Destruction (Su)** Once per day as a <strong className=\"hl\">standard action</strong>, you can touch two adjacent creatures (including yourself). One takes 150 points of damage (Fortitude half; DC = 10 + half your HD + your Charisma modifier), and the other regains a number of hit points equal to the damage taken by the first target."}}} />;
+};
+
+export default Info;

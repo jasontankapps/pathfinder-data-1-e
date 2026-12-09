@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Chronicle of the Righteous" sourcePage={18} basicObedience={"Lie on a hard, flat surface wearing nothing but a cowl. Concentrate on the feeling of the surface and the air while achieving sexual release without touching yourself."} basicBenefit={"Healing spells you cast heal 1 more point of damage per die."} benefitIcons={["boost"]} celestial={{simple:{boon1:"**Tower's Boons (Sp)** ‹spell/sanctuary› 3/day, ‹spell/eagle's splendor› 2/day, or ‹spell/archon's aura› 1/day",boon2:"**Rite of Passage (Sp)** You gain the power to usher others into a new state of being. Once per day, you can cast ‹spell/greater polymorph› on a willing creature. The duration of this effect is permanent until you or the target dismiss the effect or you use this ability again.",boon3:"**Undo Maturation (Su)** Once per day with a successful touch attack, you can rewind the sands of time for a single creature, causing the target to revert to the previous ‹rule/age« category›, taking all the appropriate penalties to mental ability scores without any of the benefits to physical ability scores. If the target is an adult, it gains the simple ‹template/young› creature template. If the target already has the simple young creature template, it rejuvenates even further, reducing all its ability scores by 2 (to a minimum score of 1) and decreasing its size by an additional step."}}} />;
+};
+
+export default Info;

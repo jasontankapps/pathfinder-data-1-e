@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Chronicle of the Righteous" sourcePage={9} basicObedience={"Perform an anonymous act of charity without speaking to or gazing upon whoever will benefit from your act. If you accidentally see or speak to the person you help, spend an hour blindfolded and praying in silence, then tithe to a temple of the Black Butterfly (or another good god, giving preference to ‹faith/Desna›)."} basicBenefit={"Gain a +4 sacred bonus on saving throws against ‹umr/gaze› and sonic attacks."} benefitIcons={["def"]} celestial={{simple:{boon1:"**Nullity (Sp)** ‹spell/obscuring mist› 3/day, ‹spell/silence› 2/day, or ‹spell/deeper darkness› 1/day",boon2:"**Silent Darkness (Sp)** You can cast ‹feat/quickened› ‹spell/blindness/deafness› once per day, and only a ‹spell/break enchantment›, ‹spell/limited wish›, ‹spell/miracle›, or ‹spell/wish› spell can restore the subject's sight or hearing.",boon3:"**Purblind (Su)** Your form grows shadowed and indistinct. You gain a +6 sacred bonus on Stealth checks. In any condition of illumination other than full daylight, physical attacks against you have a 20% miss chance. If an attacker can see ethereal or invisible creatures, the miss chance is negated. At will, you can manifest a pair of shadowy butterfly wings that allow you to fly with a speed of 60 feet (normal maneuverability)."}}} />;
+};
+
+export default Info;

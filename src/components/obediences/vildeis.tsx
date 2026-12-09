@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Chronicle of the Righteous" sourcePage={27} basicObedience={"Cut a holy design into your flesh or the flesh of a willing participant. Rub ashes into the wound while praying aloud to Vildeis. Bind the wound in red cloth but show the scar to anyone who asks."} basicBenefit={"Gain a +4 sacred bonus on saving throws against effects that damage, drain, or penalize ability scores."} benefitIcons={["def"]} celestial={{simple:{boon1:"**Devotion (Sp)** ‹spell/command› 3/day, ‹spell/paladin's sacrifice› 2/day, or ‹spell/pain strike› 1/day",boon2:"**Imperative (Sp)** Once per day, you can command a creature to carry out some particular task or service. This ability acts as ‹spell/geas/quest›, except it has a casting time of 1 minute and the penalty to ability scores for disobeying the geas/quest is -4 for every 24 hours the target so disobeys, up to a total of -16 (though none of the creature's ability scores can be reduced to less than 1 by this effect).",boon3:"**Martyr's Blood (Su)** You are immune to ‹rule/bleed› effects. Whenever you would be affected by a bleed effect, all enemies within 30 feet gain the bleeding condition instead as though they were the effect's original targets (no save; creatures immune to bleeding are immune to this affect). The Heal DC to stop this supernatural bleeding is 20 rather than 15."}}} />;
+};
+
+export default Info;

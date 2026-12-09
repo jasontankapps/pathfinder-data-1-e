@@ -11,7 +11,7 @@ const Markdown: React.FC<Options> = ({children, ...props}) => {
 	} else {
 		output.components = pfdComponents;
 	}
-	return <><MD rehypePlugins={[rehypeRaw]} {...output}>{children}</MD></>;
+	return <MD rehypePlugins={[rehypeRaw]} {...output}>{children}</MD>;
 };
 
 export default Markdown;

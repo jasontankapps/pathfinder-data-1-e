@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Concordance of Rivals" sourcePage={20} basicObedience={"Spend an hour cleaning and maintaining a crypt, graveyard, or other site dedicated to the dead."} basicBenefit={"Gain a +2 insight bonus on ‹skill/Climb›, ‹skill/Perception›, and ‹skill/Stealth› checks on or within stone structures."} benefitIcons={["boost","def"]} monitor={{simple:{boon1:"**Cryptmaker (Sp)** ‹spell/expeditious excavation› 3/day, ‹spell/consecrate› 2/day, or ‹spell/stone shape› 1/day",boon2:"**Vavaalrav's Sight (Ex)** You gain darkvision with a range of 30 feet or increase the range of your existing darkvision by 30 feet. Three times per day, you can cast ‹spell/comprehend languages› as a spell-like ability, but only to read text and symbols on tombs, gravestones, and other monuments to the dead.",boon3:"**Watchful Stone (Su)** Once per day, you can assume the form of a stone statue, as the ‹spell/statue› spell. Assuming a statue form or reverting to your normal form requires a <strong className=\"hl\">full-round action</strong>. You can maintain this altered form for a number of days equal to your Hit Dice. While in stone form, you do not need to eat, drink, breathe, or sleep, and you remain aware of your surroundings as if you could see and hear normally."}}} />;
+};
+
+export default Info;

@@ -1,0 +1,7 @@
+import Obediences from '../Obediences';
+
+const Info = ({deity}:{deity:string}) => {
+	return <Obediences deity={deity} source="Concordance of Rivals" sourcePage={6} basicObedience={"Assemble a careful list of each activity you will undertake in the day to come and keep a careful accounting of what you fail to accomplish and why. As part of this, select three different specific checks you expect to perform that day, such as \"a ‹skill/Perception› check to find a hidden passage,\" \"a Reflex save to dodge a fireball\" or \"a ‹skill/Heal› check to treat a disease.\""} basicBenefit={"Once during that day, you can gain a +4 insight bonus on one of these three specified checks."} benefitIcons={["boost","def","aid"]} monitor={{simple:{boon1:"**Fruitful Dreams (Sp)** ‹spell/sleep› 3/day, ‹spell/augury› 2/day, or ‹spell/catatonia› 1/day",boon2:"**Childlike Grace (Su)** Once per day as a <strong className=\"hl\">full-round action</strong>, you can revert to a childlike form, which grants you fresh insight and new perspective. This functions as a reduce person spell with a range of personal and a duration of 1 hour per Hit Die. In this form, you gain a +2 insight bonus on Perception and Sense Motive checks and Will saving throws, but you take a -2 penalty on Intelligence-based skill checks and Fortitude saving throws.",boon3:"**Insight into Fate (Sp)** You can cast ‹spell/moment of prescience› 1/day."}}} />;
+};
+
+export default Info;
