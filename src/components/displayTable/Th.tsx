@@ -13,9 +13,8 @@ import {
 	caretUp,
 	ellipse
 } from 'ionicons/icons';
-import Markdown from 'react-markdown';
+import Markdown from '../Markdown';
 import convertLinks from '../convertLinks';
-import components from './Components';
 
 type TriggerSortFunc = (index: number, useNormalSort: boolean, activeRows?: number[] | null, save?: boolean) => void;
 
@@ -52,14 +51,14 @@ const Th: FC<ThProps> = ({index, sorter, sortState = true, children, active, sor
 		return (
 			<div className="cell cell-header ion-activatable sortable" onClick={onClick} style={getStyle(size)}>
 				<IonRippleEffect />
-				<Markdown components={components}>{markdown}</Markdown>
+				<Markdown>{markdown}</Markdown>
 				{active ? <DirectionIcon down={useNormalSort} /> : <IonIcon className="sortNil" icon={ellipse} />}
 			</div>
 		);
 	}
 	return (
 		<div className="cell cell-header" style={getStyle(size)}>
-			<Markdown components={components}>{markdown}</Markdown>
+			<Markdown>{markdown}</Markdown>
 		</div>
 	);
 };

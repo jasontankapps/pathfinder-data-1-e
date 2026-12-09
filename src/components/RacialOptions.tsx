@@ -1,11 +1,11 @@
 import { IonIcon } from "@ionic/react";
 import { ReactNode, FC, Fragment as F, useMemo, ClassAttributes, AnchorHTMLAttributes, useContext } from "react";
-import Markdown, { ExtraProps } from 'react-markdown';
+import { ExtraProps } from 'react-markdown';
+import Markdown from './Markdown'
 import Link from "./Link";
 import InnerLink from "./InnerLink";
 import Duo from "./Duo";
 import {Block, Row, Cell} from "./Block";
-import comp from "./displayTable/Components";
 import { IdContext } from "./contexts";
 
 type Subrace = [string, [number, number][], ReactNode];
@@ -5714,7 +5714,7 @@ const p = (props: MDpProps) => {
 	const { children } = props;
 	return <>{children}</>;
 };
-const components = {...comp, p};
+const components = {p};
 
 
 const getByClass = (input: string): FoundObject => {

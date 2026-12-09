@@ -1,11 +1,10 @@
 import { FC, PropsWithChildren } from 'react';
 import { IonRippleEffect } from '@ionic/react';
 import { useLocation } from 'wouter';
-import Markdown from 'react-markdown';
+import Markdown from '../Markdown';
 import { LinkFormat } from '../../types';
 import { useAppDispatch } from '../../store/hooks';
 import { goTo } from '../../store/historySlice';
-import components from './Components';
 
 interface TdRouterLinkProps {
 	datum: LinkFormat
@@ -36,7 +35,7 @@ const TdRouterLink: FC<PropsWithChildren<TdRouterLinkProps>> = ({ datum, align, 
 		} onClick={
 			() => { navigate(to); dispatch(goTo(to)); }
 		} style={getStyle(size)}>
-			<Markdown components={components}>{text}</Markdown>
+			<Markdown>{text}</Markdown>
 			<IonRippleEffect />
 		</div>
 	);

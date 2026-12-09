@@ -40,11 +40,12 @@
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "react-mark.js": "^9.0.9",
-    "react-markdown": "^9.0.1",
+    "react-markdown": "^10.1.0",
     "react-redux": "^9.2.0",
     "react-virtualized-auto-sizer": "^1.0.24",
     "react-window": "^1.8.10",
     "redux-persist": "^6.0.0",
+    "remark-directive": "^4.0.0",
     "romans": "^3.1.0",
     "uuid": "^11.1.0",
     "wouter": "^3.3.5"
