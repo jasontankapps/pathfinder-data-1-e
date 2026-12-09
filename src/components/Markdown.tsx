@@ -1,5 +1,6 @@
 import MD, {Options} from 'react-markdown';
 import pfdComponents from './markdown/Components';
+import rehypeRaw from 'rehype-raw';
 
 const Markdown: React.FC<Options> = ({children, ...props}) => {
 	const {components} = props;
@@ -10,7 +11,7 @@ const Markdown: React.FC<Options> = ({children, ...props}) => {
 	} else {
 		output.components = pfdComponents;
 	}
-	return <><MD {...output}>{children}</MD></>;
+	return <><MD rehypePlugins={[rehypeRaw]} {...output}>{children}</MD></>;
 };
 
 export default Markdown;
