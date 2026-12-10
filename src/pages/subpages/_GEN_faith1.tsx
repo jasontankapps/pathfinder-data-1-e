@@ -3,15 +3,47 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Obedience_abadar from '../../components/obediences/abadar';
+import Obedience_abraxas from '../../components/obediences/abraxas';
+import Obedience_achaekek from '../../components/obediences/achaekek';
+import Obedience_aesdurath from '../../components/obediences/aesdurath';
+import Obedience_ahriman from '../../components/obediences/ahriman';
+import Obedience_ajids from '../../components/obediences/ajids';
+import Obedience_aksha from '../../components/obediences/aksha';
+import Obedience_akuma from '../../components/obediences/akuma';
+import Obedience_aldinach from '../../components/obediences/aldinach';
+import Obedience_alichino from '../../components/obediences/alichino';
+import Obedience_alocer from '../../components/obediences/alocer';
+import Obedience_alseta from '../../components/obediences/alseta';
+import Obedience_ananshea from '../../components/obediences/ananshea';
+import Obedience_andak from '../../components/obediences/andak';
+import Obedience_andirifkhu from '../../components/obediences/andirifkhu';
+import Obedience_andoletta from '../../components/obediences/andoletta';
+import Obedience_angazhan from '../../components/obediences/angazhan';
+import Obedience_angradd from '../../components/obediences/angradd';
+import Obedience_anogetz from '../../components/obediences/anogetz';
+import Obedience_apollyon from '../../components/obediences/apollyon';
+import Obedience_apsu from '../../components/obediences/apsu';
+import Obedience_arazni from '../../components/obediences/arazni';
+import Obedience_ardad_lili from '../../components/obediences/ardad_lili';
+import Obedience_areshkagal from '../../components/obediences/areshkagal';
+import Obedience_arlachramas from '../../components/obediences/arlachramas';
+import Obedience_aroggus from '../../components/obediences/aroggus';
+import Obedience_arqueros from '../../components/obediences/arqueros';
+import Obedience_arshea from '../../components/obediences/arshea';
+import Obedience_ashava from '../../components/obediences/ashava';
+import Obedience_asmodeus from '../../components/obediences/asmodeus';
 const _not_found = {title: "Unknown", jsx: <><h2 id="faith-not_found-error">Error</h2>
 <p>Unable to find the requested faith.</p>
 </>};
-const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id="faith-abadar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abadar-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-abadar-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-abadar-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-abadar-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-abadar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abadar</div><div className="sub">Master of the First Vault</div></div>
+const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id="faith-abadar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abadar-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-abadar-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-abadar-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-abadar-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-abadar-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-abadar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abadar</div><div className="sub">Master of the First Vault</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 12</Link></p>
 <Floater format="faithhead" w="Abadar" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LN" g="Male" d="Earth,Law,Nobility,Protection,Travel" s="Aristocracy,Defense,Fortifications,Inevitable,Leadership,Legislation (Law),Martyr,Metal,Portal&#42;,Trade" i="Execution,Heresy,Imprisonment,Order,Politics,Recovery,True Death" w="Light crossbow" />
 <FaithInfo pan="core" otherPan={["tian","halfling","godclaw","sandpoint","taldan"]} aoc="Cities, laws, merchants, wealth" realm="Aktun, Axis" ally={["Asmodeus","Erastil","Iomedae","Irori","Shelyn","Torag"]} enemy={["Lamashtu","Norgorber","Rovagug"]} minions={<><Link to="/subtype/archon">archons</Link>, <Link to="/monster/axiomite">axiomites</Link>, <Link to="/subtype/inevitable">inevitables</Link></>} herald={<><Link to="/monster/lawgiver">Lawgiver</Link> (a massive golden golem-like creature)</>} temple="banks, cathedrals, courthouses" days="Market's Door (blessing of the fall marketplace and the year's harvest trade, first day markets receive goods from the fall harvest), Taxfest (annual collection of city taxes followed by public feast with civic leaders, date varies by city)" symbol="Golden key" animal="Monkey" color="Gold, silver" cow="Absalom, Andoran, Brevoy, Cheliax, Katapesh, Mana Wastes, Molthune, Nex, Osirion, Sargava, Taldor, Varisia" nat="Taldan" />
+<h2 id="faith-abadar-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_abadar deity="Abadar" />
 <h2 id="faith-abadar-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
 <blockquote>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>The character gains the ability to cast <Link to="/spell/word_of_recall">word of recall</Link> as a spell-like ability (CL 20th). This version of <em>word of recall</em> can transport the caster across planar boundaries, but it still doesn't function in areas that bar teleportation effects. When a character gains this gift, the GM designates as the spell's sanctuary: a specific temple of Abadar located in a city of at least 1,000 inhabitants.</p>
@@ -167,12 +199,14 @@ const _abhoth = {hasJL:true,title: "Abhoth", jsx: <><div className="jumpList" id
 <p>Abhoth has an otherworldly wisdom and a staggering intellect, yet it does not devote its mind to matters that mortals could comprehend. It's not so much trapped as it is cradled in a cavern lair connected to many worlds. The creatures it constantly spawns that manage to escape its ravenous gluttony and eternal hunger stagger upward through the nighted ways, growing stronger and larger the longer they survive. The greatest find paths through ancient portals in those caves to other worlds, where they may spawn entire societies and races of their own. Abhoth's cultists maintain that all life in the universe was spawned by the Unclean God, and that in our flesh and bones lie traces of its divine excretions.</p>
 <p>Abhoth appears as a vast lake of seething, surging, protoplasmic ooze in which eyes and mouths and limbs and organs constantly form and are consumed. Those creations that drip from its bulk gain sentience of their own, and through them Abhoth can see and explore and infect any world they touch.</p>
 </>};
-const _abraxas = {hasJL:true,title: "Abraxas", jsx: <><div className="jumpList" id="faith-abraxas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abraxas-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-abraxas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abraxas</div><div className="sub">Master of the Final Incantation</div></div>
+const _abraxas = {hasJL:true,title: "Abraxas", jsx: <><div className="jumpList" id="faith-abraxas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abraxas-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-abraxas-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-abraxas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abraxas</div><div className="sub">Master of the Final Incantation</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Abraxas" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Evil,Knowledge,Magic" s="Arcane,Demon (Chaos),Demon (Evil),Education (Knowledge),Memory,Rites&#42;,Thought" w="Whip" />
 <FaithInfo pan="demon" aoc="Forbidden lore, magic, snakes" symbol="Demonic face and snakes" animal="Snake" color="Green, orange" />
+<h2 id="faith-abraxas-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_abraxas deity="Abraxas" />
 <h2 id="faith-abraxas-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-abraxas-feats">Feats</h3>
@@ -204,12 +238,14 @@ const _acavna = {hasJL:true,title: "Acavna", jsx: <><div className="jumpList" id
 <p>As Acavna was the goddess of the moon, some of her most powerful priests were among the first people from Golarion to explore its moon's surface. Later, toward the end of Azlant, a faction within the empire gained access to the moon and constructed a prison on its surface to house the empire's worst criminals. This outraged Acavna's worshipers, but although they fought against the plan as best they could, they ended up losing in the end.</p>
 <p>Acavna fell for the studious <Link to="/faith/amaznen">Amaznen</Link>, with whom she partnered until the two sacrificed themselves to save Golarion - she moved the moon to take the brunt of the alghollthus' cosmic assault while Amaznen siphoned their dangerous magic from the debris. Acavna's actions led to her death but greatly lessened the blow to the planet, allowing many creatures to survive the assault.</p>
 </>};
-const _achaekek = {hasJL:true,title: "Achaekek", jsx: <><div className="jumpList" id="faith-achaekek-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-achaekek-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-achaekek-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Achaekek</div><div className="sub">He Who Walks in Blood</div></div>
+const _achaekek = {hasJL:true,title: "Achaekek", jsx: <><div className="jumpList" id="faith-achaekek-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-achaekek-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-achaekek-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-achaekek-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Achaekek</div><div className="sub">He Who Walks in Blood</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 5</Link></p>
 <Floater format="faithhead" w="Achaekek" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,Trickery,War" s="Blood,Deception,Devil (Evil),Devil (Law),Insect&#42;,Murder,Tactics,Thievery" i="Clandestine,Execution" w="Sawtooth sabre" />
 <FaithInfo pan="other" aoc="Assassinations, divine punishment, the red mantis" symbol="Crossed mantis claws" animal="Crimson mantis" color="Red" cow="Ilizmagorti" nat="monster" />
+<h2 id="faith-achaekek-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_achaekek deity="Achaekek" />
 <h2 id="faith-achaekek-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-achaekek-archetypes">Archetypes</h3>
@@ -290,12 +326,14 @@ const _aerekostes = {hasJL:true,title: "Aerekostes", jsx: <><div className="jump
 <h2 id="faith-aerekostes-description" data-hash-target>Description</h2>
 <p>Believed to be either the hero-god Ximakter trapped in his own weapon or a blade that spontaneously manifested sapience and mythic power, this agender <Link to="/eq-weapon/falcata">falcata</Link> and hero-god of contingencies and intelligent items resides in its own temple and occasionally lends itself to aspiring heroes.</p>
 </>};
-const _aesdurath = {hasJL:true,title: "Aesdurath", jsx: <><div className="jumpList" id="faith-aesdurath-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aesdurath-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aesdurath</div><div className="sub">The Pale Dowager</div></div>
+const _aesdurath = {hasJL:true,title: "Aesdurath", jsx: <><div className="jumpList" id="faith-aesdurath-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aesdurath-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-aesdurath-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aesdurath</div><div className="sub">The Pale Dowager</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Aesdurath" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Magic,Trickery" s="Arcane,Daemon,Divine,Undead" w="Dagger" />
 <FaithInfo pan="daemon" aoc="Immortality, liches, magical catastrophes" symbol="Crystal skull" animal="Crow" color="Crystal, white" />
+<h2 id="faith-aesdurath-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_aesdurath deity="Aesdurath" />
 <h2 id="faith-aesdurath-description" data-hash-target>Description</h2>
 <p>Aesdurath, the Pale Dowager, is a gaunt, almost skeletal figure covered in spontaneously manifesting bite marks.</p>
 </>};
@@ -326,12 +364,14 @@ const _ah_pook = {hasJL:true,title: "Ah Pook", jsx: <><div className="jumpList" 
 <h2 id="faith-ah_pook-description" data-hash-target>Description</h2>
 <p>Ah Pook is a vile god who preys on the fears of mortals, twisting their doubt and insecurity until they ultimately self-destruct. This self-destruction can be physical, psychological, or social, with many victims ruining the lives of others around them alongside their own. This process usually results in victims losing their loved ones, leaving them even more isolated and miserable, a result Ah Pook revels in. Ah Pook has many followers throughout Arcadia, each committed to corrupting the thoughts of others on their god's behalf. Many <Link to="/family/sahkil">sahkils</Link> also serve the Destroyer, as it allows them greater opportunities to further the fears of mortals. Arcadians are well aware of Ah Pook's machinations, and even less destructive fears are seen as the god's work. Common anxieties and worries are usually countered by small prayers to ward off Ah Pook, in hopes of relieving these thoughts. The commonality of such fears has earned Ah Pook several names throughout Arcadia, with those living near Xopatl and Innazpa referring to him as Ohachtsik.</p>
 </>};
-const _ahriman = {hasJL:true,title: "Ahriman", jsx: <><div className="jumpList" id="faith-ahriman-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ahriman-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ahriman</div><div className="sub">Lord of All Divs</div></div>
+const _ahriman = {hasJL:true,title: "Ahriman", jsx: <><div className="jumpList" id="faith-ahriman-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ahriman-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ahriman-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ahriman</div><div className="sub">Lord of All Divs</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 316</Link></p>
 <Floater format="faithhead" w="Ahriman" m="Ahriman" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Darkness,Death,Destruction,Evil" s="Catastrophe,Fear,Loss,Rage" w="Whip" />
 <FaithInfo pan="other" aoc="Destruction, div, nihilism" symbol="Black and silver eclipse" animal="Snake" color="Black, silver" />
+<h2 id="faith-ahriman-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_ahriman deity="Ahriman" />
 <h2 id="faith-ahriman-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 12</Link><br/>Scholars say that when genies were brought to life, a shadow of destruction followed. This shadow cast itself across the world, countering light and creation where it fell. Over countless millennia, this spirit came to be known as Ahriman.</p>
 <p>Ahriman is a ruinous fiend who seeks to corrupt mortals' minds and works by spreading "wrong thought." He is a being of destruction, but that destruction does not need to be catastrophe or physical devastation alone. He delights in wrecking mortal governments, sowing schisms in religions, and breaking the bonds of family or clan by encouraging poor choices and self-destructive behavior.</p>
@@ -339,30 +379,36 @@ const _ahriman = {hasJL:true,title: "Ahriman", jsx: <><div className="jumpList" 
 <p>Ahriman appears as a bestial fiend, his hands clawed like those of a tiger and feet taloned like those of a vulture. Oily snakes worm through his scarred black flesh, riddling their host and all near him with deadly venoms. Horns etched with ancient curses crown Ahriman's tigerlike face, and beyond a great maw filled with soul-rending fangs lies a gate to a realm of darkness rivaled only by oblivion.</p>
 <p>Ahriman's ultimate goal is to spread such oblivion. To further his immortal plots, he has spawned innumerable blasphemies, but the corrupted genie spirits known as divs are his most numerous slaves. Ahriman and his minions delight in influencing mortals to abandon wisdom in favor of destructive decisions. As ageless and patient as he is vicious, this force of ancient evil seeks to ease the world toward dissolution, one failure at a time.</p>
 </>};
-const _ajids = {hasJL:true,title: "Ajids", jsx: <><div className="jumpList" id="faith-ajids-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ajids-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ajids</div><div className="sub">Father Flense</div></div>
+const _ajids = {hasJL:true,title: "Ajids", jsx: <><div className="jumpList" id="faith-ajids-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ajids-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ajids-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ajids</div><div className="sub">Father Flense</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Ajids" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Madness,War" s="Blood,Daemon,Insanity,Murder" w="War razor" />
 <FaithInfo pan="daemon" aoc="Mutilation, skinning, trophy taking" symbol="Detached human face" animal="Ape" color="Brown, red" />
+<h2 id="faith-ajids-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_ajids deity="Ajids" />
 <h2 id="faith-ajids-description" data-hash-target>Description</h2>
 <p>Ajids, or Father Flense, resembles a fleshless giant impaled by dozens of razor-edged blades.</p>
 </>};
-const _aksha = {hasJL:true,title: "Aksha", jsx: <><div className="jumpList" id="faith-aksha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aksha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aksha</div><div className="sub">Second Breath</div></div>
+const _aksha = {hasJL:true,title: "Aksha", jsx: <><div className="jumpList" id="faith-aksha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aksha-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-aksha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aksha</div><div className="sub">Second Breath</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
 <Floater format="faithhead" w="Aksha" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
+<h2 id="faith-aksha-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_aksha deity="Aksha" />
 <h2 id="faith-aksha-description" data-hash-target>Description</h2>
 <p>Tales tell that the tiger-headed rakshasa immortal Aksha of the Second Breath was originally a reincarnation of a sorceress who traded her soul to <Link to="/faith/mephistopheles">Mephistopheles</Link> for the ability to breathe hellfire upon her enemies at will. Aksha has two mouths - one through which she can speak in sibilant, silken tones, and another through which she can breathe terrible cones of caustic fire.</p>
 </>};
-const _akuma = {hasJL:true,title: "Akuma", jsx: <><div className="jumpList" id="faith-akuma-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-akuma-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Akuma</div><div className="sub">Horned King</div></div>
+const _akuma = {hasJL:true,title: "Akuma", jsx: <><div className="jumpList" id="faith-akuma-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-akuma-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-akuma-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Akuma</div><div className="sub">Horned King</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Floater format="faithhead" w="Akuma" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Glory,Law,War" s="Blood,Fear,Honor,Tactics" v="v" w={<><Link to="/rule/unarmed_strike">Unarmed strike</Link></>} />
 <FaithInfo pan="oni" aoc="Battle, honor, martial arts" />
+<h2 id="faith-akuma-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_akuma deity="Akuma" />
 <h2 id="faith-akuma-description" data-hash-target>Description</h2>
 <p>The so-called Horned King dwells within the deep forests of northwestern Lingshen in a hidden pagoda. He appears as a wiry, three-eyed <Link to="/monster/ogre_mage">ogre mage</Link> with seven horns.</p>
 </>};
@@ -375,12 +421,14 @@ const _alazhra = {hasJL:true,title: "Alazhra", jsx: <><div className="jumpList" 
 <h2 id="faith-alazhra-description" data-hash-target>Description</h2>
 <p>Not much is known of Alazhra save that she is the patron deity of <Link to="/monster/night_hag">night hags</Link>. She appears to her followers in terrifying nightmares, and those who displease her run the risk of dying of fright in their sleep. Because of a foul, ancient bargain brokered between Alazhra and the Four Horsemen, night hags are allowed to trade stolen souls to <Link to="/family/daemon">daemons</Link> throughout Abaddon.</p>
 </>};
-const _aldinach = {hasJL:true,title: "Aldinach", jsx: <><div className="jumpList" id="faith-aldinach-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aldinach-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-aldinach-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aldinach</div><div className="sub">She of the Six Venoms</div></div>
+const _aldinach = {hasJL:true,title: "Aldinach", jsx: <><div className="jumpList" id="faith-aldinach-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aldinach-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-aldinach-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-aldinach-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aldinach</div><div className="sub">She of the Six Venoms</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Aldinach" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Sun" s="Demon (Chaos),Demon (Evil),Feather,Fur,Insect&#42;,Light,Thirst›&#42;" w="Kukri" />
 <FaithInfo pan="demon" aoc="Sand, scorpions, thirst" symbol="Sandy gold scorpion" animal="Scorpion" color="Gold, orange" />
+<h2 id="faith-aldinach-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_aldinach deity="Aldinach" />
 <h2 id="faith-aldinach-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-aldinach-archetypes">Archetypes</h3>
@@ -405,12 +453,14 @@ const _aldinach = {hasJL:true,title: "Aldinach", jsx: <><div className="jumpList
 <p>Aldinach's cults are strongest in deserts, particularly in Osirion's wastelands and the remote reaches of Rahadoum, where her cultists work to seduce and corrupt that realm's godless citizens. Certain tribes of particularly violent <Link to="/monster/girtablilu">girtablilus</Link> venerate her in hive-cities in eastern Osirion, where their strange traditions mix worship of Aldinach and <Link to="/faith/rovagug">Rovagug</Link> into an unusual pantheon of arachnoid horror. In these cults, the leaders of her faithful are often <Link to="/template/half_fiend">half-fiend</Link> girtablilu clerics. Those who fall prey to one of these desert-dwelling cults can look forward to an agonizing and lingering death, for a favored method of living sacrifice involves a painful combination of death by long exposure to the elements and periodic torments where the lingering demise is lengthened by tantalizing sips of life-giving water. By extending a victim's periods of thirst to agonizing length, the suffering soul is made to taste all the sweeter in death. Her worship is relatively unknown outside of Garund's desert regions; when she is worshiped elsewhere, it is typically by a lone cultist or fanatic.</p>
 <p>Just as the demon lord herself carries countless offspring atop her back, Aldinach is in turn one of <Link to="/faith/lamashtu">Lamashtu's</Link> countless daughters, although since Lamashtu's ascension to divinity, the two have not associated overmuch. The same cannot be said of her and her sister <Link to="/faith/areshkagal">Areshkagal</Link>, with whom Aldinach is locked in an eternal war. Ever since Aldinach stole the Abyssal realm known as the Sea of Whispering Sands from her sister, forcing Areshkagal into exile in the desolate Blood Clefts, Aldinach has been forced to defend her desert realm from her sister's constant, increasingly desperate attempts to reclaim her lost territory.</p>
 </>};
-const _alichino = {hasJL:true,title: "Alichino", jsx: <><div className="jumpList" id="faith-alichino-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-alichino-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-alichino-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Alichino</div><div className="sub">Jester Prince of the Cage</div></div>
+const _alichino = {hasJL:true,title: "Alichino", jsx: <><div className="jumpList" id="faith-alichino-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-alichino-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-alichino-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-alichino-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Alichino</div><div className="sub">Jester Prince of the Cage</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Alichino" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Madness,Trickery" s="Deception,Devil (Evil),Devil (Law),Insanity,Thievery" w="Dagger" />
 <FaithInfo pan="malebranche" aoc="Deception, madness, royalty" symbol="Skull with jester cap" animal="Magpie" color="Black, white" />
+<h2 id="faith-alichino-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_alichino deity="Alichino" />
 <h2 id="faith-alichino-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-alichino-feats">Feats</h3>
@@ -421,12 +471,14 @@ const _alichino = {hasJL:true,title: "Alichino", jsx: <><div className="jumpList
 <h2 id="faith-alichino-description" data-hash-target>Description</h2>
 <p>The infamous Jester Prince of the Cage tempts mortals using masterful trickery and disguises. It's said that Alichino has a dozen different voices and a hundred different faces.</p>
 </>};
-const _alocer = {hasJL:true,title: "Alocer", jsx: <><div className="jumpList" id="faith-alocer-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-alocer-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-alocer-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Alocer</div><div className="sub">The Pack Lord</div></div>
+const _alocer = {hasJL:true,title: "Alocer", jsx: <><div className="jumpList" id="faith-alocer-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-alocer-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-alocer-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-alocer-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Alocer</div><div className="sub">The Pack Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Alocer" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Strength" s="Devil (Evil),Devil (Law),Ferocity,Fur,Resolve" w="Shortbow" />
 <FaithInfo pan="dukes" aoc="Beasts, hunters, tradition" symbol="Dragon-legged horse" animal="Lion" color="Black, red" />
+<h2 id="faith-alocer-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_alocer deity="Alocer" />
 <h2 id="faith-alocer-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-alocer-feats">Feats</h3>
@@ -437,12 +489,14 @@ const _alocer = {hasJL:true,title: "Alocer", jsx: <><div className="jumpList" id
 <h2 id="faith-alocer-description" data-hash-target>Description</h2>
 <p>Alocer spent centuries in the forges of Malebolge, where he eventually became Hell's most obedient hunter.</p>
 </>};
-const _alseta = {hasJL:true,title: "Alseta", jsx: <><div className="jumpList" id="faith-alseta-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-alseta-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-alseta-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-alseta-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Alseta</div><div className="sub">The Welcomer</div></div>
+const _alseta = {hasJL:true,title: "Alseta", jsx: <><div className="jumpList" id="faith-alseta-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-alseta-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-alseta-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-alseta-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-alseta-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Alseta</div><div className="sub">The Welcomer</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 11</Link></p>
 <Floater format="faithhead" w="Alseta" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LN" g="Unknown" d="Community,Law,Magic,Protection" s="Arcane,Defense,Home,Inevitable,Portal›&#42;" w="Dagger" />
 <FaithInfo pan="other" aoc="Doors, transitions, years" symbol="Two faces in profile" animal="Tortoise" color="Brown, gray" cow="Absalom, Brevoy, Lastwall, Taldor" nat="Taldan" />
+<h2 id="faith-alseta-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_alseta deity="Alseta" />
 <h2 id="faith-alseta-paladin-code" data-hash-target>Paladin Code</h2>
 <blockquote>
 <p>As the intermediary between and servitor to the other civilized gods, Alseta prefers to remain neutral in conflicts among the gods. This impartiality naturally extends to her faithful, and thus followers of Alseta rarely become paladins.</p>
@@ -493,30 +547,36 @@ const _amaznen = {hasJL:true,title: "Amaznen", jsx: <><div className="jumpList" 
 <p>Amaznen was the god of invention, magic, and secret knowledge. The latter aspect wasn't emphasized in public, so most knew of Amaznen's faith through the work that his priests did in developing wondrous devices that blended magic and technology. He counted several of his peers as friends and allies, the greatest of which was his lover, <Link to="/faith/acavna">Acavna</Link>. Many were puzzled at their relationship, feeling that the two were mismatched in their outlook and approach to life, but seemingly the secret of compatibility was just one piece of the hidden knowledge Amaznen had at his command. Amaznen also greatly appreciated <Link to="/faith/aesocar">Aesocar</Link> for his inventiveness and the wonders of medicine and technology he promoted. Amaznen saw <Link to="/faith/jaidi">Jaidi</Link> as a friend, and the two worked together to determine the best methods to guide humanity to improve their lot. Amaznen disliked <Link to="/faith/lissala">Lissala</Link>, however, for Amaznen taught that some knowledge should be kept secret, while Lissala championed that all knowledge should be freely shared.</p>
 <p>Knowing that his lover was utterly determined to make a stand to defend her worshipers and Golarion as a whole from annihilation during Earthfall, Amaznen grudgingly contributed to the effort after it was clear nothing he could say would convince Acavna to stand down from her sacrifice. He siphoned the powerful alghollthu glyph magic from the interstellar debris, stepping over the edge of reality in the process and taking it all into himself before vanishing from existence.</p>
 </>};
-const _ananshea = {hasJL:true,title: "Ananshea", jsx: <><div className="jumpList" id="faith-ananshea-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ananshea-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ananshea</div><div className="sub">The Skin That Walks on Teeth</div></div>
+const _ananshea = {hasJL:true,title: "Ananshea", jsx: <><div className="jumpList" id="faith-ananshea-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ananshea-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ananshea-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ananshea</div><div className="sub">The Skin That Walks on Teeth</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Ananshea" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Destruction,Evil,Strength" s="Fear,Ferocity,Rage,Sahkil,Torture" w="Kukri" />
 <FaithInfo pan="sahkil" aoc="Brutality, torture, wild animals" />
+<h2 id="faith-ananshea-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_ananshea deity="Ananshea" />
 <h2 id="faith-ananshea-description" data-hash-target>Description</h2>
 <p>Ananshea is rash when initially provoked, but calculated when it comes to planning the demise of a foe. Ananshea rules a walled portion of Xibalba filled with obscene traps and violent creatures utterly dedicated to The Skin That Walks on Teeth.</p>
 </>};
-const _andak = {hasJL:true,title: "Andak", jsx: <><div className="jumpList" id="faith-andak-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-andak-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Andak</div><div className="sub">The Dismembered</div></div>
+const _andak = {hasJL:true,title: "Andak", jsx: <><div className="jumpList" id="faith-andak-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-andak-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-andak-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Andak</div><div className="sub">The Dismembered</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Floater format="faithhead" w="Andak" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Death,Destruction,Evil,Law" s="Fear,Murder,Rage,Torture" w="Battleaxe" />
 <FaithInfo pan="asura" aoc="Axes, dismemberment, torture" />
+<h2 id="faith-andak-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_andak deity="Andak" />
 <h2 id="faith-andak-description" data-hash-target>Description</h2>
 <p>Andak the Dismembered is a grisly sight - a tortured soul whose limbs have been hewn into multiple pieces and reattached awkwardly and randomly. His priests practice self-mutilation and seek to improve upon the physical form via surgery and magical but hideous regeneration.</p>
 </>};
-const _andirifkhu = {hasJL:true,title: "Andirifkhu", jsx: <><div className="jumpList" id="faith-andirifkhu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-andirifkhu-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-andirifkhu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Andirifkhu</div><div className="sub">The Razor Princess</div></div>
+const _andirifkhu = {hasJL:true,title: "Andirifkhu", jsx: <><div className="jumpList" id="faith-andirifkhu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-andirifkhu-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-andirifkhu-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-andirifkhu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Andirifkhu</div><div className="sub">The Razor Princess</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Andirifkhu" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Luck,Trickery" s="Curse,Deception,Demon (Chaos),Demon (Evil),Thievery" w="Kukri" />
 <FaithInfo pan="demon" otherPan={["kobold"]} aoc="Knives, illusions, traps" symbol="Skull pierced by six blades" animal="Spider" color="Green, red" />
+<h2 id="faith-andirifkhu-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_andirifkhu deity="Andirifkhu" />
 <h2 id="faith-andirifkhu-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-andirifkhu-feats">Feats</h3>
@@ -536,12 +596,14 @@ const _andirifkhu = {hasJL:true,title: "Andirifkhu", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 16</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 10</Link><br/>Andirifkhu is the favored patron of debased illusionists, cruel torturers, and sadistic inventors. Her cultists are fond of building trap-ridden dungeons and sending sacrifices inside to die on spikes, swinging blades, and spear tips within. In most cases, solving one of these trap-filled gauntlets only results in the victim being hobbled or otherwise crippled before being returned to the start of the maze and forced through again, so that death is often the only way to escape the ordeal. Typically, these dungeons include well-hidden networks of secret passages that allow the cultist or visiting allies to navigate the death trap-filled dungeon in relative safety so they may observe the effects of the traps and watch the progress of those placed within the murderous labyrinth.</p>
 <p>Andirifkhu herself appears as a towering, beautiful woman with green, scaled skin and long, crimson hair. She has ophidian eyes and six arms that all wield different blades, although her favorite weapons are kukris. She strikes in battle with astonishing speed, and is capable of making multiple attacks with all her weapons in a whirlwind of slashing fury that leaves all around her bleeding and staggered from the onslaught. Even her hair can flense flesh when she makes such whirling assaults. It is said that she can pluck strands of her hair to swiftly craft complex traps, often utilizing bladed weapons in the surrounding area (including those wielded by friend and foe alike). Some believe that in her temples, she can whisper and influence through the traps that fill those places of worship, and that those who fall prey to such fates have their souls cursed to wander her realm for an eternity.</p>
 </>};
-const _andoletta = {hasJL:true,title: "Andoletta", jsx: <><div className="jumpList" id="faith-andoletta-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-andoletta-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-andoletta-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-andoletta-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Andoletta</div><div className="sub">Grandmother Crow</div></div>
+const _andoletta = {hasJL:true,title: "Andoletta", jsx: <><div className="jumpList" id="faith-andoletta-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-andoletta-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-andoletta-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-andoletta-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-andoletta-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Andoletta</div><div className="sub">Grandmother Crow</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Andoletta" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Knowledge,Law,Protection" s="Archon (Good),Archon (Law),Defense,Education (Knowledge),Memory,Purity" w="Quarterstaff" />
 <FaithInfo pan="empyreal" aoc="Consolation, respect, security" symbol="Hand with willow staff" animal="Crow" color="Black, green" />
+<h2 id="faith-andoletta-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_andoletta deity="Andoletta" />
 <h2 id="faith-andoletta-paladin-code" data-hash-target>Paladin Code</h2>
 <blockquote>
 <p>Andoletta's paladins serve courts and other authorities. They seek to protect innocence and dispel foolishness. Their tenets include the following affirmations.</p>
@@ -570,12 +632,14 @@ const _andoletta = {hasJL:true,title: "Andoletta", jsx: <><div className="jumpLi
 <p>Innocence and guilt are always clear in Grandmother Crow's eyes. She offers not a drop of mercy to the irredeemably wicked, but at the slightest hint of doubt in an evildoer's soul, Andoletta is there to light the hard but worthy path back to virtue. Her image can be found in courts, where her stern gaze pierces the souls of even the most hardened criminals, and in morgues, where her kindly countenance offers solace to the bereaved. Of all those she watches over, Grandmother Crow particularly favors children, seeing in them an unadulterated potential for goodness.</p>
 <p>Andoletta's cottage stands in the verdant Field of Opsimathy, near the summit of Heaven; feathers protrude from the plaster covering its walls, and it smells of fresh-baked bread. Visitors who show proper respect may see a garden of happy families and lost loved ones secreted behind the tidy cottage.</p>
 </>};
-const _angazhan = {hasJL:true,title: "Angazhan", jsx: <><div className="jumpList" id="faith-angazhan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-angazhan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-angazhan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Angazhan</div><div className="sub">The Ravenous King</div></div>
+const _angazhan = {hasJL:true,title: "Angazhan", jsx: <><div className="jumpList" id="faith-angazhan-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-angazhan-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-angazhan-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-angazhan-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Angazhan</div><div className="sub">The Ravenous King</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Angazhan" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Plant" s="Decay,Demon (Chaos),Demon (Evil),Fur,Growth" w="Spear" />
 <FaithInfo pan="demon" aoc="Apes, jungles, tyrants" symbol="Demonic ape face" animal="Ape" color="Black, red" />
+<h2 id="faith-angazhan-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_angazhan deity="Angazhan" />
 <h2 id="faith-angazhan-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-angazhan-archetypes">Archetypes</h3>
@@ -599,12 +663,14 @@ const _angazhan = {hasJL:true,title: "Angazhan", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 18</Link><br/>Angazhan appears as a towering, blood-red ape with six long fingers on each hand, sharp fangs, twisted horns, and relatively small, bloodshot eyes. His worship is strongest in the jungles of the Mwangi Expanse, where his chattering brood, the simian <Link to="/monster/charau_ka">charau-ka</Link>, hold court in jungle-choked ruins and feast on the flesh of human chattel. Angazhan is also served by <Link to="/monster/nalfeshnee">nalfeshnee</Link> demons, and although most nalfeshnees are too proud and self-absorbed to admit that Angazhan is their lord, he is nonetheless served in his jungle realm of Ahvoth-Kor by hundreds, if not thousands, of their kind.</p>
 <p>The Ravenous King's domain of Ahvoth-Kor is an expansive Abyssal realm, a seemingly endless jungle that stretches along opposing faces of a vast Abyssal rift. Gravity in Ahvoth-Kor pulls toward the walls of this rift, so that someone standing in the jungle realm in an area where the canopy doesn't block the view above can "look up" to the opposite rift's jungle, although thick mists and clouds usually obscure the view. In places, immense trees and thick vines bridge the gulf between the twin jungles, allowing clambering denizens of one jungle to climb across to the opposing one. Both jungles are rife with dreadful simian life, <Link to="/template/fiendish">fiendish</Link> dinosaurs, and megalithic nalfeshnee-ruled cities populated by demons and other fiends. The point where the jungles meet lies tens of thousands of miles below at the bottom of the rift, and it is here that Angazhan's palace squats: an immense ziggurat of black stone straddling deeper rifts that lead into uncharted horrors of the Abyss, which often belch forth qlippoth monstrosities or other alien horrors.</p>
 </>};
-const _angradd = {hasJL:true,title: "Angradd", jsx: <><div className="jumpList" id="faith-angradd-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-angradd-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-angradd-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-angradd-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Angradd</div><div className="sub">The Forge-Fire</div></div>
+const _angradd = {hasJL:true,title: "Angradd", jsx: <><div className="jumpList" id="faith-angradd-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-angradd-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-angradd-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-angradd-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-angradd-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Angradd</div><div className="sub">The Forge-Fire</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Angradd" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Fire,Good,Law,War" s="Archon (Good),Archon (Law),Ash,Smoke,Tactics" w="Greataxe" />
 <FaithInfo pan="dwarf" aoc="Fire, tradition, war" symbol="Smoking forge" animal="Boar" color="Gray, red" />
+<h2 id="faith-angradd-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_angradd deity="Angradd" />
 <h2 id="faith-angradd-paladin-code" data-hash-target>Paladin Code</h2>
 <blockquote>
 <p>Paladins of Angradd see themselves as frontline soldiers in the war against evil. They seek to form coalitions not just to take down evils in the present, but to leave the world better prepared to oppose such evils in the future. Their tenets include the following affirmations.</p>
@@ -633,12 +699,14 @@ const _angradd = {hasJL:true,title: "Angradd", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/pathfinder_144_midwives_to_death">Pathfinder #144: Midwives to Death pg. 66</Link><br/>Angradd is the Forge-Fire, the righteous crusader of the dwarven deities and the dwarven god most likely to proactively seek out threats in order to neutralize them. The younger brother of <Link to="/faith/torag">Torag</Link> and <Link to="/faith/magrim">Magrim</Link>, Angradd is seen as rash by his elder brothers but as needlessly prudent by his aunt <Link to="/faith/dranngvit">Dranngvit</Link> the Debt Minder. All the dwarven gods agree, however, that Angradd is an effective and dedicated general in the fight against the pantheon's foes. In popular art, Angradd is depicted as a powerfully built dwarf with radiant blond hair and beard, armor trimmed in crimson and gold, and a mighty, often flaming greataxe.</p>
 <p>Angradd's followers are encouraged to seek out and oppose evil wherever they can, and they often compare themselves to a purifying flame that moves from foe to foe, gaining strength as it consumes evil and serving as an illuminating torch in the night. Whenever a foe would overpower them in standard combat, Angradd's faithful study and plan tirelessly to form a strategy to defeat it, patiently building strength and alliances until victory is possible. Once a worshipper of Angradd can no longer endure the rigors of frontline combat, she turns to training and preparing others to carry on the good fight.</p>
 </>};
-const _anogetz = {hasJL:true,title: "Anogetz", jsx: <><div className="jumpList" id="faith-anogetz-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-anogetz-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Anogetz</div><div className="sub">The Fated Fangs</div></div>
+const _anogetz = {hasJL:true,title: "Anogetz", jsx: <><div className="jumpList" id="faith-anogetz-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-anogetz-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-anogetz-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Anogetz</div><div className="sub">The Fated Fangs</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Anogetz" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Destruction,Evil,Liberation" s="Daemon,Fur,Rage,Revolution" w="Spiked gauntlet" />
 <FaithInfo pan="daemon" aoc="Animal attacks, coups, revolution" symbol="Animal fangs on a crown" animal="All" color="Gold, red" />
+<h2 id="faith-anogetz-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_anogetz deity="Anogetz" />
 <h2 id="faith-anogetz-description" data-hash-target>Description</h2>
 <p>Anogetz, the Fated Fangs, rules over a scarlet jungle atop an isolated plateau in <Link to="/faith/szuriel">Szuriel's</Link> domain.</p>
 </>};
@@ -669,12 +737,14 @@ const _apep = {hasJL:true,title: "Apep", jsx: <><div className="jumpList" id="fa
 <p>Born in the waters of primeval chaos before creation, the malevolent serpent Apep stands in sharp contrast to the more benevolent serpent goddess Wadjet. Apep is the personification of chaos and darkness, the hidden dangers that lurk just beneath the surface, the deadly whorls and eddies that drown and swallow, and the hungry river snakes that prey on those who venture too near the water's edge. Apep is the raging rapids, the boundless flood that inundates and sweeps away all that mortals seek to build. He is the darkness in the water's depths that swallows light and life, devouring the sun and plunging the world into eternal night.</p>
 <p>Said to dwell in the Tenth Region of Night, Apep is the great enemy of the sun god <Link to="/faith/ra">Ra</Link>, and ancient Osirians believed each sunrise was but a temporary victory, for the Devourer of the Dawn always waits to seize and consume the sun again and again, until one day the sun shall rise no more and all shall be ended. Apep is a great golden serpent miles long, and his crushing coils encircle the world. He also appears as a fearsome dragon with night-black scales, and evil dragons of Osirion venerate him in this form.</p>
 </>};
-const _apollyon = {hasJL:true,title: "Apollyon", jsx: <><div className="jumpList" id="faith-apollyon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-apollyon-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-apollyon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Apollyon</div><div className="sub">Prince of Locusts</div></div>
+const _apollyon = {hasJL:true,title: "Apollyon", jsx: <><div className="jumpList" id="faith-apollyon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-apollyon-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-apollyon-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-apollyon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Apollyon</div><div className="sub">Prince of Locusts</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Apollyon" m="Apollyon" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Air,Darkness,Destruction,Evil" s="Catastrophe,Daemon,Loss,Night,Plague (Evil)" w="Scythe" />
 <FaithInfo pan="horsemen" aoc="Pestilence" symbol="Diseased yellow scythe" animal="Horse, rat" color="White" />
+<h2 id="faith-apollyon-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_apollyon deity="Apollyon" />
 <h2 id="faith-apollyon-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-apollyon-archetypes">Archetypes</h3>
@@ -698,12 +768,14 @@ const _apollyon = {hasJL:true,title: "Apollyon", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 20</Link><br/>Apollyon, the Prince of Plagues, takes the form of a pockmarked man with the head of a diseased, snarling ram. The Horseman of Pestilence wears a cloak tailored from the tanned, stitched-together skins of a dozen angels, each flayed alive after failed attempts to slay the Horseman and recover the souls imprisoned within his domain. Each angelic soul was half devoured by Apollyon, and he used the other portions to empower a series of bows - the Ushers of the Black Rain - granted to his greatest servitors as badges of their position, with the original Usher of the Black Rain kept by the Horseman himself.</p>
 <p>The <Link to="/monster/apocalypse_horse">apocalypse horse</Link> Septisaeus serves as Apollyon's mount, bearing a golden crown marked with its master's symbol and a neck punctured by a dozen barbed arrows. With a gleaming white coat, Septisaeus seems healthy at first glance but upon closer inspection bears the signs of horrific infection: sclera black with ocular bleeding, cracked gums and teeth, a frothing mouth, and purpuric blemishes marring its extremities.</p>
 </>};
-const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="faith-apsu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-apsu-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-apsu-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-apsu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Apsu</div><div className="sub">The Waybringer</div></div>
+const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="faith-apsu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-apsu-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-apsu-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-apsu-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-apsu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Apsu</div><div className="sub">The Waybringer</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 17</Link></p>
 <Floater format="faithhead" w="Apsu" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Artifice,Good,Law,Scalykind,Travel" s="Archon (Good),Archon (Law),Construct,Dragon,Exploration,Toil,Trade" v="v" w={<>Bite or <Link to="/eq-weapon/quarterstaff">quarterstaff</Link></>} />
 <FaithInfo pan="other" otherPan={["scale"]} aoc="Good dragons, leadership, peace" symbol="Silver dragon above pool" animal="None" color="Metallic colors" cow="Absalom, Taldor, Triaxus" nat="dragon" />
+<h2 id="faith-apsu-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_apsu deity="Apsu" />
 <h2 id="faith-apsu-paladin-code" data-hash-target>Paladin Code</h2>
 <blockquote>
 <p>Paladins of Apsu valiantly follow the dragon god's tenets of holy vigilance against evil. Those following the rigid code of a paladin must sacrifice the sedentary lifestyle of living in a single place in exchange for continuous travel and hardship. The tenets of such paladins include the following maxims.</p>
@@ -762,12 +834,14 @@ const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="fa
 </ol>
 </section>
 </>};
-const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id="faith-arazni-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arazni-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-arazni-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arazni</div><div className="sub">The Harlot Queen</div></div>
+const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id="faith-arazni-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arazni-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-arazni-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-arazni-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arazni</div><div className="sub">The Harlot Queen</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 316</Link></p>
 <Floater format="faithhead" w="Arazni" m="Arazni" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Evil,Nobility,Protection" s="Defense,Leadership" w="Rapier" />
 <FaithInfo pan="other" aoc="Command of undeath, lichdom" symbol="Rapier and lotus" animal="Scarab beetle" color="Gray, red" />
+<h2 id="faith-arazni-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_arazni deity="Arazni" />
 <h2 id="faith-arazni-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-arazni-magic-items---weapons">Magic Items - Weapons</h3>
@@ -809,12 +883,14 @@ const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id
 <p>Arazni's realm is the nation of Geb, which she rules as the head of state from the Cinerarium, her great obsidian pyramid-palace in Mechitar. She serves as the face of Geb to the outside world and manages the political administration of the realm with a steady, dispassionate hand; most in the region credit the stability of the nation over the past 800 years to her leadership.</p>
 <p>Arazni holds little regard for her worshippers, as she maintains a bitter resentment toward anyone who venerates what she has become. At the same time, she finds a spark of vicarious fulfillment in having followers, and so she tolerates them. She values her privacy above all, however, and any cleric who would use his powers to divine her or her secrets will find himself swiftly and utterly cut off from her power. Likewise, she detests the epithet "Harlot Queen," and use of the appellation is an equally swift path to excommunication; her worshippers instead refer to her as the Red Queen or, especially among those outside of Geb, the Unyielding.</p>
 </>};
-const _ardad_lili = {hasJL:true,title: "Ardad Lili", jsx: <><div className="jumpList" id="faith-ardad_lili-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ardad_lili-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ardad_lili-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ardad Lili</div><div className="sub">The End of Innocence</div></div>
+const _ardad_lili = {hasJL:true,title: "Ardad Lili", jsx: <><div className="jumpList" id="faith-ardad_lili-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ardad_lili-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ardad_lili-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ardad_lili-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ardad Lili</div><div className="sub">The End of Innocence</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Ardad Lili~Ardad%20Lili" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Charm,Evil,Law,Scalykind" s="Devil (Evil),Devil (Law),Dragon,Love,Lust" w="Dagger" />
 <FaithInfo pan="queens" aoc="Seduction, snakes, women" symbol="Wings made of snake tails" animal="Snake" color="Black, green" />
+<h2 id="faith-ardad_lili-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_ardad_lili deity="Ardad Lili" />
 <h2 id="faith-ardad_lili-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-ardad_lili-unique-spell-rules">Unique Spell Rules</h3>
@@ -830,12 +906,14 @@ const _ardad_lili = {hasJL:true,title: "Ardad Lili", jsx: <><div className="jump
 <p>Over time, the jaded angel formulated a plan. She continued her work as a muse, but she began coaxing mortals into swearing fealty and their undying souls to her in exchange for what she called a "stainless caress." Usually, the pledge of allegiance came with Ardad Lili giving absolutely nothing in return, as she made long-term promises she never intended to keep, while prayers to her rose into Nirvana in droves. Those mortals who proved too virtuous to make the pledge or who bored her, she simply killed. As Ardad Lili grew in power, she shared her manipulative ways with other disgruntled angels of inspiration, and she plotted to overthrow Nirvana's lords and carve out her own place of absolute rulership in the realm.</p>
 <p>Of the four Queens of the Night, Ardad Lili is the least monstrous and most human in appearance. She appears as a beautiful, dark-skinned woman, and she favors the colors green and white. Her only diabolic feature is her wings, which feature long, slithering snake tails instead of feathers. Despite this unsettling cosmetic feature, her wings allow her swift and graceful flight. She prefers to leave the grisly details of battle to her minions (of which she has countless), but if she's forced to fight, her slender ivory-bladed dagger is capable of inflicting unusually painful and deadly wounds. Of course, Ardad Lili prefers to turn would-be enemies into loyal allies via magic or her silver tongue.</p>
 </>};
-const _areshkagal = {hasJL:true,title: "Areshkagal", jsx: <><div className="jumpList" id="faith-areshkagal-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-areshkagal-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-areshkagal-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Areshkagal</div><div className="sub">The Faceless Sphinx</div></div>
+const _areshkagal = {hasJL:true,title: "Areshkagal", jsx: <><div className="jumpList" id="faith-areshkagal-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-areshkagal-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-areshkagal-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-areshkagal-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Areshkagal</div><div className="sub">The Faceless Sphinx</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Areshkagal" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CE" g="Unknown" d="Air,Chaos,Evil,Trickery" s="Deception,Demon (Chaos),Demon (Evil),Thievery,Wind" w="Sickle" />
 <FaithInfo pan="demon" aoc="Greed, portals, riddles" symbol="Faceless female pharaoh" animal="Viper" color="Blue, gold" />
+<h2 id="faith-areshkagal-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_areshkagal deity="Areshkagal" />
 <h2 id="faith-areshkagal-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-areshkagal-feats">Feats</h3>
@@ -855,12 +933,14 @@ const _areshkagal = {hasJL:true,title: "Areshkagal", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 25</Link><br/>Areshkagal appears as a faceless female sphinx with six legs, blue fur, and pale flesh the color of old ashes. Her wings are draconic and her tail is a hissing viper, from whose mouth she whispers her unfair riddles to those she captures. Rumors hold that her actual face is too hideous for even the Abyss to bear, but that for brief moments she can reveal its true appearance to drive viewers insane, strike them dead, or worse.</p>
 <p>Similarities between Areshkagal's form of a faceless sphinx and the appearance of one of the avatars of the Outer God <Link to="/faith/nyarlathotep_faceless_sphinx">Nyarlathotep</Link> have long intrigued scholars, and many have tried to discover whether an actual link exists between the demon lord and the Outer God. To date, no such connection has been discovered, yet scholars have not been dissuaded. The fact that both entities revel in trickery and deception cannot be ignored, and it may well be that Areshkagal, in her former mortal life, knew of or even worshiped Nyarlathotep and chose her form as a demon lord in a deliberate attempt to sow confusion or as an unusual display (for a demon lord) of admiration and reverence to the Outer God. Certainly, the cults of Areshkagal and Nyarlathotep seem to get along well when they meet, and trades of secret magical rites or strange rituals between the two are not unheard of. Their cults have always taken care to avoid claiming territory known to belong to the other - though whether this is out of mutual respect or unwillingness to tolerate each other's presence and influence is unclear.</p>
 </>};
-const _arlachramas = {hasJL:true,title: "Arlachramas", jsx: <><div className="jumpList" id="faith-arlachramas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arlachramas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arlachramas</div><div className="sub">The Silent Breath</div></div>
+const _arlachramas = {hasJL:true,title: "Arlachramas", jsx: <><div className="jumpList" id="faith-arlachramas-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arlachramas-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-arlachramas-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arlachramas</div><div className="sub">The Silent Breath</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Arlachramas" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NE" g="Unknown" d="Community,Death,Evil,Strength" s="Daemon,Murder,Resolve,Undead" w="Warhammer" />
 <FaithInfo pan="daemon" aoc="Dehumanization, disposal, euthanasia" symbol="Bloody empty cradle" animal="None" color="Blue, pink" />
+<h2 id="faith-arlachramas-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_arlachramas deity="Arlachramas" />
 <h2 id="faith-arlachramas-description" data-hash-target>Description</h2>
 <p>Arlachramas, the Silent Breath, rules a domain surrounded by the River Styx. She takes the form of a humanoid composed of slowly condensing and evaporating blood and acid.</p>
 </>};
@@ -888,21 +968,25 @@ const _aroden = {hasJL:true,title: "Aroden", jsx: <><div className="jumpList" id
 <p>Early in the Age of Enthronement's fifth millennium, Cheliax broke free from the increasingly decadent Taldor, taking the center of Aroden's faith with it. Chelish fanatics turned with increasing zeal to the ancient Starfall Doctrine, identifying the capital city of Westcrown as the likeliest place for Aroden's return to usher in the prophesied Age of Glory, which was to begin in 4606 AR. When Aroden returned to personally drive the demon lord Deskari into the Lake of Mists and Veils in 4433 AR, the zealots' conviction took on an air of inevitability, and Aroden's faith spread throughout the new empire, eclipsing every other human religion. When the appointed hour arrived, the Chelish emperor stood beside Aroden's patriarch at the heart of Westcrown, eager to greet their patron and celebrate his return and the birth of a new Age of Glory.</p>
 <p>Instead, the skies darkened with violent storms that lasted weeks, plunging the whole world into tumult and throwing Cheliax into open revolution. By the time devil-worshipers finally quelled the fighting and took control of the empire, Aroden was well and truly slain, his clergy left powerless and confused. Even prophecy itself - the force that had defined Aroden's life and spurred his personal accomplishments and ambitions - no longer functioned as once it had. The future of humanity was again completely unknown, and the world found itself thrown into the uncertainty of the Age of Lost Omens.</p>
 </>};
-const _aroggus = {hasJL:true,title: "Aroggus", jsx: <><div className="jumpList" id="faith-aroggus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aroggus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aroggus</div><div className="sub">The Abbey Maker</div></div>
+const _aroggus = {hasJL:true,title: "Aroggus", jsx: <><div className="jumpList" id="faith-aroggus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-aroggus-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-aroggus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Aroggus</div><div className="sub">The Abbey Maker</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 120</Link></p>
 <Floater format="faithhead" w="Aroggus" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Protection,Trickery" s="Deception,Defense,Fear,Tyranny" w="Warhammer" />
 <FaithInfo pan="kyton" aoc="Possibility, revenge, sanctuary" />
+<h2 id="faith-aroggus-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_aroggus deity="Aroggus" />
 <h2 id="faith-aroggus-description" data-hash-target>Description</h2>
 <p>Following <Link to="/faith/geryon">Geryon's</Link> betrayal, Aroggus was one of the elder kytons who led his people from Hell into the darkness of the Plane of Shadow. There he raised the Abbey of Nevers, a half-physical kaleidoscope of impossibilities where the kytons could hide forever if necessary. In the ages since, the Abbey Maker has become one with his refuge, indulging his victims, his followers, and himself in inescapable delusions of retribution, ever perfecting the one true revenge.</p>
 </>};
-const _arqueros = {hasJL:true,title: "Arqueros", jsx: <><div className="jumpList" id="faith-arqueros-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arqueros-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-arqueros-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-arqueros-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arqueros</div><div className="sub">The Golden Bulwark</div></div>
+const _arqueros = {hasJL:true,title: "Arqueros", jsx: <><div className="jumpList" id="faith-arqueros-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arqueros-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-arqueros-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-arqueros-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-arqueros-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arqueros</div><div className="sub">The Golden Bulwark</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Arqueros" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Protection,War" s="Archon (Good),Archon (Law),Cooperation,Defense,Fortifications,Tactics" w="Longspear" />
 <FaithInfo pan="empyreal" aoc="Bodyguards, protection, watchfulness" symbol="Gauntlet and briars" animal="Golden eagle" color="Gold, purple" />
+<h2 id="faith-arqueros-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_arqueros deity="Arqueros" />
 <h2 id="faith-arqueros-paladin-code" data-hash-target>Paladin Code</h2>
 <blockquote>
 <p>The paladins of Arqueros are defense-oriented generals and bodyguards of virtuous public figures and honorable clients. Their tenets include the following affirmations.</p>
@@ -929,12 +1013,14 @@ const _arqueros = {hasJL:true,title: "Arqueros", jsx: <><div className="jumpList
 <p>Arqueros protects his charges against corruption and evil, providing a testament to what the stalwart can accomplish. He stands 12 feet tall, and even while completely stationary (as he often is while at rest) he is a spectacle to behold; clad in gleaming golden armor, one gauntleted hand always gripping a diamond-bladed longspear, the Golden Bulwark is a continual inspiration to the shield archons who serve him. The ground trembles where Arqueros treads and legend tells that not even <Link to="/faith/baphomet">Baphomet's</Link> charge could move the mighty empyreal lord.</p>
 <p>Many seek the protection of the Golden Bulwark, but only a chosen few earn his measured attention. It's not always clear why the Golden Bulwark takes on a particular charge, but when he does, he protects this chosen individual with all the power at his disposal, sending legions of his celestial minions to the aid of those who cannot stand for themselves. Only rarely does Arqueros himself appear to protect these chosen devotees; his sacred duty prevents him from leaving the Prime Vallation among the lowest slopes of Heaven except under the direst of circumstances. Bodyguards, guards, and children's guardians - as well as soldiers and civic leaders during a time of war - frequently pay homage to Arqueros.</p>
 </>};
-const _arshea = {hasJL:true,title: "Arshea", jsx: <><div className="jumpList" id="faith-arshea-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arshea-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-arshea-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arshea</div><div className="sub">Spirit of Abandon</div></div>
+const _arshea = {hasJL:true,title: "Arshea", jsx: <><div className="jumpList" id="faith-arshea-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-arshea-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-arshea-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-arshea-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Arshea</div><div className="sub">Spirit of Abandon</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Arshea" m="Arshea" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="NG" g="Unknown" d="Charm,Good,Liberation,Strength" s="Agathion,Freedom,Love,Lust,Self-Realization (Liberation)&#42;,Self-Realization (Strength)›&#42;" i="Seduction" w="light_&gt;Flail" />
 <FaithInfo pan="empyreal" aoc="Freedom, physical beauty, sexuality" symbol="Figure with colorful sashes" animal="Swan" color="Purple, white" />
+<h2 id="faith-arshea-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_arshea deity="Arshea" />
 <h2 id="faith-arshea-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-arshea-feats">Feats</h3>
@@ -950,12 +1036,14 @@ const _arshea = {hasJL:true,title: "Arshea", jsx: <><div className="jumpList" id
 <p>Arshea inspires passion and comforts the repressed, and perhaps no empyreal lord is rendered in art as often as the Spirit of Abandon.</p>
 <p>Arshea's form suggests the best traits of both the masculine and the feminine. The empyreal lord's lithe body is physically ideal with a flawless combination of lean muscles and soft curves. The Spirit of Abandon's face is a study in perfection, and some claim that those who look directly on the being's countenance can never be satisfied with mortal beauty again. Gossamer clothes constantly swirl around Arshea's form, alternately hiding and revealing the empyreal lord's androgynous form, and Arshea's gray and blue wings flutter gracefully as though part of an eternal dance.</p>
 </>};
-const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id="faith-ashava-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ashava-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ashava-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ashava</div><div className="sub">True Spark</div></div>
+const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id="faith-ashava-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ashava-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ashava-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-ashava-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ashava</div><div className="sub">True Spark</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Ashava" m="Ashava" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Darkness,Good,Repose" s="Ancestors,Azata (Chaos),Azata (Good),Moon,Revelry" w="Bladed scarf" />
 <FaithInfo pan="empyreal" aoc="Dancers, lonely spirits, moonlight" symbol="Dancing woman and moon" animal="Wolf" color="Midnight blue, silver" />
+<h2 id="faith-ashava-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_ashava deity="Ashava" />
 <h2 id="faith-ashava-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-ashava-feats">Feats</h3>
@@ -1012,12 +1100,14 @@ const _ashukharma = {hasJL:true,title: "Ashukharma", jsx: <><div className="jump
 <p>The Azvadeva Pujila tells of Ashukharma's battles with her former lover Dinehdal, god of mountain peaks. Spurned when he chose the trio of goddesses known as the Cloud Sisters over her, Ashukharma vowed to travel as far from Dinehdal as possible. Thus she walked the earth as a mortal, leaving a trail of crevasses in her wake, marring the very mountains atop which Dinehdal found his solace. When Ashukharma reached the bank of the mighty Matra River, she found the waterway's patron, <Link to="/faith/matravash">Matravash</Link>, beset by <Link to="/faith/gavidya">Gavidya</Link> the Numberless, an asura rana who took the form of a seemingly endless host of foul creatures. Overwhelmed by Gavidya's power, Matravash pled for aid from Ashukharma. The Divine Divide assented and formed steep walls around Matravash to protect her. Together the goddesses drove the asura rana back into Hell. In so doing, Ashukharma found the wounds on her heart healed, and she took the river as her new lover, thanking Matravash for showing her that Dinehdal's betrayal did not mean the end of love.</p>
 <p>Scorned lovers, or those who feel a rift forming between themselves and friends or family, also commonly pray to the Divine Divide, in the hopes that they can safely weather the dangerous emotional terrain through which their life path leads them. Members of Matravash's cult also hold Ashukharma in particular reverence, even along the long stretches of the river that do not flow through a canyon. Prayers to Ashukharma often involve contemplation on the palms of the hand, as followers believe that the creases and lines therein hold signs from the goddess - miniature canyons formed through the toil of daily life yet capable of serving those who know how to read their meaning.</p>
 </>};
-const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList" id="faith-asmodeus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-asmodeus-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Asmodeus</div><div className="sub">Prince of Darkness</div></div>
+const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList" id="faith-asmodeus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-asmodeus-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-follower-options">Follower Options</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Asmodeus</div><div className="sub">Prince of Darkness</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 20</Link></p>
 <Floater format="faithhead" w="Asmodeus" />
 <div style={{clear:"both"}}></div>
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Fire,Law,Magic,Trickery" s="Arcane,Ash,Corruption,Deception,Devil (Evil),Devil (Law),Divine,Greed,Legislation (Law),Rites&#42;,Smoke,Sovereignty" i="Damnation,Heresy,Imprisonment,Persistence,Politics,Sin,Torture" w="light_&gt;Mace" />
 <FaithInfo pan="core" otherPan={["devil","kobold","godclaw"]} aoc="Contracts, pride, slavery, tyranny" realm="Nessus, Hell" ally={["Abadar"]} enemy={["Cayden Cailean","Iomedae","Irori","Lamashtu","Rovagug","Sarenrae","Shelyn"]} minions={<><Link to="/monster/cerberi">cerberi</Link>, <Link to="/subtype/devil">devils</Link> (including <Link to="/family/archdevil">archdevils</Link>), <Link to="/monster/hell_hound">hell hounds</Link></>} herald={<><Link to="/monster/basileus">Basileus</Link> (a corrupted, angel-like creature)</>} temple="cathedrals, libraries" days="none (but many worshipers celebrate on holidays sacred to good deities in ways intended to blaspheme)" symbol="Red pentagram" animal="Serpent" color="Black, red" cow="Cheliax, Isger, Nidal" nat="devil" />
+<h2 id="faith-asmodeus-obedience-feats" data-hash-target>Obedience Feats</h2>
+<Obedience_asmodeus deity="Asmodeus" />
 <h2 id="faith-asmodeus-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
 <blockquote>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>Asmodeus grants the service of a <Link to="/family/devil">devil</Link> to aid in a specific task (which can last no longer than 9 nights). The type of devil is generally one whose CR is equal to the character's level (or in the case of an NPC, the character's CR).</p>

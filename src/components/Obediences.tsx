@@ -72,17 +72,17 @@ const BoonContent = (props: BoonContentProps) => {
 		<div slot="content">
 			<div className="boonHeader">First Boon</div>
 			<div className="boon">
-				{icons1 ? <Icons id={id+"icon-1"} wrapper="prefixIcon" list={icons1} /> : ""}
+				{icons1 ? <Icons id={id+"icon-1"} wrapper="postfixIcon" list={icons1} /> : ""}
 				<Markdown>{convertLinks(boon1)}</Markdown>
 			</div>
 			<div className="boonHeader">Second Boon</div>
 			<div className="boon">
-				{icons2 ? <Icons id={id+"icon-2"} wrapper="prefixIcon" list={icons2} /> : ""}
+				{icons2 ? <Icons id={id+"icon-2"} wrapper="postfixIcon" list={icons2} /> : ""}
 				<Markdown>{convertLinks(boon2)}</Markdown>
 			</div>
 			<div className="boonHeader">Third Boon</div>
 			<div className="boon">
-				{icons3 ? <Icons id={id+"icon-3"} wrapper="prefixIcon" list={icons3} /> : ""}
+				{icons3 ? <Icons id={id+"icon-3"} wrapper="postfixIcon" list={icons3} /> : ""}
 				{(typeof boon3 === "string") ? <Markdown>{convertLinks(boon3)}</Markdown> : boon3}
 			</div>
 		</div>
@@ -218,7 +218,6 @@ export const Obediences = (props: ObedienceProps) => {
 		demonic, info
 	} = props;
 	return (<>
-		<h2>Obedience</h2>
 		<p>A number of feats exist that offer benefits to worshippers of a deity. These vary from faith to faith.</p>
 		<div className="constrained">
 			<IonAccordionGroup expand="inset">

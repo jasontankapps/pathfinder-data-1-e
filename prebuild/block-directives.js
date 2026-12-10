@@ -59,7 +59,11 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 		level: "block",
 		marker,
 		renderer: (token) => {
-			const {prefix, flags, temp, addToJumpList, logError, makeNewMarkedInstance, removeCurlyBrackets, parseSOURCE} = $;
+			const {
+				prefix, flags, temp, addToJumpList,
+				logError, makeNewMarkedInstance,
+				removeCurlyBrackets, parseSOURCE
+			} = $;
 			const {text, attrs = {}, meta} = token;
 			const n = meta.name || "";
 			if(n === "clear") {
@@ -669,6 +673,21 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 				flags.kinetic = true;
 				const marked2 = makeNewMarkedInstance();
 				return makeKineticTalentBlock({marked2, convertEncodedInfo, id, maybeClear, attrs, logError})
+			} else if (n === "obediences") {
+				churn(n, attrs, [
+					"clear", "jl"
+				], [], logError);
+				const {obedienceImports = [], currentItemName} = flags;
+				const {currentProp} = $;
+				flags.obedienceImports = [...obedienceImports, currentProp];
+				const obedienceLine = `<Obedience_${currentProp} deity="${currentItemName}" />\n`;
+				if(attrs.jl) {
+					const content = "Obedience Feats";
+					const id = prefix + makeValidID(content);
+					addToJumpList(content, id, attrs.jl);
+					return `${maybeClear}<h2 id="${id}" data-hash-target>${content}</h2>\n${obedienceLine}`;
+				}
+				return `${maybeClear}${obedienceLine}\n`;
 			}
 			console.log(`Unknown block directive [::${n}][${prefix}]`);
 			return false;

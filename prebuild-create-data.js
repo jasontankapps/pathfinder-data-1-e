@@ -1007,8 +1007,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 //	const template = templates_by_link[link] || templates_by_link._basic;
 	Object.entries(data).forEach(([prop, value]) => {
 		$.current = `${groupProp}/${prop}`;
-		// Temporary flags should NEVER match regular flags.
-		const temporaryFlags = {};
+		$.currentProp = prop;
 		// Handle alternateOf
 		let base;
 		if(value.alternateOf) {
@@ -1054,11 +1053,14 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 				})
 			})
 		})
+		// Temporary flags should NEVER match regular flags.
+		const temporaryFlags = {};
 		const info = { className };
 		let converted = [undefined, {}];
 		switch (datatype) {
 			case "main":
 				info.title = t;
+				temporaryFlags.currentItemName = t;
 				groupFlags.list = true;
 				if (compileFrom && !copyof && !redirect) {
 					temporaryFlags.mainCompilation = true;
@@ -1070,6 +1072,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 			case "compileable":
 				if(!redirect) {
 					info.title = n;
+					temporaryFlags.currentItemName = n;
 					info.topLink = topLink;
 					info.addenda = addenda;
 					info.tree = tree;
@@ -1086,6 +1089,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 				break;
 			case "race":
 				info.title = n;
+				temporaryFlags.currentItemName = n;
 				info.topLink = topLink;
 				if(!copyof && !redirect) {
 					if(d) {
@@ -1111,6 +1115,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 				// passes through
 			default:
 				info.title = n;
+				temporaryFlags.currentItemName = n;
 				info.topLink = topLink;
 				if(!copyof && !redirect) {
 					if(d) {
@@ -1127,7 +1132,14 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 		convertedDescription !== undefined && (info.description = convertedDescription);
 		info.noFinder = noFinder;
 		info.disambiguation = disambiguation;
-		Object.keys(newflags).forEach((flag) => {groupFlags[flag] = true});
+		Object.keys(newflags).forEach((flag) => {
+			if(flag === "obedienceImports") {
+				const base = groupFlags[flag] || [];
+				groupFlags[flag] = [...base, ...newflags[flag]];
+			} else {
+				groupFlags[flag] = true
+			}
+		});
 		if(copyof) {
 			copies.push([prop, copyof, {...info}]);
 		} else if (!redirect) {
@@ -1205,6 +1217,9 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	groupFlags.kinetic && imports.push(`import Kinetic from '../../components/Kinetic';`);
 	groupFlags.icons && imports.push(`import Icons from '../../components/Icons';`);
 	groupFlags.bonus && imports.push(`import Bonus from '../../components/Bonus';`);
+	(groupFlags.obedienceImports || []).forEach(
+		prop => imports.push(`import Obedience_${prop} from '../../components/obediences/${prop}';`)
+	);
 	// Add saved info;
 	const allprops = [];
 	const output = imports.concat(final.map(([prop, object]) => {

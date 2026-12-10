@@ -65,12 +65,7 @@ div.roundish table :is(tbody,thead,tfoot) tr :is(th, td) {
 	border-width: var(--half-width);
 }
 div.sideNoteWrap table tr:first-of-type th[rowSpan]:first-child,
-div.sideNoteWrap.singular table tr th:first-child,
-div.roundish:not(.sideNoteWrap) table tr :is(th,td):first-child {
-	border-start-start-radius: var(--start-start-radius);
-	border-end-start-radius: var(--end-start-radius);
-}
-div.roundish:not(.sideNoteWrap) table tr :is(th,td):first-child {
+div.sideNoteWrap.singular table tr th:first-child {
 	border-start-start-radius: var(--start-start-radius);
 	border-end-start-radius: var(--end-start-radius);
 }
@@ -80,10 +75,12 @@ div.roundish table tr:first-of-type > :is(th,td):last-child {
 div.roundish table tr:last-of-type > :is(th,td):last-child {
 	border-end-end-radius: var(--end-end-radius);
 }
-div.sideNoteWrap.noIcon table tr:first-of-type th:first-child {
+div.sideNoteWrap.noIcon table tr:first-of-type th:first-child,
+div.roundish:not(.sideNoteWrap) table tr:first-of-type th:first-child {
 	border-start-start-radius: var(--start-start-radius);
 }
-div.sideNoteWrap.noIcon table tr:last-of-type th:first-child {
+div.sideNoteWrap.noIcon table tr:last-of-type th:first-child,
+div.roundish:not(.sideNoteWrap) table tr:last-of-type th:first-child {
 	border-end-start-radius: var(--end-start-radius);
 }
 div.roundish table tr:first-of-type th[rowSpan]:first-child ion-icon {
@@ -266,4 +263,5 @@ div.chips > ion-chip {
 div.floater {
 	float: inline-end;
 	inline-size: min-content;
+	margin-block: 0.5rem;
 }

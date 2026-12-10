@@ -353,11 +353,10 @@ div.basicContent div.compilation div.abSingle div.flavor {
 	text-indent: 1rem;
 }
 
-span.prefixIcon {
+span:is(.prefixIcon,.postfixIcon) {
 	float: inline-start;
 	padding: 0.25rem;
 	margin-block: 0.25rem;
-	margin-inline-end: 0.25rem;
 	background: rgba(var(--ion-color-secondary-rgb), 0.25);
 	border-radius: 1rem;
 	display: flex;
@@ -365,16 +364,23 @@ span.prefixIcon {
 	align-items: center;
 	justify-content: center;
 }
-span.prefixIcon a {
+span.prefixIcon {
+	margin-inline-end: 0.25rem;
+}
+span.postfixIcon {
+	float: inline-end;
+	margin-inline-start: 0.25rem;
+}
+span:is(.prefixIcon,.postfixIcon) a {
 	display: flex;
 	flex-flow: column nowrap;
 	align-items: center;
 	justify-content: center;
 }
-span.prefixIcon ion-icon {
+span:is(.prefixIcon,.postfixIcon) ion-icon {
 	font-size: 1.75rem;
 }
-div.inlineIcons span.prefixIcon {
+div.inlineIcons span:is(.prefixIcon,.postfixIcon) {
 	float: none;
 	display: inline-flex;
 }
