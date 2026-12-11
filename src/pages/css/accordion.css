@@ -1,0 +1,12 @@
+ion-accordion::part(expanded content) {
+	background: var(--ion-color-step-50);
+	padding-inline: 0.5rem;
+}
+
+ion-accordion-group ion-accordion ion-item[slot=header] ion-label {
+	text-align: start !important;
+}
+
+ion-accordion-group ion-accordion ion-item.endAlign[slot=header] ion-label {
+	text-align: end !important;
+}

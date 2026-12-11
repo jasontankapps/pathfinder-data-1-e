@@ -95,19 +95,19 @@ const Trio = (props: Full) => {
 	return (
 		<IonAccordionGroup expand="inset">
 			<IonAccordion value="exalted">
-				<IonItem slot="header" color="light" className="ion-text-end">
+				<IonItem slot="header" color="light" className="endAlign">
 					<IonLabel>Exalted Boons</IonLabel>
 				</IonItem>
 				<BoonContent {...exalted} id="exalted" />
 			</IonAccordion>
 			<IonAccordion value="evangelist">
-				<IonItem slot="header" color="light" className="ion-text-end">
+				<IonItem slot="header" color="light" className="endAlign">
 					<IonLabel>Evangelist Boons</IonLabel>
 				</IonItem>
 				<BoonContent {...evangelist} id="evangelist" />
 			</IonAccordion>
 			<IonAccordion value="sentinel">
-				<IonItem slot="header" color="light" className="ion-text-end">
+				<IonItem slot="header" color="light" className="endAlign">
 					<IonLabel>Sentinel Boons</IonLabel>
 				</IonItem>
 				<BoonContent {...sentinel} id="sentinel" />
@@ -117,12 +117,11 @@ const Trio = (props: Full) => {
 };
 
 const Single = (props: SingleProps) => {
-	// The third sentinel boon has a chance of being a React element
 	const {id, title, ...etc} = props;
 	return (
 		<IonAccordionGroup expand="inset">
 			<IonAccordion value="exalted">
-				<IonItem slot="header" color="light" className="ion-text-end">
+				<IonItem slot="header" color="light" className="endAlign">
 					<IonLabel>{title}</IonLabel>
 				</IonItem>
 				<BoonContent {...etc} id={id} />
@@ -135,7 +134,7 @@ const BaseType = ({title, content}: {title: string, content: ReactNode}) => {
 	return (
 		<IonAccordionGroup expand="inset">
 			<IonAccordion value={"type-"+title}>
-				<IonItem color="light" slot="header" className="ion-text-end">
+				<IonItem color="light" slot="header" className="endAlign">
 					<IonLabel color="tertiary">{title}</IonLabel>
 					<IonIcon icon={informationCircleOutline} slot="start" color="tertiary" />
 				</IonItem>

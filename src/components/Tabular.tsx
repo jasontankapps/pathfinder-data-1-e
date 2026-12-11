@@ -1290,10 +1290,11 @@ const FormatObject: { [x: string]: FormatProps } = {
 		required: ["a","g"],
 		className: "startAlign",
 		formatter: props => {
-			const {id, a, g, d, s, i, w, v, navigator} = props;
+			const {id, a, g, d, s, i, w, v, o, t="Other Info", navigator} = props;
 			// a=alignment, g=gender, d=domains,comma,separated
 			// s=subdomains,separated i=inquisitions,separated
 			// w=favored weapon v=indicates weapon should be printed verbatim
+			// o=other info t=title of other info (defaults to Other Info)
 			const subs = String(s);
 			return (
 				<table className="hl"><tbody>
@@ -1328,6 +1329,10 @@ const FormatObject: { [x: string]: FormatProps } = {
 						<td colSpan={2}>{
 							v ? w : <Link to={"/eq-weapon/" + convertTextToLink(String(w))}>{w}</Link>
 						}</td>
+					</tr> : <></>}
+					{o ? <tr>
+						<th scope="row" className="hl">{t}</th>
+						<td colSpan={3}>{o}</td>
 					</tr> : <></>}
 				</tbody></table>
 			);

@@ -245,7 +245,7 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 					flags.accordion = true;
 					const cn = className ? ` className="${className}"` : "";
 					if(master) {
-						return `<div className="constrained"><IonAccordionGroup${cn}>${
+						return `<div className="constrained"><IonAccordionGroup${cn} expand="inset">${
 							children
 						}</IonAccordionGroup></div>\n`;
 					}
@@ -258,7 +258,7 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 							bgColor
 						}" slot="header"><IonLabel${color}>${
 							title
-						}</IonLabel></IonItem><div slot="content">${
+						}</IonLabel></IonItem><div slot="content">\n${
 							children
 						}</div></IonAccordion>`;
 					return sub ?

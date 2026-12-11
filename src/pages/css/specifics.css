@@ -24,7 +24,8 @@ p:has(+ div.simpleStatblock) {
 	margin-block-end: 0.25rem;
 	padding-inline: 0.2rem;
 }
-div.sideNoteWrap + div.simpleStatblock {
+div.sideNoteWrap + div.simpleStatblock,
+div.simpleStatblock + div.sideNoteWrap {
 	margin-block-start: 1rem;
 }
 
