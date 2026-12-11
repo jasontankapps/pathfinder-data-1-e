@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
@@ -317,14 +318,13 @@ const _vildeis = {hasJL:true,title: "Vildeis", jsx: <><div className="jumpList" 
 <h2 id="faith-vildeis-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vildeis deity="Vildeis" />
 <h2 id="faith-vildeis-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Vildeis are eager and self-denying martyrs in search of a good cause. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Sacrifice defies the selfishness of evil. I will not shy from a sacrifice that would help the greater good.</li>
 <li>Evil does not rest, so good cannot either. I will not be complacent, but rather seek out evil to oppose.</li>
 <li>Family is a rare refuge from the evils of the world, but it cannot keep me from my cause. I will not favor my own family over other innocents.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-vildeis-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-vildeis-feats">Feats</h3>
@@ -404,9 +404,8 @@ const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Protection,Travel,Water" s="Archon (Good),Archon (Law),Defense,Exploration,Purity,Rivers,Trade" w="Light mace" />
 <FaithInfo pan="osirion" aoc="Good serpents, the River Sphinx, wisdom" symbol="Uraeus" animal="Uraeus" />
 <h2 id="faith-wadjet-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Wadjet are stoic yet gentle defenders of the people, devoted especially to those living near rivers and other bodies of water. They are relentless in their crusade against <Link to="/faith/apep">Apep</Link>, the evil god of snakes and darkness. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>The just and innocent are my wards. I will keep them safe and protected from evil to my last breath.</li>
 <li>There are those who cannot travel to find what they need. If I find myself lacking in just actions, I will journey and find those who need my help.</li>
 <li>I will offer my services to explorers, traders, and travelers who are unable to defend themselves. Their journeys aid us all.</li>
@@ -414,7 +413,7 @@ const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id
 <li>Apep and his minions seek to destroy others. I am the only one who stands against his will. When I can, I will journey to cleanse his presence in this world.</li>
 <li>Water is life. I must protect the rivers and waters to keep them safe and pure for all, as even the pharaoh thirsts.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-wadjet-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-wadjet-traits">Traits</h3>
@@ -984,15 +983,14 @@ const _yuelral = {hasJL:true,title: "Yuelral", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="NG" g="Unknown" d="Artifice,Earth,Good,Knowledge,Magic" s="Arcane,Azata (Good),Caves,Construct,Divine,Memory" w="Dagger" />
 <FaithInfo pan="elf" aoc="Crystals, jewelers, magic" symbol="Three overlapping crystals" animal="Panther" color="Blue, green, red" />
 <h2 id="faith-yuelral-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 20</Link><br/>The paladins of Yuelral are protectors of elven magical knowledge and of natural and magical wonders such as the <Link to="/spell/aiudara_activation">aiudara</Link>. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I will never defile the beauty of nature, nor cut a raw gemstone for aesthetic reasons.</li>
 <li>I will remain vigilant for talent in craft and magic. When I notice it, I will encourage its good use.</li>
 <li>I will respect the power of magic and never allow its misuse.</li>
 <li>I will preserve the wisdom of the elves for the greater good before all other treasures.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-yuelral-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-yuelral-traits">Traits</h3>
@@ -1398,16 +1396,15 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <h2 id="faith-zyphus-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zyphus deity="Zyphus" />
 <h2 id="faith-zyphus-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>The antipaladins of Zyphus are stealthy, and in emulation of their cruel patron deity, they're obsessed with sowing death at the most unexpected and shocking moments. Few appear openly on the field of battle except when they impersonate followers of Gorum to incite maximum collateral damage in a skirmish or war. Although all adhere to Zyphus's tenets, they vary in which parts of the code they emphasize. These tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Happiness is ignorance. I will never hide the truth of anguish.</li>
 <li>I am an agent of unpredictable death. I will announce my murderous intentions only to Zyphens and those I will immediately kill.</li>
 <li>Mercy is pointless. I will not stay my hand when I can slay my enemies.</li>
 <li>Prophecies are empty promises. I will pay no heed to fortune-telling.</li>
 <li>Tragedy must spread. I will first hurt those whose pain will also hurt many others, whether because they are beloved or because they will wreak reckless vengeance.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-zyphus-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-zyphus-magic-items---armor">Magic Items - Armor</h3>

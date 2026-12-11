@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -336,16 +337,15 @@ const _gruhastha = {hasJL:true,title: "Gruhastha", jsx: <><div className="jumpLi
 <h2 id="faith-gruhastha-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_gruhastha deity="Gruhastha" />
 <h2 id="faith-gruhastha-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Gruhastha are rare, for the Keeper's is not a martial faith. Those who champion his faith through arms typically do so out of need to travel to secluded villages or because they are sworn to protect specific holy sites or teachers. The code of Gruhastha's paladins contains the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Transcendence requires tranquility. No one can learn who is hungry or afraid. My first goal must be to ensure peace and stability for the greatest number of people possible.</li>
 <li>Enlightenment requires truth. I will not deny knowledge to those who seek answers without ill will, even if it seems to be harmful in the short term, as those who have false information will follow a false path.</li>
 <li>All can find their way to enlightenment. Whenever possible, intelligent creatures should be reasoned with and their grievances understood. Even if no negotiated resolution is possible, the use of force is always to be regretted, for it represents a failure.</li>
 <li>Ignorance is not malice. The misguided deserve mercy. They should be shown the error of their ways and given a fair chance to make amends.</li>
 <li>Malice creates ignorance. Those who deliberately blind themselves to the concerns of others, the consequences of their actions, or the obligations of empathy spread and encourage these behaviors to those around them. Those who mislead others or argue in bad faith for the sake of their own selfishness must be opposed, and the truth of their actions revealed.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-gruhastha-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-gruhastha-unique-spell-rules">Unique Spell Rules</h3>
@@ -556,15 +556,14 @@ const _hanspur = {hasJL:true,title: "Hanspur", jsx: <><div className="jumpList" 
 <h2 id="faith-hanspur-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_hanspur deity="Hanspur" />
 <h2 id="faith-hanspur-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>While antipaladins of Hanspur are exceedingly rare, a handful have emerged over the centuries to cause untold damage across the River Kingdoms. These cruel and vengeful followers focus their violence against adherents and suspected allies of the harbinger Corosbel, leading to violent and bloody inquisitions that, on the surface, are done in Hanspur's name. More likely, however, these vendettas serve only to consolidate the antipaladins' personal power or serve their own agendas. Their code is one of persecution under the guise of protection. Its tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Make them suffer as he did - drown your enemies alive so they may understand.</li>
 <li>The river is free, but the land is our reward.</li>
 <li>To kill death is to master it. We shall crush the daemons under our heel.</li>
 <li>Respect is blood or gold; let none ply our rivers without giving respect.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-hanspur-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-hanspur-traits">Traits</h3>
@@ -678,15 +677,14 @@ const _hei_feng = {hasJL:true,title: "Hei Feng", jsx: <><div className="jumpList
 <h2 id="faith-hei_feng-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_hei_feng deity="Hei Feng" />
 <h2 id="faith-hei_feng-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>Antipaladins of Hei Feng are self-sufficient wanderers who roam the land, offering great aid or - more commonly - great destruction at their own whims. They are rarely deceptive about their intentions, and desperate people can ask them for help, knowing that these antipaladins will keep their word if they agree to offer assistance. Any slight, however, will be met with overwhelming retribution. The code of Hei Feng's antipaladins contains the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>The blessing of the storm comes in lightning. I am permitted to offer sincerely altruistic aid, so long as that aid comes in the form of violence visited upon others.</li>
 <li>The clouds warn of coming rain. My wrath may be sudden, but it is honest. I may trick a foe with boasts or cunning, but I do not pretend to be a friend to those I intend to harm. Such sycophancy is cowardice.</li>
 <li>The wind cannot be chained. I stay nowhere for long, and I do not abide oaths that try to restrain me for longer than a month. If I make such promises, they have no weight, and those who trust them are fools.</li>
 <li>My last word is a thunderclap. None shall insult me, or my god, without paying a terrible price. My revenge will be unstoppable and absolute.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-hei_feng-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-hei_feng-magic-items---wondrous-items">Magic Items - Wondrous Items</h3>
@@ -980,9 +978,8 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 77</Link><br/>By spending 10 minutes in prayer to Iomedae (this may take place during daily preparation of spells), a character can activate a <Link to="/spell/holy_aura">holy aura</Link> or <Link to="/spell/shield_of_law">shield of law</Link> effect on himself (CL 20th) that lasts for the next 12 hours.</p>
 </blockquote>
 <h2 id="faith-iomedae-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Iomedae are just and strong, crusaders who live for the joy of righteous battle. Their mission is to right wrongs and eliminate evil at its root. They serve as examples to others, and their code demands they protect the weak and innocent by eliminating sources of oppression, rather than merely the symptoms. They may back down or withdraw from a fight if they are overmatched, but if their lives will buy time for others to escape, they must give them. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I will learn the weight of my sword. Without my heart to guide it, it is worthless - my strength is not in my sword, but in my heart. If I lose my sword, I have lost a tool. If I betray my heart, I have died.</li>
 <li>I will have faith in the Inheritor. I will channel her strength through my body. I will shine in her legion, and I will not tarnish her glory through base actions.</li>
 <li>I am the first into battle, and the last to leave it.</li>
@@ -994,7 +991,7 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <li>I will suffer death before dishonor.</li>
 <li>I will be temperate in my actions and moderate in my behavior. I will strive to emulate Iomedae's perfection.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-iomedae-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-iomedae-iomedaes-inspiring-sword">Iomedae's Inspiring Sword</h3>

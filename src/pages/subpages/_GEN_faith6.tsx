@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -910,9 +911,8 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/>Norgorber grants a permanent +1 untyped bonus to Dexterity.</p>
 </blockquote>
 <h2 id="faith-norgorber-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>Antipaladins who serve Norgorber are secretive and cunning. They prefer to strike from the shadows, even when the odds are already in their favor. They rely on traps, tricks, ambushes, and poison to weaken their foes. Their code reflects a cold and honest assessment of the human condition, and its tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Innocence is ignorance, and ignorance is weakness. I will seek to shed my own ignorance, and encourage ignorance in my enemies.</li>
 <li>I do not take credit, nor do I accept blame. I work always in the shadows.</li>
 <li>A fair fight is not worth fighting. I will take every advantage I can. No tool is beneath me.</li>
@@ -920,7 +920,7 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 <li>Everyone is expendable, and I will sacrifice them all as necessary.</li>
 <li>Each life I take shapes the future to my lord's desires.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-norgorber-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-norgorber-norgorbers-silent-shiv">Norgorber's Silent Shiv</h3>

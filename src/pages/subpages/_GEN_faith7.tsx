@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -139,16 +140,15 @@ const _osiris = {hasJL:true,title: "Osiris", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Healing,Law,Plant,Repose" s="Ancestors,Archon (Good),Archon (Law),Growth,Restoration,Resurrection,Souls" w="light_&gt;Flail" />
 <FaithInfo pan="osirion" aoc="Afterlife, fertility, rebirth, resurrection" symbol="Crook and flail" animal="Ram" />
 <h2 id="faith-osiris-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Osiris aim to defend the sanctity of both life and death, balancing service to these causes with great patience. Their tenets include the following maxims.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I will follow the word of the living pharaoh, or an equivalent ruler, so long as the pharaoh's actions do not cause unnecessary deaths. Malevolent individuals are unfit for the throne.</li>
 <li>The dead are sacred beings. I will seek and punish any who attempt to defile or desecrate the dead, their possessions, or their burial sites.</li>
 <li>Souls cursed to not reach the afterlife must be freed. I must use my will to break the shackles of undeath.</li>
 <li>Life is equally sacred to death and I will defend it whenever possible. Only the gods and the will of a rightful pharaoh can stay my flail.</li>
 <li>Children are precious, and I will help new and expecting parents when they are in need.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-osiris-description" data-hash-target>Description</h2>
 <p>Myths say that during the Age of Legend, Osiris ruled Osirion as its king. But his brother Set was jealous of Osiris's power and coveted his throne, so Set killed Osiris, dismembered his brother's body, and scattered the pieces across the world. Isis gathered up the pieces, and using her magic, she brought her husband back to life. Now free from death, Osiris became a god of death and life after death, whose resurrection mirrors the rebirth of souls in the afterlife. Osiris is also a fertility god, a deity of nature and growth who dies each year with the harvest and is reborn again in the spring when vegetation sprouts again. Osiris always appears wrapped up like a mummy, but with green skin symbolizing his role as a god of fertility. He wears a white atef crown with two ostrich feathers and carries a crook and flail, the symbols of pharaonic rule. Osiris is the brother of Nephthys and Set. His sister Isis is also his wife, and he is the father of Horus. As a death god, Osiris is tightly aligned with the likes of Pharasma and Anubis, but his brother Set remains his sworn enemy.</p>
 <p>Clerics, druids, and paladins make up the bulk of Osiris's priesthood. Many mystery cults are also dedicated to Osiris; the initiates of these cults are said to learn the secrets of life and death. Clerics of Osiris who choose the Souls subdomain replace the domain spell animate dead with speak with dead instead.</p>
@@ -385,7 +385,7 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 <h3 id="faith-pharasma-other-rules">Other Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 123</Link></p>
 <ul>
-<li>Since Pharasma despises undead, Pharasmin clerics with the Death domain replace the animate dead domain spell with <Link to="/spell/speak_with_dead">speak with dead</Link>, replace create undead with antilife shell, and replace create greater undead with symbol of death. Clerics with the Souls subdomain replace the animate dead domain spell with speak with dead.</li>
+<li>Since Pharasma despises undead, Pharasmin clerics with the Death domain replace the <em>animate dead</em> domain spell with <Link to="/spell/speak_with_dead">speak with dead</Link>, replace <em>create undead</em> with <em>antilife shell,</em> and replace <em>create greater undead</em> with <em>symbol of death.</em> Clerics with the Souls subdomain replace the <em>animate dead</em> domain spell with <em>speak with dead.</em></li>
 </ul>
 </blockquote>
 <h2 id="faith-pharasma-description" data-hash-target>Description</h2>
@@ -641,16 +641,15 @@ const _ragathiel = {hasJL:true,title: "Ragathiel", jsx: <><div className="jumpLi
 <h2 id="faith-ragathiel-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ragathiel deity="Ragathiel" />
 <h2 id="faith-ragathiel-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Ragathiel are shining beacons of furious resolve on the battlefield, and they are careful stewards of valor everywhere. These paladins disproportionately come from cultures that are typically hostile to paladin training, including those of half-orcs, hobgoblins, Gebbites, and the Nidalese. The tenets of Ragathiel's paladins include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I will avenge evil wrought upon the innocent.</li>
 <li>I will not give my word lightly, but once it is given, I will uphold a promise until my last breath.</li>
 <li>Those proven guilty must be punished for their crimes. I will not turn a blind eye to wrongdoing.</li>
 <li>Rage is a virtue and a strength only when focused against the deserving. I will never seek disproportionate retribution.</li>
 <li>Redemption finds hearts from even the cruelest origins. I will strive not to act upon prejudice against fellow mortals based on race or origin.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-ragathiel-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-ragathiel-archetypes">Archetypes</h3>
@@ -793,9 +792,8 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 79</Link><br/>The recipient gains the ability to bring destruction by casting one of the following spells as a spell-like ability (CL 20th): <Link to="/spell/implosion">implosion</Link>, <Link to="/spell/meteor_swarm">meteor swarm</Link>, <Link to="/spell/storm_of_vengeance">storm of vengeance</Link>, or <Link to="/spell/tsunami">tsunami</Link>.</p>
 </blockquote>
 <h2 id="faith-rovagug-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>The antipaladins of Rovagug seek their master's Great Awakening, and bend all their efforts toward the eventual decay of the prison that holds their god. Their code is simple, brutal, and direct, and its tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>All things must be destroyed, but the tools of destruction will be destroyed last.</li>
 <li>The beautiful die first. Their loss wreaks havoc in the hearts of those who love.</li>
 <li>All is vanity before the tide of destruction.</li>
@@ -803,7 +801,7 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 <li>Torture is needless delay. I give the gift of a quick death.</li>
 <li>I will die standing.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-rovagug-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-rovagug-rovagugs-thunder">Rovagug's Thunder</h3>
@@ -1041,9 +1039,8 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>As the sun rises over the recipient's home world, he can perform a 10-minute prayer (this may be part of his daily ritual to prepare spells) to invoke the Dawnflower. For the next 24 hours, all healing effects the character generates heal the maximum amount of damage possible. In addition, during this time he can cast <Link to="/spell/breath_of_life">breath of life</Link> and <Link to="/spell/heal">heal</Link> as spell-like abilities 3 times each (CL 20th).</p>
 </blockquote>
 <h2 id="faith-sarenrae-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of the Dawnflower are fierce warriors, like their goddess. They provide hope to the weak and support to the righteous. Their tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I will protect my allies with my life. They are my light and my strength, as I am their light and their strength. We rise together.</li>
 <li>I will seek out and destroy the spawn of the <Link to="/faith/rovagug">Rough Beast</Link>. If I cannot defeat them, I will give my life trying. If my life would be wasted in the attempt, I will find allies. If any fall because of my inaction, their deaths lie upon my soul, and I will atone for each.</li>
 <li>I am fair to others. I expect nothing for myself but that which I need to survive.</li>
@@ -1053,7 +1050,7 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 <li>I will show the less fortunate the light of the Dawnflower. I will live my life as her mortal blade, shining with the light of truth.</li>
 <li>Each day is another step toward perfection. I will not turn back into the dark.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-sarenrae-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-sarenrae-sarenraes-mercy">Sarenrae's Mercy</h3>
@@ -1390,9 +1387,8 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>Shelyn grants a permanent +1 untyped bonus to Charisma.</p>
 </blockquote>
 <h2 id="faith-shelyn-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Shelyn are peaceable promoters of art and beauty. They see the ugliness in evil, even when cloaked in the form of beauty, and their mission is to defend those who devote their lives to the creation of beauty, bring it forth themselves, and prevent the weak and foolish from being seduced by false promises. Their tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I see beauty in others. As a rough stone hides a diamond, a drab face may hide the heart of a saint.</li>
 <li>I am peaceful. I come first with a rose rather than a weapon, and act to prevent conflict before it blossoms. I never strike first, unless it is the only way to protect the innocent.</li>
 <li>I accept surrender if my opponent can be redeemed - and I never assume that they cannot be. All things that live love beauty, and I will show beauty's answer to them.</li>
@@ -1400,7 +1396,7 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 <li>I will never destroy a work of art, nor allow one to come to harm, unless greater art arises from its loss. I will only sacrifice art if doing so allows me to save a life, for untold beauty can arise from an awakened soul.</li>
 <li>I lead by example, not with my blade. Where my blade passes, a life is cut short, and the world's potential for beauty is lessened.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-shelyn-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-shelyn-archetypes">Archetypes</h3>

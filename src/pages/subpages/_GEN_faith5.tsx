@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -156,7 +157,7 @@ const _kabriri = {hasJL:true,title: "Kabriri", jsx: <><div className="jumpList" 
 <h3 id="faith-kabriri-other-rules">Other Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/mythic_realms">Mythic Realms pg. 55</Link></p>
 <ul>
-<li>When using <Link to="/spell/create_undead">create undead</Link>, a cleric or oracle of Kabriri can create a ghul or great ghul from the corpse of a genie rather than creating a mummy (minimum caster level 15th). When creating a ghoul, ghast, ghul, or great ghul with this spell, a cleric or oracle of Kabriri can also apply the fiendish template to that creature. This requires the caster to double the normal material component cost or sacrifice a living humanoid as an additional material component of casting the spell.</li>
+<li>When using <Link to="/spell/create_undead">create undead</Link>, a cleric or oracle of Kabriri can create a <Link to="/monster/ghul">ghul or great ghul</Link> from the corpse of a <Link to="/family/genie">genie</Link> rather than creating a mummy (minimum caster level 15th). When creating a ghoul, ghast, ghul, or great ghul with this spell, a cleric or oracle of Kabriri can also apply the fiendish template to that creature. This requires the caster to double the normal material component cost or sacrifice a living humanoid as an additional material component of casting the spell.</li>
 </ul>
 </blockquote>
 <h2 id="faith-kabriri-description" data-hash-target>Description</h2>
@@ -201,9 +202,8 @@ const _kazutal = {hasJL:true,title: "Kazutal", jsx: <><div className="jumpList" 
 <h2 id="faith-kazutal-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_kazutal deity="Kazutal" />
 <h2 id="faith-kazutal-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Kazutal proudly defend their communities and encourage strong relationships among the people they know and with whom they interact. Kazutal's paladins prefer friendship to violence, but they never back down from their responsibility to stand up for those weaker than themselves or those they consider under their protection. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Bonds are what give our society strength. Though families and communities are complex and ever changing, I will focus to maintain the positive connections with my own family and community, and encourage others to do the same.</li>
 <li>No law, price, or justification can legitimize slavery. I will free slaves where I find them and will never enslave another creature to act against its own will.</li>
 <li>Conquest is destruction. I will always fight to defend others from violent subjugation, and no tyrant will ever receive my deference.</li>
@@ -211,7 +211,7 @@ const _kazutal = {hasJL:true,title: "Kazutal", jsx: <><div className="jumpList" 
 <li>Love is the province of the brave. If I value something, I must not hide my feelings. I will show the world my love by protecting that which I cherish. My example lends my strength to those who share my love but fear to act.</li>
 <li>I will defend liberty, even when it challenges established community and family standards. Those who are true to themselves forge the strongest relationships with others, and I must protect them so long as they do no harm and do not infringe on others' liberty in turn.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kazutal-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-kazutal-unique-spell-rules">Unique Spell Rules</h3>
@@ -398,14 +398,13 @@ const _kols = {hasJL:true,title: "Kols", jsx: <><div className="jumpList" id="fa
 <Tabular format="faithdata" a="LN" g="Unknown" d="Glory,Law,Nobility,Strength" s="Inevitable,Leadership,Loyalty,Resolve" w="light_&gt;Hammer" />
 <FaithInfo pan="dwarf" aoc="Duty, honor, promises" symbol="Lizard perched on scroll" animal="Lizard" color="Brown, green" />
 <h2 id="faith-kols-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Kols are skyseekers, honorable servants of rightful dwarven lords, steadfast guardians of dwarven sites, and punishers of deserters and oathbreakers. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>My responsibilities to my people are a sacred duty to my god. I will never willingly shirk my duties.</li>
 <li>Oathbreakers and deserters undermine the bonds that hold society together. I will never allow one to go unpunished if it is within my power.</li>
 <li>A promise is sacred. I will never willingly break any oath or contract.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kols-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-kols-spells">Spells</h3>
@@ -551,9 +550,8 @@ const _kurgess = {hasJL:true,title: "Kurgess", jsx: <><div className="jumpList" 
 <h2 id="faith-kurgess-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_kurgess deity="Kurgess" />
 <h2 id="faith-kurgess-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Kurgess are jovial in nature but firm in conviction, and brook no cheaters or liars among their ranks. Their tenants include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Fairness and good sportsmanship are testaments to one's virtue. I must set the finest example of what it means to be sporting and noble in challenges of strength and honor.</li>
 <li>A challenge that is won unfairly is not a challenge won. I am no cheat, and I will lose any contest of brawn, honor, or mettle rather than resort to knavery or trickery.</li>
 <li>Frauds have no place among true competitors. In contests of import and high-stakes trials, I will unrelentingly reveal the untruthful and deliver them to their proper justice.</li>
@@ -561,7 +559,7 @@ const _kurgess = {hasJL:true,title: "Kurgess", jsx: <><div className="jumpList" 
 <li>I respectfully seek tutelage from my betters, give honest guidance to the less accomplished, and cherish most of all my friendships with rivals whose skill matches my own.</li>
 <li>Every day is a contest to better oneself, and every deed undertaken is an opportunity to condition my allies and myself for the trials ahead.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kurgess-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-kurgess-feats">Feats</h3>
@@ -673,16 +671,15 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 </ol>
 </blockquote>
 <h2 id="faith-lamashtu-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>The leaders of Lamashtu's children are proud of their deformities and rage against civilization. They seek to tear the blinders from the eyes of the world and show them the nightmare of nature, the writhing and endlessly fecund truth. Their code is one of bloodshed and howling madness. Its tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>All things are monstrous, and only the weak hide their marks. I show the world as it is.</li>
 <li>I will bring the outcasts in from the cold and teach them the taste of victory.</li>
 <li>I fill the wombs. I birth the children. I teach our enemies why they fear the night.</li>
 <li>I bring madness to the cities, that in their blood and fear they may understand the chaos of the world.</li>
 <li>I will spread the Mother's seed. If the blind cannot be taught to see, their children can.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-lamashtu-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-lamashtu-lamashtus-carving">Lamashtu's Carving</h3>
@@ -1092,16 +1089,15 @@ const _magrim = {hasJL:true,title: "Magrim", jsx: <><div className="jumpList" id
 <h2 id="faith-magrim-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_magrim deity="Magrim" />
 <h2 id="faith-magrim-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Magrim places order and unchanging dependability above benevolence, but as the keeper of the dwarven afterlife and patron of the dead, he also insists on respect and security for the tombs of his faithful and those buried in keeping with his teachings. Thus, a small number of holy warriors periodically arise from the ranks of his most devout agents to protect tombs from the ravages of undead and prevent the spread of undeath from interfering with their demigod's goals. While all paladins of Magrim serve the demigod in their own way, each is also dedicated to this code.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>The dead have earned their peace. I shall see them put to rest with respect, and do my utmost to keep their graves and tombs honored and undisturbed.</li>
 <li>Should some force or custom insist on treating the graves of the passed as anything other than a place of quiet memorial, I shall do all in my power to end this practice.</li>
 <li>The undead have stepped out of the natural order of life and death, and they threaten the sanctity of the grave. I shall seek to destroy them when possible, and keep them from the resting places of others.</li>
 <li>Rituals, magic, and tortures that damage the soul undo the work of the Taskmaster. I will destroy those who use these methods, and seek to repair those who have fallen victim to these crimes.</li>
 <li>Though I shall not do the work for them, I shall aid others in completing tasks that are important to them whenever it is possible and moral, so that they will not go to the grave with unfinished business.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-magrim-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-magrim-spells">Spells</h3>

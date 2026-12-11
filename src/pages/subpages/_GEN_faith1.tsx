@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -49,16 +50,15 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>The character gains the ability to cast <Link to="/spell/word_of_recall">word of recall</Link> as a spell-like ability (CL 20th). This version of <em>word of recall</em> can transport the caster across planar boundaries, but it still doesn't function in areas that bar teleportation effects. When a character gains this gift, the GM designates as the spell's sanctuary: a specific temple of Abadar located in a city of at least 1,000 inhabitants.</p>
 </blockquote>
 <h2 id="faith-abadar-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Of all the neutral gods, only Abadar supports and promotes a holy order of paladins. As the god of civilization and order, Abadar recognizes the value of holy warriors in advancing society's aims. His paladins follow the standard paladin code of protecting the innocent, acting with honor and honesty, and respecting lawful authority. In addition, an Abadaran paladin upholds the following creed.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I am a protector of the roadways and keep travelers from harm. No matter their destinations or goals, if they are peaceable and legitimate travelers who harm no others on the road, I will ensure that they pass safely.</li>
 <li>Bandits are a plague. Under my will they come to justice. If they will not come willingly before the law, where they can protest for justice in the courts, they will come under the power of my sword.</li>
 <li>Corruption in the courts is the greatest corruption of civilization. Without confidence in justice, citizens cannot believe in their countries, and civilization begins to disappear. I will root out corruption wherever I find it, and if a system is fundamentally flawed, I will work to aid citizens by reforming or replacing it.</li>
 <li>I am an aid to the markets. I ensure equitable trade between merchants and citizens. Theft and deceit on either side are intolerable.</li>
 <li>I make opportunities, and teach others to recognize them. When I aid others, I open the way for them, but will not carry them - they must take responsibility.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-abadar-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-abadar-abadars-crossbow">Abadar's Crossbow</h3>
@@ -498,15 +498,14 @@ const _alseta = {hasJL:true,title: "Alseta", jsx: <><div className="jumpList" id
 <h2 id="faith-alseta-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_alseta deity="Alseta" />
 <h2 id="faith-alseta-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>As the intermediary between and servitor to the other civilized gods, Alseta prefers to remain neutral in conflicts among the gods. This impartiality naturally extends to her faithful, and thus followers of Alseta rarely become paladins.</p>
-<p>The elves of Kyonin are a noteworthy exception to this trend. Elves who revere Alseta as the patron goddess of the aiudara (or "elf gates") swear oaths in her name to defend these sacred elven relics from those who would visit destruction upon them, including the fiendish Treerazer and his demonic forces. In addition to the normal paladin code, the tenets of these elven paladins of Alseta include the following affirmations.</p>
-<ul>
+<p>The elves of Kyonin are a noteworthy exception to this trend. Elves who revere Alseta as the patron goddess of the <Link to="/magic-artifact/aiudara">aiudara</Link> (or "elf gates") swear oaths in her name to defend these sacred elven relics from those who would visit destruction upon them, including the fiendish Treerazer and his demonic forces. In addition to the normal paladin code, the tenets of these elven paladins of Alseta include the following affirmations.</p>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Doorways are sacred boundaries and should be respected. I will not transgress across the threshold of an occupied structure uninvited unless doing so serves the glory of Alseta or is necessary to prevent a great evil from taking place.</li>
 <li>The Sovyrian Stone is a blessing from the goddess and is the beating heart of the elven people. I will defend it with my life.</li>
 <li>The aiudara are sacred relics and should never be used lightly. It is my responsibility to preserve the knowledge of the keys to these gates, and ensure they do not fall into the wrong hands.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-alseta-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-alseta-magic-items---wondrous-items">Magic Items - Wondrous Items</h3>
@@ -605,15 +604,14 @@ const _andoletta = {hasJL:true,title: "Andoletta", jsx: <><div className="jumpLi
 <h2 id="faith-andoletta-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_andoletta deity="Andoletta" />
 <h2 id="faith-andoletta-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Andoletta's paladins serve courts and other authorities. They seek to protect innocence and dispel foolishness. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Children must be nurtured lest their innocence become callousness or ignorance. I will never be cold or negligent to a child.</li>
 <li>Virtue relies upon wisdom, and wisdom relies upon true awareness. I will never leave a falsehood unchallenged.</li>
 <li>I will be firm with the ignorant, but not cruel. Ignorance can be corrected.</li>
 <li>I will respect my elders' knowledge and wisdom, but won't abide the spreading of complacency or ignorance.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-andoletta-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-andoletta-feats">Feats</h3>
@@ -672,15 +670,14 @@ const _angradd = {hasJL:true,title: "Angradd", jsx: <><div className="jumpList" 
 <h2 id="faith-angradd-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_angradd deity="Angradd" />
 <h2 id="faith-angradd-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Angradd see themselves as frontline soldiers in the war against evil. They seek to form coalitions not just to take down evils in the present, but to leave the world better prepared to oppose such evils in the future. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I oppose evil in all its forms. I do not accept a weak evil just because I must also oppose a mighty evil. To defeat evil, I must understand it and know its strengths and weaknesses. Any evil I cannot defeat now, or that by opposing I would allow greater evil to escape or develop, I must study and work against so that I may more fully defeat it when I am ready. I must share what I learn with others who will fight alongside me.</li>
 <li>I am more than a warrior against the darkness-I am a symbol of all that is just and fair. I must serve as an example and as an inspiration, by being righteous in all my actions and showing others how benevolence and order can be used to create a more just, stable, and sustainable society.</li>
 <li>It is not enough to stop evil actions - the source of evil must be found and decisively defeated. I am not satisfied to passively wait for wrongs to come to my sight; rather, I seek them out. I will be a torch in the darkness and expose evil to the sight of others who are also willing to oppose it.</li>
 <li>I am open in my dealings. I do not lie or look away from actions I cannot support. My opinions and goals are open for all to see. I may use stealth and deceit as needed for tactical purposes, but will not promote untruths or fraud.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-angradd-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-angradd-spells">Spells</h3>
@@ -777,16 +774,15 @@ const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-apsu-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_apsu deity="Apsu" />
 <h2 id="faith-apsu-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Apsu valiantly follow the dragon god's tenets of holy vigilance against evil. Those following the rigid code of a paladin must sacrifice the sedentary lifestyle of living in a single place in exchange for continuous travel and hardship. The tenets of such paladins include the following maxims.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I am the talon of Apsu's wrath. I strike where I am needed, but only when evil has been unmasked and there can be no doubt of my enemy's malice.</li>
 <li>When my purpose is unclear, I will walk the roads of the world to find a fresh focus. Every road leads to a new beginning.</li>
 <li>Nothing is worth sacrificing my life for, except protecting the lives of others. I will retreat when needed, and come back to vex my foes once again.</li>
 <li>Mercy is offered, but only once. Should I be betrayed in my moment of kindness, I will not stop until I have put my enemy down.</li>
 <li>It is not enough to slay evil and carry on. I will spend the time necessary to help those I've protected to fend for themselves.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-apsu-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-apsu-feats">Feats</h3>
@@ -988,14 +984,13 @@ const _arqueros = {hasJL:true,title: "Arqueros", jsx: <><div className="jumpList
 <h2 id="faith-arqueros-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_arqueros deity="Arqueros" />
 <h2 id="faith-arqueros-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Arqueros are defense-oriented generals and bodyguards of virtuous public figures and honorable clients. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I will never abandon an innocent in need of protection.</li>
 <li>The role of guardian is a sacred one. I will never neglect my duties when I agree to guard or protect others, even if they seem unworthy of my protection.</li>
 <li>A guardian is only as effective as his weapons and armor. I will maintain mine in peak condition at all times, repairing and cleaning them as consistently as possible without neglecting my charge.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-arqueros-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-arqueros-feats">Feats</h3>

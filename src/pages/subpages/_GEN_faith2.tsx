@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -370,9 +371,8 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 <h2 id="faith-besmara-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_besmara deity="Besmara" />
 <h2 id="faith-besmara-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>Antipaladins of Besmara are cutthroat pirates, freely roaming where they will and seizing whatever interests them. They primarily emulate their goddess's violent aspects, but different antipaladins focus on varied aspects of Besmara's code. The code of Besmara's antipaladins includes the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I pursue what I desire. One who cannot keep it from me does not deserve to possess it.</li>
 <li>Treasure demonstrates my might. I won't waste my time on schemes with no profit to be had.</li>
 <li>No trick is beneath me. I will never forgo an advantage in the name of fairness.</li>
@@ -381,7 +381,7 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 <li>Revenge can be delayed to keep the ship sailing. Crew members who cross me shall die onshore; foes can be useful allies under changed circumstances.</li>
 <li>I will suffer no restraint. Those who seek to pacify me will fall broken in my wake.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-besmara-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-besmara-archetypes">Archetypes</h3>
@@ -431,7 +431,8 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 <h3 id="faith-besmara-other-rules">Other Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_55_the_wormwood_mutiny">Pathfinder #55: The Wormwood Mutiny pg. 72</Link></p>
 <ul>
-<li>A cleric of Besmara may give up one domain in exchange for a bird, <Link to="/monster/blue_ringed_octopus">blue-ringed octopus</Link>, <Link to="/monster/king_crab">king crab</Link>, <Link to="/monster/monkey">monkey</Link>, or any of the <Link to="/ability/familiar">familiars</Link> presented in the Core Rulebook. The cleric uses her cleric level as her effective wizard level for this purpose. A ranger who worships Besmara may select any of the creatures listed above as a familiar instead of choosing an animal companion. The ranger's effective wizard level for this ability is equal to his ranger level - 3.</li>
+<li>A cleric of Besmara may give up one domain in exchange for a bird, <Link to="/monster/blue_ringed_octopus">blue-ringed octopus</Link>, <Link to="/monster/king_crab">king crab</Link>, <Link to="/monster/monkey">monkey</Link>, or any of the <Link to="/ability/familiar">familiars</Link> presented in the Core Rulebook. The cleric uses her cleric level as her effective wizard level for this purpose.</li>
+<li>A ranger who worships Besmara may select any of the creatures listed above as a familiar instead of choosing an animal companion. The ranger's effective wizard level for this ability is equal to his ranger level - 3.</li>
 </ul>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 26</Link></p>
 <h4 id="faith-besmara-cleric-warpriest">Cleric, Warpriest</h4>
@@ -729,16 +730,15 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>The character can cast quickened <Link to="/spell/dominate_person">dominate person</Link> (CL 20th). If the target is someone whom the character seeks revenge against for a past humiliation or injury visited on her, she can increase the save DC of this spell-like ability by an amount equal to her Charisma modifier.</p>
 </blockquote>
 <h2 id="faith-calistria-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>Antipaladins of Calistria do not demand great things of others, but rather seek to emulate the Savored Sting in their manner. Most are women; their ranks are filled with those devoted to bloody vengeance and the shining lusts that spark it. Their tenets include the following adages.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>My life is my path, and none will sway me from it.</li>
 <li>I devote myself to the pursuit of my passions.</li>
 <li>I take what I desire, by trick or by force. If others resent my actions, they may attempt to take vengeance against me.</li>
 <li>All slights against me will be repaid tenfold.</li>
 <li>I am the instrument of my own justice. If I am wronged, I will take vengeance with my own hands.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-calistria-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-calistria-calistrias-poisoned-lash">Calistria's Poisoned Lash</h3>

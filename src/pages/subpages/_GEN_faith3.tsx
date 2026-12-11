@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -101,15 +102,14 @@ const _dahak = {hasJL:true,title: "Dahak", jsx: <><div className="jumpList" id="
 <h2 id="faith-dahak-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_dahak deity="Dahak" />
 <h2 id="faith-dahak-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>Antipaladins of Dahak are grim servants of the Endless Destruction, their demeanor calm up until the moment their control slips. They hunt metallic dragons as a means of repaying Dahak for his blessing. Dahak lays down several tenets for his divine warriors to follow</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I am an instrument of destruction, but the power I wield is mine to control, gifted to me by Dahak.</li>
 <li>My wrath is ceaseless. It is by my judgment alone to decide when I shall unleash it. Once I strike an enemy, I will not stop until they are dead.</li>
 <li>None are safe from the rage that boils within me. While some may be spared immediate death, I offer no such lenience to the metallic dragons, greatest of enemies to the power that gives me strength.</li>
 <li>Forgiveness is for the weak. If I am slighted, I will go to any lengths to enact my vengeance.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-dahak-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-dahak-feats">Feats</h3>
@@ -715,9 +715,8 @@ const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 76</Link><br/>The character gains three <Link to="/magic-weapon/greater_slaying_arrow">greater slaying arrows</Link>. The designated creatures for each of these three arrows is determined by the GM. The magic of these greater slaying arrows vanishes if they are sold, but they can be given to others in trade for goods or as a gift. If a worshiper of Erastil fires one of these greater slaying arrows and misses, the arrow vanishes and a <Link to="/magic-weapon/slaying_arrow">slaying arrow</Link> of the same type appears in the gifted character's quiver. If this regular slaying arrow is then fired, only to miss its target, it has a 50% chance to be lost, as normal.</p>
 </blockquote>
 <h2 id="faith-erastil-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Erastil are gruff, strict traditionalists. They seek to preserve the integrity of rural life and communities. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>My community comes first, and I will contribute to it all that I can. If I don't give something back, who will?</li>
 <li>I must offer the poor in my community assistance, but I may not do the work for them - instead, I must teach them to contribute to the settlement. It is only through cooperation that a community grows strong.</li>
 <li>When danger threatens, I am not a fool. I seek first to make sure the weak and innocent are safe, and then I quell the danger.</li>
@@ -726,7 +725,7 @@ const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" 
 <li>I show respect to my elders, for they have done much. I show respect to the young, for they have much left to do. I show respect to my peers, for they carry the load. And I shall carry it with them.</li>
 <li>I am honest, trustworthy, and stable. If I must leave my lands and community, before I go, I ensure that they will be tended in my absence. Even when duty calls, my duties to my home come first - letting them lapse makes me a burden on my people.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-erastil-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-erastil-erastils-distracting-shot">Erastil's Distracting Shot</h3>
@@ -1017,16 +1016,15 @@ const _folgrit = {hasJL:true,title: "Folgrit", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="LG" g="Unknown" d="Community,Law,Nobility,Good" s="Archon (Good),Archon (Law),Family,Home,Martyr" w="Quarterstaff" />
 <FaithInfo pan="dwarf" aoc="Children, hearths, mothers" symbol="Rune-carved hearth" animal="Young animals" color="Gray, orange" />
 <h2 id="faith-folgrit-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Folgrit are protectors of home and hearth who safeguard sacred places in times of war and peace. Many are mothers who seek to help and protect children and other mothers. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Children are true innocents. I will protect them from harm above all else.</li>
 <li>A child's spirit is the light of a people. I will nurture children under my care.</li>
 <li>My home, whatever it might be, is always a refuge for the homeless.</li>
 <li>A clear mind is vital for any leader. I will never impair my judgment.</li>
 <li>I will always make time to help others learn and think clearly.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-folgrit-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-folgrit-spells">Spells</h3>

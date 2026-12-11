@@ -1,3 +1,4 @@
+import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
 import Link from '../../components/Link';
 import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
@@ -86,9 +87,8 @@ const _shizuru = {hasJL:true,title: "Shizuru", jsx: <><div className="jumpList" 
 <h2 id="faith-shizuru-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_shizuru deity="Shizuru" />
 <h2 id="faith-shizuru-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Much of Shizuru's paladin code overlaps with the warrior code of ichimeiyo, which is so closely aligned with the goddess's tenets that those outside the faith may perceive no distinction between them. In addition to the tenets of ichimeiyo, the Empress of Heaven's paladins are expected to obey the following precepts.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>Both my sword and my swordplay have been entrusted to me by those who have mastered their craft, and both deserve to be wielded by a skilled hand. My training will be consistent, and I will impart my training to others, as others passed my training down to me.</li>
 <li>I will honor the ancestors who have come before me and provided for my life.</li>
 <li>Though the bonds of love extend across any distance, I will not stretch them further by separating lovers.</li>
@@ -96,7 +96,7 @@ const _shizuru = {hasJL:true,title: "Shizuru", jsx: <><div className="jumpList" 
 <li>My personal conduct reflects on my family and my god; I will conscientiously maintain my reputation for the sake of theirs, even on the battlefield.</li>
 <li>The strategy of war involves deception by nature, but the flag of peace is sacrosanct. I accept no negotiations from those who have attacked a foe under the pretense of arbitration or truce for their own gain; they have destroyed the trust that reconciliation requires.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-shizuru-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-shizuru-traits">Traits</h3>
@@ -908,15 +908,14 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) to gain divine insight into defense and strategic situations for the next 24 hours. During this time, the character gains a pool of 20 defense points. She can allocate these points among any number of recipients as untyped bonuses to AC or on saving throws, to a maximum of 5 points per target (a single target can receive this bonus only to AC or to saving throws, not both). She can reallocate these points as a standard action any point during these 24 hours, but each time she does so, the total pool of defense points available for the next allocation is reduced by 5.</p>
 </blockquote>
 <h2 id="faith-torag-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>Paladins of Torag are dedicated to protecting not just the lives but the way of life for those under their charge, and hold the ways of their chosen people as holy, especially when they are the centuries-old works and traditions of an entire race. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>My word is my bond. When I give my word formally, I defend my oath to my death. Traps lie in idle banter or thoughtless talk, and so I watch my tongue.</li>
 <li>I am at all times truthful, honorable, and forthright, but my allegiance is to my people. I will do what is necessary to serve them, including misleading others if need be.</li>
 <li>I respect the forge, and never sully it with half-hearted work. My creations reflect the depth of my faith, and I will not allow flaws save in direst need.</li>
 <li>Against my people's enemies, I will show no mercy. I will not allow their surrender, except when strategy warrants. I will defeat them, yet even in the direst struggle, I will act in a way that brings honor to Torag.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-torag-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-torag-torags-patient-strikes">Torag's Patient Strikes</h3>
@@ -1086,15 +1085,14 @@ const _trudd = {hasJL:true,title: "Trudd", jsx: <><div className="jumpList" id="
 <Tabular format="faithdata" a="NG" g="Unknown" d="Good,Nobility,Protection,Strength" s="Agathion,Competition,Defense,Martyr,Resolve" w="Warhammer" />
 <FaithInfo pan="dwarf" aoc="Bravery, defense, strength" symbol="Rune-carved stone throne" animal="Bear" color="Brown, gray" />
 <h2 id="faith-trudd-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Trudd are stalwart protectors of the dwarven people and their greatest treasures. The tenets of Trudd's paladins include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>My strength is my sacred offering. I will maintain my body as I would a sacred relic and use it only for admirable pursuits.</li>
 <li>To ensure the safety of those I protect, I will be among the first to charge and the last to retreat, save when such tactics would place those I protect at undue risk.</li>
 <li>I will hold any defensive line if it will save innocents or the homes of my people.</li>
 <li>Even the young can accomplish great things. I will never dismiss someone on account of youth.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-trudd-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-trudd-monsters">Monsters</h3>
@@ -1152,16 +1150,15 @@ const _tsukiyo = {hasJL:true,title: "Tsukiyo", jsx: <><div className="jumpList" 
 <h2 id="faith-tsukiyo-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_tsukiyo deity="Tsukiyo" />
 <h2 id="faith-tsukiyo-paladin-code" data-hash-target>Paladin Code</h2>
-<blockquote>
 <p>The paladins of Tsukiyo are patient teachers and wardens. They tend not to settle in any one community, either wandering from town to town or living a reclusive existence away from noteworthy settlements. However, these paladins are rarely far from communities in need, and they readily answer the call to shield a victim or destroy an undead menace. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>I am the voice for those who go unheard, be they spirits who cannot speak or those whom society has judged as broken or insane. I shall open the doors for others to listen to the voiceless when I can, and when I cannot, I will speak in the words of the voiceless, not my own.</li>
 <li>I am the eyes for those who cannot understand the truths of others who are not like them. I shall teach others how to accept, support, and celebrate those who think and speak differently than they do.</li>
 <li>I am the guide for mortal minds and souls. I shall offer kindness and aid to the lost, the frightened, the confused, and the dead. I shall calm restless spirits, and I shall banish violent ones with what compassion I can provide without endangering others.</li>
 <li>A different perspective can bring both fulfillment and pain. I do not judge those who wish to remain as they are, no matter what disadvantages it may bring them, nor do I judge those who suffer and wish to be changed.</li>
 <li>There is no shame in madness, and so I do not make madness shameful by imposing it on my enemies as a punishment. Though darkness and attacks on the mind are tools I may use to vanquish the unjust, my actions will never force lasting insanity upon my foes.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-tsukiyo-follower-options" data-hash-target>Follower Options</h2>
 <blockquote>
 <h3 id="faith-tsukiyo-unique-spell-rules">Unique Spell Rules</h3>
@@ -1262,15 +1259,14 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/>The recipient dies and rises at the next sunset (or after 12 hours have passed, whichever comes first, but never in a situation that would result in the gift being granted during the day) as a <Link to="/template/vampire">vampire</Link>. (At the GM's discretion, other vampire templates, such as jiang-shi or nosferatu, can be applied rather than the standard vampire template.) If the character is already a vampire, he does not suffer any of the traditional vampire weaknesses (such as sunlight or running water) for 24 hours.</p>
 </blockquote>
 <h2 id="faith-urgathoa-antipaladin-code" data-hash-target>Antipaladin Code</h2>
-<blockquote>
 <p>The antipaladins of Urgathoa are creatures of the night, plague-bearers and bringers of death. They seek to spread Urgathoa's gifts by the sword and by emulating their goddess. Their tenets include the following affirmations.</p>
-<ul>
+<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content"><ul>
 <li>The grave opens to us all. We hasten the living on their inevitable path.</li>
 <li>The deathless are the true expression of existence, for they are beyond life and death. I will emulate their ways and destroy those who would defile their timeless perfection.</li>
 <li>I have no duty but to my hunger and my goddess.</li>
 <li>Existence is hunger. Both life and death feed on life. I am an instrument of transition.</li>
 </ul>
-</blockquote>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-urgathoa-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
 <blockquote>
 <h3 id="faith-urgathoa-urgathoas-hunger">Urgathoa's Hunger</h3>
