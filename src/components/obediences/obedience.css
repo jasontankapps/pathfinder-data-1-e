@@ -1,9 +1,4 @@
 
-ion-accordion::part(expanded content) {
-	background: var(--ion-color-step-50);
-	padding-inline: 0.5rem;
-}
-
 .boonHeader {
 	color: var(--ion-color-secondary);
 	margin-block-start: 0.25rem;

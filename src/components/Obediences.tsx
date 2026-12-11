@@ -222,7 +222,7 @@ export const Obediences = (props: ObedienceProps) => {
 		<div className="constrained">
 			<IonAccordionGroup expand="inset">
 				<IonAccordion value="basic">
-					<IonItem color="light" slot="header" className="ion-text-end">
+					<IonItem color="light" slot="header">
 						<IonLabel color="tertiary">Basic Obedience</IonLabel>
 					</IonItem>
 					<div slot="content">
@@ -292,7 +292,7 @@ export const Obediences = (props: ObedienceProps) => {
 			{info ? (
 				<IonAccordionGroup expand="inset">
 					<IonAccordion value="basic">
-						<IonItem color="light" slot="header" className="ion-text-end">
+						<IonItem color="light" slot="header">
 							<IonLabel color="tertiary">{info.title}</IonLabel>
 						</IonItem>
 						<div slot="content">

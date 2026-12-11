@@ -225,6 +225,48 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 						`<div${className ? ` className="${className}"` : ""}>\n${removeCurlyBrackets(marked2.parse(text))}\n</div>\n`
 					);
 				}
+				case "accordion": {
+					const {
+						title, sub, master, id = "",
+						className, innerClassName,
+						bgColor="light", textColor
+					} = attrs;
+					// combinations accepted: title+sub, master, title
+					// title: title of the accordion
+					// sub: if present, this is an accordion only
+					//      if not present, the accordion gets its own group
+					// master: this is an accordion group only
+					// id: added to title to create accordion value
+					// className: added to the accordion group, only
+					// innerClassName: added as className to accordion, only
+					// color: color of the header of an accordion
+					const marked2 = makeNewMarkedInstance();
+					const children = removeCurlyBrackets(marked2.parse(text));
+					flags.accordion = true;
+					const cn = className ? ` className="${className}"` : "";
+					if(master) {
+						return `<div className="constrained"><IonAccordionGroup${cn}>${
+							children
+						}</IonAccordionGroup></div>\n`;
+					}
+					const icn = innerClassName ? ` className="${innerClassName}"` : "";
+					const color = textColor ? ` color="${textColor}"` : "";
+					const accordion = 
+						`<IonAccordion${
+							icn
+						} value="${title}${id}"><IonItem color="${
+							bgColor
+						}" slot="header"><IonLabel${color}>${
+							title
+						}</IonLabel></IonItem><div slot="content">${
+							children
+						}</div></IonAccordion>`;
+					return sub ?
+						accordion + "\n"
+					: `<div className="constrained"><IonAccordionGroup${cn}>${
+						accordion
+					}</IonAccordionGroup></div>\n`;
+				}
 				case "blockquote": {
 					// Known tag
 					return false;

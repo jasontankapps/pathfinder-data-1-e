@@ -1171,8 +1171,12 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	const ionic = [];
 	// Check groupFlags for Ionic components
 	groupFlags.list && ionic.push("IonList");
-	groupFlags.item && ionic.push("IonItem");
-	groupFlags.label && ionic.push("IonLabel");
+	if(groupFlags.accordion) {
+		ionic.push("IonAccordionGroup", "IonAccordion", "IonItem", "IonLabel");
+	} else {
+		groupFlags.item && ionic.push("IonItem");
+		groupFlags.label && ionic.push("IonLabel");
+	}
 	groupFlags.divider && ionic.push("IonItemDivider");
 	groupFlags.ripple && ionic.push("IonRippleEffect");
 	groupFlags.icon && ionic.push("IonIcon");
