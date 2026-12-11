@@ -201,7 +201,7 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 					flags.thlink = true;
 					flags.icon = true;
 					return (
-						`<div className="sideNoteWrap roundish singular optional ${
+						`<div className="sideNoteWrap constrained roundish singular optional ${
 							n
 						}"><table><tbody><tr><ThLink scope="row" to="${
 							link

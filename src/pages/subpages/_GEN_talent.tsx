@@ -638,7 +638,7 @@ const _combat_swipe = {title: "Combat Swipe", jsx: <><p><strong>Sources</strong>
 <Pair single id="combat-swipe">Combat Swipe</Pair>
 <Pair title="Ability">A rogue who selects this talent gains <Link to="/feat/improved_steal">Improved Steal</Link> as a bonus feat.</Pair>
 </Ability>
-<div className="sideNoteWrap roundish singular optional elephant"><ScrollContainer id="talent-combat_swipe--table-0"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p>This talent does not exist.</p>
+<div className="sideNoteWrap constrained roundish singular optional elephant"><ScrollContainer id="talent-combat_swipe--table-0"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p>This talent does not exist.</p>
 </td></tr></tbody></table></ScrollContainer></div></>};
 const _combat_swipe_unchained_rogue = {title: "Combat Swipe (Unchained Rogue)", topLink: ["Unchained Rogue Talents","ability/unchained_rogue_talents"], jsx: <><p><strong>Sources</strong> <Link to="/source/pathfinder_unchained">Pathfinder Unchained pg. 21</Link>, <Link to="/source/the_elephant_in_the_room_feat_taxes_in_pathfinder">The Elephant in the Room: Feat Taxes in Pathfinder</Link></p>
 <Ability id="combat-swipe-unchained-rogue" icon={["power"]}>
@@ -646,7 +646,7 @@ const _combat_swipe_unchained_rogue = {title: "Combat Swipe (Unchained Rogue)", 
 <Pair title="Ability">A rogue who selects this talent gains <Link to="/feat/improved_steal">Improved Steal</Link> as a bonus feat.</Pair>
 <Pair title="At 6th Level">She is treated as if she met all the prerequisites for <Link to="/feat/greater_steal">Greater Steal</Link> (although she must take the feat as normal).</Pair>
 </Ability>
-<div className="sideNoteWrap roundish singular optional elephant"><ScrollContainer id="talent-combat_swipe_unchained_rogue--table-0"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p>This talent does not exist.</p>
+<div className="sideNoteWrap constrained roundish singular optional elephant"><ScrollContainer id="talent-combat_swipe_unchained_rogue--table-0"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p>This talent does not exist.</p>
 </td></tr></tbody></table></ScrollContainer></div></>};
 const _combat_trick = {title: "Combat Trick", jsx: <><p><strong>Sources</strong> <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 68</Link></p>
 <Ability id="combat-trick" icon={["power"]}>
