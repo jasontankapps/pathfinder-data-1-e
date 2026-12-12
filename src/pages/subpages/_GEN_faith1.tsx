@@ -51,7 +51,7 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 </blockquote>
 <h2 id="faith-abadar-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Of all the neutral gods, only Abadar supports and promotes a holy order of paladins. As the god of civilization and order, Abadar recognizes the value of holy warriors in advancing society's aims. His paladins follow the standard paladin code of protecting the innocent, acting with honor and honesty, and respecting lawful authority. In addition, an Abadaran paladin upholds the following creed.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>I am a protector of the roadways and keep travelers from harm. No matter their destinations or goals, if they are peaceable and legitimate travelers who harm no others on the road, I will ensure that they pass safely.</li>
 <li>Bandits are a plague. Under my will they come to justice. If they will not come willingly before the law, where they can protest for justice in the courts, they will come under the power of my sword.</li>
@@ -73,10 +73,22 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-fighter/crossbowman">Crossbowman (Fighter)</Link></li>
-<li><Link to="/arc-paladin/knight_of_coins">Knight of Coins (Paladin)</Link></li>
-<li><Link to="/arc-druid/urban_druid">Urban Druid (Druid)</Link></li>
-<li><Link to="/arc-ranger/urban_ranger">Urban Ranger (Ranger)</Link></li>
+<li>Druid<ul>
+<li><Link to="/arc-druid/urban_druid">Urban Druid</Link></li>
+</ul>
+</li>
+<li>Fighter<ul>
+<li><Link to="/arc-fighter/crossbowman">Crossbowman</Link></li>
+</ul>
+</li>
+<li>Paladin<ul>
+<li><Link to="/arc-paladin/knight_of_coins">Knight of Coins</Link></li>
+</ul>
+</li>
+<li>Ranger<ul>
+<li><Link to="/arc-ranger/urban_ranger">Urban Ranger</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Class<ul>
@@ -151,8 +163,40 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/lawgiver">Lawgiver (Herald)</Link></li>
+<li><Link to="/monster/lawgiver">Lawgiver</Link> (Herald)›</li>
 <li><Link to="/monster/orsheval">Orsheval</Link></li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_8_seven_days_to_the_grave">Pathfinder #8: Seven Days to the Grave pg. 67</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
+<li><Link to="/template/celestial">Celestial</Link> <Link to="/monster/eagle">Two-Headed Eagle</Link> - LN<ul>
+<li>(This creature has two heads; it gains a +2 racial bonus on <Link to="/skill/perception">Perception</Link> checks, but does not gain an extra bite attack.)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
+<li>Celestial <Link to="/monster/hippogriff">Hippogriff</Link> - LN</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/giant_eagle">Two-Headed Giant Eagle</Link> - LN<ul>
+<li>(This creature has two heads; it gains a +2 racial bonus on Perception checks, but does not gain an extra bite attack.)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li>Celestial <Link to="/monster/griffon">Griffon</Link> - LN</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX</Link></strong><ul>
+<li><Link to="/monster/kolyarut">Kolyarut</Link> - LN</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -175,15 +219,6 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 <ul>
 <li><em>Word of Recall</em> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-abadar-ref-S-2" id="faith-abadar-ref-S-2" data-hash-target to="faith-abadar-S">1</InnerLink></sup></li>
 </ul>
-<h3 id="faith-abadar-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_8_seven_days_to_the_grave">Pathfinder #8: Seven Days to the Grave pg. 67</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II:</Link></strong> <Link to="/template/celestial">Celestial</Link> <Link to="/monster/eagle">Two-Headed Eagle</Link> - LN [this creature has two heads; it gains a +2 racial bonus on Perception checks, but does not gain an extra bite attack]</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> Celestial <Link to="/monster/hippogriff">Hippogriff</Link> - LN</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/giant_eagle">Two-Headed Giant Eagle</Link> - LN [this creature has two heads; it gains a +2 racial bonus on Perception checks, but does not gain an extra bite attack]</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> Celestial <Link to="/monster/griffon">Griffon</Link> - LN</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> <Link to="/monster/kolyarut">Kolyarut</Link> - LN</li>
-</ul>
 </blockquote>
 <h2 id="faith-abadar-description" data-hash-target>Description</h2>
 <p>Abadar is a patient, calculating, and far-seeing deity who wishes to bring civilization to the frontiers, order to the wilds, and wealth to all who support the rule oflaw. His primary desire is to see the purifying spread of civilization, enlightening the dark corners of the world and revealing the clockwork perfection of the cosmos. His nature is not hasty, for the pace of society's reach is slow but relentless. He strikes a careful balance between good and evil, seeing benefits on both sides and refusing to endorse one or the other. His followers believe he is responsible for elevating the various humanoid races from simple tribes to beings capable of creating huge cities. He puts words of diplomacy in the mouths ofleaders, guides the pens of those who write laws, and steers coins into the hands of those who practice fair commerce.</p>
@@ -204,7 +239,7 @@ const _abhoth = {hasJL:true,title: "Abhoth", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="CN" g="None" d="Chaos,Darkness,Earth,Madness,Strength" s="Caves,Ferocity,Insanity,Night,Nightmare,Resolve" w="Whip" />
 <FaithInfo pan="outer" aoc="Disease, fercundity, oozes" symbol="Tentacle coiled around a disemboided eye" />
 <h2 id="faith-abhoth-associated-with-abhoth" data-hash-target>Associated with Abhoth</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -279,8 +314,14 @@ const _achaekek = {hasJL:true,title: "Achaekek", jsx: <><div className="jumpList
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-alchemist/crimson_chymist">Crimson Chymist (Alchemist)</Link></li>
-<li><Link to="/arc-warpriest/mantis_zealot">Mantis Zealot (Warpriest)</Link></li>
+<li>Alchemist<ul>
+<li><Link to="/arc-alchemist/crimson_chymist">Crimson Chymist</Link></li>
+</ul>
+</li>
+<li>Warpriest<ul>
+<li><Link to="/arc-warpriest/mantis_zealot">Mantis Zealot</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Classes<ul>
@@ -364,7 +405,7 @@ const _aerekostes = {hasJL:true,title: "Aerekostes", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_144_midwives_to_death">Pathfinder #144: Midwives to Death pg. 74</Link></p>
 <Floater format="faithhead" w="Aerekostes" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="N" g="Unknown" d="Artifice,Healing,Knowledge,Magic" s="Arcane,Construct,Memory,Resurrection" v="v" w="none" o="Aerekostes can grant 9th-level spells." />
+<Tabular format="faithdata" a="N" g="None" d="Artifice,Healing,Knowledge,Magic" s="Arcane,Construct,Memory,Resurrection" v="v" w="none" o="Aerekostes can grant 9th-level spells." />
 <FaithInfo pan="iblydan" aoc="Contingencies, intelligent items" nat="Iblydan" />
 <h2 id="faith-aerekostes-description" data-hash-target>Description</h2>
 <p>Believed to be either the hero-god Ximakter trapped in his own weapon or a blade that spontaneously manifested sapience and mythic power, this agender <Link to="/eq-weapon/falcata">falcata</Link> and hero-god of contingencies and intelligent items resides in its own temple and occasionally lends itself to aspiring heroes.</p>
@@ -387,7 +428,7 @@ const _aesocar = {hasJL:true,title: "Aesocar", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="LG" g="Unknown" d="Artifice,Good,Healing,Law,Protection" s="Archon (Good),Archon (Law),Construct,Loyalty,Purity,Restoration,Resurrection" w="Mancatcher" />
 <FaithInfo pan="azlanti" aoc="Creation of life, health, and medicine" symbol="Enclosed six-pointed star" />
 <h2 id="faith-aesocar-associated-with-aesocar" data-hash-target>Associated with Aesocar</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/clockwork_surgeon">Clockwork Surgeon</Link></li>
 </ul>
@@ -475,7 +516,10 @@ const _aldinach = {hasJL:true,title: "Aldinach", jsx: <><div className="jumpList
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetype<ul>
-<li><Link to="/arc-antipaladin/iron_tyrant">Iron Tyrant (Antipaladin)</Link></li>
+<li>Antipaladin<ul>
+<li><Link to="/arc-antipaladin/iron_tyrant">Iron Tyrant</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -515,7 +559,7 @@ const _alichino = {hasJL:true,title: "Alichino", jsx: <><div className="jumpList
 <h2 id="faith-alichino-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_alichino deity="Alichino" />
 <h2 id="faith-alichino-associated-with-alichino" data-hash-target>Associated with Alichino</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
@@ -532,7 +576,7 @@ const _alocer = {hasJL:true,title: "Alocer", jsx: <><div className="jumpList" id
 <h2 id="faith-alocer-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_alocer deity="Alocer" />
 <h2 id="faith-alocer-associated-with-alocer" data-hash-target>Associated with Alocer</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
@@ -551,7 +595,7 @@ const _alseta = {hasJL:true,title: "Alseta", jsx: <><div className="jumpList" id
 <h2 id="faith-alseta-paladin-code" data-hash-target>Paladin Code</h2>
 <p>As the intermediary between and servitor to the other civilized gods, Alseta prefers to remain neutral in conflicts among the gods. This impartiality naturally extends to her faithful, and thus followers of Alseta rarely become paladins.</p>
 <p>The elves of Kyonin are a noteworthy exception to this trend. Elves who revere Alseta as the patron goddess of the <Link to="/magic-artifact/aiudara">aiudara</Link> (or "elf gates") swear oaths in her name to defend these sacred elven relics from those who would visit destruction upon them, including the fiendish Treerazer and his demonic forces. In addition to the normal paladin code, the tenets of these elven paladins of Alseta include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Doorways are sacred boundaries and should be respected. I will not transgress across the threshold of an occupied structure uninvited unless doing so serves the glory of Alseta or is necessary to prevent a great evil from taking place.</li>
 <li>The Sovyrian Stone is a blessing from the goddess and is the beating heart of the elven people. I will defend it with my life.</li>
@@ -674,7 +718,7 @@ const _andoletta = {hasJL:true,title: "Andoletta", jsx: <><div className="jumpLi
 <Obedience_andoletta deity="Andoletta" />
 <h2 id="faith-andoletta-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Andoletta's paladins serve courts and other authorities. They seek to protect innocence and dispel foolishness. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Children must be nurtured lest their innocence become callousness or ignorance. I will never be cold or negligent to a child.</li>
 <li>Virtue relies upon wisdom, and wisdom relies upon true awareness. I will never leave a falsehood unchallenged.</li>
@@ -683,7 +727,7 @@ const _andoletta = {hasJL:true,title: "Andoletta", jsx: <><div className="jumpLi
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-andoletta-associated-with-andoletta" data-hash-target>Associated with Andoletta</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/andolettas_consolation">Andoletta's Consolation</Link></li>
@@ -714,7 +758,10 @@ const _angazhan = {hasJL:true,title: "Angazhan", jsx: <><div className="jumpList
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetype<ul>
-<li><Link to="/arc-antipaladin/iron_tyrant">Iron Tyrant (Antipaladin)</Link></li>
+<li>Antipaladin<ul>
+<li><Link to="/arc-antipaladin/iron_tyrant">Iron Tyrant</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -754,7 +801,7 @@ const _angradd = {hasJL:true,title: "Angradd", jsx: <><div className="jumpList" 
 <Obedience_angradd deity="Angradd" />
 <h2 id="faith-angradd-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Paladins of Angradd see themselves as frontline soldiers in the war against evil. They seek to form coalitions not just to take down evils in the present, but to leave the world better prepared to oppose such evils in the future. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>I oppose evil in all its forms. I do not accept a weak evil just because I must also oppose a mighty evil. To defeat evil, I must understand it and know its strengths and weaknesses. Any evil I cannot defeat now, or that by opposing I would allow greater evil to escape or develop, I must study and work against so that I may more fully defeat it when I am ready. I must share what I learn with others who will fight alongside me.</li>
 <li>I am more than a warrior against the darkness-I am a symbol of all that is just and fair. I must serve as an example and as an inspiration, by being righteous in all my actions and showing others how benevolence and order can be used to create a more just, stable, and sustainable society.</li>
@@ -809,7 +856,7 @@ const _apep = {hasJL:true,title: "Apep", jsx: <><div className="jumpList" id="fa
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Destruction,Evil,Scalykind" s="Catastrophe,Demon (Chaos),Demon (Evil),Dragon,Entropy,Fear,Night" w="Dagger" />
 <FaithInfo pan="osirion" aoc="Chaos, darkness, destruction, snakes" symbol="Coiled serpent" animal="Snake" />
 <h2 id="faith-apep-associated-with-apep" data-hash-target>Associated with Apep</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/snake_handler">Snake Handler</Link></li>
 </ul>
@@ -830,7 +877,10 @@ const _apollyon = {hasJL:true,title: "Apollyon", jsx: <><div className="jumpList
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetype<ul>
-<li><Link to="/arc-spiritualist/grim_apostle">Grim Apostle (Spiritualist)</Link></li>
+<li>Spiritualist<ul>
+<li><Link to="/arc-spiritualist/grim_apostle">Grim Apostle</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -870,7 +920,7 @@ const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="fa
 <Obedience_apsu deity="Apsu" />
 <h2 id="faith-apsu-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Paladins of Apsu valiantly follow the dragon god's tenets of holy vigilance against evil. Those following the rigid code of a paladin must sacrifice the sedentary lifestyle of living in a single place in exchange for continuous travel and hardship. The tenets of such paladins include the following maxims.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>I am the talon of Apsu's wrath. I strike where I am needed, but only when evil has been unmasked and there can be no doubt of my enemy's malice.</li>
 <li>When my purpose is unclear, I will walk the roads of the world to find a fresh focus. Every road leads to a new beginning.</li>
@@ -958,6 +1008,24 @@ const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_140_eulogy_for_roslars_coffer">Pathfinder #140: Eulogy for Roslar's Coffer pg. 73</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
+<li>Augur Kyton</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI</Link></strong><ul>
+<li><Link to="/template/fiendish">Fiendish</Link> <Link to="/monster/giant_scarab">Giant Scarab</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII</Link></strong><ul>
+<li>Interlocutor Kyton</li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-arazni-unique-spell-rules">Unique Spell Rules</h3>
@@ -981,15 +1049,6 @@ const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id
 <ul>
 <li><Link to="/spell/mind_blank">Mind Blank</Link> can be prepared as a 8th-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-arazni-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_140_eulogy_for_roslars_coffer">Pathfinder #140: Eulogy for Roslar's Coffer pg. 73</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> Augur Kyton</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/template/fiendish">Fiendish</Link> <Link to="/monster/giant_scarab">Giant Scarab</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> Interlocutor Kyton</li>
-</ul>
-</blockquote>
 <h2 id="faith-arazni-description" data-hash-target>Description</h2>
 <p>Unlike many divinities, Arazni has a single, fixed form and a finite realm on the Material Plane. Due to the transformations Geb wrought upon her corpse, she is bound into the form of a <Link to="/template/lich">lich</Link>. She has become a gaunt and emaciated figure due to the torments she endured from <Link to="/monster/tar_baphon">Tar-Baphon</Link>, the theft of her organs - now the powerful but lost artifacts known as the <Link to="/magic-artifact/bloodstones_of_arazni">bloodstones of Arazni</Link> - and the decay of her flesh. Unlike most liches, she remains ignorant of the nature and location of her phylactery, an intentional strategy to keep her trapped under Geb's control. Despite it all, she maintains a formidable force of will, and few find themselves able to stand their ground when her wrath is kindled. Common rumor tells that Arazni has embraced her role as Geb's Harlot Queen, taking the <Link to="/template/graveknight">graveknights</Link> who stole her body as champions and making an undead harem of the reanimated knights sent to liberate her remains. Interestingly enough, those rumors are spoken most boldly not in Geb, but in Lastwall and in the remnants of the Taldan empire where she was first known as a crusader.</p>
 <p>Arazni's realm is the nation of Geb, which she rules as the head of state from the Cinerarium, her great obsidian pyramid-palace in Mechitar. She serves as the face of Geb to the outside world and manages the political administration of the realm with a steady, dispassionate hand; most in the region credit the stability of the nation over the past 800 years to her leadership.</p>
@@ -1112,7 +1171,7 @@ const _arqueros = {hasJL:true,title: "Arqueros", jsx: <><div className="jumpList
 <Obedience_arqueros deity="Arqueros" />
 <h2 id="faith-arqueros-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Arqueros are defense-oriented generals and bodyguards of virtuous public figures and honorable clients. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>I will never abandon an innocent in need of protection.</li>
 <li>The role of guardian is a sacred one. I will never neglect my duties when I agree to guard or protect others, even if they seem unworthy of my protection.</li>
@@ -1120,7 +1179,7 @@ const _arqueros = {hasJL:true,title: "Arqueros", jsx: <><div className="jumpList
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-arqueros-associated-with-arqueros" data-hash-target>Associated with Arqueros</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1147,7 +1206,7 @@ const _arshea = {hasJL:true,title: "Arshea", jsx: <><div className="jumpList" id
 <h2 id="faith-arshea-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_arshea deity="Arshea" />
 <h2 id="faith-arshea-associated-with-arshea" data-hash-target>Associated with Arshea</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1172,15 +1231,14 @@ const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id
 <h2 id="faith-ashava-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ashava deity="Ashava" />
 <h2 id="faith-ashava-associated-with-ashava" data-hash-target>Associated with Ashava</h2>
-<blockquote>
-<h3 id="faith-ashava-class-options">Class Options</h3>
-</blockquote>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/ashavic_dancer">Ashavic Dancer</Link></li>
 </ul>
 </li>
 </ul>
+</div></IonAccordion>
 <IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
@@ -1208,6 +1266,21 @@ const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_134_it_came_from_hollow_mountain">Pathfinder #134: It Came from Hollow Mountain pg. 73</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/template/celestial">Celestial</Link> <Link to="/monster/pegasus">Pegasus</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li><Link to="/monster/lunar_naga">Lunar Naga</Link></li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-ashava-unique-spell-rules">Unique Spell Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_134_it_came_from_hollow_mountain">Pathfinder #134: It Came from Hollow Mountain pg. 72</Link></p>
@@ -1220,14 +1293,6 @@ const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id
 <ul>
 <li><Link to="/spell/wandering_star_motes">Wandering Star Motes</Link> can be prepared as a 4th-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-ashava-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_134_it_came_from_hollow_mountain">Pathfinder #134: It Came from Hollow Mountain pg. 73</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/template/celestial">Celestial</Link> <Link to="/monster/pegasus">Pegasus</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/lunar_naga">Lunar Naga</Link></li>
-</ul>
-</blockquote>
 <h2 id="faith-ashava-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 8</Link><br/>Legend tells that benevolent marsh lights, used for guiding lost travelers to safety, danced in Elysium for countless millennia before one night coalescing into the graceful form of Ashava. Now the empyreal lord known as the True Spark dances in dangerous wilderness and lonely graveyards alike, leading lost spirits home.</p>
 <p>Ashava's every motion is light and unfettered; she moves like the wild wind across the plains. She stands 7 feet tall, and her olive skin holds a perpetual flush, as if she has been dancing outdoors for some time. Ashava's form is always obscured by shadows in the light; her features only shine clearly beneath the luminous moon. She wears a gown woven of starlight, and a wreath of colorful moss encircles her dark brow.</p>
@@ -1270,10 +1335,19 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-bard/demagogue">Demagogue (Bard)</Link></li>
-<li><Link to="/arc-monk/hamatulatsu_master">Hamatulatsu Master (Monk)</Link></li>
-<li><Link to="/arc-monk/hungry_ghost_monk">Hungry Ghost Monk (Monk)</Link></li>
-<li><Link to="/arc-inquisitor/infiltrator">Infiltrator (Inquisitor)</Link></li>
+<li>Bard<ul>
+<li><Link to="/arc-bard/demagogue">Demagogue</Link></li>
+</ul>
+</li>
+<li>Inquisitor<ul>
+<li><Link to="/arc-inquisitor/infiltrator">Infiltrator</Link></li>
+</ul>
+</li>
+<li>Monk<ul>
+<li><Link to="/arc-monk/hamatulatsu_master">Hamatulatsu Master</Link></li>
+<li><Link to="/arc-monk/hungry_ghost_monk">Hungry Ghost Monk</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -1343,7 +1417,25 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/accomplice_devil">Accomplice Devil (Hesperian)</Link></li>
-<li><Link to="/monster/basileus">Basileus (Herald)</Link></li>
+<li><Link to="/monster/basileus">Basileus</Link> (Herald)›</li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_29_mother_of_flies">Pathfinder #29: Mother of Flies pg. 67</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
+<li><Link to="/monster/hell_hound">Hell Hound</Link> - LE</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/cerberi">Cerberi</Link> - LE</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li><Link to="/monster/bearded_devil">Bearded Devil</Link> - LE</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -1358,15 +1450,6 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 <ul>
 <li><Link to="/spell/geas_quest">Geas/Quest</Link> can be prepared as a 5th-level spell [variant, allows a Will saving throw]</li>
 </ul>
-<blockquote>
-<h3 id="faith-asmodeus-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_29_mother_of_flies">Pathfinder #29: Mother of Flies pg. 67</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II:</Link></strong> <Link to="/monster/hell_hound">Hell Hound</Link> - LE</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/cerberi">Cerberi</Link> - LE</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/bearded_devil">Bearded Devil</Link> - LE</li>
-</ul>
-</blockquote>
 <h2 id="faith-asmodeus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 26</Link><br/>Asmodeus reigns as the unquestioned lord of Hell, the emperor and god of the damned. He is the most powerful entity to reside within the infernal realm, and even the other deities who make their home within the Pit do so at the Prince of Darkness's leave. All of Hell is his fortress, each layer serving as a nefarious rampart between Nessus, his sinister keep, and a multiverse that screams in want of order. He is the most dreaded enemy to the freedom and spirit of the multiverse's mortal inhabitants, yet the surest route to a grim but eternal peace.</p>
 <p>Asmodeus can take any form he chooses, yet in the depictions of his faith and visions of his worshipers, he appears as a tall, muscular man with red skin, dark hair, short black horns, arrogant features, and hoofed feet. Whether this is the Archfiend's true form or merely a guise he adopts so his mortal servants can conceive of him, none can say. Some legends tell that he has another form - one that bears a great, endlessly bleeding wound he received during his final battle with his brother Ihys - but if any souls have ever witnessed this shape, they have never been allowed to leave Nessus. He is rarely seen without his symbol of rule, the Archstar, an artifact forged before the diabolic Exodus from Heaven that bears his symbol and often takes the form of a burning ruby mace, rod, or staff.</p>

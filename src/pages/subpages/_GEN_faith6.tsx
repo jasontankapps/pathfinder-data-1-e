@@ -63,6 +63,24 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 <li><Link to="/spell/seers_bane">Seer's Bane</Link></li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 72</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/guardian_scroll">Guardian Scroll</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII</Link></strong><ul>
+<li><Link to="/monster/contract_devil">Contract Devil (Phistophilus)</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX</Link></strong><ul>
+<li><Link to="/monster/heresy_devil">Heresy Devil (Ayngavhaul)</Link></li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-mephistopheles-unique-spell-rules">Unique Spell Rules</h3>
@@ -76,15 +94,6 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 <ul>
 <li><Link to="/spell/false_vision">False Vision</Link> can be prepared as a 5th-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-mephistopheles-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 72</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/guardian_scroll">Guardian Scroll</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/contract_devil">Contract Devil (Phistophilus)</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> <Link to="/monster/heresy_devil">Heresy Devil (Ayngavhaul)</Link></li>
-</ul>
-</blockquote>
 <h2 id="faith-mephistopheles-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 74</Link><br/>Mephistopheles offers the world to those willing to pay his price. The Seneschal of Hell and manipulator of humanity, the Lord of the Eighth has the magic and resources to grant nearly anything a mortal might imagine. However, Mephistopheles signs each of his contracts in mortal blood and ends every deal richer in souls. Few can deny the deadly temptations and fiery rhetoric of Hell's most fervent apostle, who is also known as the Crimson Son, the Devil King, and the Merchant of Souls.</p>
 <p>When Asmodeus arrived in what would become Hell, he began to survey his newly claimed land. In creating Hell's layers, he stripped the scorched skin off the land, molded it into a being of ashes and hellfire, and called it Mephistopheles. The primogenial devil, Mephistopheles knew the will of the Pit and that it welcomed the hordes of fallen angels, and so he revealed to Asmodeus the secrets that would make his empire the ordered and unconquerable dominion he envisioned. Countless ages later, the Crimson Son continues to serve his creator obediently, his insight into Hell's domains allowing him to foresee changes in the planar terrain, the genesis of new diabolical breeds, and the shifting whims of the infernal realm.</p>
@@ -169,13 +178,25 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-warpriest/champion_of_the_faith">Champion of the Faith (Warpriest)</Link></li>
-<li><Link to="/arc-cleric/crusader">Crusader (Cleric)</Link></li>
-<li><Link to="/arc-cleric/divine_strategist">Divine Strategist (Cleric)</Link></li>
-<li><Link to="/arc-cleric/hidden_priest">Hidden Priest (Cleric)</Link></li>
-<li><Link to="/arc-rogue/kintargo_rebel">Kintargo Rebel (Rogue)</Link></li>
-<li><Link to="/arc-ranger/urban_ranger">Urban Ranger (Ranger)</Link></li>
-<li><Link to="/arc-ranger/wilderness_medic">Wilderness Medic (Ranger)</Link></li>
+<li>Cleric<ul>
+<li><Link to="/arc-cleric/crusader">Crusader</Link></li>
+<li><Link to="/arc-cleric/divine_strategist">Divine Strategist</Link></li>
+<li><Link to="/arc-cleric/hidden_priest">Hidden Priest</Link></li>
+</ul>
+</li>
+<li>Ranger<ul>
+<li><Link to="/arc-ranger/urban_ranger">Urban Ranger</Link></li>
+<li><Link to="/arc-ranger/wilderness_medic">Wilderness Medic</Link></li>
+</ul>
+</li>
+<li>Rogue<ul>
+<li><Link to="/arc-rogue/kintargo_rebel">Kintargo Rebel</Link></li>
+</ul>
+</li>
+<li>Warpriest<ul>
+<li><Link to="/arc-warpriest/champion_of_the_faith">Champion of the Faith</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Class<ul>
@@ -218,6 +239,20 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_68_the_shackled_hut">Pathfinder #68: The Shackled Hut pg. 69</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_i">Summon Monster I</Link></strong><ul>
+<li><Link to="/monster/great_horned_owl">Great Horned Owl</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/hound_archon">Hound Archon</Link> - CG</li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-milani-unique-spell-rules">Unique Spell Rules</h3>
@@ -243,16 +278,12 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 </ul>
 </blockquote>
 <ul>
-<li><Link to="/spell/imbue_with_spell_ability">Imbue with Spell Ability</Link> can be prepared as a 3rd-level spell</li>
+<li><Link to="/spell/imbue_with_spell_ability">Imbue with Spell Ability</Link> can be prepared as a 3rd-level spell<blockquote>
+<h3 id="faith-milani-other-rules">Other Rules</h3>
+</blockquote>
+</li>
 </ul>
 <blockquote>
-<h3 id="faith-milani-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_68_the_shackled_hut">Pathfinder #68: The Shackled Hut pg. 69</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_i">Summon Monster I:</Link></strong> <Link to="/monster/great_horned_owl">Great Horned Owl</Link> (extraplanar)</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/hound_archon">Hound Archon</Link> - CG</li>
-</ul>
-<h3 id="faith-milani-other-rules">Other Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 72</Link></p>
 <ul>
 <li>Milani's priests understand that a revolutionary's work is often rewarded with death, and they accept that they may one day be called to die for a cause. Fortunately, the goddess teaches that the truly devout who are martyred saving other people from death or tyranny will rise again in some way - perhaps even immediately, though being reborn in the faith is much more likely.</li>
@@ -283,7 +314,16 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/great_elder_iuu">Great Elder Iuu (Herald)</Link></li>
+<li><Link to="/monster/great_elder_iuu">Great Elder Iuu</Link> (Herald)›</li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII</Link></strong><ul>
+<li><Link to="/monster/stone_giant">Stone Giant</Link> (<Link to="/template/fiendish">fiendish</Link> or <Link to="/template/resolute">resolute</Link>)</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -299,12 +339,6 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 <ul>
 <li><Link to="/spell/gravel_vortex">Gravel Vortex</Link> can be prepared as a 4th-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-minderhal-unique-summon-rules">Unique Summon Rules</h3>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII:</Link></strong> <Link to="/monster/stone_giant">Stone Giant</Link> (<Link to="/template/fiendish">fiendish</Link> or <Link to="/template/resolute">resolute</Link>)</li>
-</ul>
-</blockquote>
 <h2 id="faith-minderhal-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_93_forge_of_the_giant_god">Pathfinder #93: Forge of the Giant God pg. 71</Link><br/>Also known as the Lord of Giants, the Maker, or (more formally) He Who Makes and Unmakes, Minderhal treasures his worshipers as if he had crafted them out of raw stone with his own hands. He is filled with contempt toward those who have turned their backs on him, like a master sculptor condemning a journeyman who dared strike out on her own without his explicit blessing. Communications with his faithful are slow and ponderous; each word is assigned great weight and laden with context about the past and the future.</p>
 <p>Minderhal instructs his followers with well-worn adages, wise parables, and poignant philosophical questions that can be answered only after long introspection. Faith, history, knowledge, and works of skilled craftsmanship are respected. Superiors and existing practices should not be challenged; if there is a conflict, it is better to exile yourself with dignity than to shame yourself and your tribe by violating a taboo or disputing a tradition.</p>
@@ -350,6 +384,24 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 73</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
+<li><Link to="/monster/phantom_armor_guardian">Phantom Armor (Guardian)</Link> - LE</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI</Link></strong><ul>
+<li><Link to="/monster/warmonger_devil">Warmonger Devil (Levaloch)</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII</Link></strong><ul>
+<li><Link to="/monster/tophet">Tophet</Link></li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-moloch-unique-spell-rules">Unique Spell Rules</h3>
@@ -362,15 +414,6 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 <ul>
 <li><Link to="/spell/flame_arrow">Flame Arrow</Link> can be prepared as a 3rd-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-moloch-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 73</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/monster/phantom_armor_guardian">Phantom Armor (Guardian)</Link> - LE</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/warmonger_devil">Warmonger Devil (Levaloch)</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> <Link to="/monster/tophet">Tophet</Link></li>
-</ul>
-</blockquote>
 <h2 id="faith-moloch-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 80</Link><br/>Moloch is an embodiment of the most devastating, inhuman aspects of war - a creature of fearsome spiked armor encrusted with the blood of countless opponents. His helm is shaped like a powerful bull skull bearing a pair of bladed horns. Upon his chest he wears the severed wings of the angel Imopheil, who once sought to harrow Hell, and upon his mighty arms clawed gauntlets. He exerts the strength of a titan to heft the thorned sword Ramithaine and the wicked battleaxe Goreletch. He never removes his armor, and on the rare occasions when it becomes damaged, nothing can be seen beneath but flames and the suggestion of fire-charred bones.</p>
 </>};
@@ -383,7 +426,7 @@ const _monad = {hasJL:true,title: "Monad", jsx: <><div className="jumpList" id="
 <h2 id="faith-monad-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_monad deity="Monad" />
 <h2 id="faith-monad-associated-with-monad" data-hash-target>Associated with Monad</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/proctor">Proctor</Link></li>
@@ -449,7 +492,7 @@ const _mother_vulture = {hasJL:true,title: "Mother Vulture", jsx: <><div classNa
 <h2 id="faith-mother_vulture-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_mother_vulture deity="Mother Vulture" />
 <h2 id="faith-mother_vulture-associated-with-mother-vulture" data-hash-target>Associated with Mother Vulture</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -471,7 +514,7 @@ const _mrtyu = {hasJL:true,title: "Mrtyu", jsx: <><div className="jumpList" id="
 <h2 id="faith-mrtyu-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_mrtyu deity="Mrtyu" />
 <h2 id="faith-mrtyu-associated-with-mrtyu" data-hash-target>Associated with Mrtyu</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -530,7 +573,7 @@ const _myr = {hasJL:true,title: "Myr", jsx: <><div className="jumpList" id="fait
 <Tabular format="faithdata" a="LG" g="Unknown" d="Glory,Good,Law,Nobility,Strength" s="Ancestors,Archon (Good),Archon (Law),Heroism,Honor,Leadership,Resolve" w="Longsword" />
 <FaithInfo pan="azlanti" aoc="Charity, lineage, and physical perfection" symbol="Branching tree and its roots" />
 <h2 id="faith-myr-associated-with-myr" data-hash-target>Associated with Myr</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/shared_ancestors">Shared Ancestors</Link></li>
 </ul>
@@ -628,7 +671,7 @@ const _narakaas = {hasJL:true,title: "Narakaas", jsx: <><div className="jumpList
 <h2 id="faith-narakaas-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_narakaas deity="Narakaas" />
 <h2 id="faith-narakaas-associated-with-narakaas" data-hash-target>Associated with Narakaas</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -650,7 +693,7 @@ const _narriseminek = {hasJL:true,title: "Narriseminek", jsx: <><div className="
 <h2 id="faith-narriseminek-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_narriseminek deity="Narriseminek" />
 <h2 id="faith-narriseminek-associated-with-narriseminek" data-hash-target>Associated with Narriseminek</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/proctor">Proctor</Link></li>
@@ -705,7 +748,7 @@ const _nergal = {hasJL:true,title: "Nergal", jsx: <><div className="jumpList" id
 <h2 id="faith-nergal-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_nergal deity="Nergal" />
 <h2 id="faith-nergal-associated-with-nergal" data-hash-target>Associated with Nergal</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
@@ -720,7 +763,7 @@ const _neshen = {hasJL:true,title: "Neshen", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Liberation,Strength" s="Archon (Good),Archon (Law),Freedom,Judgment,Resolve" w="Ranseur" />
 <FaithInfo pan="empyreal" aoc="Penitence, repentance, suffering" symbol="Coiled steel lash" animal="Ram" color="Iron gray, red" />
 <h2 id="faith-neshen-associated-with-neshen" data-hash-target>Associated with Neshen</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -751,9 +794,18 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-cleric/cloistered_cleric">Cloistered Cleric (Cleric)</Link></li>
-<li><Link to="/arc-bard/magician">Magician (Bard)</Link></li>
-<li><Link to="/arc-magus/staff_magus">Staff Magus (Magus)</Link></li>
+<li>Bard<ul>
+<li><Link to="/arc-bard/magician">Magician</Link></li>
+</ul>
+</li>
+<li>Cleric<ul>
+<li><Link to="/arc-cleric/cloistered_cleric">Cloistered Cleric</Link></li>
+</ul>
+</li>
+<li>Magus<ul>
+<li><Link to="/arc-magus/staff_magus">Staff Magus</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -819,8 +871,22 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/arcanotheign">Arcanotheign (Herald)</Link></li>
+<li><Link to="/monster/arcanotheign">Arcanotheign</Link> (Herald)›</li>
 <li><Link to="/monster/burleev">Burleev</Link></li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_41_the_thousand_fangs_below">Pathfinder #41: The Thousand Fangs Below pg. 73</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
+<li><Link to="/monster/blink_dog">Blink Dog</Link> [^T]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li><Link to="/monster/cloaker">Cloaker</Link> [^T]</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -849,14 +915,6 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <ul>
 <li><Link to="/spell/imbue_with_spell_ability">Imbue with Spell Ability</Link> can be prepared as a 4th-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-nethys-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_41_the_thousand_fangs_below">Pathfinder #41: The Thousand Fangs Below pg. 73</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/monster/blink_dog">Blink Dog</Link> <sup><InnerLink showBacklink="backlink-faith-nethys-ref-T-1" id="faith-nethys-ref-T-1" data-hash-target to="faith-nethys-T">1</InnerLink></sup></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/cloaker">Cloaker</Link> <sup><InnerLink showBacklink="backlink-faith-nethys-ref-T-2" id="faith-nethys-ref-T-2" data-hash-target to="faith-nethys-T">1</InnerLink></sup></li>
-</ul>
-</blockquote>
 <h2 id="faith-nethys-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 101</Link><br/>Nethys's only concern is magic - its use, creation, and innovation. He is aware of his mortal worshipers and rewards their devotion with divine power, but not for their use of magic alone. When some mortal tyrant outlaws the use of magic, Nethys expects his followers to intervene, though he issues no call to crusade. Likewise, those who perceive new avenues of magic and pursue them gain his favor, regardless of the nature or purpose of the magic. His total awareness means he sees every success and every failure, from the first cantrip learned by a fledgling hedge wizard to the rudiments of star-exploding magic developed on the farthest-flung planet.</p>
 <p>Other gods may take parental roles toward their churches, but Nethys acts more like the volatile but dispassionate guardian of an estate, unconcerned about individual heirs as long as the vast legacy of the family continues. Queries made of the All-Seeing Eye via <Link to="/spell/commune">commune</Link> and similar spells always give accurate information, but his tone might range from amused to cold to disappointed to enraged, seemingly without rhyme or reason. Other deities have tried to stabilize or cure his shattered mind and violent mood swings, but he inevitably perceives any progress as a depletion of his energy and negates their efforts. His allies have learned to tolerate his ever-changing nature, keeping him at a respectful arm's length for the sake of his knowledge.</p>
@@ -880,7 +938,7 @@ const _ng = {hasJL:true,title: "Ng", jsx: <><div className="jumpList" id="faith-
 <h2 id="faith-ng-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ng deity="Ng" />
 <h2 id="faith-ng-associated-with-ng" data-hash-target>Associated with Ng</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/shaper_of_reality">Shaper of Reality</Link></li>
@@ -903,7 +961,7 @@ const _nhimbaloth = {hasJL:true,title: "Nhimbaloth", jsx: <><div className="jump
 <Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Plant,Void" s="Dark Tapestry,Decay,Entropy,Fear,Isolation,Undead" w="light_&gt;Flail" />
 <FaithInfo pan="outer" aoc="Despair, ghosts, swamps" symbol="Dripping skull with jaw stuffed with wet moss" />
 <h2 id="faith-nhimbaloth-associated-with-nhimbaloth" data-hash-target>Associated with Nhimbaloth</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -1038,7 +1096,7 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 </blockquote>
 <h2 id="faith-norgorber-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>Antipaladins who serve Norgorber are secretive and cunning. They prefer to strike from the shadows, even when the odds are already in their favor. They rely on traps, tricks, ambushes, and poison to weaken their foes. Their code reflects a cold and honest assessment of the human condition, and its tenets include the following adages.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Innocence is ignorance, and ignorance is weakness. I will seek to shed my own ignorance, and encourage ignorance in my enemies.</li>
 <li>I do not take credit, nor do I accept blame. I work always in the shadows.</li>
@@ -1060,15 +1118,24 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 <p><strong>Advanced Benefit:</strong> At the start of each round, choose one opponent that you can see and attempt a Stealth check as a swift action. If the result of your check exceeds the target's CMD, treat the target as if it were completely unaware of your presence for the purpose of the initial benefit of this divine fighting technique. If you beat the target's CMD by 5 or more, you also treat it as being completely unaware of your presence for the purposes of all class features and feats you have.</p>
 </blockquote>
 <h2 id="faith-norgorber-associated-with-norgorber" data-hash-target>Associated with Norgorber</h2>
-<blockquote>
-<h3 id="faith-norgorber-unique-summon-rules">Unique Summon Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_59_the_price_of_infamy">Pathfinder #59: The Price of Infamy pg. 75</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
 <ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III:</Link></strong> <Link to="/template/lycanthrope">Human Natural Wererat Rogue 2</Link> (extraplanar)</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/choker">Choker</Link> (extraplanar)</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/shadow_mastiff">Shadow Mastiff</Link></li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
+<li>Human <Link to="/template/lycanthrope">Natural Wererat</Link> <Link to="/template/rogue">Rogue 2</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
 </ul>
-</blockquote>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/choker">Choker</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li><Link to="/monster/shadow_mastiff">Shadow Mastiff</Link></li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-norgorber-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 109</Link><br/>Norgorber is one of the Ascended, a mortal who triumphed in the Test of the <em>Starstone</em> and took the mantle of the god of killers and spies. Little is known of his life as a mortal, for he has concealed this information so others can't use it against him - possibly murdering those who knew him. He has wiped knowledge of his past from even the memories of the other gods, becoming an enigma to all. Only his most favored worshipers know enough about his goals to help bring his plans to fruition in the world, and sometimes he wipes the knowledge from their minds when their tasks are done to better preserve his secrets. Some sages believe that if Norgorber's true nature were discovered, he would be undone - perhaps as a side effect of his passing the Test of the <em>Starstone,</em> or perhaps as fallout from some sacrifice he made for greater power. He is subtle, devious, and cunning, a cold killer who hides in shadows and trades on his power and information. He is a master of secrets, a true gamesman, and he welcomes all into his church - for eventually, all have secrets for which they would kill.</p>
 <p>In artwork, Norgorber is most often represented only by his holy symbol: a featureless black mask, often polished to a mirror sheen. Some artists evoke his presence with a black mask-like badge or an empty black glove, and worshipers have been known to nail a black glove to a door as a warning to someone who has offended the cult. He is sometimes shown as an invisible man dressed in the garb of a thief, or a hooded, spectre-like figure with an obscured face and sinister black gloves. Those who try to paint or sculpt him as a recognizable figure, even if the image is purely from the artist's imagination and not based on any knowledge or insight, find their hands fumbling and their work increasingly erratic. If they persist, their motor control is often permanently afflicted. Wiser priests of his church say this is because if the god blotted out only accurate depictions of him, mortals could deduce his true appearance by determining what they are not allowed to paint, so instead he hinders all attempts to portray his visage. When he manifests to mortals, he appears to be a normal human dressed in brown and black, of average height and build, always with his face concealed or entirely invisible, and vaguely threatening even when speaking pleasantly.</p>
@@ -1122,10 +1189,10 @@ const _nyarlathotep_black_pharaoh = {hasJL:true,title: "Nyarlathotep (Black Phar
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 70</Link></p>
 <Floater format="faithhead" w="Nyarlathotep" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Knowledge,Magic,Trickery" s="Arcane,Divine,Memory,Thought›, plus two more associated with the Trickery domain (Ambush, Deception, Espionage, Greed, Innuendo, and Thievery)" w="Quarterstaff" />
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Knowledge,Magic,Trickery" s="Arcane,Divine,Memory,Thought›, plus two more associated with the Trickery domain (Ambush, Deception, Espionage, Greed, Innuendo, and Thievery)" w="Quarterstaff" t="Myriad" o={<>Nyarlathotep has thousands of forms, but the three most prominent are the Black Pharaoh, the <Link to="/faith/nyarlathotep_faceless_sphinx">Faceless Sphinx</Link>, and the <Link to="/faith/nyarlathotep_haunter_of_the_dark">Haunter of the Dark</Link>.</>} />
 <FaithInfo pan="outer" aoc="Conspiracies, dangerous secrets, forbidden magic" symbol="Inverted ankh" animal="Panther" color="Black, red" />
 <h2 id="faith-nyarlathotep_black_pharaoh-associated-with-nyarlathotep-black-pharaoh" data-hash-target>Associated with Nyarlathotep (Black Pharaoh)</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -1137,10 +1204,6 @@ const _nyarlathotep_black_pharaoh = {hasJL:true,title: "Nyarlathotep (Black Phar
 </li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-nyarlathotep_black_pharaoh-special">Special</h3>
-<p>Nyarlathotep has thousands of forms, but the three most prominent are the Black Pharaoh, the <Link to="/faith/nyarlathotep_faceless_sphinx">Faceless Sphinx</Link>, and the <Link to="/faith/nyarlathotep_haunter_of_the_dark">Haunter of the Dark</Link>.</p>
-</blockquote>
 <h2 id="faith-nyarlathotep_black_pharaoh-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_46_wake_of_the_watcher">Pathfinder #46: Wake of the Watcher pg. 66</Link><br/>Said to possess a thousand different forms, the god Nyarlathotep is unusual among the Outer Gods in that he seems to possesses a singular desire to toy with and cause discord among mortal races, rather than leaving this to his cultists. Scholars of the Dark Tapestry believe that Nyarlathotep himself is the prime mover in preparing countless worlds for the devastating return of the Great Old Ones, nudging events along in subtle ways to encourage various apocalyptic ends.</p>
 <p>It is said that one can see Nyarlathotep's influence in every major disaster or calamity if one looks hard enough, and that he has had a hand in guiding entire societies into peril. Some believe that it was his advice that moved Taldor to launch the Armies of Exploration that would ultimately presage that nation's fall from glory, and that led the dwarves of Dongun Hold to invent the first firearm. Certainly his influence can be seen throughout the history of Osirion, a culture he seems particularly interested in.</p>
@@ -1150,10 +1213,10 @@ const _nyarlathotep_faceless_sphinx = {hasJL:true,title: "Nyarlathotep (Faceless
 <p><strong>Sources</strong> <Link to="/source/pathfinder_65_into_the_nightmare_rift">Pathfinder #65: Into the Nightmare Rift pg. 41</Link></p>
 <Floater format="faithhead" w="Nyarlathotep" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Air,Chaos,Evil,Knowledge,Magic" s="Arcane,Cloud,Divine,Memory,Thought,Wind" w="Punching dagger" />
+<Tabular format="faithdata" a="CE" g="Unknown" d="Air,Chaos,Evil,Knowledge,Magic" s="Arcane,Cloud,Divine,Memory,Thought,Wind" w="Punching dagger" t="Myriad" o={<>Nyarlathotep has thousands of forms, but the three most prominent are the <Link to="/faith/nyarlathotep_black_pharaoh">Black Pharaoh</Link>, the Faceless Sphinx, and the <Link to="/faith/nyarlathotep_haunter_of_the_dark">Haunter of the Dark</Link>.</>} />
 <FaithInfo pan="outer" aoc="Conspiracies, dangerous secrets, forbidden magic" symbol="Image of a featureless face" />
 <h2 id="faith-nyarlathotep_faceless_sphinx-associated-with-nyarlathotep-faceless-sphinx" data-hash-target>Associated with Nyarlathotep (Faceless Sphinx)</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -1165,10 +1228,6 @@ const _nyarlathotep_faceless_sphinx = {hasJL:true,title: "Nyarlathotep (Faceless
 </li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-nyarlathotep_faceless_sphinx-special">Special</h3>
-<p>Nyarlathotep has thousands of forms, but the three most prominent are the <Link to="/faith/nyarlathotep_black_pharaoh">Black Pharaoh</Link>, the Faceless Sphinx, and the <Link to="/faith/nyarlathotep_haunter_of_the_dark">Haunter of the Dark</Link>.</p>
-</blockquote>
 <h2 id="faith-nyarlathotep_faceless_sphinx-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_46_wake_of_the_watcher">Pathfinder #46: Wake of the Watcher pg. 66</Link><br/>Said to possess a thousand different forms, the god Nyarlathotep is unusual among the Outer Gods in that he seems to possesses a singular desire to toy with and cause discord among mortal races, rather than leaving this to his cultists. Scholars of the Dark Tapestry believe that Nyarlathotep himself is the prime mover in preparing countless worlds for the devastating return of the Great Old Ones, nudging events along in subtle ways to encourage various apocalyptic ends.</p>
 <p>It is said that one can see Nyarlathotep's influence in every major disaster or calamity if one looks hard enough, and that he has had a hand in guiding entire societies into peril. Some believe that it was his advice that moved Taldor to launch the Armies of Exploration that would ultimately presage that nation's fall from glory, and that led the dwarves of Dongun Hold to invent the first firearm. Certainly his influence can be seen throughout the history of Osirion, a culture he seems particularly interested in.</p>
@@ -1178,10 +1237,10 @@ const _nyarlathotep_haunter_of_the_dark = {hasJL:true,title: "Nyarlathotep (Haun
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 70</Link></p>
 <Floater format="faithhead" w="Nyarlathotep" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Evil,Knowledge,Magic" s="Arcane,Divine,Memory,Thought›, plus two more associated with the Darkness domain (Loss, Moon, Night, and Shadow)" w="Dagger" />
+<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Darkness,Evil,Knowledge,Magic" s="Arcane,Divine,Memory,Thought›, plus two more associated with the Darkness domain (Loss, Moon, Night, and Shadow)" w="Dagger" t="Myriad" o={<>Nyarlathotep has thousands of forms, but the three most prominent are the <Link to="/faith/nyarlathotep_black_pharaoh">Black Pharaoh</Link>, the <Link to="/faith/nyarlathotep_faceless_sphinx">Faceless Sphinx</Link>, and the Haunter of the Dark.</>} />
 <FaithInfo pan="outer" aoc="Conspiracies, dangerous secrets, forbidden magic" symbol="Circle with wing-like arms" animal="Bat" color="Black, gold" />
 <h2 id="faith-nyarlathotep_haunter_of_the_dark-associated-with-nyarlathotep-haunter-of-the-dark" data-hash-target>Associated with Nyarlathotep (Haunter of the Dark)</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -1193,10 +1252,6 @@ const _nyarlathotep_haunter_of_the_dark = {hasJL:true,title: "Nyarlathotep (Haun
 </li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-nyarlathotep_haunter_of_the_dark-special">Special</h3>
-<p>Nyarlathotep has thousands of forms, but the three most prominent are the <Link to="/faith/nyarlathotep_black_pharaoh">Black Pharaoh</Link>, the <Link to="/faith/nyarlathotep_faceless_sphinx">Faceless Sphinx</Link>, and the Haunter of the Dark.</p>
-</blockquote>
 <h2 id="faith-nyarlathotep_haunter_of_the_dark-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_46_wake_of_the_watcher">Pathfinder #46: Wake of the Watcher pg. 66</Link><br/>Said to possess a thousand different forms, the god Nyarlathotep is unusual among the Outer Gods in that he seems to possesses a singular desire to toy with and cause discord among mortal races, rather than leaving this to his cultists. Scholars of the Dark Tapestry believe that Nyarlathotep himself is the prime mover in preparing countless worlds for the devastating return of the Great Old Ones, nudging events along in subtle ways to encourage various apocalyptic ends.</p>
 <p>It is said that one can see Nyarlathotep's influence in every major disaster or calamity if one looks hard enough, and that he has had a hand in guiding entire societies into peril. Some believe that it was his advice that moved Taldor to launch the Armies of Exploration that would ultimately presage that nation's fall from glory, and that led the dwarves of Dongun Hold to invent the first firearm. Certainly his influence can be seen throughout the history of Osirion, a culture he seems particularly interested in.</p>
@@ -1222,7 +1277,7 @@ const _olheon = {hasJL:true,title: "Olheon", jsx: <><div className="jumpList" id
 <h2 id="faith-olheon-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_olheon deity="Olheon" />
 <h2 id="faith-olheon-associated-with-olheon" data-hash-target>Associated with Olheon</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1269,7 +1324,7 @@ const _ondisso = {hasJL:true,title: "Ondisso", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="NG" g="Unknown" d="Good,Liberation,Protection,Strength" s="Agathion,Defense,Purity,Resolve" w="Light crossbow" />
 <FaithInfo pan="empyreal" aoc="Elevation, incorruptibility, resisting temptation" symbol="Stairs rising to the sun" animal="Bee" color="Blue, yellow" />
 <h2 id="faith-ondisso-associated-with-ondisso" data-hash-target>Associated with Ondisso</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>

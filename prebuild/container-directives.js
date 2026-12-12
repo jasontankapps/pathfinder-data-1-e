@@ -263,7 +263,7 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 						}</div></IonAccordion>`;
 					return sub ?
 						accordion + "\n"
-					: `<div className="constrained"><IonAccordionGroup${cn}>${
+					: `<div className="constrained"><IonAccordionGroup${cn} expand="inset">${
 						accordion
 					}</IonAccordionGroup></div>\n`;
 				}

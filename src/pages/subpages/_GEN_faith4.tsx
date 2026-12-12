@@ -56,10 +56,19 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-druid/aquatic_druid">Aquatic Druid (Druid)</Link></li>
-<li><Link to="/arc-cleric/crashing_wave">Crashing Wave (Cleric)</Link></li>
-<li><Link to="/arc-bard/sea_singer">Sea Singer (Bard)</Link></li>
-<li><Link to="/arc-druid/storm_druid">Storm Druid (Druid)</Link></li>
+<li>Bard<ul>
+<li><Link to="/arc-bard/sea_singer">Sea Singer</Link></li>
+</ul>
+</li>
+<li>Cleric<ul>
+<li><Link to="/arc-cleric/crashing_wave">Crashing Wave</Link></li>
+</ul>
+</li>
+<li>Druid<ul>
+<li><Link to="/arc-druid/aquatic_druid">Aquatic Druid</Link></li>
+<li><Link to="/arc-druid/storm_druid">Storm Druid</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Class<ul>
@@ -130,8 +139,32 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/personification_of_fury">Personification of Fury (Herald)</Link></li>
+<li><Link to="/monster/personification_of_fury">Personification of Fury</Link> (Herald)›</li>
 <li><Link to="/monster/xocothian">Xocothian</Link></li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_38_racing_to_ruin">Pathfinder #38: Racing to Ruin pg. 71</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
+<li><Link to="/monster/merfolk">Merfolk</Link> [^T]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII</Link></strong><ul>
+<li><Link to="/template/young">Young</Link> <Link to="/monster/frost_giant">Frost Giant</Link> [^T]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII</Link></strong><ul>
+<li>Frost Giant [^T]</li>
+<li>Young <Link to="/monster/cloud_giant">Cloud Giant</Link> [^T]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX</Link></strong><ul>
+<li>Cloud Giant [^T]</li>
+<li>Young <Link to="/monster/storm_giant">Storm Giant</Link> [^T]</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -141,12 +174,12 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <h4 id="faith-gozreh-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
 </blockquote>
 <ul>
-<li><Link to="/spell/whispering_wind">Whispering Wind</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-1" id="faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
+<li><Link to="/spell/whispering_wind">Whispering Wind</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-1" id="faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-W">2</InnerLink></sup></li>
 </ul>
 <blockquote>
 <h4 id="faith-gozreh-druid">Druid</h4>
 <ul>
-<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-2" id="faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
+<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-2" id="faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-W">2</InnerLink></sup></li>
 </ul>
 </blockquote>
 <ul>
@@ -155,23 +188,13 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <blockquote>
 <h4 id="faith-gozreh-ranger">Ranger</h4>
 <ul>
-<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-3" id="faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
+<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-3" id="faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-W">2</InnerLink></sup></li>
 <li><Link to="/spell/create_water">Create Water</Link> can be prepared as a 1st-level spell</li>
 </ul>
 </blockquote>
 <ul>
 <li><Link to="/spell/purify_food_and_drink">Purify Food and Drink</Link> can be prepared as a 1st-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-gozreh-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_38_racing_to_ruin">Pathfinder #38: Racing to Ruin pg. 71</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II:</Link></strong> <Link to="/monster/merfolk">Merfolk</Link> <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-T-1" id="faith-gozreh-ref-T-1" data-hash-target to="faith-gozreh-T">2</InnerLink></sup></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII:</Link></strong> <Link to="/template/young">Young</Link> <Link to="/monster/frost_giant">Frost Giant</Link> <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-T-2" id="faith-gozreh-ref-T-2" data-hash-target to="faith-gozreh-T">2</InnerLink></sup></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII:</Link></strong> Frost Giant <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-T-3" id="faith-gozreh-ref-T-3" data-hash-target to="faith-gozreh-T">2</InnerLink></sup>, Young <Link to="/monster/cloud_giant">Cloud Giant</Link> <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-T-4" id="faith-gozreh-ref-T-4" data-hash-target to="faith-gozreh-T">2</InnerLink></sup></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX:</Link></strong> Cloud Giant <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-T-5" id="faith-gozreh-ref-T-5" data-hash-target to="faith-gozreh-T">2</InnerLink></sup>, Young <Link to="/monster/storm_giant">Storm Giant</Link> <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-T-6" id="faith-gozreh-ref-T-6" data-hash-target to="faith-gozreh-T">2</InnerLink></sup></li>
-</ul>
-</blockquote>
 <h2 id="faith-gozreh-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 69</Link><br/>Gozreh is timeless. Born when the first breeze caressed the ocean, she is ever changing, tempestuous, and unpredictable, yet also prone to periods of constancy, stillness, and routine. He is the storm cloud chased by clear skies, the spring warmth that follows winter, and the fair winds that carry seagoing ships. She is the great wave that capsizes those ships, the gentle current that deposits sailors on safe shores, and the rising and falling tides. Those who ply the waters or rely upon the rains know this better than most, and are sure to placate Gozreh and honor him when the wind and waves are favorable.</p>
 <p>Gozreh has two aspects, equally depicted in art and sculpture. When at sea or over water, Gozreh is a woman with wild, flowing green hair, whose body transforms into endless waves. In the sky and over land, Gozreh appears as an aged man with a long white beard, emerging from a mighty storm cloud. Gozreh is moody and brooding, able to spend weeks in a glowering quiet only to explode in a fury of water, wind, and lightning. He is an elemental force, not fettered by the work of mortals; he may turn aside his wrath when appeased with gifts and flattering words, or he may ignore mortal cries entirely. Many cargo ships throw a crate or two overboard in the deep ocean to satisfy her, so that she does not take more by force. He is the amoral side of nature, that which brings life and takes it unexpectedly. Gozreh represents both female and male facets of life, unconstrained by civilization's notions of masculinity and femininity. Grandmother, grandfather, brother, sister, eternal and ever changing, the Wind and the Waves echo and shape the countless living things on Golarion.</p>
@@ -180,11 +203,11 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <section data-footnotes>
 <h3 id="faith-gozreh-label">Footnotes</h3>
 <ol>
-<li id="faith-gozreh-W">
-<p>This is an aquatic variant that may also be used to communicate with underwater creatures in addition to land. <InnerLink id="backlink-faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-ref-W-1" aria-label="Back to reference W-1">↩</InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-ref-W-2" aria-label="Back to reference W-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-ref-W-3" aria-label="Back to reference W-3">↩<sup>3</sup></InnerLink></p>
-</li>
 <li id="faith-gozreh-T">
 <p>This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral. <InnerLink id="backlink-faith-gozreh-ref-T-1" data-hash-target to="faith-gozreh-ref-T-1" aria-label="Back to reference T-1">↩</InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-2" data-hash-target to="faith-gozreh-ref-T-2" aria-label="Back to reference T-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-3" data-hash-target to="faith-gozreh-ref-T-3" aria-label="Back to reference T-3">↩<sup>3</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-4" data-hash-target to="faith-gozreh-ref-T-4" aria-label="Back to reference T-4">↩<sup>4</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-5" data-hash-target to="faith-gozreh-ref-T-5" aria-label="Back to reference T-5">↩<sup>5</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-6" data-hash-target to="faith-gozreh-ref-T-6" aria-label="Back to reference T-6">↩<sup>6</sup></InnerLink></p>
+</li>
+<li id="faith-gozreh-W">
+<p>This is an aquatic variant that may also be used to communicate with underwater creatures in addition to land. <InnerLink id="backlink-faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-ref-W-1" aria-label="Back to reference W-1">↩</InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-ref-W-2" aria-label="Back to reference W-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-ref-W-3" aria-label="Back to reference W-3">↩<sup>3</sup></InnerLink></p>
 </li>
 </ol>
 </section>
@@ -198,7 +221,7 @@ const _graffiacane = {hasJL:true,title: "Graffiacane", jsx: <><div className="ju
 <h2 id="faith-graffiacane-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_graffiacane deity="Graffiacane" />
 <h2 id="faith-graffiacane-associated-with-graffiacane" data-hash-target>Associated with Graffiacane</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
@@ -242,9 +265,18 @@ const _green_faith = {hasJL:true,title: "Green Faith", jsx: <><div className="ju
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-bard/cultivator">Cultivator (Bard)</Link></li>
-<li><Link to="/arc-druid/green_faith_initiate">Green Faith Initiate (Druid)</Link></li>
-<li><Link to="/arc-inquisitor/green_faith_marshal">Green Faith Marshal (Inquisitor)</Link></li>
+<li>Bard<ul>
+<li><Link to="/arc-bard/cultivator">Cultivator</Link></li>
+</ul>
+</li>
+<li>Druid<ul>
+<li><Link to="/arc-druid/green_faith_initiate">Green Faith Initiate</Link></li>
+</ul>
+</li>
+<li>Inquisitor<ul>
+<li><Link to="/arc-inquisitor/green_faith_marshal">Green Faith Marshal</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Class<ul>
@@ -286,18 +318,42 @@ const _green_faith = {hasJL:true,title: "Green Faith", jsx: <><div className="ju
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-green_faith-unique-summon-rules">Unique Summon Rules</h3>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_75_demons_heresy">Pathfinder #75: Demon's Heresy pg. 64</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
 <ul>
-<li><strong className="hl"><Link to="/spell/summon_natures_ally_ii">Summon Nature's Ally II:</Link></strong> <Link to="/monster/axe_beak">Axe Beak</Link> [Order of Wing], <Link to="/monster/dire_badger">Dire Badger</Link> [Order of Earth], <Link to="/monster/giant_porcupine">Giant Porcupine</Link> [Order of Earth]</li>
-<li><strong className="hl"><Link to="/spell/summon_natures_ally_iv">Summon Nature's Ally IV:</Link></strong> <Link to="/monster/giant_chameleon">Giant Chameleon Lizard</Link> [Order of Fang], <Link to="/monster/giant_skunk">Giant Skunk</Link> [Order of Earth], <Link to="/monster/seaweed_leshy">Seaweed Leshy</Link> [Order of Leaf or Wave], <Link to="/monster/giant_vulture">Giant Vulture</Link> [Order of Wing]</li>
-<li><strong className="hl"><Link to="/spell/summon_natures_ally_v">Summon Nature's Ally V:</Link></strong> <Link to="/monster/emperor_cobra">Emperor Cobra</Link> [Order of Fang], <Link to="/monster/giant_owl">Giant Owl</Link> [Order of Wing], <Link to="/monster/giant_gar">Giant Gar</Link> [Order of Wave]</li>
-<li><strong className="hl"><Link to="/spell/summon_natures_ally_vi">Summon Nature's Ally VI:</Link></strong> <Link to="/monster/shambling_mound">Shambling Mound</Link> [Order of Leaf]</li>
-<li><strong className="hl"><Link to="/spell/summon_natures_ally_vii">Summon Nature's Ally VII:</Link></strong> <Link to="/monster/giant_snapping_turtle">Giant Snapping Turtle</Link> [Order of Wave], <Link to="/monster/giant_anaconda">Giant Anaconda</Link> [Order of Fang], <Link to="/monster/giant_flytrap">Giant Flytrap</Link> [Order of Leaf]</li>
+<li><strong className="hl"><Link to="/spell/summon_natures_ally_ii">Summon Nature's Ally II</Link></strong><ul>
+<li><Link to="/monster/axe_beak">Axe Beak</Link> [Order of Wing]</li>
+<li><Link to="/monster/dire_badger">Dire Badger</Link> [Order of Earth]</li>
+<li><Link to="/monster/giant_porcupine">Giant Porcupine</Link> [Order of Earth]</li>
 </ul>
-</blockquote>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_natures_ally_iv">Summon Nature's Ally IV</Link></strong><ul>
+<li><Link to="/monster/giant_chameleon">Giant Chameleon Lizard</Link> [Order of Fang]</li>
+<li><Link to="/monster/giant_skunk">Giant Skunk</Link> [Order of Earth]</li>
+<li><Link to="/monster/seaweed_leshy">Seaweed Leshy</Link> [Order of Leaf or Wave]</li>
+<li><Link to="/monster/giant_vulture">Giant Vulture</Link> [Order of Wing]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_natures_ally_v">Summon Nature's Ally V</Link></strong><ul>
+<li><Link to="/monster/emperor_cobra">Emperor Cobra</Link> [Order of Fang]</li>
+<li><Link to="/monster/giant_owl">Giant Owl</Link> [Order of Wing]</li>
+<li><Link to="/monster/giant_gar">Giant Gar</Link> [Order of Wave]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_natures_ally_vi">Summon Nature's Ally VI</Link></strong><ul>
+<li><Link to="/monster/shambling_mound">Shambling Mound</Link> [Order of Leaf]</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_natures_ally_vii">Summon Nature's Ally VII</Link></strong><ul>
+<li><Link to="/monster/giant_snapping_turtle">Giant Snapping Turtle</Link> [Order of Wave]</li>
+<li><Link to="/monster/giant_anaconda">Giant Anaconda</Link> [Order of Fang]</li>
+<li><Link to="/monster/giant_flytrap">Giant Flytrap</Link> [Order of Leaf]</li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-green_faith-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_and_philosophies">Faiths and Philosophies pg. 10</Link><br/>The Green Faith is a multifaceted set of beliefs centered on the natural world which grew out of an ancient conflict between <Link to="/class/druid">druids</Link> that worshiped different elemental aspects of the world. As a druidic belief system, it is shamanistic, but also has elements of the ecclesiastical in its strong hierarchy and an underlying current of worship of <Link to="/faith/gozreh">Gozreh</Link>. It teaches that all things are connected and that the natural changes of the weather, the world, and individuals over time are to be respected and celebrated rather than feared. Even death is just another change. The Green Faith is most prominent in Andoran, Nirmathas, Taldor, and Sevenarches in the River Kingdoms, but was once strongest in Sarkoris before that nation fell to the Worldwound. Though Sarkoris is believed by many to be the birthplace of the Green Faith, much of the Sarkorian druid's knowledge now lies hidden in the Worldwound or in isolated troves across the Inner Sea region.</p>
 <p>Members of the Green Faith typically recognize and accept that all things change in time, show impartiality among people, and try to protect the natural world from exploitation by humanoids as well as from defilement by the presence of undead, aberrations, and other unnatural forces. In addition to druids, barbarians and rangers are common followers of the Green Faith.</p>
@@ -335,7 +391,22 @@ const _groetus = {hasJL:true,title: "Groetus", jsx: <><div className="jumpList" 
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/ends_voice">End's Voice (Herald)</Link></li>
+<li><Link to="/monster/ends_voice">End's Voice</Link> (Herald)›</li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_64_beyond_the_doomsday_door">Pathfinder #64: Beyond the Doomsday Door pg. 73</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
+<li><Link to="/monster/akata">Akata</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI</Link></strong><ul>
+<li><Link to="/monster/chaos_beast">Chaos Beast</Link></li>
+<li><Link to="/monster/mothman">Mothman</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -351,14 +422,6 @@ const _groetus = {hasJL:true,title: "Groetus", jsx: <><div className="jumpList" 
 <ul>
 <li><Link to="/spell/confusion">Confusion</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-groetus-ref-M-2" id="faith-groetus-ref-M-2" data-hash-target to="faith-groetus-M">1</InnerLink></sup></li>
 </ul>
-<blockquote>
-<h3 id="faith-groetus-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_64_beyond_the_doomsday_door">Pathfinder #64: Beyond the Doomsday Door pg. 73</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II:</Link></strong> <Link to="/monster/akata">Akata</Link> (extraplanar)</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/chaos_beast">Chaos Beast</Link>, <Link to="/monster/mothman">Mothman</Link> (extraplanar)</li>
-</ul>
-</blockquote>
 <h2 id="faith-groetus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 48</Link><br/>Groetus presides over the end times - the demise of the world, or perhaps the destruction of the multiverse itself. Having silently witnessed billions of souls from countless worlds filter through the Boneyard, he is unconcerned with the fates of individual heroes, villages, or even civilizations. Despite his chaotic alignment, he is an agent of inevitable fate, ensuring that all things pass. He chose this role for himself, the dispassionate observer in balance against the dispassionate judge.</p>
 <p>Groetus's role is to close the book on this reality when the final page of its story is told. He knows only how the story ends, and uses that knowledge to piece together what is yet to come - a conflict occurs, this entity survives until the end of the story, this other entity does not, and so on - and what to do next once the tale is finished. His attention is on the final goal and the cosmic dynamics that may enable or delay that goal: the subtle movement of planes against each other, the brooding thoughts of rising gods, and the births and deaths of stars in the remote expanse of space.</p>
@@ -383,7 +446,7 @@ const _gruhastha = {hasJL:true,title: "Gruhastha", jsx: <><div className="jumpLi
 <Obedience_gruhastha deity="Gruhastha" />
 <h2 id="faith-gruhastha-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Paladins of Gruhastha are rare, for the Keeper's is not a martial faith. Those who champion his faith through arms typically do so out of need to travel to secluded villages or because they are sworn to protect specific holy sites or teachers. The code of Gruhastha's paladins contains the following adages.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Transcendence requires tranquility. No one can learn who is hungry or afraid. My first goal must be to ensure peace and stability for the greatest number of people possible.</li>
 <li>Enlightenment requires truth. I will not deny knowledge to those who seek answers without ill will, even if it seems to be harmful in the short term, as those who have false information will follow a false path.</li>
@@ -527,7 +590,7 @@ const _haborym = {hasJL:true,title: "Haborym", jsx: <><div className="jumpList" 
 <h2 id="faith-haborym-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_haborym deity="Haborym" />
 <h2 id="faith-haborym-associated-with-haborym" data-hash-target>Associated with Haborym</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
@@ -563,6 +626,24 @@ const _hadregash = {hasJL:true,title: "Hadregash", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_117_assault_on_longshadow">Pathfinder #117: Assault on Longshadow pg. 77</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
+<li><Link to="/monster/goblin_snake">Goblin Snake</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li><Link to="/monster/barghest">Barghest</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI</Link></strong><ul>
+<li><Link to="/monster/greater_barghest">Greater Barghest</Link></li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-hadregash-unique-spell-rules">Unique Spell Rules</h3>
@@ -575,15 +656,6 @@ const _hadregash = {hasJL:true,title: "Hadregash", jsx: <><div className="jumpLi
 <ul>
 <li><Link to="/spell/lead_blades">Lead Blades</Link> can be prepared as a 3rd-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-hadregash-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_117_assault_on_longshadow">Pathfinder #117: Assault on Longshadow pg. 77</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II:</Link></strong> <Link to="/monster/goblin_snake">Goblin Snake</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/barghest">Barghest</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> <Link to="/monster/greater_barghest">Greater Barghest</Link></li>
-</ul>
-</blockquote>
 <h2 id="faith-hadregash-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_117_assault_on_longshadow">Pathfinder #117: Assault on Longshadow pg. 73</Link><br/>The Greatest Supreme Chieftain Boss is the strongest of the barghest hero-gods, with muscles rippling under his smoke-colored fur. His face is often twisted into a foul sneer and his eyes glint with cruel guile. While Hadregash's worshipers depict him as this powerful barghest, hobgoblin sects often depict him as one of their own kind, though with a similar expression. The hobgoblin version of Hadregash wears dark iron armor, wields a flail stained with blood, and often holds a chain lead attached to a human or elven slave or prisoner of war.</p>
 </>};
@@ -605,7 +677,7 @@ const _halcamora = {hasJL:true,title: "Halcamora", jsx: <><div className="jumpLi
 <h2 id="faith-halcamora-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_halcamora deity="Halcamora" />
 <h2 id="faith-halcamora-associated-with-halcamora" data-hash-target>Associated with Halcamora</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -632,7 +704,7 @@ const _hanspur = {hasJL:true,title: "Hanspur", jsx: <><div className="jumpList" 
 <Obedience_hanspur deity="Hanspur" />
 <h2 id="faith-hanspur-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>While antipaladins of Hanspur are exceedingly rare, a handful have emerged over the centuries to cause untold damage across the River Kingdoms. These cruel and vengeful followers focus their violence against adherents and suspected allies of the harbinger Corosbel, leading to violent and bloody inquisitions that, on the surface, are done in Hanspur's name. More likely, however, these vendettas serve only to consolidate the antipaladins' personal power or serve their own agendas. Their code is one of persecution under the guise of protection. Its tenets include the following adages.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Make them suffer as he did - drown your enemies alive so they may understand.</li>
 <li>The river is free, but the land is our reward.</li>
@@ -641,7 +713,7 @@ const _hanspur = {hasJL:true,title: "Hanspur", jsx: <><div className="jumpList" 
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-hanspur-associated-with-hanspur" data-hash-target>Associated with Hanspur</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/light_sleeper">Light Sleeper</Link></li>
 <li><Link to="/trait/river_freedom">River Freedom</Link></li>
@@ -711,6 +783,20 @@ const _hastur = {hasJL:true,title: "Hastur", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_110_the_thrushmoor_terror">Pathfinder #110: The Thrushmoor Terror pg. 71</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/byakhee">Byakhee</Link></li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
+<li><Link to="/monster/keeper_of_the_yellow_sign">Keeper of the Yellow Sign</Link></li>
+</ul>
+</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
 <h3 id="faith-hastur-unique-spell-rules">Unique Spell Rules</h3>
@@ -726,14 +812,6 @@ const _hastur = {hasJL:true,title: "Hastur", jsx: <><div className="jumpList" id
 <ul>
 <li><Link to="/spell/insanity">Insanity</Link> can be prepared as a 7th-level spell</li>
 </ul>
-<blockquote>
-<h3 id="faith-hastur-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_110_the_thrushmoor_terror">Pathfinder #110: The Thrushmoor Terror pg. 71</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/byakhee">Byakhee</Link></li>
-<li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V:</Link></strong> <Link to="/monster/keeper_of_the_yellow_sign">Keeper of the Yellow Sign</Link></li>
-</ul>
-</blockquote>
 <h2 id="faith-hastur-description" data-hash-target>Description</h2>
 <p>As with many of the Great Old Ones, Hastur is imprisoned on a distant world. Yet unlike most of the imprisoned Great Old Ones, Hastur can manifest an avatar on other worlds as long as the light from the strange star in the sky of his prison world shines upon the targeted portion of the second world. He requires the assistance of powerful magic in order to manifest this avatar, known as the King in Yellow, but such magic need not be consciously wrought.</p>
 <p>His cultists are masters of subtle magics that can trick unsuspecting victims into opening the way for the King in Yellow. Hastur's symbol, the Yellow Sign, is often used in conjunction with such magic, and often those who find the Yellow Sign become doomed to host the King in Yellow in their own minds, slowly transforming into his agents. Some of his followers regard him as a patron of shepherds, believing that the bulk of humanity are but sheep to be gathered for an unknown future use.</p>
@@ -771,7 +849,7 @@ const _hei_feng = {hasJL:true,title: "Hei Feng", jsx: <><div className="jumpList
 <Obedience_hei_feng deity="Hei Feng" />
 <h2 id="faith-hei_feng-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>Antipaladins of Hei Feng are self-sufficient wanderers who roam the land, offering great aid or - more commonly - great destruction at their own whims. They are rarely deceptive about their intentions, and desperate people can ask them for help, knowing that these antipaladins will keep their word if they agree to offer assistance. Any slight, however, will be met with overwhelming retribution. The code of Hei Feng's antipaladins contains the following adages.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>The blessing of the storm comes in lightning. I am permitted to offer sincerely altruistic aid, so long as that aid comes in the form of violence visited upon others.</li>
 <li>The clouds warn of coming rain. My wrath may be sudden, but it is honest. I may trick a foe with boasts or cunning, but I do not pretend to be a friend to those I intend to harm. Such sycophancy is cowardice.</li>
@@ -780,7 +858,7 @@ const _hei_feng = {hasJL:true,title: "Hei Feng", jsx: <><div className="jumpList
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-hei_feng-associated-with-hei-feng" data-hash-target>Associated with Hei Feng</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Magic Items"><IonItem color="light" slot="header"><IonLabel>Magic Items</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Magic Items"><IonItem color="light" slot="header"><IonLabel>Magic Items</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Wondrous Item<ul>
 <li><Link to="/magic-wondrous/crackling_tassel">Crackling Tassel</Link></li>
@@ -810,7 +888,7 @@ const _hembad = {hasJL:true,title: "Hembad", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Charm,Good,Luck" s="Azata (Chaos),Azata (Good),Cooperation,Fate,Love" w="Spiked chain" />
 <FaithInfo pan="empyreal" aoc="Connections, matchmaking, synergy" symbol="Rings bound by ribbon" animal="Lovebird" color="Gold, silver" />
 <h2 id="faith-hembad-associated-with-hembad" data-hash-target>Associated with Hembad</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -843,7 +921,7 @@ const _hshurha = {hasJL:true,title: "Hshurha", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="NE" g="Unknown" d="Air,Destruction,Evil,Weather" s="Fear,Storms,Wind" w="Longbow" />
 <FaithInfo pan="elemental" aoc="Air, last breaths, windstorms" symbol="Lightning vortex around eye" animal="Roc" color="White, yellow" />
 <h2 id="faith-hshurha-associated-with-hshurha" data-hash-target>Associated with Hshurha</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/affinity_for_the_elements">Affinity for the Elements</Link></li>
@@ -889,7 +967,7 @@ const _iaozrael = {hasJL:true,title: "Iaozrael", jsx: <><div className="jumpList
 <h2 id="faith-iaozrael-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_iaozrael deity="Iaozrael" />
 <h2 id="faith-iaozrael-associated-with-iaozrael" data-hash-target>Associated with Iaozrael</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
@@ -953,7 +1031,7 @@ const _ilsurrish = {hasJL:true,title: "Il'surrish", jsx: <><div className="jumpL
 <h2 id="faith-ilsurrish-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ilsurrish deity="Il'surrish" />
 <h2 id="faith-ilsurrish-associated-with-ilsurrish" data-hash-target>Associated with Il'surrish</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/proctor">Proctor</Link></li>
@@ -977,8 +1055,14 @@ const _imbrex = {hasJL:true,title: "Imbrex", jsx: <><div className="jumpList" id
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-summoner/twinned_summoner">Twinned Summoner (Summoner)</Link></li>
-<li><Link to="/arc-unchained_summoner/twinned_summoner">Twinned Summoner (Unchained Summoner)</Link></li>
+<li>Summoner<ul>
+<li><Link to="/arc-summoner/twinned_summoner">Twinned Summoner</Link></li>
+</ul>
+</li>
+<li>Unchained Summoner<ul>
+<li><Link to="/arc-unchained_summoner/twinned_summoner">Twinned Summoner</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -1010,7 +1094,7 @@ const _immonhiel = {hasJL:true,title: "Immonhiel", jsx: <><div className="jumpLi
 <h2 id="faith-immonhiel-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_immonhiel deity="Immonhiel" />
 <h2 id="faith-immonhiel-associated-with-immonhiel" data-hash-target>Associated with Immonhiel</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1036,7 +1120,7 @@ const _imot = {hasJL:true,title: "Imot", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-imot-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_imot deity="Imot" />
 <h2 id="faith-imot-associated-with-imot" data-hash-target>Associated with Imot</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -1059,7 +1143,7 @@ const _inkariax = {hasJL:true,title: "Inkariax", jsx: <><div className="jumpList
 <h2 id="faith-inkariax-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_inkariax deity="Inkariax" />
 <h2 id="faith-inkariax-associated-with-inkariax" data-hash-target>Associated with Inkariax</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/libitinarii">Libitinarii</Link></li>
 </ul>
@@ -1092,7 +1176,7 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 </blockquote>
 <h2 id="faith-iomedae-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Iomedae are just and strong, crusaders who live for the joy of righteous battle. Their mission is to right wrongs and eliminate evil at its root. They serve as examples to others, and their code demands they protect the weak and innocent by eliminating sources of oppression, rather than merely the symptoms. They may back down or withdraw from a fight if they are overmatched, but if their lives will buy time for others to escape, they must give them. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>I will learn the weight of my sword. Without my heart to guide it, it is worthless - my strength is not in my sword, but in my heart. If I lose my sword, I have lost a tool. If I betray my heart, I have died.</li>
 <li>I will have faith in the Inheritor. I will channel her strength through my body. I will shine in her legion, and I will not tarnish her glory through base actions.</li>
@@ -1121,11 +1205,23 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-ranger/battle_scout">Battle Scout (Ranger)</Link></li>
-<li><Link to="/arc-cleric/crusader">Crusader (Cleric)</Link></li>
-<li><Link to="/arc-paladin/iomedaen_enforcer">Iomedaen Enforcer (Paladin)</Link></li>
-<li><Link to="/arc-paladin/shining_knight">Shining Knight (Paladin)</Link></li>
-<li><Link to="/arc-cavalier/standard_bearer">Standard Bearer (Cavalier)</Link></li>
+<li>Cavalier<ul>
+<li><Link to="/arc-cavalier/standard_bearer">Standard Bearer</Link></li>
+</ul>
+</li>
+<li>Cleric<ul>
+<li><Link to="/arc-cleric/crusader">Crusader</Link></li>
+</ul>
+</li>
+<li>Paladin<ul>
+<li><Link to="/arc-paladin/iomedaen_enforcer">Iomedaen Enforcer</Link></li>
+<li><Link to="/arc-paladin/shining_knight">Shining Knight</Link></li>
+</ul>
+</li>
+<li>Ranger<ul>
+<li><Link to="/arc-ranger/battle_scout">Battle Scout</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Classes<ul>
@@ -1208,8 +1304,26 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/hand_of_the_inheritor">Hand of the Inheritor (Herald)</Link></li>
+<li><Link to="/monster/hand_of_the_inheritor">Hand of the Inheritor</Link> (Herald)›</li>
 <li><Link to="/monster/iophanite">Iophanite</Link></li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_26_the_sixfold_trial">Pathfinder #26: The Sixfold Trial pg. 71</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/template/celestial">Celestial</Link> <Link to="/monster/lion">Lion</Link> - LG</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI</Link></strong><ul>
+<li>Celestial <Link to="/monster/griffon">Griffon</Link> - NG</li>
+</ul>
+</li>
+<li><strong className="hl"><Link to="/spell/summon_natures_ally_vi">Summon Nature's Ally VI</Link></strong><ul>
+<li>Celestial Griffon - NG</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -1240,13 +1354,6 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <li><em>Good Hope</em> can be prepared as a 3rd-level spell</li>
 <li><em>Mark of Justice</em> can be prepared as a 3rd-level spell</li>
 </ul>
-<h3 id="faith-iomedae-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_26_the_sixfold_trial">Pathfinder #26: The Sixfold Trial pg. 71</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/template/celestial">Celestial</Link> <Link to="/monster/lion">Lion</Link> - LG</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_vi">Summon Monster VI:</Link></strong> Celestial <Link to="/monster/griffon">Griffon</Link> - NG</li>
-<li><strong className="hl"><Link to="/spell/summon_natures_ally_vi">Summon Nature's Ally VI:</Link></strong> Celestial Griffon - NG</li>
-</ul>
 </blockquote>
 <h2 id="faith-iomedae-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 77</Link><br/>At just over 900 years old, Iomedae is the youngest of the major deities of Golarion, and has only begun to reach her full potential as an independent deity in the last century. She is a righteous knight, fearless in fighting for her beliefs, and a missionary and crusader on behalf of the benign sovereignty of good and merciful justice for evil. She would rather convince evildoers to lay down their arms in honorable surrender than cut them down, but she will wield her mighty sword against those who persist in serving evil. She loathes incorrigible evil, fiend-spawn, traitors, and those who abuse good in the name of "greater" good. Now out from under the shadow of her patron, the slain human culture deity <Link to="/faith/aroden">Aroden</Link>, she has proven she needs no mentor to guide her - she is valor, glory, honor, justice, and strength, and is unafraid to point her sword at the greatest evils facing the world.</p>
@@ -1273,7 +1380,7 @@ const _irez = {hasJL:true,title: "Irez", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-irez-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_irez deity="Irez" />
 <h2 id="faith-irez-associated-with-irez" data-hash-target>Associated with Irez</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1316,12 +1423,27 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
-<li><Link to="/arc-monk/disciple_of_wholeness">Disciple of Wholeness (Monk)</Link></li>
-<li><Link to="/arc-monk/disciple_of_wholeness">Disciple of Wholeness (Unchained Monk)</Link></li>
-<li><Link to="/arc-paladin/iroran_paladin">Iroran Paladin (Paladin)</Link></li>
-<li><Link to="/arc-monk/ki_mystic">Ki Mystic (Monk)</Link></li>
-<li><Link to="/arc-wizard/scrollmaster">Scrollmaster (Wizard)</Link></li>
-<li><Link to="/arc-fighter/unarmed_fighter">Unarmed Fighter (Fighter)</Link></li>
+<li>Fighter<ul>
+<li><Link to="/arc-fighter/unarmed_fighter">Unarmed Fighter</Link></li>
+</ul>
+</li>
+<li>Monk<ul>
+<li><Link to="/arc-monk/disciple_of_wholeness">Disciple of Wholeness</Link></li>
+<li><Link to="/arc-monk/ki_mystic">Ki Mystic</Link></li>
+</ul>
+</li>
+<li>Unchained Monk<ul>
+<li><Link to="/arc-monk/disciple_of_wholeness">Disciple of Wholeness</Link></li>
+</ul>
+</li>
+<li>Paladin<ul>
+<li><Link to="/arc-paladin/iroran_paladin">Iroran Paladin</Link></li>
+</ul>
+</li>
+<li>Wizard<ul>
+<li><Link to="/arc-wizard/scrollmaster">Scrollmaster</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 <li>Prestige Class<ul>
@@ -1397,8 +1519,19 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
+<li><Link to="/monster/old_man_the">Old Man, The</Link> (Herald)›</li>
 <li><Link to="/monster/pavbagha">Pavbagha</Link></li>
-<li><Link to="/monster/the_old_man">The Old Man (Herald)</Link></li>
+</ul>
+</div></IonAccordion>
+<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/pathfinder_53_tide_of_honor">Pathfinder #53: Tide of Honor pg. 73</Link></p>
+<p>Worshippers may summon these additional creatures.</p>
+<ul>
+<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
+<li><Link to="/monster/giant_mantis">Giant Mantis</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
+<li><Link to="/monster/tiger">Tiger</Link> (<Link to="/subtype/extraplanar">extraplanar</Link>)</li>
+</ul>
+</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -1433,11 +1566,6 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 <li><em>Haste</em> can be prepared as a 4th-level spell</li>
 <li><em>Legend Lore</em> can be prepared as a 4th-level spell</li>
 <li><em>Stone Fist</em> can be prepared as a 1st-level spell</li>
-</ul>
-<h3 id="faith-irori-unique-summon-rules">Unique Summon Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/pathfinder_53_tide_of_honor">Pathfinder #53: Tide of Honor pg. 73</Link></p>
-<ul>
-<li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV:</Link></strong> <Link to="/monster/giant_mantis">Giant Mantis</Link> (extraplanar), <Link to="/monster/tiger">Tiger</Link> (extraplanar)</li>
 </ul>
 <h3 id="faith-irori-other-rules">Other Rules</h3>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_53_tide_of_honor">Pathfinder #53: Tide of Honor pg. 73</Link></p>
@@ -1522,10 +1650,13 @@ const _izyagna = {hasJL:true,title: "Izyagna", jsx: <><div className="jumpList" 
 <p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
 </blockquote>
 <h2 id="faith-izyagna-associated-with-izyagna" data-hash-target>Associated with Izyagna</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetype<ul>
-<li><Link to="/arc-antipaladin/iron_tyrant">Iron Tyrant (Antipaladin)</Link></li>
+<li>Antipaladin<ul>
+<li><Link to="/arc-antipaladin/iron_tyrant">Iron Tyrant</Link></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -1551,7 +1682,7 @@ const _jaidi = {hasJL:true,title: "Jaidi", jsx: <><div className="jumpList" id="
 <Tabular format="faithdata" a="NG" g="Unknown" d="Animal,Glory,Good,Plant,Sun" s="Agathion,Day,Fur,Growth,Honor,Light" w="Scythe" />
 <FaithInfo pan="azlanti" aoc="Agriculture, hard work, and self-sufficiency" symbol="Shepherd's crook bearing a sun" />
 <h2 id="faith-jaidi-associated-with-jaidi" data-hash-target>Associated with Jaidi</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/fruits_of_your_labor">Fruits of Your Labor</Link></li>
 </ul>
@@ -1570,7 +1701,7 @@ const _jaidz = {hasJL:true,title: "Jaidz", jsx: <><div className="jumpList" id="
 <h2 id="faith-jaidz-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_jaidz deity="Jaidz" />
 <h2 id="faith-jaidz-associated-with-jaidz" data-hash-target>Associated with Jaidz</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1597,7 +1728,7 @@ const _jalaijatali = {hasJL:true,title: "Jalaijatali", jsx: <><div className="ju
 <h2 id="faith-jalaijatali-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_jalaijatali deity="Jalaijatali" />
 <h2 id="faith-jalaijatali-associated-with-jalaijatali" data-hash-target>Associated with Jalaijatali</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1624,7 +1755,7 @@ const _jerishall = {hasJL:true,title: "Jerishall", jsx: <><div className="jumpLi
 <h2 id="faith-jerishall-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_jerishall deity="Jerishall" />
 <h2 id="faith-jerishall-associated-with-jerishall" data-hash-target>Associated with Jerishall</h2>
-<div className="constrained"><IonAccordionGroup><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/proctor">Proctor</Link></li>
