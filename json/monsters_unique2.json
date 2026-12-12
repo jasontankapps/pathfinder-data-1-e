@@ -1431,9 +1431,14 @@
 		]
 	},
 	"the_first_blade": { "redirect": "herald_the_first_blade" },
+	"first_blade": { "redirect": "herald_the_first_blade" },
+	"first_blade_the": { "redirect": "herald_the_first_blade" },
 	"herald_the_grand_defender": {
 		"name": "The Grand Defender (Herald)",
-		"sources": [ "Inner Sea Gods" ],
+		"sources": [
+			"Inner Sea Gods",
+			"Pathfinder #62: Curse of the Lady's Light"
+		],
 		"description": [
 			"*Made of polished iron, this mighty golem resembles a keen-eyed dwarf. It carries a warhammer and a shield bearing Torag's symbol.*",
 			"",
@@ -1441,13 +1446,13 @@
 			"",
 			":::div{className=reduce}",
 			"",
-			"::minfo{source=\"Inner Sea Gods/310\" xp=\"51,200\" lg huge construct subs=extraplanar othersubs=herald init=+3 dv=60 llv pcp=+20}",
+			"::minfo{source=\"Inner Sea Gods/310;Pathfinder #62: Curse of the Lady's Light/88\" xp=\"51,200\" lg huge construct subs=extraplanar othersubs=herald init=+3 dv=60 llv pcp=+20}",
 			"",
 			"::mdefense{ac=\"32/7/32\" mod=\"-1 Dex, +20 natural, +5 shield, -2 size\" hp=\"157~18d10+58\" fort=+6 ref=+5 will=+8 dr=\"15/adamantine\" immune=\"‹umr/construct traits›, magic\"}",
 			"",
 			"::moffense{sp=30 melee=\"warhammer +27/+22/+17/+12 (3d6+11/&times&3)\" space=15 reach=15 specAtt=\"breath weapon~hammer storm\"}",
 			"",
-			"::mstats{str=32 dex=9 con=0 int=15 wis=14 cha=13 bab=+18 cmb=\"+31 (+33 bull rush)\" cmd=\"40 (46 vs. bull rush, 44 vs. trip)\" feats=\"Cleave~Combat Reflexes~Great Cleave~Improved Bull Rush~Improved Initiative~Power Attack~Stand Still~Throw Anything~Toughness\" skills=\"k|d/e/h/l/n/r|11~per|20\" lang=Ce~Dw~Ig~T sq=\"ablative adaptation, defender's shield, dwarf traits (defensive training, hardy, hatred, stability, stonecunning, weapon familiarity)\" gear=\"+3|Ahss\"}",
+			"::mstats{str=32 dex=9 con=0 int=15 wis=14 cha=13 bab=+18 cmb=\"+31 (+33 bull rush)\" cmd=\"40 (46 vs. bull rush, 44 vs. trip)\" feats=\"Cleave~Combat Reflexes~Great Cleave~Improved Bull Rush~Improved Initiative~Power Attack~Stand Still~Throw Anything~Toughness\" skills=\"k|d/e/h/l/n/r|11~per|20\" lang=Ce~Dw~Ig~T sq=\"ablative adaptation, defender's shield, ‹race/dwarf› traits (defensive training, hardy, hatred, stability, stonecunning, weapon familiarity)\" gear=\"+3|Ahss\"}",
 			"",
 			"::meco{env=\"any land (‹rule/Heaven›)\" org=solitary treasure=S}",
 			"",
@@ -1455,9 +1460,11 @@
 			"",
 			"::sh[Special Abilities]",
 			"",
-			"**Ablative Adaptation (Su)** As a standard action, the Grand Defender can shed its outer layer of metal, revealing a slightly smaller version of itself underneath. This new form may be made of cold iron (changing its DR to 15/cold iron), mithral (DR 15/silver), or iron (DR 15/adamantine, as normal). Its attacks count as this metal type for overcoming damage reduction. If the herald is brought to 0 hit points, it becomes inert; 1d4 hours after it last took damage, it sheds its outer layer and reanimates at half its normal hit points. Once shed, the outer layer decays into worthless powder over 1d4 minutes.",
+			"**Ablative Adaptation (Su)** As a standard action, the Grand Defender can cast off its outer layer of metal, revealing a slightly smaller version of itself underneath. This new form may be made of cold iron, mithral, or iron, and its appearance may change with each use of the ability, altering its apparent genders, hair style, and so on. In its cold iron form, the Grand Defender's DR changes to DR 15/cold iron and its attacks count as cold iron for the purpose of bypassing damage reduction. In its mithral form, its DR changes to DR 15/silver and its attacks count as silver. In its iron form, its abilities revert to normal. If the herald is brought to 0 hit points, it becomes inert; 1d4 hours after it last took damage, it sheds its outer layer and reanimates at half its normal hit points. Regardless of how often it uses this ability, the herald never changes size categories, as if it slowly grows to its normal size between transformations. Once shed, the outer layer decays into worthless powder 1d4 minutes after the transformation, though before this occurs it can spend 1 full round consuming the discarded metal to recharge its hammer storm ability.",
 			"",
-			"**Breath Weapon (Su)** The herald's poisonous breath weapon functions like that of an iron golem (free action every 1d4 rounds, 10 ft. cube, Fort DC 19, 1d4 Con, 2 consecutive saves). The save DC is Constitution-based. The cloud persists for 1 round.",
+			"**Breath Weapon (Su)** The herald's poisonous breath weapon functions like that of an iron golem (free action every 1d4 rounds, 10 ft. cube). The cloud persists for 1 round.",
+			"",
+			"::aff{iconP type=\"Breath weapon-inhaled\" saveF=19 freqR=4 effCon=\"1d4\" cure2 extra=\"The save DC is Con-based.\"}",
 			"",
 			"**Defender's Shield (Ex)** The herald's shield is a +3 heavy steel shield, though it becomes nonmagical if the herald is destroyed or is no longer holding or wearing it.",
 			"",
@@ -1467,12 +1474,20 @@
 			"",
 			"::sh[Description]",
 			"",
-			"The Grand Defender is a powerful golem-like tomb that serves as the communal body and resting place of Torag's greatest dwarven heroes. It stands 18 feet tall and weighs approximately 10 tons.",
+			"Created by Torag to serve as his herald, the Grand Defender is a powerful golem animated by the collective will of dozens of great dwarf heroes. The heroic souls within the golem consider it an honor to lend their knowledge and love of battle to this mighty shell so it can protect dwarves in the mortal world. These heroes control the golem for anything from a single manifestation to several consecutive months of tasks, and afterward return to their reward in the afterlife. These multiple identities contribute to its varying appearance in each incarnation, even changing its apparent gender. The above statistics describe a typical manifestation of the herald, though if it is summoned for a specific purpose, the individual spirits within might have greater knowledge pertaining to that purpose. In general, the herald is friendly toward followers of Torag and focused on defending individuals or communities.",
+			"",
+			"The spirits within the Grand Defender retain all their mortal memories and knowledge, and when in the mortal world they have been known to recognize or call out through the herald to old friends, relatives, or offspring with an unexpected familiarity and affection. If visiting a place one of its spirits had been as a mortal, the golem might know secret exits or caches of materials long forgotten by the current inhabitants. Without the heroic spirits, the herald barely has a will of its own and acts in a programmed fashion like a common iron golem; however, Torag never sends it to the Material Plane that way, and existing knowledge of its \"empty\" state only comes from rare visitors to Torag's planar realm who encountered the herald.",
+			"",
+			"As a construct controlled by dead heroes, the Grand Defender has no need for rest or sustenance. However, the controlling spirits may enjoy the company of other creatures, and the golem can consume materials, though its sense of \"taste\" is certainly altered to suit its magical abilities. For example, most of the heroic souls report mild intoxication after eating metal in order to recharge the hammer storm ability.",
+			"",
+			"Since followers of Torag respect the knowledge of crafting and defense, most are in awe of the herald for having multiple lifetimes of learning and experience. In idle times before or between battle, mortal dwarves have been known to ask it for lost secrets of forging and engineering, and the hero spirits have Torag's permission to pass on this lore as long as doing so doesn't hinder his herald's purpose for that visit. Other dwarves hope to speak with a dead ancestor in order to pay their respects, apologize for some old offense, or recount a descendant's achievement. In this capacity, the Grand Defender takes on a role similar to an oracle or spirit mediator for ancestor-worshiping cultures, acting as a bearer of messages to the afterlife and strengthening a community's connection to its past. Because of these connections, Torag prefers to include spirits with ties to the intended community or location rather than members of a rival clan or outspoken heroes whose opinions and prejudices have grown less quaint and more embarrassing over the centuries.",
 			"",
 			"**Family:** ‹family/Herald›"
 		]
 	},
 	"the_grand_defender": { "redirect": "herald_the_grand_defender" },
+	"grand_defender": { "redirect": "herald_the_grand_defender" },
+	"grand_defender_the": { "redirect": "herald_the_grand_defender" },
 	"herald_the_grim_white_stag": {
 		"name": "The Grim White Stag (Herald)",
 		"sources": [
@@ -1518,6 +1533,7 @@
 		]
 	},
 	"the_grim_white_stag": { "redirect": "herald_the_grim_white_stag" },
+	"grim_white_stag_the": { "redirect": "herald_the_grim_white_stag" },
 	"herald_the_menotherian": {
 		"name": "The Menotherian (Herald)",
 		"sources": [ "Inner Sea Gods" ],
@@ -1563,6 +1579,7 @@
 	},
 	"the_menotherian": { "redirect": "herald_the_menotherian" },
 	"menotherian": { "redirect": "herald_the_menotherian" },
+	"menotherian_the": { "redirect": "herald_the_menotherian" },
 	"herald_the_old_man": {
 		"name": "The Old Man (Herald)",
 		"sources": [
@@ -1608,17 +1625,21 @@
 		]
 	},
 	"the_old_man": { "redirect": "herald_the_old_man" },
+	"old_man_the": { "redirect": "herald_the_old_man" },
 	"herald_the_spirit_of_adoration": {
 		"name": "The Spirit of Adoration (Herald)",
-		"sources": [ "Inner Sea Gods" ],
+		"sources": [
+			"Inner Sea Gods",
+			"Pathfinder #50: Night of Frozen Shadows"
+		],
 		"description": [
-			"*This heavenly warrior appears to be a work of art come to life. She grips a fearsome glaive that trails brilliant colors.*",
+			"*This armored woman appears to be carved from living marble, her angelic wings rising behind the shape of a heavenly warrior. In one hand she grips a fearsome glaive, every movement of which paints the air around her with swirls and flourishes of magical energy.*",
 			"",
 			"::mh[The Spirit of Adoration]{cr=15}",
 			"",
 			":::div{className=reduce}",
 			"",
-			"::minfo{source=\"Inner Sea Gods/308\" xp=\"51,200\" ng large outsider subs=extraplanar~good~shapechanger othersubs=herald init=+4 dv=60 llv pcp=+31 aura=\"charming (30 ft., DC 24, 1 day)\"}",
+			"::minfo{source=\"Inner Sea Gods/308;Pathfinder #50: Night of Frozen Shadows/90\" xp=\"51,200\" ng large outsider subs=extraplanar~good~shapechanger othersubs=herald init=+4 dv=60 llv pcp=+31 aura=\"charming (30 ft., DC 24, 1 day)\"}",
 			"",
 			"::mdefense{ac=\"30/20/25\" mod=\"+6 deflection, +4 Dex, +1 dodge, +10 natural, -1 size\" hp=\"184~16d10+96\" fh=5 fort=+17 ref=+20 will=+24 dr=\"10/evil\" immune=\"fire, sonic\" resist=\"acid 30, electricity 30\" sr=26}",
 			"",
@@ -1626,7 +1647,7 @@
 			"",
 			"::mspell{sla cl=16 con=+22 atWill=\"calm emotions|DC 18~good hope~cure moderate wounds~teleport|self plus 50 lbs. only\"}",
 			"",
-			"::mstats{str=18 dex=19 con=22 int=19 wis=22 cha=23 bab=+16 cmb=\"+21 (+23 sunder)\" cmd=\"42 (44 vs. sunder)\" feats=\"Blind-Fight~Dodge~Improved Iron Will~Improved Sunder#B~Iron Will#B~Mobility~Skill Focus|Perception~Step Up~Weapon Focus|glaive~Wind Stance\" skills=\"acro|12~bluff|17~diplo|17~dis|14~perf|dance|22~sm|25~spc|20~stl|19~umd|14\" lang=Au~Ce~C~Ig~Sh sq=\"inspiration, unearthly grace, ‹umr/change shape› (Small or Medium humanoid; ‹spell/alter self›)\"}",
+			"::mstats{str=18 dex=19 con=22 int=19 wis=22 cha=23 bab=+16 cmb=\"+21 (+23 sunder)\" cmd=\"42 (44 vs. sunder)\" feats=\"Blind-Fight~Dodge~Improved Iron Will~Improved Sunder#B~Iron Will#B~Mobility~Skill Focus|Perception~Step Up~Weapon Focus|glaive~Wind Stance\" skills=\"acro|12~bluff|17~diplo|17~dis|14~fly|17~ha|14~heal|14~intm|17~k|r|12~per|31~perf|dance|22~sm|25~spc|20~stl|19~umd|14\" lang=Au~Ce~C~Ig~Sh sq=\"inspiration, unearthly grace, ‹umr/change shape› (Small or Medium humanoid; ‹spell/alter self›)\"}",
 			"",
 			"::mfn[B~Bonus feat.]",
 			"",
@@ -1635,6 +1656,8 @@
 			":::",
 			"",
 			"::sh[Special Abilities]",
+			"",
+			"**Aura of Charming (Su)** The spirit's aura sways the feelings of creatures within 30 feet that have an attitude of unfriendly or worse. Such creatures must succeed at a DC 24 Will save or be affected by ‹spell/charm monster› for 1 day. Creatures that attack the spirit must save against the aura, regardless of their attitude. A creature that makes its save is immune to the spirit's aura for 24 hours. The save DC is Charisma-based.",
 			"",
 			"**Bardic Magic (Su)** Each day, the Spirit can cast any three bard spells of any level and in any combination (caster level 16th).",
 			"",
@@ -1646,12 +1669,30 @@
 			"",
 			"::sh[Description]",
 			"",
-			"The Spirit of Adoration is a personification of resolute love, whose power lifts the heaviest heart and overcomes all obstacles. Her true form is that of a 10-foot-tall, angel-winged woman dressed in flowing clothes and bearing a shining steel glaive.",
+			"The Spirit of Adoration is among Shelyn's greatest servants, an intelligent personification of true love, whose power lifts the heaviest heart and overcomes all obstacles. She rarely comes to the mortal world, and it is even rarer for her to enter battle, but when that time comes, it is said that there is nothing she cannot bend or break in pursuit of her goal.",
+			"",
+			"The spirit's true form is that of a 10-foot-tall, angel-winged woman - usually a human but sometimes an elf - dressed in flowing clothes and bearing a shining steel glaive. When interacting with easily frightened mortals (especially children), she uses her shapechanging powers to look like a human or elf of normal height, attractive according to the standards of the local people, but she never makes herself so beautiful as to cause jealousy or inspire inappropriate comments or attention.",
+			"",
+			"When not carrying out Shelyn's will, the spirit enjoys dancing in clouds, across lakes, and on mountaintops, whether on Golarion or Nirvana, ignoring the occasional bolt of lightning that strikes her.",
+			"",
+			"Although she does not need to eat, the spirit loves the occasional taste of food or wine, especially wedding cake and champagne toasts. While she does not need to sleep, she loves to dream, deciding the framework of her dreams before she sleeps and enjoying the mystery of how they play out. Sleeping is the only time she is still, as she loves motion, frequently dancing with joy or gesturing with her hands while speaking. Her primary role is as a messenger of love and beauty, encouraging mortals to pursue love and create art, and for much of her work she is present but invisible, speaking just the right words to accomplish her mission and vanishing thereafter.",
+			"",
+			"The spirit only kills when she absolutely has to, such as when confronted by mindless creatures or irredeemable undead, and even then only if sparing them would create a threat to others. She prefers to let her aura of charming change hostile creatures into temporary allies, giving her time to move aggressive opponents away from innocents and speak words of diplomacy under more amiable conditions. She uses her stunning bolts against creatures she believes can be talked into surrender or peace, reserving her glaive and attack spells for recalcitrant foes and alien or mindless things that absolutely cannot understand love or beauty.",
+			"",
+			"::sh[Habitat]",
+			"",
+			"The spirit is a creature of love and is open with her emotions to all mortals. She treasures the presence of every infant, child, adult, and animal, and can appreciate the beauty of any landscape, no matter how stark, blasted, or strange. She is generous, compassionate, and tolerant, and those who meet her under pleasant circumstances can't help but agree that she is one of the nicest creatures they've ever met. However, most of her interactions on the mortal world occur when some great love or beautiful work of art is threatened. At these times she grows quiet, her eyes burn with the fire of true love threatened, and her face becomes the stern mask of an artist lost in the moment of finishing her masterpiece. When inspired by this cause, her hands wield glaive, spell, and ray in a beautiful and enthralling dance, as though they move to the very music of creation.",
+			"",
+			"The spirit has an excellent memory for names and faces, and enjoys tracing the family trees of Shelyn's agathion servitors, often recognizing a distant mortal relation 10 generations later. She is friends with all of the goddess's minions, and shares this affection with their mortal relatives. Though she is not a gossip, she listens to her fellow celestials and is aware of who they've helped in the mortal world; she keeps tabs on those who have benefited from the goddess's favor in the past and, if necessary, might be willing to repay a past favor.",
+			"",
+			"The minions of Zon-Kuthon fill her with pity. Whenever she encounters them, she tries to steal them away to a temple of her creator and have the priests try to cleanse the mental stains of that dark god. She tries this with his divine servants as well, with much more limited success.",
 			"",
 			"**Family:** ‹family/Herald›"
 		]
 	},
 	"the_spirit_of_adoration": { "redirect": "herald_the_spirit_of_adoration" },
+	"spirit_of_adoration": { "redirect": "herald_the_spirit_of_adoration" },
+	"spirit_of_adoration_the": { "redirect": "herald_the_spirit_of_adoration" },
 	"herald_the_stabbing_beast": {
 		"name": "The Stabbing Beast (Herald)",
 		"sources": [
