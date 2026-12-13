@@ -148,24 +148,25 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
-<li><Link to="/monster/merfolk">Merfolk</Link> [^T]</li>
+<li><Link to="/monster/merfolk">Merfolk</Link> &dagger;</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII</Link></strong><ul>
-<li><Link to="/template/young">Young</Link> <Link to="/monster/frost_giant">Frost Giant</Link> [^T]</li>
+<li><Link to="/template/young">Young</Link> <Link to="/monster/frost_giant">Frost Giant</Link> &dagger;</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_viii">Summon Monster VIII</Link></strong><ul>
-<li>Frost Giant [^T]</li>
-<li>Young <Link to="/monster/cloud_giant">Cloud Giant</Link> [^T]</li>
+<li>Frost Giant &dagger;</li>
+<li>Young <Link to="/monster/cloud_giant">Cloud Giant</Link> &dagger;</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_ix">Summon Monster IX</Link></strong><ul>
-<li>Cloud Giant [^T]</li>
-<li>Young <Link to="/monster/storm_giant">Storm Giant</Link> [^T]</li>
+<li>Cloud Giant &dagger;</li>
+<li>Young <Link to="/monster/storm_giant">Storm Giant</Link> &dagger;</li>
 </ul>
 </li>
 </ul>
+<p>&dagger; This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral.</p>
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
@@ -174,12 +175,12 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <h4 id="faith-gozreh-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
 </blockquote>
 <ul>
-<li><Link to="/spell/whispering_wind">Whispering Wind</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-1" id="faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-W">2</InnerLink></sup></li>
+<li><Link to="/spell/whispering_wind">Whispering Wind</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-1" id="faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
 </ul>
 <blockquote>
 <h4 id="faith-gozreh-druid">Druid</h4>
 <ul>
-<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-2" id="faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-W">2</InnerLink></sup></li>
+<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-2" id="faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
 </ul>
 </blockquote>
 <ul>
@@ -188,7 +189,7 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <blockquote>
 <h4 id="faith-gozreh-ranger">Ranger</h4>
 <ul>
-<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-3" id="faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-W">2</InnerLink></sup></li>
+<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-3" id="faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
 <li><Link to="/spell/create_water">Create Water</Link> can be prepared as a 1st-level spell</li>
 </ul>
 </blockquote>
@@ -203,9 +204,6 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <section data-footnotes>
 <h3 id="faith-gozreh-label">Footnotes</h3>
 <ol>
-<li id="faith-gozreh-T">
-<p>This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral. <InnerLink id="backlink-faith-gozreh-ref-T-1" data-hash-target to="faith-gozreh-ref-T-1" aria-label="Back to reference T-1">↩</InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-2" data-hash-target to="faith-gozreh-ref-T-2" aria-label="Back to reference T-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-3" data-hash-target to="faith-gozreh-ref-T-3" aria-label="Back to reference T-3">↩<sup>3</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-4" data-hash-target to="faith-gozreh-ref-T-4" aria-label="Back to reference T-4">↩<sup>4</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-5" data-hash-target to="faith-gozreh-ref-T-5" aria-label="Back to reference T-5">↩<sup>5</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-T-6" data-hash-target to="faith-gozreh-ref-T-6" aria-label="Back to reference T-6">↩<sup>6</sup></InnerLink></p>
-</li>
 <li id="faith-gozreh-W">
 <p>This is an aquatic variant that may also be used to communicate with underwater creatures in addition to land. <InnerLink id="backlink-faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-ref-W-1" aria-label="Back to reference W-1">↩</InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-ref-W-2" aria-label="Back to reference W-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-ref-W-3" aria-label="Back to reference W-3">↩<sup>3</sup></InnerLink></p>
 </li>

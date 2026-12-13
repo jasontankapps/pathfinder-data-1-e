@@ -1329,13 +1329,15 @@
 			"Worshippers may summon these additional creatures.",
 			"",
 			"- @hll[spell/Summon Monster II]",
-			"    - ‹monster/Venomous Snake› [^T]",
+			"    - ‹monster/Venomous Snake› &dagger;",
 			"- @hll[spell/Summon Monster IV]",
 			"    - ‹monster/Amphisbaena›",
 			"- @hll[spell/Summon Monster V]",
-			"    - ‹monster/Emperor Cobra› [^T]",
+			"    - ‹monster/Emperor Cobra› &dagger;",
 			"- @hll[spell/Summon Monster VII]",
-			"    - ‹monster/Giant Anaconda› [^T]",
+			"    - ‹monster/Giant Anaconda› &dagger;",
+			"",
+			"&dagger; This creature is summoned with the ‹template/celestial› template if you are good, or with the ‹template/fiendish› template if you are evil; you may choose either if you are neutral.",
 			"",
 			":::",
 			"",
@@ -1370,8 +1372,7 @@
 			"Ydersius's avatar is a giant, scaled, powerfully muscled humanoid with a snake's head and an impossibly long tail thrashing behind him. His scales are as hard as adamantine and his fangs are like iron, dripping poisonous venom that burns like acid wherever it lands. His regenerative powers can repair almost any damage to his body, and he is known for the threefold venom of his fangs, his toxic blood, and the miasma of noxious poison that he constantly exudes. In statues, Ydersius often stands upon a pedestal formed from the coils of his mighty tail. He is frequently shown wearing a crown or an elaborate headdress of bone and feathers, though his clothing is simple - usually little more than a loincloth. Occasionally, Ydersius is portrayed as a giant monstrous snake with crushing coils and venomous fangs.",
 			"",
 			"[^S]: Can only be used to take the form of a snake or serpent.",
-			"[^F]: The arrow or bolt appears to be a rigid viper that bites its target with poisoned fangs.",
-			"[^T]: This creature is summoned with the ‹template/celestial› template if you are good, or with the ‹template/fiendish› template if you are evil; you may choose either if you are neutral."
+			"[^F]: The arrow or bolt appears to be a rigid viper that bites its target with poisoned fangs."
 		]
 	},
 	"yhidothrus": {

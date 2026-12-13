@@ -1201,9 +1201,11 @@
 			"Worshippers may summon these additional creatures.",
 			"",
 			"- @hll[spell/Summon Monster III]",
-			"    - ‹monster/Blink Dog› [^T]",
+			"    - ‹monster/Blink Dog› &dagger;",
 			"- @hll[spell/Summon Monster V]",
-			"    - ‹monster/Cloaker› [^T]",
+			"    - ‹monster/Cloaker› &dagger;",
+			"",
+			"&dagger; This creature is summoned with the ‹template/celestial› template if you are good, or with the ‹template/fiendish› template if you are evil; you may choose either if you are neutral.",
 			"",
 			":::",
 			"",
@@ -1239,9 +1241,7 @@
 			"",
 			"Nethys is a proponent of magic for all purposes, even frivolous or wasteful ones. Magic is an infinite resource that permeates all dimensions, and thus he insists there is no need to limit its use for fear of its eventual depletion. He sees magic-drained places like the Mana Wastes as aberrations, tumors in the world that can be excised, though dealing with them is not a high priority unless they begin to grow and threaten the healthy flow of magic elsewhere. Nethys isn't averse to technology unless it interferes with or supplants magic; indeed, he relishes the blending of technology and magic.",
 			"",
-			"Nethys normally appears as a male human crackling with power, one side of him burned and broken, the other half calm and serene. This duality is usually emphasized in artwork, which often depicts the god releasing terrible magic from his broken side even as he casts spells from his good side to heal the wounds he just caused. Though he is generally depicted as Garundi, some regional temples deviate from this by showing him as a member of a prominent local race or as an Azlanti.",
-			"",
-			"[^T]: This creature is summoned with the ‹template/celestial› template if you are good, or with the ‹template/fiendish› template if you are evil; you may choose either if you are neutral."
+			"Nethys normally appears as a male human crackling with power, one side of him burned and broken, the other half calm and serene. This duality is usually emphasized in artwork, which often depicts the god releasing terrible magic from his broken side even as he casts spells from his good side to heal the wounds he just caused. Though he is generally depicted as Garundi, some regional temples deviate from this by showing him as a member of a prominent local race or as an Azlanti."
 		]
 	},
 	"ng": {

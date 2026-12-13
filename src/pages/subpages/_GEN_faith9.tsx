@@ -909,7 +909,7 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
-<li><Link to="/monster/venomous_snake">Venomous Snake</Link> [^T]</li>
+<li><Link to="/monster/venomous_snake">Venomous Snake</Link> &dagger;</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_iv">Summon Monster IV</Link></strong><ul>
@@ -917,14 +917,15 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
-<li><Link to="/monster/emperor_cobra">Emperor Cobra</Link> [^T]</li>
+<li><Link to="/monster/emperor_cobra">Emperor Cobra</Link> &dagger;</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII</Link></strong><ul>
-<li><Link to="/monster/giant_anaconda">Giant Anaconda</Link> [^T]</li>
+<li><Link to="/monster/giant_anaconda">Giant Anaconda</Link> &dagger;</li>
 </ul>
 </li>
 </ul>
+<p>&dagger; This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral.</p>
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
@@ -933,18 +934,18 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 <h4 id="faith-ydersius-cleric-warpriest">Cleric, Warpriest</h4>
 <ul>
 <li><Link to="/spell/accelerate_poison">Accelerate Poison</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/beast_shape_i">Beast Shape I</Link> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-1" id="faith-ydersius-ref-S-1" data-hash-target to="faith-ydersius-S">2</InnerLink></sup></li>
-<li><Link to="/spell/beast_shape_ii">Beast Shape II</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-2" id="faith-ydersius-ref-S-2" data-hash-target to="faith-ydersius-S">2</InnerLink></sup></li>
-<li><Link to="/spell/beast_shape_iii">Beast Shape III</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-3" id="faith-ydersius-ref-S-3" data-hash-target to="faith-ydersius-S">2</InnerLink></sup></li>
+<li><Link to="/spell/beast_shape_i">Beast Shape I</Link> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-1" id="faith-ydersius-ref-S-1" data-hash-target to="faith-ydersius-S">1</InnerLink></sup></li>
+<li><Link to="/spell/beast_shape_ii">Beast Shape II</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-2" id="faith-ydersius-ref-S-2" data-hash-target to="faith-ydersius-S">1</InnerLink></sup></li>
+<li><Link to="/spell/beast_shape_iii">Beast Shape III</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-3" id="faith-ydersius-ref-S-3" data-hash-target to="faith-ydersius-S">1</InnerLink></sup></li>
 </ul>
 </blockquote>
 <ul>
-<li><Link to="/spell/venomous_bolt">Venomous Bolt</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-F-1" id="faith-ydersius-ref-F-1" data-hash-target to="faith-ydersius-F">3</InnerLink></sup></li>
+<li><Link to="/spell/venomous_bolt">Venomous Bolt</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-F-1" id="faith-ydersius-ref-F-1" data-hash-target to="faith-ydersius-F">2</InnerLink></sup></li>
 </ul>
 <blockquote>
 <h4 id="faith-ydersius-druid">Druid</h4>
 <ul>
-<li><em>Venomous Bolt</em> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-F-2" id="faith-ydersius-ref-F-2" data-hash-target to="faith-ydersius-F">3</InnerLink></sup></li>
+<li><em>Venomous Bolt</em> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-F-2" id="faith-ydersius-ref-F-2" data-hash-target to="faith-ydersius-F">2</InnerLink></sup></li>
 </ul>
 </blockquote>
 <h2 id="faith-ydersius-description" data-hash-target>Description</h2>
@@ -956,9 +957,6 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 <section data-footnotes>
 <h3 id="faith-ydersius-label">Footnotes</h3>
 <ol>
-<li id="faith-ydersius-T">
-<p>This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral. <InnerLink id="backlink-faith-ydersius-ref-T-1" data-hash-target to="faith-ydersius-ref-T-1" aria-label="Back to reference T-1">↩</InnerLink> <InnerLink id="backlink-faith-ydersius-ref-T-2" data-hash-target to="faith-ydersius-ref-T-2" aria-label="Back to reference T-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-ydersius-ref-T-3" data-hash-target to="faith-ydersius-ref-T-3" aria-label="Back to reference T-3">↩<sup>3</sup></InnerLink></p>
-</li>
 <li id="faith-ydersius-S">
 <p>Can only be used to take the form of a snake or serpent. <InnerLink id="backlink-faith-ydersius-ref-S-1" data-hash-target to="faith-ydersius-ref-S-1" aria-label="Back to reference S-1">↩</InnerLink> <InnerLink id="backlink-faith-ydersius-ref-S-2" data-hash-target to="faith-ydersius-ref-S-2" aria-label="Back to reference S-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-ydersius-ref-S-3" data-hash-target to="faith-ydersius-ref-S-3" aria-label="Back to reference S-3">↩<sup>3</sup></InnerLink></p>
 </li>

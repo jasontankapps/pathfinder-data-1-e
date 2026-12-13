@@ -239,7 +239,8 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 					// id: added to title to create accordion value
 					// className: added to the accordion group, only
 					// innerClassName: added as className to accordion, only
-					// color: color of the header of an accordion
+					// bgColor, textColor: colors of the header of an accordion
+					//       (defaults to 'light' scheme)
 					const marked2 = makeNewMarkedInstance();
 					const children = removeCurlyBrackets(marked2.parse(text));
 					flags.accordion = true;

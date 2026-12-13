@@ -880,14 +880,15 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
-<li><Link to="/monster/blink_dog">Blink Dog</Link> [^T]</li>
+<li><Link to="/monster/blink_dog">Blink Dog</Link> &dagger;</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_v">Summon Monster V</Link></strong><ul>
-<li><Link to="/monster/cloaker">Cloaker</Link> [^T]</li>
+<li><Link to="/monster/cloaker">Cloaker</Link> &dagger;</li>
 </ul>
 </li>
 </ul>
+<p>&dagger; This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral.</p>
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <blockquote>
@@ -920,14 +921,6 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <p>Other gods may take parental roles toward their churches, but Nethys acts more like the volatile but dispassionate guardian of an estate, unconcerned about individual heirs as long as the vast legacy of the family continues. Queries made of the All-Seeing Eye via <Link to="/spell/commune">commune</Link> and similar spells always give accurate information, but his tone might range from amused to cold to disappointed to enraged, seemingly without rhyme or reason. Other deities have tried to stabilize or cure his shattered mind and violent mood swings, but he inevitably perceives any progress as a depletion of his energy and negates their efforts. His allies have learned to tolerate his ever-changing nature, keeping him at a respectful arm's length for the sake of his knowledge.</p>
 <p>Nethys is a proponent of magic for all purposes, even frivolous or wasteful ones. Magic is an infinite resource that permeates all dimensions, and thus he insists there is no need to limit its use for fear of its eventual depletion. He sees magic-drained places like the Mana Wastes as aberrations, tumors in the world that can be excised, though dealing with them is not a high priority unless they begin to grow and threaten the healthy flow of magic elsewhere. Nethys isn't averse to technology unless it interferes with or supplants magic; indeed, he relishes the blending of technology and magic.</p>
 <p>Nethys normally appears as a male human crackling with power, one side of him burned and broken, the other half calm and serene. This duality is usually emphasized in artwork, which often depicts the god releasing terrible magic from his broken side even as he casts spells from his good side to heal the wounds he just caused. Though he is generally depicted as Garundi, some regional temples deviate from this by showing him as a member of a prominent local race or as an Azlanti.</p>
-<section data-footnotes>
-<h3 id="faith-nethys-label">Footnotes</h3>
-<ol>
-<li id="faith-nethys-T">
-<p>This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral. <InnerLink id="backlink-faith-nethys-ref-T-1" data-hash-target to="faith-nethys-ref-T-1" aria-label="Back to reference T-1">↩</InnerLink> <InnerLink id="backlink-faith-nethys-ref-T-2" data-hash-target to="faith-nethys-ref-T-2" aria-label="Back to reference T-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _ng = {hasJL:true,title: "Ng", jsx: <><div className="jumpList" id="faith-ng-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ng-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ng-associated-with-ng">Associated with Ng</InnerLink></li><li><InnerLink toTop to="faith-ng-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ng</div><div className="sub">The Hooded</div></div>
 <p><strong>Sources</strong> <Link to="/source/the_first_world_realm_of_the_fey">The First World, Realm of the Fey pg. 30</Link></p>

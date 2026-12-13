@@ -199,38 +199,15 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-abadar-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_temples">Inner Sea Temples pg. 33</Link></p>
-<h4 id="faith-abadar-all-classes">All Classes</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/soul_vault">Soul Vault</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-abadar-cleric-warpriest">Cleric, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/word_of_recall">Word of Recall</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-abadar-ref-S-1" id="faith-abadar-ref-S-1" data-hash-target to="faith-abadar-S">1</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-abadar-paladin">Paladin</h4>
-<ul>
-<li><em>Word of Recall</em> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-abadar-ref-S-2" id="faith-abadar-ref-S-2" data-hash-target to="faith-abadar-S">1</InnerLink></sup></li>
-</ul>
-</blockquote>
+<p>Even if it's not on their spell list, <Link to="/spell/soul_vault">Soul Vault</Link> can still be learned and cast as a 4th-level spell by worshippers of Abadar.</p>
+<p><Link to="/spell/word_of_recall">Word of Recall</Link> can be prepared by clerics and warpriests as a 5th-level spell, and paladins can prepare it as a 4th-level spell. However, it is only usable if their designated sanctuaries are the temples of their home cities.</p>
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-abadar-description" data-hash-target>Description</h2>
 <p>Abadar is a patient, calculating, and far-seeing deity who wishes to bring civilization to the frontiers, order to the wilds, and wealth to all who support the rule oflaw. His primary desire is to see the purifying spread of civilization, enlightening the dark corners of the world and revealing the clockwork perfection of the cosmos. His nature is not hasty, for the pace of society's reach is slow but relentless. He strikes a careful balance between good and evil, seeing benefits on both sides and refusing to endorse one or the other. His followers believe he is responsible for elevating the various humanoid races from simple tribes to beings capable of creating huge cities. He puts words of diplomacy in the mouths ofleaders, guides the pens of those who write laws, and steers coins into the hands of those who practice fair commerce.</p>
 <p>Abadar is the master and guardian of the First Vault, a magical trove in his realm where a perfect version of every type of creature and object exists - a perfect sword, a perfect deer, a perfect wheel, and even a perfect law.</p>
-<section data-footnotes>
-<h3 id="faith-abadar-label">Footnotes</h3>
-<ol>
-<li id="faith-abadar-S">
-<p>Only usable if their designated sanctuaries are the temples of their home cities. <InnerLink id="backlink-faith-abadar-ref-S-1" data-hash-target to="faith-abadar-ref-S-1" aria-label="Back to reference S-1">↩</InnerLink> <InnerLink id="backlink-faith-abadar-ref-S-2" data-hash-target to="faith-abadar-ref-S-2" aria-label="Back to reference S-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _abhoth = {hasJL:true,title: "Abhoth", jsx: <><div className="jumpList" id="faith-abhoth-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abhoth-associated-with-abhoth">Associated with Abhoth</InnerLink></li><li><InnerLink toTop to="faith-abhoth-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abhoth</div><div className="sub">Source of Uncleanness</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 64</Link></p>
