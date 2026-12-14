@@ -352,3 +352,42 @@ table.basic tr :is(th, td) {
 table tr :is(th,td).nowrap {
 	white-space: nowrap;
 }
+
+/* Open Tables/Grid */
+
+table.openGrid {
+	border-width: 0;
+	background: transparent;
+	margin-block: 0.5rem;
+}
+table.openGrid > thead > tr > th,
+table.openGrid > tbody > tr > td {
+	background: var(--table-bg);
+	border-style: solid;
+	border-color: var(--table-border-color);
+	border-width: var(--half-width);
+}
+table.openGrid > thead > tr > th:first-child {
+	border-width: 0;
+	background: transparent;
+	vertical-align: bottom;
+	border-inline-end-width: var(--half-width);
+	border-block-end-width: var(--half-width);
+}
+table.openGrid > thead > tr > th:nth-child(n+2),
+table.openGrid > tbody > tr > td:first-child {
+	text-align: end;
+	border-inline-start-width: var(--full-width);
+}
+table.openGrid > thead > tr > th:nth-child(n+2) {
+	writing-mode: vertical-lr;
+	color: var(--ion-color-tertiary);
+}
+table.openGrid > thead > tr > th:last-child,
+table.openGrid > tbody > tr:last-child > td {
+	border-block-end-width: var(--full-width);
+}
+table.openGrid > tbody > tr > td:last-child {
+	border-inline-end-width: var(--full-width);
+}
+

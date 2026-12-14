@@ -21,6 +21,11 @@ div.p {
 	line-height: 1.5em;
 }
 
+div.shrunken > :is(blockquote,p,div) {
+	font-size: 0.875rem;
+}
+
+
 ion-toast {
 	--width: max-content;
 	--max-width: 95vw;

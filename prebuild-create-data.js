@@ -1211,6 +1211,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	groupFlags.tabular && imports.push(`import Tabular from '../../components/Tabular';`);
 	groupFlags.floater && imports.push(`import Floater from '../../components/Floater';`);
 	groupFlags.faith && imports.push(`import FaithInfo from '../../components/FaithInfo';`);
+	groupFlags.grid && imports.push(`import Grid from '../../components/Grid';`);
 	groupFlags.aff && imports.push(`import AffInfo from '../../components/AfflictionInfo';`);
 	groupFlags.trap && imports.push(`import TrapInfo from '../../components/TrapInfo';`);
 	groupFlags.haunt && imports.push(`import HauntInfo from '../../components/HauntInfo';`);
