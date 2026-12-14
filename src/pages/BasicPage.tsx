@@ -17,7 +17,7 @@ import { setPosition } from '../store/scrollSlice';
 import PageFooter from '../components/PageFooter';
 import PageHeader from '../components/PageHeader';
 import Link from '../components/Link';
-import { FinderContext, IdContext } from '../components/contexts';
+import { FinderContext, IdContext, TitleContext } from '../components/contexts';
 import { DisplayItemProps, Gen, Hierarchy } from '../types';
 
 interface PageProps extends Partial<DisplayItemProps> {
@@ -320,7 +320,8 @@ const BasicPage: FC<PropsWithChildren<PageProps>> = (props) => {
 			initial={unopaque}
 			animate={opaque}
 			exit={unopaque}
-		><IonPage><FinderContext value={searchBoxOpen}><IdContext value={contextId}>
+		><IonPage>
+			<FinderContext value={searchBoxOpen}><IdContext value={contextId}><TitleContext value={title}>
 			<PageHeader
 				title={title}
 				findInPage={ (!noFinder && marker) ? openOrCloseFindInPageFunc : undefined }
@@ -414,7 +415,7 @@ const BasicPage: FC<PropsWithChildren<PageProps>> = (props) => {
 				</div>
 			</IonContent>
 			<PageFooter closeFinder={ (!noFinder && marker) ? openOrCloseFindInPageFunc : undefined } />
-		</IdContext></FinderContext></IonPage></motion.div>}
+		</TitleContext></IdContext></FinderContext></IonPage></motion.div>}
 		</AnimatePresence>
 	);
 };
