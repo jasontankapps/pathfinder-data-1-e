@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_orcus from '../../components/obediences/orcus';
 import Obedience_ose from '../../components/obediences/ose';
 import Obedience_osolmyr from '../../components/obediences/osolmyr';
@@ -287,7 +288,7 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 116</Link></p>
 <Floater format="faithhead" w="Pharasma" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="N" g="Unknown" d="Death,Healing,Knowledge,Repose,Water" s="Ancestors,Flowing,Ice,Memory,Psychopomp (Death),Psychopomp (Repose),Resurrection,Souls,Thought" i="Damnation,Execution,Fate,Final Rest,Heresy,Justice,Oblivion,True Death,Truth" w="Dagger" />
+<Tabular format="faithdata" a="N" g="Unknown" d="Death,Healing,Knowledge,Repose,Water" s="Ancestors,Flowing,Ice,Memory,Psychopomp (Death),Psychopomp (Repose),Resurrection,Souls,Thought" i="Damnation,Execution,Fate,Final Rest,Heresy,Justice,Oblivion,True Death,Truth" w="Dagger" o={<>Since Pharasma despises undead, Pharasmin clerics with the <strong>Death</strong> domain replace the <em>animate dead</em> domain spell with <Link to="/spell/speak_with_dead">speak with dead</Link>, replace <em>create undead</em> with <em>antilife shell,</em> and replace <em>create greater undead</em> with <em>symbol of death.</em> Clerics with the <strong>Souls</strong> subdomain replace the <em>animate dead</em> domain spell with <em>speak with dead.</em></>} t="Death Domain" />
 <FaithInfo pan="core" otherPan={["tian"]} aoc="Birth, death, fate, prophecy" realm="Boneyard" enemy={["Urgathoa"]} minions={<><Link to="/monster/einherji">einherji</Link>, <Link to="/monster/norn">norns</Link>, <Link to="/family/psychopomp">psychopomps</Link></>} herald={<><Link to="/monster/steward_of_the_skein">Steward of the Skein</Link> (an armored, winged, faceless woman)</>} temple="cathedrals, graveyards, river islands" days="Day of Bones (day for displaying the dead and for free interment of the dead, March 5)" symbol="Spiraling comet" animal="Whippoorwill" color="Blue, white" cow="Brevoy, Nex, Osirion, The Shackles, Thuvia, Ustalav, Varisia" nat="Garundi" />
 <h2 id="faith-pharasma-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_pharasma deity="Pharasma" />
@@ -419,48 +420,11 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 123</Link></p>
+<Grid  cols={["E","B","C","I","O","R","S","W","Z"]} rows={[["Augury","2","2","","2","","2","2","","2"],["Clairaudience/Clairvoyance","","","3","3","3","","","3",""],["Death Knell","2","2","","","","2","2","","2"],["False Life","","","2","2","2","","","2",""],["Moment of Prescience","","","8","6","8","","","",""],["Speak with Dead","3","3","","","","3","3","","3"]]} />
+</div></IonAccordion>
 </IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-pharasma-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 123</Link></p>
-<h4 id="faith-pharasma-adept-bard-ranger-sorcerer-wizard">Adept, Bard, Ranger, Sorcerer, Wizard</h4>
-<ul>
-<li><Link to="/spell/augury">Augury</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/death_knell">Death Knell</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/speak_with_dead">Speak with Dead</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-pharasma-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/false_life">False Life</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/clairaudience_clairvoyance">Clairaudience/Clairvoyance</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-pharasma-cleric-oracle">Cleric, Oracle</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/moment_of_prescience">Moment of Prescience</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-pharasma-inquisitor">Inquisitor</h4>
-<ul>
-<li><Link to="/spell/augury">Augury</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/false_life">False Life</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/clairaudience_clairvoyance">Clairaudience/Clairvoyance</Link> can be prepared as a 3rd-level spell</li>
-<li><em>Moment of Prescience</em> can be prepared as a 6th-level spell</li>
-</ul>
-<h3 id="faith-pharasma-other-rules">Other Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 123</Link></p>
-<ul>
-<li>Since Pharasma despises undead, Pharasmin clerics with the <strong>Death</strong> domain replace the <em>animate dead</em> domain spell with <Link to="/spell/speak_with_dead">speak with dead</Link>, replace <em>create undead</em> with <em>antilife shell,</em> and replace <em>create greater undead</em> with <em>symbol of death.</em> Clerics with the <strong>Souls</strong> subdomain replace the <em>animate dead</em> domain spell with <em>speak with dead.</em></li>
-</ul>
-</blockquote>
 <h2 id="faith-pharasma-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 118</Link><br/>Pharasma is the stern observer of life and death, scrutinizing the tangled webs of fate and prophecy, mercilessly cold in the administration of her duties. Having seen infants die, the righteous fall too soon, and tyrants live to advanced age, she makes no judgment about the justness of a particular death, and welcomes each birth with equal severity. At the moment of a mortal's birth, she knows the many possible paths each soul could follow, but reserves her official verdict until the last possible moment. Legends claim that Pharasma saw <Link to="/faith/aroden">Aroden's</Link> death approaching - and even judged him as she does for all those born as mortals - but did nothing to warn even her own followers, many of whom were driven mad by the event. Though prophecy is no longer reliable, prophets continue to be born, and most of them are rendered insane by their confusing and contradictory visions.</p>
 <p>In art, Pharasma is depicted as a midwife, a mad prophet, or a reaper of the dead, depending upon her role. Her visage usually has gray skin, white eyes, and white hair. As the midwife, she is efficient and severe, hair pulled back and arms bare from hands to the elbows. Pregnant women often carry tokens of this image on long necklaces to protect their unborn children and grant them good lives. As the prophet, Pharasma is wild-eyed and tangle-haired, and her words echo like thunder. As the reaper, she is tall and gaunt, with a hooded black gown and an hourglass with fast-flowing red sand, and is often shown seated on her throne and passing judgment on mortal souls.</p>
@@ -560,14 +524,10 @@ const _psomeira = {hasJL:true,title: "Psomeira", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="LN" g="Unknown" d="Law,War,Weather" s="Seasons,Tactics" w="Doru" />
 <FaithInfo pan="iblydan" aoc="Hero-god of seasons and spears" symbol="Three spears encircled with swirling light" cow="Aelyosos" nat="Iblydan" />
 <h2 id="faith-psomeira-associated-with-psomeira" data-hash-target>Associated with Psomeira</h2>
-<blockquote>
-<h3 id="faith-psomeira-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/distant_shores">Distant Shores pg. 13</Link></p>
-<h4 id="faith-psomeira-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/coordinated_effort">Coordinated Effort</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","O","W"]} rows={[["Coordinated Effort","3","3","3"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-psomeira-description" data-hash-target>Description</h2>
 <p>Psomeira served as a guard in Liachora, where she became the youngest captain on record, and 2 years later, the giants of Seer Heights summoned her to foretell her ascension. She made no special effort to fulfill her destiny, quietly weathering public critique that she was not fulfilling her potential as she continued to excel in her civic duties. When Ousmariku crashed into Liachora, Psomeira rallied the defenses and led the charge to drive off the beast.</p>
 <p>Those few refugees who watched the counterattack witnessed a brilliant flash of light as Psomeira's spear struck the behemoth, after which it scattered her army with its claws and withdrew into the ocean. The city lay in ruins, and Psomeira was assumed dead. Psomeira reappeared 10 years later in Aelyosos, where she called for a closed meeting of the city's leaders and emerged as one of its oligarchs.</p>
@@ -716,15 +676,11 @@ const _ragadahn = {hasJL:true,title: "Ragadahn", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-ragadahn-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
-<h4 id="faith-ragadahn-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-ragadahn-description" data-hash-target>Description</h2>
 <p>Many adjectives can describe Ragadahn, but "humble" is not one of them. Fond of titles, he is also called the Serpent King, the Water Lord, and even the Father of Dragons. This last is considered heretical by most metallic and chromatic dragons, yet many <Link to="/family/linnorm">linnorms</Link> pay homage to him as their progenitor, and few of the great dragons - or anyone else - would dare enter the First World's deep seas and oceans without his permission.</p>
 <p>Ragadahn himself resembles an enormous, streamlined linnorm with flippers instead of legs, his scales a deep, shimmering blue-green. While his home is the deep trench-city of Karaphas, he claims all of the seas and lakes of the First World - and, to some extent, of the Material Plane - as his personal realm. All creatures who live in or enter deep waters are thus subject to his authority, though in truth he cares little for the dealings of ordinary fey or mortals, and few ever glimpse his majesty. That said, any land-dwellers wishing to speak with him are best advised to call his name from a sea cliff or peninsula rather than approach his home directly, lest they be accused of trespassing.</p>
@@ -1041,15 +997,11 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-rovagug-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 131</Link></p>
-<h4 id="faith-rovagug-adept-antipaladin-cleric-druid-inquisitor-warpriest">Adept, Antipaladin, Cleric, Druid, Inquisitor, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/baleful_polymorph">Baleful Polymorph</Link> can be prepared as a 4th-level spell</li>
-</ul>
+<Grid  cols={["E","A","C","D","I","W"]} rows={[["Baleful Polymorph","4","4","4","4","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-rovagug-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 125</Link><br/>Spawned to destroy worlds, Rovagug tore into existence while the cosmos was still young, devouring and destroying everything he touched and laying waste to the careful creations of the gods. Trapped by a union of desperate deities, Rovagug shudders in anguish and impotent rage, causing the earth to shake and mountains to crumble. He bellows and clouds of toxic gas billow from rents in the ground. He births monstrosities that clamber from the rotted depths of the world to ravage and destroy in their creator's place. Rovagug does not dream of glory or wonders. He dreams of the end of existence, shoveling all that lives into his devouring maw and crushing all that does not beneath his terrifying form. His ruin is not slow entropy but rather destructive fire. All rational beings, divine and mortal, hate and fear him, for he is the hastener of the end, the Unmaker, enemy of the gods and of life itself.</p>
 <p>Upon Rovagug's arrival from somewhere beyond the depths of space and time, he launched a vicious war that eventually prompted an unprecedented alliance among all the gods as they sought to defend all they had created. While wily <Link to="/faith/calistria">Calistria</Link> distracted the terror and countless now-forgotten gods gave their lives to aid her, <Link to="/faith/torag">Torag</Link> and <Link to="/faith/gorum">Gorum</Link> forged an unbreakable prison in the heart of Golarion, and <Link to="/faith/asmodeus">Asmodeus</Link> and <Link to="/faith/pharasma">Pharasma</Link> drew upon the power of the planes to fit it with potent magical locks and wards. When the sign was given that the work was complete, the great angel <Link to="/faith/sarenrae">Sarenrae</Link> challenged Rovagug directly, taunting him with holy fire. His profane howls of rage and anguish shook the void as the Dawnflower lured him close to the world that would be his prison, and with her blazing sword, sliced a great rift deep into the land's heart. Power beyond mortal comprehension, born of the toil of dozens of gods and paid for with the lives of dozens more, lashed out and ensnared the destroyer, drawing him into the god-forged prison. As the cell quaked and threatened to buckle around its furious captive, Asmodeus used his Hell-forged key to lock the Rough Beast away for all time.</p>
@@ -1350,50 +1302,11 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-sarenrae-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 139</Link></p>
-<h4 id="faith-sarenrae-cleric-warpriest">Cleric, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/flame_blade">Flame Blade</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-sarenrae-cleric">Cleric</h4>
-<ul>
-<li><Link to="/spell/sunbeam">Sunbeam</Link> can be prepared as a 7th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/sunburst">Sunburst</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-sarenrae-inquisitor">Inquisitor</h4>
-<ul>
-<li><em>Sunbeam</em> can be prepared as a 5th-level spell</li>
-<li><em>Sunburst</em> can be prepared as a 6th-level spell</li>
-<li><Link to="/spell/sun_metal">Sun Metal</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/flame_blade">Flame Blade</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-sarenrae-paladin">Paladin</h4>
-<ul>
-<li><Link to="/spell/sunbeam">Sunbeam</Link> can be prepared as a 4th-level spell</li>
-<li><em>Flame Blade</em> can be prepared as a 2nd-level spell</li>
-</ul>
-<h4 id="faith-sarenrae-ranger">Ranger</h4>
-<ul>
-<li><em>Sunbeam</em> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/daylight">Daylight</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/flame_blade">Flame Blade</Link> can be prepared as a 2nd-level spell</li>
-</ul>
+<Grid  cols={["C","I","P","R","W"]} rows={[["Daylight","","","","3",""],["Flame Blade","3","3","2","2","3"],["Sun Metal","","1","","",""],["Sunbeam","7","5","4","4",""],["Sunburst","8","6","","",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-sarenrae-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 133</Link><br/>Sarenrae is one of the most popular deities on Golarion, and followers of many other faiths respect her power, dedication, and generosity. Once a powerful angel known as an empyreal lord, Sarenrae led the heavenly hosts in the charge against the Rough Beast, <Link to="/faith/rovagug">Rovagug</Link>, and it was she who dealt him the great blow that led to his chaining. Now a goddess in her own right, Sarenrae is kind and loving, a figure of light, guidance, and healing, and has great patience with those who choose to be blind but may one day see. Yet for all her compassion, Sarenrae is also a powerful force against evil, and strikes down the irredeemable without mercy. Her faith is ancient; it first became popular among Keleshite humans, then spread to the Garundi in ancient Osirion and into other human and nonhuman civilizations as well.</p>
 <p>Eons ago, Sarenrae was an angel guiding the energies of the sun and battling evil beings that sought to plunge the newborn world of Golarion and its sister planets into eternal darkness. Other angels lent her their support and turned to her for leadership in these battles, and eventually gods joined them as she grew in power to become one of the mighty empyreal lords. Sarenrae was the first to stand against Rovagug's attempts to unmake Golarion, and she faced the Rough Beast personally when the other forces of creation were engaged with his hideous spawn. The exact circumstances of the battle are a mystery to mortals, but it is believed that her willingness to sacrifice herself for the good of all inspired her flagging comrades to new hope and courage, and elevated her from one of the greatest angels to a full goddess. With this influx of power, she smote Rovagug and hurled his broken body deep into the earth. As the gods healed the planet's scars and intelligent life appeared on its surface, mortals turned their eyes upward to thank the life-giving sun, and her faith took root among primitive peoples.</p>
@@ -1727,51 +1640,14 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-shelyn-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 147</Link></p>
-<h4 id="faith-shelyn-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/charm_person">Charm Person</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/charm_animal">Charm Animal</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-shelyn-ref-P-1" id="faith-shelyn-ref-P-1" data-hash-target to="faith-shelyn-P">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/good_hope">Good Hope</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-shelyn-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/sympathy">Sympathy</Link> can be prepared as a 8th-level spell [may only cast on works of art]</li>
-</ul>
-<blockquote>
-<h4 id="faith-shelyn-inquisitor">Inquisitor</h4>
-<ul>
-<li><Link to="/spell/charm_person">Charm Person</Link> can be prepared as a 1st-level spell</li>
-<li><em>Good Hope</em> can be prepared as a 4th-level spell</li>
-</ul>
-<h4 id="faith-shelyn-paladin">Paladin</h4>
-<ul>
-<li><em>Charm Person</em> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/good_hope">Good Hope</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/charm_animal">Charm Animal</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-shelyn-ref-P-2" id="faith-shelyn-ref-P-2" data-hash-target to="faith-shelyn-P">1</InnerLink></sup></li>
-</ul>
+<Grid  cols={["C","I","P","W"]} rows={[["Charm Animal",<>2&#42;</>,"",<>2&#42;</>,<>2&#42;</>],["Charm Person","1","1","1","1"],["Good Hope","4","4","4","4"],["Sympathy",<>8&dagger;</>,"","",""]]} notes={[<><b>&#42;</b> can be cast by any priest of Sheyln, not just those listed</>,<><b>&dagger;</b> may only cast on works of art</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-shelyn-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 141</Link><br/>Shelyn has watched over the multiverse with a gentle heart and generous eye since the beginnings of sentience, encouraging mortals in peace and love and reveling in even their crudest artistic awakenings. A passionate and creative artist in both matters of the heart and works of beauty, she teaches that true beauty takes many forms, that kindness is its own form of strength, that no force is more powerful than love, and that every person is beautiful in some way. She has experienced enough pain herself to recognize the sting of sacrifice, and has soothed enough broken hearts to know that love and beauty are not easy things. Yet despite the realities of pain and loss, she remains an eternal optimist, helping to mend the deepest pains and turn the coldest hearts toward love and light. No mortal, monster, or deity is immune to her power.</p>
 <p>Shelyn represents all aspects of love, whether a parent's devotion to his child, companionship with a beloved pet, the steady tenderness of an old couple, the chaste adoration of a paladin for a deity, or the passion of new lovers. She prefers relationships based on more than just carnal desire; while she does not oppose such relationships, she hopes that such physical trysts blossom into something deeper. Likewise, she does not consider greed or craving true love, whether directed toward riches or an uninterested person.</p>
 <p>Shelyn is always shown as a young woman with eyes of blue or silver (or sometimes one eye of each color) and ankle-length hair adorned with colorful strands. She is usually depicted as a human, though other races often illustrate her as one of their own, from elves to half-orcs. Shelyn always wears tasteful clothing and jewelry that accentuate her beauty without revealing too much of it. Her physical proportions vary depending on the artist and regional standards for beauty: she is strong and sturdy in some depictions, voluptuous in others, and slender in still others. When she chooses to appear to mortals, it's usually as a brown-haired Taldan woman of average proportions and exceptional beauty, dressed in attractive but comfortable clothing. Her avatar is the embodiment of passion, energy, and devotion, and nearby objects and even the air and light themselves bend toward her as if in ecstasy.</p>
-<section data-footnotes>
-<h3 id="faith-shelyn-label">Footnotes</h3>
-<ol>
-<li id="faith-shelyn-P">
-<p>This spell may be prepared by any priest of Shelyn, not just clerics/paladins. <InnerLink id="backlink-faith-shelyn-ref-P-1" data-hash-target to="faith-shelyn-ref-P-1" aria-label="Back to reference P-1">↩</InnerLink> <InnerLink id="backlink-faith-shelyn-ref-P-2" data-hash-target to="faith-shelyn-ref-P-2" aria-label="Back to reference P-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 export default {onos:_onos,orcus:_orcus,orgesh:_orgesh,ose:_ose,osiris:_osiris,osolmyr:_osolmyr,otikaya:_otikaya,otolmens:_otolmens,ovonovo:_ovonovo,ozranvial:_ozranvial,pavnuri:_pavnuri,pazuzu:_pazuzu,pharasma:_pharasma,pharimia:_pharimia,phlegyas:_phlegyas,picoperi:_picoperi,pirias:_pirias,prihasta:_prihasta,psomeira:_psomeira,ptah:_ptah,pulura:_pulura,qi_zhong:_qi_zhong,quindiovatos:_quindiovatos,ra:_ra,raetorgash:_raetorgash,ragadahn:_ragadahn,ragathiel:_ragathiel,rahu:_rahu,rasvocel:_rasvocel,ravana:_ravana,reymenda:_reymenda,rhan_tegoth:_rhan_tegoth,roqorolos:_roqorolos,rovagug:_rovagug,rowdrosh:_rowdrosh,ruapceras:_ruapceras,rubicante:_rubicante,rull:_rull,ruzel:_ruzel,rytara:_rytara,sabnach:_sabnach,saloc:_saloc,sarenrae:_sarenrae,scal:_scal,scarmiglione:_scarmiglione,sekhmet:_sekhmet,selket:_selket,seramaydiel:_seramaydiel,set:_set,sezelrian:_sezelrian,shamira:_shamira,shawnari:_shawnari,shax:_shax,shei:_shei,shelyn_pre_earthfall:_shelyn_pre_earthfall,shelyn:_shelyn}

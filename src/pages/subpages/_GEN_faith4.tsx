@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_gozreh from '../../components/obediences/gozreh';
 import Obedience_graffiacane from '../../components/obediences/graffiacane';
 import Obedience_grandmother_spider from '../../components/obediences/grandmother_spider';
@@ -168,47 +169,16 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 </ul>
 <p>&dagger; This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral.</p>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-gozreh-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 75</Link></p>
-<h4 id="faith-gozreh-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/whispering_wind">Whispering Wind</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-1" id="faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-gozreh-druid">Druid</h4>
-<ul>
-<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-2" id="faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/water_walk">Water Walk</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-gozreh-ranger">Ranger</h4>
-<ul>
-<li><em>Whispering Wind</em> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-gozreh-ref-W-3" id="faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-W">1</InnerLink></sup></li>
-<li><Link to="/spell/create_water">Create Water</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/purify_food_and_drink">Purify Food and Drink</Link> can be prepared as a 1st-level spell</li>
-</ul>
+<Grid  cols={["C","D","O","R","W"]} rows={[["Create Water","","","","1",""],["Purify Food and Drink","","","","1",""],["Water Walk","","3","","",""],["Whispering Wind",<>2&#42;</>,<>2&#42;</>,<>2&#42;</>,<>2&#42;</>,<>2&#42;</>]]} notes={[<><b>&#42;</b> This is an aquatic variant that may also be used to communicate with underwater creatures in addition to land.</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-gozreh-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 69</Link><br/>Gozreh is timeless. Born when the first breeze caressed the ocean, she is ever changing, tempestuous, and unpredictable, yet also prone to periods of constancy, stillness, and routine. He is the storm cloud chased by clear skies, the spring warmth that follows winter, and the fair winds that carry seagoing ships. She is the great wave that capsizes those ships, the gentle current that deposits sailors on safe shores, and the rising and falling tides. Those who ply the waters or rely upon the rains know this better than most, and are sure to placate Gozreh and honor him when the wind and waves are favorable.</p>
 <p>Gozreh has two aspects, equally depicted in art and sculpture. When at sea or over water, Gozreh is a woman with wild, flowing green hair, whose body transforms into endless waves. In the sky and over land, Gozreh appears as an aged man with a long white beard, emerging from a mighty storm cloud. Gozreh is moody and brooding, able to spend weeks in a glowering quiet only to explode in a fury of water, wind, and lightning. He is an elemental force, not fettered by the work of mortals; he may turn aside his wrath when appeased with gifts and flattering words, or he may ignore mortal cries entirely. Many cargo ships throw a crate or two overboard in the deep ocean to satisfy her, so that she does not take more by force. He is the amoral side of nature, that which brings life and takes it unexpectedly. Gozreh represents both female and male facets of life, unconstrained by civilization's notions of masculinity and femininity. Grandmother, grandfather, brother, sister, eternal and ever changing, the Wind and the Waves echo and shape the countless living things on Golarion.</p>
 <p>Gozreh refers to himself or herself as "I" or "We" interchangeably. He loves to race the wind, tearing clouds in two with his passing, or sculpting them into islands and palaces for his pleasure. She hides under the waves and plummets to the crushing depths of the ocean, chasing whales and building grottoes visible only by the light of the glowing creatures that live there. He hates those who defile the sky with smoke, taint the waters with mortal filth, or abuse the bounties of land and sea. Her official church is small, but her lay worshipers are countless. He particularly likes seabirds, flying fish, and frogs, both as living specimens and as sacrificial offerings. He is known to watch the world through the eyes of beasts, whether on the wing or under the sea, flitting from the body of a solitary bear to the countless beating hearts of a flock of starlings. He senses the day and night through green plants and pale fungi, drinking deeply through the roots of the mighty oak or clinging to a stone as the tiniest moss or lichen.</p>
 <p>Gozreh is usually depicted as a colossal humanoid whose lower half trails away into a mass of roiling elemental matter. In male form, he appears as a storm cloud and always remains flying - according to one old legend, he can stretch from one horizon to the other, darkening the entire sky with his fury. In female form, Gozreh's body is usually shown blending with the water of a lake or sea. She has been known to rise from a waterspout, but sometimes gathers all the nearby water into a great wave, emerging from the top as a nymph-like shape, a crone, or a vaguely humanoid construct of pure water.</p>
-<section data-footnotes>
-<h3 id="faith-gozreh-label">Footnotes</h3>
-<ol>
-<li id="faith-gozreh-W">
-<p>This is an aquatic variant that may also be used to communicate with underwater creatures in addition to land. <InnerLink id="backlink-faith-gozreh-ref-W-1" data-hash-target to="faith-gozreh-ref-W-1" aria-label="Back to reference W-1">↩</InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-2" data-hash-target to="faith-gozreh-ref-W-2" aria-label="Back to reference W-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-gozreh-ref-W-3" data-hash-target to="faith-gozreh-ref-W-3" aria-label="Back to reference W-3">↩<sup>3</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _graffiacane = {hasJL:true,title: "Graffiacane", jsx: <><div className="jumpList" id="faith-graffiacane-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-graffiacane-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-graffiacane-associated-with-graffiacane">Associated with Graffiacane</InnerLink></li><li><InnerLink toTop to="faith-graffiacane-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Graffiacane</div><div className="sub">The Swarm Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
@@ -236,22 +206,17 @@ const _grandmother_spider = {hasJL:true,title: "Grandmother Spider", jsx: <><div
 <h2 id="faith-grandmother_spider-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_grandmother_spider deity="Grandmother Spider" />
 <h2 id="faith-grandmother_spider-associated-with-grandmother-spider" data-hash-target>Associated with Grandmother Spider</h2>
-<blockquote>
-<h3 id="faith-grandmother_spider-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 13</Link></p>
-<h4 id="faith-grandmother_spider-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/silent_image">Silent Image</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/ventriloquism">Ventriloquism</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/spider_climb">Spider Climb</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/web">Web</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Silent Image","1","1"],["Spider Climb","2","2"],["Ventriloquism","1","1"],["Web","2","2"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-grandmother_spider-description" data-hash-target>Description</h2>
 <p>Also known as Nana Anadi, Grandmother Spider began her life as a divine servant. She antagonized many other gods when the world was young, nipping at heels, stealing ambrosia, and making deities look like fools: she stole and copied Asmodeus's keys, leading to chaos, and swiped a portion of Sarenrae's fire to lead travelers astray. Eventually, she wove her own freedom and left behind divine control. Time tempered her antics; by the time she reached the Material Plane, she saw more value in teaching lessons and evening the odds than in spreading confusion.</p>
 <p>Grandmother Spider delights in games, schemes, and misfortunes that upset expectations, insisting life is not a dance to be rehearsed, but a spiraling tumble down a hill, trying desperately to right oneself before hitting the bottom: thrilling, messy, and dangerous. The Weaver embraces this philosophy fully, sometimes taking advantage of others and sometimes being tricked herself, considering her failures to be just as important as her successes. She encourages pranks to teach valuable life lessons and loves laying the mighty low, though cruelty and predation draw her outrage.</p>
-<p>Because life is so dangerous, Grandmother Spider is also a goddess of family, encouraging faith in friends and community. She is a protector of the downtrodden, and she is credited with guiding her children, the anadi&amp;#42&amp; and all spiders, out of darkness and into freedom.</p>
-<p>&amp;#42&amp;: Anadi are spider-people fully introduced in Pathfinder 2nd Edition. There are no 1st-edition statistics or descriptions of them beyond "spiderlike humanoids" that hide behind illusions. They may have some roots in the <Link to="/monster/aranea">aranea</Link>.</p>
+<p>Because life is so dangerous, Grandmother Spider is also a goddess of family, encouraging faith in friends and community. She is a protector of the downtrodden, and she is credited with guiding her children, the anadi&#42; and all spiders, out of darkness and into freedom.</p>
+<blockquote>
+<p>&#42; Anadi are spider-people fully introduced in Pathfinder 2nd Edition. There are no 1st-edition statistics or descriptions of them beyond "spiderlike humanoids" that hide behind illusions. They may have some roots in the <Link to="/monster/aranea">aranea</Link>.</p>
+</blockquote>
 </>};
 const _green_faith = {hasJL:true,title: "Green Faith", jsx: <><div className="jumpList" id="faith-green_faith-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-green_faith-associated-with-green-faith">Associated with Green Faith</InnerLink></li><li><InnerLink toTop to="faith-green_faith-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Green Faith</div><div className="sub">The Old Faith</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_75_demons_heresy">Pathfinder #75: Demon's Heresy pg. 64</Link></p>
@@ -407,32 +372,16 @@ const _groetus = {hasJL:true,title: "Groetus", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-groetus-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 50</Link></p>
-<h4 id="faith-groetus-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/fear">Fear</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/confusion_lesser">Confusion, Lesser</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-groetus-ref-M-1" id="faith-groetus-ref-M-1" data-hash-target to="faith-groetus-M">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/confusion">Confusion</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-groetus-ref-M-2" id="faith-groetus-ref-M-2" data-hash-target to="faith-groetus-M">1</InnerLink></sup></li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Confusion",<>4&#42;</>,<>4&#42;</>],["Confusion, Lesser",<>2&#42;</>,<>2&#42;</>],["Fear","4","4"]]} notes={[<><b>&#42;</b> Only clerics with the Madness or Void domain can do this.</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-groetus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 48</Link><br/>Groetus presides over the end times - the demise of the world, or perhaps the destruction of the multiverse itself. Having silently witnessed billions of souls from countless worlds filter through the Boneyard, he is unconcerned with the fates of individual heroes, villages, or even civilizations. Despite his chaotic alignment, he is an agent of inevitable fate, ensuring that all things pass. He chose this role for himself, the dispassionate observer in balance against the dispassionate judge.</p>
 <p>Groetus's role is to close the book on this reality when the final page of its story is told. He knows only how the story ends, and uses that knowledge to piece together what is yet to come - a conflict occurs, this entity survives until the end of the story, this other entity does not, and so on - and what to do next once the tale is finished. His attention is on the final goal and the cosmic dynamics that may enable or delay that goal: the subtle movement of planes against each other, the brooding thoughts of rising gods, and the births and deaths of stars in the remote expanse of space.</p>
 <p>Groetus rarely appears in human form, but a few records from ancient Azlant describe him as a tall, slender man wearing a gray, cowled robe that hangs heavily to the floor. He is slightly bent at the neck, as if bearing a great weight on his head, with ashen skin, hollow eyes, and long, smooth hands. His voice is the dry whisper of old paper, his laughter low and breathy, and his inflection archaic or foreign. His feet are bare and covered in soot, as if he had walked through an extinguished fire.</p>
 <p>Most of Groetus's priests bear some kind of <Link to="/rule/sanity_and_madness">insanity</Link> (e.g. amnesia, mania, and paranoia). They can still function in society, but their broken minds hear whispers of the god's will, and they hold beliefs that no sane being would embrace. Note that Groetus's priests are insane even though none of their mental ability scores have been reduced to 0. Also, followers of the god do not see this insanity as an affliction; rather, they see this connection to Groetus as a gift worth celebrating. A priest's insanity can be cured, but unless she immediately rejects Groetus as a patron deity, she relapses in a matter of hours or days.</p>
-<section data-footnotes>
-<h3 id="faith-groetus-label">Footnotes</h3>
-<ol>
-<li id="faith-groetus-M">
-<p>Only clerics with the Madness or Void domain can do this. <InnerLink id="backlink-faith-groetus-ref-M-1" data-hash-target to="faith-groetus-ref-M-1" aria-label="Back to reference M-1">↩</InnerLink> <InnerLink id="backlink-faith-groetus-ref-M-2" data-hash-target to="faith-groetus-ref-M-2" aria-label="Back to reference M-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _gruhastha = {hasJL:true,title: "Gruhastha", jsx: <><div className="jumpList" id="faith-gruhastha-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-gruhastha-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-gruhastha-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-gruhastha-associated-with-gruhastha">Associated with Gruhastha</InnerLink></li><li><InnerLink toTop to="faith-gruhastha-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Gruhastha</div><div className="sub">The Keeper</div></div>
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 17</Link></p>
@@ -454,16 +403,10 @@ const _gruhastha = {hasJL:true,title: "Gruhastha", jsx: <><div className="jumpLi
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-gruhastha-associated-with-gruhastha" data-hash-target>Associated with Gruhastha</h2>
-<blockquote>
-<h3 id="faith-gruhastha-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 19</Link></p>
-<h4 id="faith-gruhastha-cleric-inquisitor-paladin-warpriest">Cleric, Inquisitor, Paladin, Warpriest</h4>
-<ul>
-<li><Link to="/spell/burst_of_insight">Burst of Insight</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/object_reading">Object Reading</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/clairaudience_clairvoyance">Clairaudience/Clairvoyance</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","P","W"]} rows={[["Burst of Insight","1","1","1","1"],["Clairaudience/Clairvoyance","3","3","3","3"],["Object Reading","2","2","2","2"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-gruhastha-description" data-hash-target>Description</h2>
 <p>The Keeper was born a mortal human, and in fact was <Link to="/faith/irori">Irori's</Link> nephew. He followed his uncle's teachings toward divinity, but broke away from Irori's path in the search for transcendent knowledge. Legend claims that Gruhastha created such a profound sacrament when he wrote the <em>Azvadeva Pujila</em> - not only in its divine wisdom, but in the understanding that a book is the truest vessel of knowledge - that he became one with the text, and the perfection of his feat elevated him to godhood.</p>
 <p>Gruhastha's faith seeks to spread enlightenment, which is defined as knowledge guided by wisdom and tempered by empathy. Ignorance and small-minded cruelty are anathema to Gruhasthans, who attempt to respond first with education and teaching by example, but will, if necessary, use force to defend against threats that cannot be reasoned with. The Keeper teaches that those who fail to achieve transcendence in this life will have another opportunity in the next, and sometimes the greatest mercy is to hasten the cycle by a turn.</p>
@@ -532,15 +475,11 @@ const _gyronna = {hasJL:true,title: "Gyronna", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-gyronna-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 56</Link></p>
-<h4 id="faith-gyronna-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/eyebite">Eyebite</Link> can be prepared as a 6th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Eyebite","6","6"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-gyronna-description" data-hash-target>Description</h2>
 <p>Few sources agree on Gyronna's origin, and her cults quietly hunt anyone who investigates it. Many place her origins in the First World, as a malicious fey princess who delighted in manipulation for her own amusement. After crossing a powerful rival - <Link to="/monster/baba_yaga">Baba Yaga</Link> or <Link to="/faith/magdh">Magdh</Link>, by most accounts - the immortal dilettante was punished with deformities and cast into the mortal realm. Other stories describe her as a trio of bickering sisters who befell the same fate, and were so mutilated that they were forced to lean on one another to even stand, eventually growing together into one loathsome, hateful whole. In the wake of such exile, kindness and civility are, to her, dribbles of poisoned honey, and Gyronna would burn all the world to ash to eradicate such mockery and deception.</p>
 <p>Gyronna's complete figure is rarely depicted; she is more often represented as the same bloodshot eye her followers use as their unholy symbol. Her rare manifestations are chaotic, shifting form mid-conversation - sometimes decrepit, other times vibrantly young, beautiful, withered and dead, jubilant, weeping, or raging. According to ancient tales, the Angry Hag has no true form beyond the singular bulging eye through which she sees the shadows cast by even the brightest lights. Only her gender remains constant - though she presents vastly differing images of womanhood - as do the ragged vestments in which she wraps herself.</p>
@@ -642,18 +581,11 @@ const _hadregash = {hasJL:true,title: "Hadregash", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-hadregash-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_117_assault_on_longshadow">Pathfinder #117: Assault on Longshadow pg. 76</Link></p>
-<h4 id="faith-hadregash-cleric-inquisitor-warpriest">Cleric, Inquisitor, Warpriest</h4>
-<ul>
-<li><Link to="/spell/blood_armor">Blood Armor</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/lead_blades">Lead Blades</Link> can be prepared as a 3rd-level spell</li>
-</ul>
+<Grid  cols={["C","I","W"]} rows={[["Blood Armor","2","2","2"],["Lead Blades","3","3","3"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-hadregash-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_117_assault_on_longshadow">Pathfinder #117: Assault on Longshadow pg. 73</Link><br/>The Greatest Supreme Chieftain Boss is the strongest of the barghest hero-gods, with muscles rippling under his smoke-colored fur. His face is often twisted into a foul sneer and his eyes glint with cruel guile. While Hadregash's worshipers depict him as this powerful barghest, hobgoblin sects often depict him as one of their own kind, though with a similar expression. The hobgoblin version of Hadregash wears dark iron armor, wields a flail stained with blood, and often holds a chain lead attached to a human or elven slave or prisoner of war.</p>
 </>};
@@ -716,21 +648,12 @@ const _hanspur = {hasJL:true,title: "Hanspur", jsx: <><div className="jumpList" 
 <li><Link to="/trait/light_sleeper">Light Sleeper</Link></li>
 <li><Link to="/trait/river_freedom">River Freedom</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-hanspur-unique-spell-rules">Unique Spell Rules</h3>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 62</Link></p>
-<h4 id="faith-hanspur-druid">Druid</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/water_walk">Water Walk</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-hanspur-ranger">Ranger</h4>
-<ul>
-<li><Link to="/spell/water_breathing">Water Breathing</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["D","R"]} rows={[["Water Breathing","","2"],["Water Walk","3",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-hanspur-description" data-hash-target>Description</h2>
 <p>Clerics of Hanspur, who are indoctrinated in the deeper mysteries of his faith, know that their god was not merely murdered by a traveling companion. The companion was a priest of the daemonic harbinger <Link to="/faith/corosbel">Corosbel</Link>, and the murder was a sacrificial ritual intended to consign Hanspur's soul to the Horseman of Death, <Link to="/faith/charon">Charon</Link>, with whom Corosbel wished to gain favor. However, the ritual sacrifice did not proceed as planned. Though the details of what went awry are unclear, Hanspur's clerics believe <Link to="/faith/gozreh">Gozreh</Link> subtly interceded, preventing Corosbel from claiming the entirety of Hanspur's soul for Abaddon. The remainder was bound within Hanspur's dire rat companion, Ashkaelae. Hanspur returned from death a week after the attempted sacrifice, rising from the Sellen River as a demigod with his latent mortal soul fractured. This transformation left him callous and cold. It is unclear whether Gozreh intended for Hanspur to emerge from the waters as a divine being or merely as a divine servitor; the inscrutable nature deity's lukewarm support of Hanspur suggests either that she did not intend for the Water Rat to ascend or that she is not entirely pleased with Hanspur's subsequent actions and attitudes.</p>
 <p>Hanspur's mortal identity is a matter of contention among his priests, with different sects of his faithful claiming he was born to their people. Most notably, among Hanspur's Kellid followers, he is depicted as a legendary and ancient Kellid king whose death and attempted sacrifice signaled the fall of the Kellid people and the coming encroachment of southerners. Such followers of Hanspur believe that he ruled the region of the world now known as the River Kingdoms, and that by conquering the rivers in his name, they can reclaim their lost lands for themselves.</p>
@@ -795,21 +718,11 @@ const _hastur = {hasJL:true,title: "Hastur", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-hastur-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_110_the_thrushmoor_terror">Pathfinder #110: The Thrushmoor Terror pg. 72</Link></p>
-<h4 id="faith-hastur-cleric-warpriest">Cleric, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/confusion">Confusion</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-hastur-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/insanity">Insanity</Link> can be prepared as a 7th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Confusion","4","4"],["Insanity","7",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-hastur-description" data-hash-target>Description</h2>
 <p>As with many of the Great Old Ones, Hastur is imprisoned on a distant world. Yet unlike most of the imprisoned Great Old Ones, Hastur can manifest an avatar on other worlds as long as the light from the strange star in the sky of his prison world shines upon the targeted portion of the second world. He requires the assistance of powerful magic in order to manifest this avatar, known as the King in Yellow, but such magic need not be consciously wrought.</p>
 <p>His cultists are masters of subtle magics that can trick unsuspecting victims into opening the way for the King in Yellow. Hastur's symbol, the Yellow Sign, is often used in conjunction with such magic, and often those who find the Yellow Sign become doomed to host the King in Yellow in their own minds, slowly transforming into his agents. Some of his followers regard him as a patron of shepherds, believing that the bulk of humanity are but sheep to be gathered for an unknown future use.</p>
@@ -863,17 +776,12 @@ const _hei_feng = {hasJL:true,title: "Hei Feng", jsx: <><div className="jumpList
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-hei_feng-unique-spell-rules">Unique Spell Rules</h3>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 25</Link></p>
-<h4 id="faith-hei_feng-antipaladin-cleric-warpriest">Antipaladin, Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/gust_of_wind">Gust of Wind</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/lightning_bolt">Lightning Bolt</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/hydraulic_push">Hydraulic Push</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["A","C","W"]} rows={[["Gust of Wind","2","2","2"],["Hydraulic Push","3","3","3"],["Lightning Bolt","3","3","3"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-hei_feng-description" data-hash-target>Description</h2>
 <p>Hei Feng is the patron deity of the <Link to="/race/tengu">tengu</Link> race, commonly depicted as a tengu with smoldering black feathers, glowing eyes, and a nine-ring broadsword that crackles with lightning. His manners are rude and his speech uncouth, and although he is capable of conducting himself with a courtier's polish when required, Hei Feng views such pretensions as ridiculous. When summoned to the Heavenly Court for official functions, he frequently interrupts his own flowery speeches with a belch or eruption of laughter. Yet the Duke of Thunder is no mere buffoon. He is a terrifying adversary, capable of unleashing massive destruction through the wind and waves. Whether his answer comes swiftly or slowly, Hei Feng answers provocations with overwhelming retaliation, and for this he is widely feared.</p>
 <p>On occasion, Hei Feng regrets his excesses, particularly when they catch unintended victims. Sometimes the morning tide carries a lustrous pearl to the foundation stones of a home torn down by the past night's storms, or a child who loses her parents to the sea finds her nets filled with fish for the rest of her life. In such instances, people say, the Duke of Thunder is making amends.</p>
@@ -980,34 +888,13 @@ const _iapholi = {hasJL:true,title: "Iapholi", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="N" g="Unknown" d="Community,Glory,Strength" s="Family,Resolve" v="v" w={<>tail slap or <Link to="/eq-weapon/heavy_flail">heavy flail</Link></>} o="Iapholi can grant 9th-level spells." />
 <FaithInfo pan="iblydan" aoc="Monstrous heritage, acceptance" cow="Dhuraxilis" nat="monster" />
 <h2 id="faith-iapholi-associated-with-iapholi" data-hash-target>Associated with Iapholi</h2>
-<blockquote>
-<h3 id="faith-iapholi-unique-spell-rules">Unique Spell Rules</h3>
-<h4 id="faith-iapholi-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/beast_shape_iii">Beast Shape III</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-iapholi-ref-M-1" id="faith-iapholi-ref-M-1" data-hash-target to="faith-iapholi-M">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/beast_shape_iv">Beast Shape IV</Link> can be prepared as a 6th-level spell <sup><InnerLink showBacklink="backlink-faith-iapholi-ref-M-2" id="faith-iapholi-ref-M-2" data-hash-target to="faith-iapholi-M">1</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-iapholi-cleric-oracle">Cleric, Oracle</h4>
-<ul>
-<li><Link to="/spell/magical_beast_shape">Magical Beast Shape</Link> can be prepared as a 7th-level spell</li>
-</ul>
-</blockquote>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<Grid  cols={["C","O","W"]} rows={[["Beast Shape III",<>5&#42;</>,<>5&#42;</>,<>5&#42;</>],["Beast Shape IV",<>6&#42;</>,<>6&#42;</>,<>6&#42;</>],["Magical Beast Shape","7","7",""]]} notes={[<><b>&#42;</b> Can only be used to assume the form of a magical beast.</>]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-iapholi-description" data-hash-target>Description</h2>
 <p>Many of the first myth-speaking prophecies demanded daring acts of beast slaying, pitting would-be hero-gods against the likes of hydras, minotaurs, and wyverns. As these godlings increasingly sought out Iblydan monsters, the harpy Ekriathae sought some means of defending her inhuman kin. Using her songs, she wooed a trio of cyclopes from their acropolis and coaxed them into granting her a prophecy of her own. Upon fulfilling its terms and attaining mythic power, she became a force of vengeance, tracking and slaying those who purposefully hunted monsters. She perished of old age in -422 AR, surrounded by followers from dozens of species whom she entreated to consume her body that she might be reborn again in a time of need.</p>
 <p>Since then, the mysterious cult of Ekrian Revival has revered Ekriathae's deceased spirit, always watching for signs of her return. Six different monsters over the ages have received the cult's endorsement as her reincarnated successors, each born with mythic potential far exceeding their mortal form. The monsters of Iblydos rejoiced in 4702 when the bestial infant Iapholi received the cult's blessing.</p>
 <p>Raised almost entirely in Dhuraxilis, the young Iapholi (female half-fiend human oracle 4/hierophant 9) has embraced a philosophy of exalting and empowering monstrous creatures that matches the city-state's cosmopolitan ideals. As a result, the archipelago boasts a growing number of piously pensive and proud magical beasts less eager to provoke their humanoid neighbors. However, a strong contingent of traditionalist monsters chafes under the outwardly pacifist doctrine and urges Iapholi to drown the Iblydan city-states, which they see as invaders, in a wave of bloodshed once and for all. Numerous factions have sent assassins to snuff out Iapholi, hoping to either prevent a monstrous demigod from unifying the many beasts or use her death to rally a terrifying army.</p>
-<section data-footnotes>
-<h3 id="faith-iapholi-label">Footnotes</h3>
-<ol>
-<li id="faith-iapholi-M">
-<p>Can only be used to assume the form of a magical beast. <InnerLink id="backlink-faith-iapholi-ref-M-1" data-hash-target to="faith-iapholi-ref-M-1" aria-label="Back to reference M-1">↩</InnerLink> <InnerLink id="backlink-faith-iapholi-ref-M-2" data-hash-target to="faith-iapholi-ref-M-2" aria-label="Back to reference M-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _iggeret = {hasJL:true,title: "Iggeret", jsx: <><div className="jumpList" id="faith-iggeret-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-iggeret-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-iggeret-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Iggeret</div><div className="sub">She Who Was Lost</div></div>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
@@ -1324,35 +1211,11 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-iomedae-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 83</Link></p>
-<h4 id="faith-iomedae-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/holy_sword">Holy Sword</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-iomedae-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/good_hope">Good Hope</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/mark_of_justice">Mark of Justice</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-iomedae-inquisitor">Inquisitor</h4>
-<ul>
-<li><em>Holy Sword</em> can be prepared as a 6th-level spell</li>
-</ul>
-<h4 id="faith-iomedae-paladin">Paladin</h4>
-<ul>
-<li><em>Good Hope</em> can be prepared as a 3rd-level spell</li>
-<li><em>Mark of Justice</em> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","P","W"]} rows={[["Good Hope","4","","3","4"],["Holy Sword","8","6","",""],["Mark of Justice","4","","3","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-iomedae-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 77</Link><br/>At just over 900 years old, Iomedae is the youngest of the major deities of Golarion, and has only begun to reach her full potential as an independent deity in the last century. She is a righteous knight, fearless in fighting for her beliefs, and a missionary and crusader on behalf of the benign sovereignty of good and merciful justice for evil. She would rather convince evildoers to lay down their arms in honorable surrender than cut them down, but she will wield her mighty sword against those who persist in serving evil. She loathes incorrigible evil, fiend-spawn, traitors, and those who abuse good in the name of "greater" good. Now out from under the shadow of her patron, the slain human culture deity <Link to="/faith/aroden">Aroden</Link>, she has proven she needs no mentor to guide her - she is valor, glory, honor, justice, and strength, and is unafraid to point her sword at the greatest evils facing the world.</p>
 <p>Despite her youth and comparative late start, she has been instrumental in fighting evil in the world, even during her mortal lifetime as a paladin of <Link to="/monster/arazni">Arazni</Link> (and, after that demigod's death, Aroden himself). Born a mortal in Cheliax, she led the Knights of Ozem in a series of victories over the Whispering Tyrant, and participated in his imprisonment. Success in the Test of the Starstone a short time later granted the valiant swordswoman a spark of divinity and brought her to the attention of Aroden, who elevated her to the position of his herald, vacated by the fallen Arazni. When the Last Azlanti died, Iomedae inherited most of his remaining followers. Though born in Cheliax, she is worshiped by many people outside that land, and most recently has taken up patronage of the Mendevian Crusades. Once the crusaders have succeeded in ending the expanding threat of the Worldwound, she plans to inspire them to wipe her homeland free of its diabolical taint.</p>
@@ -1532,46 +1395,18 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-irori-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 91</Link></p>
-<h4 id="faith-irori-cleric">Cleric</h4>
-<ul>
-<li><Link to="/spell/astral_projection">Astral Projection</Link> can be prepared as a 8th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/moment_of_prescience">Moment of Prescience</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-irori-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/transformation">Transformation</Link> can be prepared as a 6th-level spell</li>
-<li><Link to="/spell/haste">Haste</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/legend_lore">Legend Lore</Link> can be prepared as a 6th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/stone_fist">Stone Fist</Link> can be prepared as a 1st-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-irori-inquisitor">Inquisitor</h4>
-<ul>
-<li><Link to="/spell/astral_projection">Astral Projection</Link> can be prepared as a 6th-level spell</li>
-<li><Link to="/spell/moment_of_prescience">Moment of Prescience</Link> can be prepared as a 6th-level spell</li>
-<li><em>Transformation</em> can be prepared as a 5th-level spell</li>
-<li><em>Haste</em> can be prepared as a 4th-level spell</li>
-<li><em>Legend Lore</em> can be prepared as a 4th-level spell</li>
-<li><em>Stone Fist</em> can be prepared as a 1st-level spell</li>
-</ul>
-<h3 id="faith-irori-other-rules">Other Rules</h3>
+<IonAccordion value="Special: Monks"><IonItem color="light" slot="header"><IonLabel>Special: Monks</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_53_tide_of_honor">Pathfinder #53: Tide of Honor pg. 73</Link></p>
 <ul>
 <li><Link to="/class/monk">Monks</Link> with access to the <em>quivering palm</em> ability may use it to render a target comatose for an extended period (lasting until the target receives a <Link to="/spell/heal">heal</Link>, <Link to="/spell/restoration">restoration</Link>, or <Link to="/spell/greater_restoration">greater restoration</Link> spell) rather than kill, chosen at the time the <em>quivering palm</em> is activated.</li>
 <li>Monks may use their <em>wholeness of body</em> ability on a willing creature as a <strong className="hl">standard action</strong>. The monk must touch the target, and the target becomes <Link to="/misc/fatigued">fatigued</Link> from this aid.</li>
 </ul>
-</blockquote>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 91</Link></p>
+<Grid  cols={["C","I","W"]} rows={[["Astral Projection","8","6",""],["Haste","4","4","4"],["Legend Lore","6","4","6"],["Moment of Prescience","8","6",""],["Stone Fist","1","1","1"],["Transformation","6","5","6"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-irori-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 85</Link><br/>Irori was once a mortal man whose intense discipline allowed him to attain enlightenment and divinity through physical, mental, and spiritual perfection. He teaches that mastery of the self allows one to master the world, but paradoxically also purges one of desire to master the world. Countless others seek to follow his path, and he encourages them to challenge their minds, bodies, and souls in order to transcend their self-imposed limits. He is also a god of knowledge; his followers are keen students of history, for experience is key to understanding and there is much to be learned from the experiences of others.</p>
 <p>Irori knows that there's no single technique that works for everyone, and that every student must experiment and practice to find the best method for her. He is patient, forgiving, and serene, welcoming all who seek perfection as brothers and sisters. He is a teacher who leads by example rather than issuing reprimands and corrections. Meanwhile, he constantly tests his own limits as a deity, expanding his awareness and control without impinging upon the interests of others. Originating from distant Vudra, Irori has gained a diverse following across the Inner Sea region as those who seek discipline and self-perfection look to him for inspiration.</p>

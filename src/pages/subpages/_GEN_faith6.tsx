@@ -5,6 +5,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_mephistopheles from '../../components/obediences/mephistopheles';
 import Obedience_mestama from '../../components/obediences/mestama';
 import Obedience_milani from '../../components/obediences/milani';
@@ -81,19 +82,11 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-mephistopheles-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 72</Link></p>
-<h4 id="faith-mephistopheles-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/message">Message</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/undetectable_alignment">Undetectable Alignment</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/false_vision">False Vision</Link> can be prepared as a 5th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["False Vision","5","5"],["Message","0","0"],["Undetectable Alignment","1","1"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-mephistopheles-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 74</Link><br/>Mephistopheles offers the world to those willing to pay his price. The Seneschal of Hell and manipulator of humanity, the Lord of the Eighth has the magic and resources to grant nearly anything a mortal might imagine. However, Mephistopheles signs each of his contracts in mortal blood and ends every deal richer in souls. Few can deny the deadly temptations and fiery rhetoric of Hell's most fervent apostle, who is also known as the Crimson Son, the Devil King, and the Merchant of Souls.</p>
 <p>When Asmodeus arrived in what would become Hell, he began to survey his newly claimed land. In creating Hell's layers, he stripped the scorched skin off the land, molded it into a being of ashes and hellfire, and called it Mephistopheles. The primogenial devil, Mephistopheles knew the will of the Pit and that it welcomed the hordes of fallen angels, and so he revealed to Asmodeus the secrets that would make his empire the ordered and unconquerable dominion he envisioned. Countless ages later, the Crimson Son continues to serve his creator obediently, his insight into Hell's domains allowing him to foresee changes in the planar terrain, the genesis of new diabolical breeds, and the shifting whims of the infernal realm.</p>
@@ -253,43 +246,21 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-milani-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 74</Link></p>
-<h4 id="faith-milani-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/coordinated_effort">Coordinated Effort</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/good_hope">Good Hope</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-milani-inquisitor">Inquisitor</h4>
-<ul>
-<li><em>Good Hope</em> can be prepared as a 3rd-level spell</li>
-</ul>
-<h4 id="faith-milani-ranger">Ranger</h4>
-<ul>
-<li><em>Coordinated Effort</em> can be prepared as a 3rd-level spell</li>
-<li><em>Good Hope</em> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/remove_fear">Remove Fear</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/imbue_with_spell_ability">Imbue with Spell Ability</Link> can be prepared as a 3rd-level spell<blockquote>
-<h3 id="faith-milani-other-rules">Other Rules</h3>
-</blockquote>
-</li>
-</ul>
-<blockquote>
+<IonAccordion value="Special: Past Lives"><IonItem color="light" slot="header"><IonLabel>Special: Past Lives</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 72</Link></p>
+<p>Milani's priests understand that a revolutionary's work is often rewarded with death, and they accept that they may one day be called to die for a cause. Fortunately, the goddess teaches that the truly devout who are martyred saving other people from death or tyranny will rise again in some way - perhaps even immediately, though being reborn in the faith is much more likely.</p>
+<p>Some priests claim to be the incarnations of past followers of the goddess, able to access memories of past lives with the proper magic and meditation.</p>
 <ul>
-<li>Milani's priests understand that a revolutionary's work is often rewarded with death, and they accept that they may one day be called to die for a cause. Fortunately, the goddess teaches that the truly devout who are martyred saving other people from death or tyranny will rise again in some way - perhaps even immediately, though being reborn in the faith is much more likely.</li>
-<li>Some priests claim to be the incarnations of past followers of the goddess, able to access memories of past lives with the proper magic and meditation. A follower born after Milani ascended to godhood (about a century ago) can attempt to search for his past lives' memories by casting legend lore, which Milani grants only for this purpose to clerics, inquisitors, and warpriests as a 4th-level divine spell. The first time a caster attempts this use of the spell, he rolls 1d4-1 to determine the number of specific followers of Milani whose memories he accesses; each time he uses the spell, it reveals only information known to those individuals. If the result of the roll is 0, the caster can access no memories, either because he is not a reincarnated follower of Milani or because the goddess has not made his past lives' memories available.</li>
+<li>A follower born after Milani ascended to godhood (about a century ago) can attempt to search for his past lives' memories by casting <Link to="/spell/legend_lore">legend lore</Link>, which Milani grants only for this purpose to <strong>clerics, inquisitors,</strong> and <strong>warpriests</strong> as a 4th-level divine spell.</li>
+<li>The first time a caster attempts this use of the spell, he rolls 1d4-1 to determine the number of specific followers of Milani whose memories he accesses; each time he uses the spell, it reveals only information known to those individuals.</li>
+<li>If the result of the roll is 0, the caster can access no memories, either because he is not a reincarnated follower of Milani or because the goddess has not made his past lives' memories available.</li>
 </ul>
-</blockquote>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 74</Link></p>
+<Grid  cols={["C","I","R","W"]} rows={[["Coordinated Effort","3","","3","3"],["Good Hope","3","3","3","3"],["Imbue with Spell Ability","","","3",""],["Remove Fear","","","1",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-milani-description" data-hash-target>Description</h2>
 <p>Milani is relatively a new god, having ascended to full divinity only in the last century. Born a half-elf in a community of Forlorn elves over 2 millennia ago, Milani was raised to believe that the elves would one day return to restore true civilization to Golarion. When the demon <Link to="/faith/treerazer">Treerazer</Link> attacked Kyonin and the elves did not return to stop him, she embraced her human heritage and used her skills as a ranger to strike at Treerazer's minions. For this, the living god <Link to="/faith/aroden">Aroden</Link> blessed her and tasked her with protecting isolated human settlements. As Aroden's champion, she famously defended the common folk against monsters, barbarians, oppressive lords, and diabolists for nearly a century. In reward for her service, Aroden sainted her and restored her youth. She spent the subsequent centuries crafting visions to inspire mortals to greatness. Upon Aroden's death, bearing a tiny portion of the Last Azlanti's power and maintaining part of his realm allowed her to gain a foothold on divinity.</p>
 <p>Also known as the Everbloom, Milani is an outgoing goddess who still clearly remembers mortal life. Her religion is young and small enough for her to take a personal interest in the lives of her followers. Milani's ability to directly intervene in the mortal world is constrained, but she offers advice flavored with familiarity and jokes whenever she is able. She sees every object as a tool for fighting oppression, from a common <Link to="/eq-weapon/scythe">scythe</Link> that can cut through binding ropes to a printing press than can subvert a tyrant's reputation. She also teaches that a common purpose makes the whole greater than the sum of the individual parts - whether that purpose is to start a revolution, drive out an unscrupulous lender, or just get through a rough spot in a marriage. A person must recognize and take advantage of her strengths, acknowledge and compensate for her faults, and push past despair to victory.</p>
@@ -326,19 +297,10 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<Grid  cols={["C","W"]} rows={[["Gravel Vortex","4","4"],["Repel Metal or Stone","8","8"],["Spike Growth","3","3"],["Stone Tell","6","6"]]} />
+</div></IonAccordion>
 </IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-minderhal-unique-spell-rules">Unique Spell Rules</h3>
-<h4 id="faith-minderhal-clericwarpriest">Cleric/Warpriest</h4>
-<ul>
-<li><Link to="/spell/repel_metal_or_stone">Repel Metal or Stone</Link> can be prepared as an 8th-level spell</li>
-<li><Link to="/spell/spike_growth">Spike Growth</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/stone_tell">Stone Tell</Link> can be prepared as a 6th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/gravel_vortex">Gravel Vortex</Link> can be prepared as a 4th-level spell</li>
-</ul>
 <h2 id="faith-minderhal-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_93_forge_of_the_giant_god">Pathfinder #93: Forge of the Giant God pg. 71</Link><br/>Also known as the Lord of Giants, the Maker, or (more formally) He Who Makes and Unmakes, Minderhal treasures his worshipers as if he had crafted them out of raw stone with his own hands. He is filled with contempt toward those who have turned their backs on him, like a master sculptor condemning a journeyman who dared strike out on her own without his explicit blessing. Communications with his faithful are slow and ponderous; each word is assigned great weight and laden with context about the past and the future.</p>
 <p>Minderhal instructs his followers with well-worn adages, wise parables, and poignant philosophical questions that can be answered only after long introspection. Faith, history, knowledge, and works of skilled craftsmanship are respected. Superiors and existing practices should not be challenged; if there is a conflict, it is better to exile yourself with dignity than to shame yourself and your tribe by violating a taboo or disputing a tradition.</p>
@@ -402,18 +364,11 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-moloch-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 72</Link></p>
-<h4 id="faith-moloch-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/pyrotechnics">Pyrotechnics</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/flame_arrow">Flame Arrow</Link> can be prepared as a 3rd-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Flame Arrow","3","3"],["Pyrotechnics","2","2"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-moloch-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 80</Link><br/>Moloch is an embodiment of the most devastating, inhuman aspects of war - a creature of fearsome spiked armor encrusted with the blood of countless opponents. His helm is shaped like a powerful bull skull bearing a pair of bladed horns. Upon his chest he wears the severed wings of the angel Imopheil, who once sought to harrow Hell, and upon his mighty arms clawed gauntlets. He exerts the strength of a titan to heft the thorned sword Ramithaine and the wicked battleaxe Goreletch. He never removes his armor, and on the rare occasions when it becomes damaged, nothing can be seen beneath but flames and the suggestion of fire-charred bones.</p>
 </>};
@@ -606,17 +561,11 @@ const _naderi = {hasJL:true,title: "Naderi", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-naderi-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 80</Link></p>
-<h4 id="faith-naderi-cleric-inquisitor-warpriest">Cleric, Inquisitor, Warpriest</h4>
-<ul>
-<li><Link to="/spell/confusion_lesser">Confusion, Lesser</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/crushing_despair">Crushing Despair</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/suffocation">Suffocation</Link> can be prepared as a 5th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","W"]} rows={[["Confusion, Lesser","1","1","1"],["Crushing Despair","3","3","3"],["Suffocation","5","5","5"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-naderi-description" data-hash-target>Description</h2>
 <p>Three centuries ago, as one of <Link to="/faith/shelyn">Shelyn's</Link> divine servitors, Naderi learned that a pair of lovers in Taldor who had long entreated the Eternal Rose for protection were quickly losing hope. She appeared in person to them in the mist of a great waterfall, affirming love's transcendence over mortal obstacles. Further, to hearten the lovers, she explained that love is one of the few bonds that sometimes endures beyond the end of mortal life, drawing souls together in the afterlife. To her shock, the young lovers took her words quite literally; they embraced and threw themselves into the falls, giving her thanks for showing them a way to truly be together at last.</p>
 <p>This sacrifice propelled the dismayed Naderi - who had not intended to drive the lovers to their deaths - into godhood as the patron of suicide, especially for the cause of love. Her ascension burned away those elements of her nature not connected to this area of concern. Most forms of beauty ceased to touch her, though the beauty of love and the allure of tragic romance still called to her. Much of her capacity for true happiness was left behind as well, leaving her able to experience only bittersweet joy. Terrified of the changes she felt within herself, and believing she had betrayed Shelyn by accidentally turning two of her followers to her own worship and simultaneously driving them to suicide, Naderi fled Shelyn's realm.</p>
@@ -629,14 +578,10 @@ const _nalinivati = {hasJL:true,title: "Nalinivati", jsx: <><div className="jump
 <Tabular format="faithdata" a="N" g="Unknown" d="Charm,Magic,Nobility,Rune,Scalykind" s="Arcane,Aristocracy,Captivation&#42;,Divine,Leadership,Love,Lust,Rites&#42;,Wards" w="Urumi" />
 <FaithInfo pan="tian" aoc="Fertility, nagaji, snakes, sorcery" symbol="Snake coiled in a lotus flower" animal="Snake" cow="Dtang Ma, Nagajor, Xa Hoi, Xidao" nat="Naga" />
 <h2 id="faith-nalinivati-associated-with-nalinivati" data-hash-target>Associated with Nalinivati</h2>
-<blockquote>
-<h3 id="faith-nalinivati-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
-<h4 id="faith-nalinivati-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-nalinivati-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 61</Link><br/>Nalinivati was the legendary first queen of Nagajor, who gave birth to the varied <Link to="/family/naga">naga</Link> races in ages past. A powerful sorceress, Nalinivati used her own sorcery to ascend to godhood. Called the Queen of Nagas, Nalinivati is the goddess of sorcery and snakes, and is the patron goddess of the nagaji. Also known as the Serpent's Kiss, Nalinivati is a goddess of fertility as well, and has been romantically linked with <Link to="/faith/daikitsu">Daikitsu</Link>, though the two goddesses neither confirm nor deny the rumors. Her worship is most widespread in Nagajor, but sorcerers, nagas, smitten lovers, and snake cults throughout Tian Xia venerate her. Nalinivati appears as an immense naga with brilliantly colored hair and scales. She is often depicted in art as emerging from an egg, or as guarding a clutch of eggs.</p>
 </>};
@@ -890,32 +835,11 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 </ul>
 <p>&dagger; This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral.</p>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-nethys-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 107</Link></p>
-<h4 id="faith-nethys-bard">Bard</h4>
-<ul>
-<li><Link to="/spell/imbue_with_spell_ability">Imbue with Spell Ability</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/arcane_lock">Arcane Lock</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/permanency">Permanency</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-nethys-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/arcane_mark">Arcane Mark</Link> can be prepared as a 0-level spell</li>
-<li><em>Arcane Lock</em> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/foxs_cunning">Fox's Cunning</Link> can be prepared as a 2nd-level spell</li>
-<li><em>Permanency</em> can be prepared as a 5th-level spell</li>
-</ul>
-<h4 id="faith-nethys-sorcerer-wizard">Sorcerer, Wizard</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/imbue_with_spell_ability">Imbue with Spell Ability</Link> can be prepared as a 4th-level spell</li>
-</ul>
+<Grid  cols={["B","C","S","W","Z"]} rows={[["Arcane Lock","2","2","","2",""],["Arcane Mark","","0","","0",""],["Fox's Cunning","","2","","2",""],["Imbue with Spell Ability","3","","4","","4"],["Permanency","4","5","","5",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-nethys-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 101</Link><br/>Nethys's only concern is magic - its use, creation, and innovation. He is aware of his mortal worshipers and rewards their devotion with divine power, but not for their use of magic alone. When some mortal tyrant outlaws the use of magic, Nethys expects his followers to intervene, though he issues no call to crusade. Likewise, those who perceive new avenues of magic and pursue them gain his favor, regardless of the nature or purpose of the magic. His total awareness means he sees every success and every failure, from the first cantrip learned by a fledgling hedge wizard to the rudiments of star-exploding magic developed on the farthest-flung planet.</p>
 <p>Other gods may take parental roles toward their churches, but Nethys acts more like the volatile but dispassionate guardian of an estate, unconcerned about individual heirs as long as the vast legacy of the family continues. Queries made of the All-Seeing Eye via <Link to="/spell/commune">commune</Link> and similar spells always give accurate information, but his tone might range from amused to cold to disappointed to enraged, seemingly without rhyme or reason. Other deities have tried to stabilize or cure his shattered mind and violent mood swings, but he inevitably perceives any progress as a depletion of his energy and negates their efforts. His allies have learned to tolerate his ever-changing nature, keeping him at a respectful arm's length for the sake of his knowledge.</p>
@@ -1010,16 +934,11 @@ const _nivi_rhombodazzle = {hasJL:true,title: "Nivi Rhombodazzle", jsx: <><div c
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-nivi_rhombodazzle-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 49</Link></p>
-<h4 id="faith-nivi_rhombodazzle-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/expeditious_excavation">Expeditious Excavation</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/invisibility_greater">Invisibility, Greater</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Expeditious Excavation","1","1"],["Invisibility, Greater","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-nivi_rhombodazzle-description" data-hash-target>Description</h2>
 <p>According to legend, Nivi Rhombodazzle was a gnome who loved the thrill of high-stakes gambling. While she was successful more often than not, she discovered, as most gamblers do, that luck inevitably runs out. Nivi's love of gambling was born not from the rush of victory, but from the excitement of the bet itself, an attitude that ultimately brought her into a situation where her debts outweighed her charms. Keeping one step ahead of her creditors, Nivi fled beneath the earth and into the Darklands. While the exact details of her early adventures underground are shrouded in mystery (mystery that some say is perpetuated by Nivi herself), what is known is that she ultimately became the first member of the <Link to="/race/svirfneblin">svirfneblin</Link> race. Whether her transformation into a svirfneblin was a result of strange eldritch energies in the Darklands, or was part of the blessing she received when she was granted divinity by <Link to="/faith/torag">Torag</Link> in exchange for a special gemstone, is unknown.</p>
 <p>Some of Nivi's most fervent, if desperate, worshippers include those unfortunate <Link to="/race/gnome">gnomes</Link> who have begun to succumb to the Bleaching due to a lack of novelty and excitement in their lives. These unfortunate souls often turn to the Gray Polychrome in the hope that a divinity whose faith and existence are founded upon chance can provide them with new and exciting experiences. Some of Nivi's worshippers who have suffered the Bleaching repeat second-hand legends passed down by gnome storytellers that Nivi suffered the Bleaching during her time in the Darklands before becoming a svirfneblin; these stories often allude to the idea that even if a gnome cannot come back from the Bleaching, she might achieve new life as a svirfneblin with Nivi's blessing.</p>

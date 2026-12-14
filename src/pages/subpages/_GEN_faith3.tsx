@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_dachzerul from '../../components/obediences/dachzerul';
 import Obedience_daclau_sar from '../../components/obediences/daclau_sar';
 import Obedience_dagon from '../../components/obediences/dagon';
@@ -140,32 +141,11 @@ const _dahak = {hasJL:true,title: "Dahak", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-dahak-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 28</Link></p>
-<h4 id="faith-dahak-antipaladin-bloodrager">Antipaladin, Bloodrager</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/dahaks_release">Dahak's Release</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-dahak-cleric-inquisitor-warpriest">Cleric, Inquisitor, Warpriest</h4>
-<ul>
-<li><em>Dahak's Release</em> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/draconic_ally">Draconic Ally</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-dahak-oracle">Oracle</h4>
-<ul>
-<li><em>Draconic Ally</em> can be prepared as a 3rd-level spell</li>
-<li><em>Tail Strike</em> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["A","G","C","I","O","W"]} rows={[["Dahak's Release","4","4","4","4","","4"],["Draconic Ally","","","3","3","3","3"],["Tail Strike","","","4","4","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-dahak-description" data-hash-target>Description</h2>
 <p>Left to fend for himself after his birth, Dahak roamed the fields of primeval Hell. He eventually emerged and came into contact with his siblings - the numerous draconic divinities living under <Link to="/faith/apsu">Apsu's</Link> guiding talons. Irrational rage filled Dahak at the prosperity and friendship those deities shared, and so he shattered each of them in turn. He then ensured that they returned as mortals to be tormented again. Each of the broken deities filled the Material Plane with countless draconic progeny, which became the first metallic dragons.</p>
 <p>Apsu eventually confronted his wayward son and found that Dahak hunted the metallic dragons for sport. Father and son warred in a terrifying aerial battle, flying between worlds, with Dahak slowly gaining the upper hand. Only the metallic dragons' intervention turned the tide, and Apsu wrestled Dahak to the surface of the Material Plane and irrevocably scarred the raging dragon. But before Apsu could strike the final blow, his mother intervened, saving her son and betraying the noble Apsu. Dahak escaped, along with the first chromatic dragons.</p>
@@ -308,30 +288,11 @@ const _deskari = {hasJL:true,title: "Deskari", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-deskari-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_78_city_of_locusts">Pathfinder #78: City of Locusts pg. 70</Link></p>
-<h4 id="faith-deskari-antipaladin">Antipaladin</h4>
-<ul>
-<li><Link to="/spell/cape_of_wasps">Cape of Wasps</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/vermin_shape_i">Vermin Shape I</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-deskari-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/create_pit">Create Pit</Link> can be prepared as a 3rd-level spell</li>
-<li><em>Cape of Wasps</em> can be prepared as a 4th-level spell</li>
-<li><em>Vermin Shape I</em> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/vermin_shape_ii">Vermin Shape II</Link> can be prepared as a 5th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/acid_pit">Acid Pit</Link> can be prepared as a 6th-level spell</li>
-</ul>
+<Grid  cols={["A","C","W"]} rows={[["Acid Pit","","6","6"],["Cape of Wasps","4","4","4"],["Create Pit","","3","3"],["Vermin Shape I","4","4","4"],["Vermin Shape II","","5","5"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-deskari-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 43</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 14</Link><br/>Despite his monstrously inhuman appearance, Deskari is neither a mere brute nor a mindless insect. He is a genius who has lived for thousands of years and understands the nature of mortal fears, sins, and souls. Just as a hive is willing to sacrifice drones and soldiers to destroy a dangerous invader or expand its territory, Deskari is willing to spend the lives of his minions, even allowing territorial losses if doing so helps him achieve victory in the long run. He thinks of himself as superior to other demon lords, especially those who began their route to power as mortal souls. As the spawn of two powerful demons, Deskari himself was never mortal, and as such he deems his origin to be "purer." He was always a demon and never anything else, and is thus superior to any demon lord who had a mortal life before becoming a demon.</p>
 <p>Cults of Deskari continue to prosper and cause problems in Brevoy, Mendev, and northeastern Numeria, but it is in the Worldwound itself that the presence of the Lord of the Locust Host can most strongly be felt. There, powerful demons lead armies of bickering fiends, and the land itself shakes in pain. Even far beyond the regions directly affected by the Worldwound, Deskari's cult is known and abhorred. His worshipers constantly seek to amass power and then use it to further their demonic patron's plans for domination over the Material Plane, one small town or realm at a time.</p>
@@ -462,11 +423,14 @@ const _desna = {hasJL:true,title: "Desna", jsx: <><div className="jumpList" id="
 </ul>
 </div></IonAccordion>
 <IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
-<p><strong>Sources</strong> <Link to="/source/pathfinder_2_the_skinsaw_murders">Pathfinder #2: The Skinsaw Murders pg. 72</Link></p>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_2_the_skinsaw_murders">Pathfinder #2: The Skinsaw Murders pg. 72</Link>, <Link to="/source/monster_summoners_handbook">Monster Summoner's Handbook pg. 30</Link></p>
+<blockquote>
+</blockquote>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
 <li><Link to="/monster/lyrakien">Lyrakien</Link> - CG</li>
+<li><Link to="/monster/pseudodragon">Pseudodragon</Link> - CG</li>
 </ul>
 </li>
 <li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
@@ -479,22 +443,11 @@ const _desna = {hasJL:true,title: "Desna", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-desna-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 51</Link></p>
-<h4 id="faith-desna-cleric-druid-warpriest">Cleric, Druid, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/dream">Dream</Link> can be prepared as a 5th-level spell<blockquote>
-<p><strong>Sources</strong> <Link to="/source/monster_summoners_handbook">Monster Summoner's Handbook pg. 30</Link></p>
-</blockquote>
-</li>
-<li><strong className="hl"><Link to="/spell/summon_monster_ii">Summon Monster II</Link></strong><ul>
-<li><Link to="/monster/pseudodragon">Pseudodragon</Link> - CG</li>
-</ul>
-</li>
-</ul>
+<Grid  cols={["C","D","W"]} rows={[["Dream","5","5","5"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-desna-description" data-hash-target>Description</h2>
 <p>Desna is an impulsive and aloof goddess who delights in freedom, discovery, and mystery. Her aloofness stems not from arrogance, but from confidence in her own abilities and her desire to be unburdened by troubles. She is a collection of contrasts: an ancient goddess who dislikes predicting the future, a traveler who cares nothing for her destination, a carefree creature of instinct haunted by a past stretching back eons, and a peaceful deity forced to battle with old enemies, eternally young despite the weight of ages and stars upon her.</p>
 <p>Some believe Desna is flighty, frivolous, and easily distracted, but she has a cold side born of loss, tragedy, and battle. As a luck goddess, she always believes there is a chance for success, but knows that dreams can turn to nightmares and bright destinies can become dark fates; these opposites in her own nature define her and give her things to strive against. She challenges those who would corrupt her domain or who have wronged her friends or followers, striking at them with burning starlight, bad luck, and energies alien to Golarion.</p>
@@ -603,15 +556,12 @@ const _draghignazzo = {hasJL:true,title: "Draghignazzo", jsx: <><div className="
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-draghignazzo-unique-spell-rules">Unique Spell Rules</h3>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
-<h4 id="faith-draghignazzo-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-draghignazzo-description" data-hash-target>Description</h2>
 <p>The Devil-Dragon of Devastation inhabits a mighty infernal castle with <Link to="/faith/scarmiglione">Scarmiglione</Link>, his sibling and fellow malebranche.</p>
 </>};
@@ -938,28 +888,11 @@ const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-erastil-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 59</Link></p>
-<h4 id="faith-erastil-cleric-paladin-warpriest">Cleric, Paladin, Warpriest</h4>
-<ul>
-<li><Link to="/spell/goodberry">Goodberry</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/animal_messenger">Animal Messenger</Link> can be prepared as a 2nd-level spell [may use on any non-hostile animal (including friendly guard animals and domesticated animals)]</li>
-</ul>
-<blockquote>
-<h4 id="faith-erastil-druid">Druid</h4>
-<ul>
-<li><em>Goodberry</em> can be prepared as a 1st-level spell [can cast on nuts or seeds as well as berries]</li>
-</ul>
-<h4 id="faith-erastil-ranger">Ranger</h4>
-<ul>
-<li><em>Goodberry</em> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","D","P","R","W"]} rows={[["Animal Messenger",<>2&dagger;</>,"",<>2&dagger;</>,"",<>2&dagger;</>],["Goodberry","2",<>1&#42;</>,"2","2","2"]]} notes={[<><b>&#42;</b> can cast on nuts or seeds as well as berries</>,<><b>&dagger;</b> may use on any non-hostile animal (including friendly guard animals and domesticated animals)</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-erastil-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 53</Link><br/>Erastil, also known as Old Deadeye, is an ancient deity who first became known on Golarion when early humanoids began to domesticate and dominate their natural surroundings. Pastoral legends claim that Old Deadeye crafted the first bow as a gift to mortals so that they might learn to hunt and survive in the dangerous world. Though civilization has continued to advance beyond simple villages, Erastil remains popular in tradition and in the frontiers of the world, a transitional figure between the worship of the Green Faith and the religions of cities.</p>
 <p>Erastil is primarily a nature deity focusing on the plants and animals that farmers, hunters, and ranchers deal with in their challenging lives. He is also a god of close-knit communities and families, and has a protector aspect that only surfaces when such things are threatened. Erastil eschews crusades and brazen heroism, and he has no grand plans to eradicate chaos and evil from the world; he simply wants people to be able to live their lives in peace without the threat of being devoured by monsters, conscripted into an army, or destroyed by world-ending magic. He is a stern patriarch whose spirit is as hard as wood. He isn't afraid to face down a bully, nor is he too proud to calm a frightened child. He teaches how to read the turning of the seasons, how to know when to sow and reap, how to tell when livestock are sick or gravid, how to poultice a wound and set a broken leg, how to spot a straggling sheep or the signs that a dog has gone rabid. He believes that cooperation leads to friendship and safety, and that if mortals respect the gifts of nature, it will sustain them. He loves customs that encourage strong family bonds - no matter how quaint they are by modern standards - and enjoys hunting for sustenance but not for sport. Happy weddings and new babies make him smile. He is not one to spout philosophy, and instead gives practical advice and hands-on teaching.</p>
@@ -1255,14 +1188,10 @@ const _general_susumu = {hasJL:true,title: "General Susumu", jsx: <><div classNa
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Glory,Law,Nobility,War" s="Blood,Corruption,Devil (Evil),Devil (Law),Heroism,Honor,Hubris (Glory)&#42;,Hubris (Nobility)&#42;,Leadership,Legend&#42;,Tactics" w="Longbow" />
 <FaithInfo pan="tian" aoc="Archery, horses, personal glory, war" symbol="Black winged horse" animal="Horse" cow="Chu Ye, Hongal, Kaoling, Minkai, Shokuro, Xa Hoi" nat="Tian-Min (Dragon)" />
 <h2 id="faith-general_susumu-associated-with-general-susumu" data-hash-target>Associated with General Susumu</h2>
-<blockquote>
-<h3 id="faith-general_susumu-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
-<h4 id="faith-general_susumu-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-general_susumu-description" data-hash-target>Description</h2>
 <p>General Susumu, the Black Daimyo, is the half-brother of <Link to="/faith/shizuru">Shizuru</Link>, and the patron of those samurai more focused on war and glory than honor and heroism. Widely worshiped in Hongal, Kaoling, Minkai, and Shokuro, he is the god of archery, horsemanship, and war. General Susumu leads a great army of samurai and warriors who died gloriously in battle, and has been known to appear at great conflicts, sometimes merely watching, and other times joining in for the sheer joy of fighting. In his humanoid form, General Susumu has red skin and great bristling eyebrows and wears ornate black o-yoroi armor. He rides a black winged horse into battle and carries an iron longbow that shoots arrows of fire. When his anger is truly roused, he appears as an immense crimson dragon with eyes of fire and obsidian tusks.</p>
 </>};
@@ -1321,31 +1250,15 @@ const _geryon = {hasJL:true,title: "Geryon", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-geryon-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_107_scourge_of_the_godclaw">Pathfinder #107: Scourge of the Godclaw pg. 72</Link></p>
-<h4 id="faith-geryon-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/speak_with_animals">Speak with Animals</Link> can be prepared as a 1st-level spell <sup><InnerLink showBacklink="backlink-faith-geryon-ref-R-1" id="faith-geryon-ref-R-1" data-hash-target to="faith-geryon-R">1</InnerLink></sup></li>
-<li><Link to="/spell/animal_messenger">Animal Messenger</Link> can be prepared as a 2nd-level spell <sup><InnerLink showBacklink="backlink-faith-geryon-ref-R-2" id="faith-geryon-ref-R-2" data-hash-target to="faith-geryon-R">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/sepia_snake_sigil">Sepia Snake Sigil</Link> can be prepared as a 3rd-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Animal Messenger",<>2&#42;</>,<>2&#42;</>],["Sepia Snake Sigil","3","3"],["Speak with Animals",<>1&#42;</>,<>1&#42;</>]]} notes={[<><b>&#42;</b> This spell affects only reptiles.</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-geryon-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 52</Link><br/>All lies spill from Geryon's three mouths.</p>
 <p>As it is among the most physically dominating of the archdevils, those ignorant of the Lord of the Fifth's cunning might easily mistake the archdevil for some terrible guardian or Hell-spawned giant of Stygia's endless morass. However, physical force is but one facet of the menace posed by Geryon who is known as the Serpent, the Source of Lies, and the Wild Beast. Its mere existence profanes the will of the multiverse, and it reigns as lord of all heresies and forbidden knowledge.</p>
 <p>A titan of living blasphemy, Geryon rises taller than any other archdevil - a mountain of bestial muscle and chimerical features. From the waist down undulate the coils of tremendous pythons, their envenomed scales capable of crushing legions within their lethal embrace. Above, the torsos of a trio of indomitable warriors rise forth. One warrior wields a deadly infernal weapon, one an archaic shield, and one the Horn of Lies, the instrument by which Geryon spreads new heresies throughout the multiverse. While it often wears elaborate helms, at least one of Geryon's heads always remains unarmored, revealing angular, ophidian features, reptilian eyes, and a maw full of venomous fangs.</p>
-<section data-footnotes>
-<h3 id="faith-geryon-label">Footnotes</h3>
-<ol>
-<li id="faith-geryon-R">
-<p>This spell affects only reptiles. <InnerLink id="backlink-faith-geryon-ref-R-1" data-hash-target to="faith-geryon-ref-R-1" aria-label="Back to reference R-1">↩</InnerLink> <InnerLink id="backlink-faith-geryon-ref-R-2" data-hash-target to="faith-geryon-ref-R-2" aria-label="Back to reference R-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _ghatanothoa = {hasJL:true,title: "Ghatanothoa", jsx: <><div className="jumpList" id="faith-ghatanothoa-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ghatanothoa-associated-with-ghatanothoa">Associated with Ghatanothoa</InnerLink></li><li><InnerLink toTop to="faith-ghatanothoa-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ghatanothoa</div><div className="sub">The Eternal Source</div></div>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 67</Link></p>
@@ -1438,22 +1351,17 @@ const _ghlaunder = {hasJL:true,title: "Ghlaunder", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-ghlaunder-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 44</Link></p>
-<h4 id="faith-ghlaunder-cleric-ranger-warpriest">Cleric, Ranger, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/summon_swarm">Summon Swarm</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-<blockquote>
-<h3 id="faith-ghlaunder-other-rules">Other Rules</h3>
+<IonAccordion value="Special: Vermin Affinity"><IonItem color="light" slot="header"><IonLabel>Special: Vermin Affinity</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 44</Link></p>
 <ul>
 <li>Clerics, druids, and rangers of Ghlaunder, upon first gaining the ability to cast divine spells, may choose to affect vermin instead of animals when using animal-oriented spells (such as <Link to="/spell/animal_shapes">animal shapes</Link>, <Link to="/spell/detect_animals_or_plants">detect animals or plants</Link>, and <Link to="/spell/hide_from_animals">hide from animals</Link>); these spells can no longer be used to affect animals.</li>
 </ul>
-</blockquote>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 44</Link></p>
+<Grid  cols={["C","R","W"]} rows={[["Summon Swarm","2","2","2"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-ghlaunder-description" data-hash-target>Description</h2>
 <p>The Gossamer King rejoices in spreading filth and decay, and his goal is nothing short of an incurable plague that infects all living things. Ghlaunder does not seek the world's destruction - indeed, without the living, contagion cannot take root, parasites cannot thrive, and diseases cannot proliferate. Instead, Ghlaunder revels in the world's sickness, and his followers infest communities as surely as any parasite, often in the guise of devout priests of other religions, while working to cultivate filth and fever. His cultists are indiscriminate in their targets - young, old, fit, or frail, it matters not - so long as they pass their affliction on to the next, then they to another, and like the candle held too close to the curtain, the world alights in infection and death.</p>
 <p>Ghlaunder takes the form of a bloated mosquito with a barbed proboscis, his engorged abdomen swollen with alien parasites. His home is a great swamp in <Link to="/rule/the_abyss">the Abyss</Link>, a quagmire where the backwaters of the Styx spread into a great sludge of marsh. The mothers of dying infants or the infirm often appeal to Ghlaunder, and the god sometimes grants respite from sickness. But woe are the gifts of the Gossamer King, for those who fight off their infections often wake from their fevered dreams to find their own lives were spared, while they were responsible for the contagion and resulting deaths of their closest loved ones.</p>
@@ -1614,45 +1522,17 @@ const _gorum = {hasJL:true,title: "Gorum", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-gorum-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 67</Link></p>
-<h4 id="faith-gorum-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/rage">Rage</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/heat_metal">Heat Metal</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/lead_blades">Lead Blades</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-gorum-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/iron_body">Iron Body</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-gorum-druid">Druid</h4>
-<ul>
-<li><Link to="/spell/rage">Rage</Link> can be prepared as a 3rd-level spell</li>
-<li><em>Iron Body</em> can be prepared as a 8th-level spell</li>
-</ul>
-<h4 id="faith-gorum-inquisitor">Inquisitor</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/lead_blades">Lead Blades</Link> can be prepared as a 3rd-level spell<blockquote>
-<h3 id="faith-gorum-other-rules">Other Rules</h3>
-</blockquote>
-</li>
-</ul>
-<blockquote>
+<IonAccordion value="Special: Druids"><IonItem color="light" slot="header"><IonLabel>Special: Druids</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_35_war_of_the_river_kings">Pathfinder #35: War of the River Kings pg. 73</Link></p>
 <ul>
 <li>Druids are permitted to wear metal armor, though they do not automatically gain proficiency in any other categories of armor. They cannot cast spells while wearing metal armor, nor does it meld with them when they use wild shape; druids interested in metal armor acquire a set for a specific beast form and have allies put it on them when it is time to fight.</li>
 </ul>
-</blockquote>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 67</Link></p>
+<Grid  cols={["C","D","I","W"]} rows={[["Heat Metal","3","","","3"],["Iron Body","8","8","",""],["Lead Blades","3","","3","3"],["Rage","3","3","","3"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-gorum-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 61</Link><br/>Said to have been born from the first battles between humans and orcs, Gorum appears as a suit of spiked plate armor with blazing red eyes. Though claimed by half-orcs, humans, and orcs as one of their own, the god cares nothing for these divisions except insofar as they relate to battle and strife. He believes in strength and power, the verdict of the sword, and the music of clashing iron. He does not favor good or evil, and the only right he confers upon mortals is the right to fight for their next breath. As long as people struggle against themselves and each other, Gorum's teachings live on. The greatest moments in a Gorumite's life are those spent locked in close combat, with every moment threatening annihilation; all else is dull and dreary.</p>
 <p>When the dwarves drove the orcs upward out of the Darklands and onto the surface world in their legendary Quest for Sky, the savage hordes fought with primitive human tribes that were all that remained of the broken human empires. In an era of conflict and bloodshed, new pains and passions unknown in all the centuries before broke forth in mortal souls and carved themselves in broken flesh. Before this conflict, his name was not known, but as human clashed with orc, Gorum rose into prominence as the divine personification of horrible, exhilarating war. Wherever was has risen throughout the world ever since, Gorum has been there to inspire mortals to greatness on the battlefield. Under his iron gaze, the worthy find glory - and those who fall are forgotten.</p>

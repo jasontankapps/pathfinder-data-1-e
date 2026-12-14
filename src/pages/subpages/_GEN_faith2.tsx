@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_atropos from '../../components/obediences/atropos';
 import Obedience_baalzebul from '../../components/obediences/baalzebul';
 import Obedience_baphomet from '../../components/obediences/baphomet';
@@ -184,45 +185,11 @@ const _baphomet = {hasJL:true,title: "Baphomet", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-baphomet-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_77_herald_of_the_ivory_labyrinth">Pathfinder #77: Herald of the Ivory Labyrinth pg. 70</Link></p>
-<h4 id="faith-baphomet-antipaladin-ranger">Antipaladin, Ranger</h4>
-<ul>
-<li><Link to="/spell/monstrous_physique_i">Monstrous Physique I</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/monstrous_physique_ii">Monstrous Physique II</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/monstrous_physique_iii">Monstrous Physique III</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-baphomet-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/maze">Maze</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-baphomet-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/monstrous_physique_i">Monstrous Physique I</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/monstrous_physique_ii">Monstrous Physique II</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/monstrous_physique_iii">Monstrous Physique III</Link> can be prepared as a 5th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/monstrous_physique_iv">Monstrous Physique IV</Link> can be prepared as a 6th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-baphomet-witch">Witch</h4>
-<ul>
-<li><em>Monstrous Physique I</em> can be prepared as a 3rd-level spell</li>
-<li><em>Monstrous Physique II</em> can be prepared as a 4th-level spell</li>
-<li><em>Monstrous Physique III</em> can be prepared as a 5th-level spell</li>
-<li><em>Monstrous Physique IV</em> can be prepared as a 6th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["A","C","R","W","T"]} rows={[["Maze","","8","","",""],["Monstrous Physique I","2","3","2","3","3"],["Monstrous Physique II","3","4","3","4","4"],["Monstrous Physique III","4","5","4","5","5"],["Monstrous Physique IV","","6","","6","6"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-baphomet-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 30</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 12</Link><br/>Although Baphomet is traditionally the god of the minotaur race, his cult is on the rise among humanity. His human worshipers hold secret sermons in his name and hand down his teachings along family lines across generations, forming clandestine societies that tend to hold great political power in Golarion's larger cities. They remain silent about their allegiance to Baphomet, however, patiently awaiting a time when he might call upon them to rise up against their enemies and return the world to the dominion of the beast. These secret societies use complex hand gestures, passwords, sigils, and signs to identify themselves to one another and pass messages; in these communications, worshipers use their "true names" and refer to themselves as Templars of the Ivory Labyrinth in honor of Baphomet's labyrinthine Abyssal realm.</p>
 <p>Minotaurs themselves worship Baphomet in a different way; they are less secretive about their faith and value Baphomet as the epitome of their kind. A minotaur that worships Baphomet typically sets aside a portion of its maze lair as sacred to Baphomet, where the walls are carved with prayers and only the devout are allowed to tread without fear of triggering magical traps.</p>
@@ -324,24 +291,11 @@ const _barzahk = {hasJL:true,title: "Barzahk", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-barzahk-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_143_borne_by_the_suns_grace">Pathfinder #143: Borne by the Sun's Grace pg. 78</Link></p>
-<h4 id="faith-barzahk-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/tireless_pursuit">Tireless Pursuit</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/teleport">Teleport</Link> can be prepared as a 5th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-barzahk-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/teleportation_circle">Teleportation Circle</Link> can be prepared as a 9th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Teleport","5","5"],["Teleportation Circle","9",""],["Tireless Pursuit","1","1"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-barzahk-description" data-hash-target>Description</h2>
 <p>While most psychopomps are born from the needs and fears of mortals, Barzahk was born from the needs and fears of psychopomps, emerging fully formed at the same moment the Dead Roads - secret back channels between the planes and the mortal world - appeared. Barzahk manifests as an enormous migratory bird, often a corvid, but sometimes as a robin or other songbird. Swathed in robes and carrying a staff and a keyhole, the Passage struggles to understand the finite world beyond the Dead Roads, and they rarely leave this unusual transitive realm. They see to the comings and goings of psychopomps and, by extension, care for the souls of travelers and those who die far from home, an experience that challenges many petitioners and can cause a soul to linger far too long.</p>
 <p>Afflicted with wanderlust, Barzahk roams aimlessly and rarely attends to any of their appointed duties. Those psychopomps who labor under Barzahk's purview enjoy an exceptional amount of autonomy, even by the standards of the Boneyard, and many of their most powerful servants begin to feel akin to ushers themselves - notions true ushers are eager to disabuse them of.</p>
@@ -508,46 +462,22 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-besmara-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 176</Link></p>
-<h4 id="faith-besmara-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/geas_lesser">Geas, Lesser</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-besmara-ref-B-1" id="faith-besmara-ref-B-1" data-hash-target to="faith-besmara-B">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/curse_of_disgust">Curse of Disgust</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-besmara-ref-B-2" id="faith-besmara-ref-B-2" data-hash-target to="faith-besmara-B">1</InnerLink></sup><blockquote>
-<h3 id="faith-besmara-other-rules">Other Rules</h3>
-</blockquote>
-</li>
-</ul>
-<blockquote>
+<IonAccordion value="Special: Familiar"><IonItem color="light" slot="header"><IonLabel>Special: Familiar</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_55_the_wormwood_mutiny">Pathfinder #55: The Wormwood Mutiny pg. 72</Link></p>
 <ul>
 <li>A cleric of Besmara may give up one domain in exchange for a bird, <Link to="/monster/blue_ringed_octopus">blue-ringed octopus</Link>, <Link to="/monster/king_crab">king crab</Link>, <Link to="/monster/monkey">monkey</Link>, or any of the <Link to="/ability/familiar">familiars</Link> presented in the Core Rulebook. The cleric uses her cleric level as her effective wizard level for this purpose.</li>
 <li>A ranger who worships Besmara may select any of the creatures listed above as a familiar instead of choosing an animal companion. The ranger's effective wizard level for this ability is equal to his ranger level - 3.</li>
 </ul>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 26</Link></p>
-<h4 id="faith-besmara-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/geas_lesser">Geas, Lesser</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-besmara-ref-B-3" id="faith-besmara-ref-B-3" data-hash-target to="faith-besmara-B">1</InnerLink></sup></li>
-<li><Link to="/spell/curse_of_disgust">Curse of Disgust</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-besmara-ref-B-4" id="faith-besmara-ref-B-4" data-hash-target to="faith-besmara-B">1</InnerLink></sup></li>
-</ul>
-</blockquote>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 176</Link></p>
+<p>Clerics and warpriests of Bermara may prepare and cast <Link to="/spell/lesser_geas">Lesser Geas</Link> as a 4th-level spell and <Link to="/spell/curse_of_disgust">Curse of Disgust</Link> as a 5th-level spell. However, these spells can only be used to cause an aversion to boats, ships, or open bodies of water.</p>
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-besmara-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 24</Link><br/>Originally, Besmara was a powerful water spirit with an affinity for manipulating sea monsters. She gained fame among primitive tribes who bribed her to drive these creatures toward rival coastal villages; later, when tribes began boat raids on other settlements, she could be bribed to send her monsters to fend off these attacks or arrange for predation-free sailing for the aggressors. Sometime before the Age of Enthronement, after long playing both sides, she consumed rival spirits of wood, gold, and battle to become a minor goddess. Her influence has since waxed and waned alongside the naval powers of coastal empires. Besmara is content with her current level of strength and notoriety and knows she cannot unseat a more popular deity (though if she had such an opportunity, she just might take it), so she entertains herself by raiding the outposts of celestials, fiends, and minor divinities.</p>
 <p>The Pirate Queen appears as a brash, raven-haired pirate captain of any race she pleases, flamboyantly dressed - typically in colored pantaloons, black boots, a blousy shirt, and a hat (a bicorne, tricorne, or bandana). Despite her inhuman origins, she does not take any monstrous forms, even when angered, though swarms of sea creatures have been known to crawl out of her clothing to do her bidding.</p>
 <p><strong>Sources</strong> <Link to="/source/gods_and_magic">Gods and Magic pg. 45</Link><br/>Few pirates have the time or interest for zealous devotion to a deity and don't bother praying to her until they are face to face with death. Her role as goddess of sea monsters does not endear her to intelligent aquatic things such as aboleths, sahuagin, and kraken, as to her sea monsters are more like vicious dogs that obey her command to heel than loyal creatures who comply her out of respect. The undersea races venerate their own strange gods and give Besmara a wide berth, lest they find themselves compelled to obey her orders. She enjoys conflict more than peace, as when two nations squabble it gives her more opportunities to plunder both sides and blame her attacks on the victim's rival; her followers have been known to stir up trouble by sailing aggressively (or even attacking) using temperamental nation's colors or falsely claiming to be "legitimate privateers" as they attack in peacetime.</p>
-<section data-footnotes>
-<h3 id="faith-besmara-label">Footnotes</h3>
-<ol>
-<li id="faith-besmara-B">
-<p>This can only be used to cause an aversion to boats, ships, or open bodies of water. <InnerLink id="backlink-faith-besmara-ref-B-1" data-hash-target to="faith-besmara-ref-B-1" aria-label="Back to reference B-1">↩</InnerLink> <InnerLink id="backlink-faith-besmara-ref-B-2" data-hash-target to="faith-besmara-ref-B-2" aria-label="Back to reference B-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-besmara-ref-B-3" data-hash-target to="faith-besmara-ref-B-3" aria-label="Back to reference B-3">↩<sup>3</sup></InnerLink> <InnerLink id="backlink-faith-besmara-ref-B-4" data-hash-target to="faith-besmara-ref-B-4" aria-label="Back to reference B-4">↩<sup>4</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _bharnarol = {hasJL:true,title: "Bharnarol", jsx: <><div className="jumpList" id="faith-bharnarol-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-bharnarol-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-bharnarol-associated-with-bharnarol">Associated with Bharnarol</InnerLink></li><li><InnerLink toTop to="faith-bharnarol-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Bharnarol</div><div className="sub">The Tempered Inventor</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
@@ -770,36 +700,18 @@ const _brigh = {hasJL:true,title: "Brigh", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-brigh-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_86_lords_of_rust">Pathfinder #86: Lords of Rust pg. 74</Link></p>
-<h4 id="faith-brigh-cleric-warpriest">Cleric, Warpriest</h4>
+<p>Clerics and warpriests of Brigh may <em>spontaneously cast</em> the following spells:</p>
 <ul>
-<li><Link to="/spell/mending">Mending</Link> can be spontaneously cast as a 0-level spell</li>
-<li><Link to="/spell/make_whole">Make Whole</Link> can be spontaneously cast as a 2nd-level spell</li>
-<li><Link to="/spell/soothe_construct">Soothe Construct</Link> can be spontaneously cast as a 4th-level spell</li>
+<li><Link to="/spell/mending">Mending</Link> - 0 level spell (orison)</li>
+<li><Link to="/spell/make_whole">Make Whole</Link> - 2nd level spell</li>
+<li><Link to="/spell/soothe_construct">Soothe Construct</Link> - 4th level spell</li>
 </ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/unbreakable_construct">Unbreakable Construct</Link> can be prepared as a 5th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-brigh-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/control_construct">Control Construct</Link> can be prepared as a 7th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-brigh-inquisitor">Inquisitor</h4>
-<ul>
-<li><Link to="/spell/mending">Mending</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/make_whole">Make Whole</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/soothe_construct">Soothe Construct</Link> can be prepared as a 3rd-level spell</li>
-</ul>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_86_lords_of_rust">Pathfinder #86: Lords of Rust pg. 74</Link></p>
+<Grid  cols={["C","I","W"]} rows={[["Control Construct","7","",""],["Make Whole","","2",""],["Mending","","1",""],["Soothe Construct","","3",""],["Unbreakable Construct","5","","5"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-brigh-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 29</Link><br/>Brigh is a patient, calm inventor willing to learn from mistakes and constantly trying to improve her work. Quiet and reserved, she is careful to not offend with casual words or gestures. However, she is not without emotion, and treasures the things her followers craft in her name. There is a special place in her mechanical heart for intelligent constructs, and she punishes anyone who abuses them.</p>
 <p>The goddess teaches that people should build upon the work of others and share their own achievements to be improved upon. Creations are to be treated like children, as a legacy of which to be proud. Paying attention to details is critical; one should identify a problem, plot a course of action to correct that problem, and try a different course if the first doesn't work.</p>
@@ -1013,73 +925,17 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-calistria-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_temples">Inner Sea Temples pg. 63</Link></p>
-<h4 id="faith-calistria-antipaladin">Antipaladin</h4>
-<ul>
-<li><Link to="/spell/pillow_talk">Pillow Talk</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/reveal_secrets">Reveal Secrets</Link> can be prepared as a 1st-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-calistria-bard">Bard</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/betraying_sting">Betraying Sting</Link> can be prepared as a 6th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-calistria-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/rage">Rage</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/suggestion">Suggestion</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-calistria-ref-C-1" id="faith-calistria-ref-C-1" data-hash-target to="faith-calistria-C">1</InnerLink></sup></li>
-<li><Link to="/spell/harvest_knowledge">Harvest Knowledge</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/incessant_buzzing">Incessant Buzzing</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/painful_revelation">Painful Revelation</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/pillow_talk">Pillow Talk</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/reveal_secrets">Reveal Secrets</Link> can be prepared as a 1st-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-calistria-inquisitor">Inquisitor</h4>
-<ul>
-<li><Link to="/spell/rage">Rage</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/suggestion">Suggestion</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-calistria-ref-C-2" id="faith-calistria-ref-C-2" data-hash-target to="faith-calistria-C">1</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-calistria-ranger">Ranger</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/harvest_knowledge">Harvest Knowledge</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-calistria-witch">Witch</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/painful_revelation">Painful Revelation</Link> can be prepared as a 2nd-level spell</li>
-</ul>
+<Grid  cols={["A","B","C","I","R","W","T"]} rows={[["Betraying Sting","","6","","","","",""],["Harvest Knowledge","","","4","","4","4",""],["Incessant Buzzing","","","1","","","1",""],["Painful Revelation","","","2","","","2","2"],["Pillow Talk","3","","3","","","3",""],["Rage","","","3","3","","3",""],["Reveal Secrets","1","","1","","","1",""],["Suggestion","","",<>4&#42;</>,<>4&#42;</>,"",<>4&#42;</>,""]]} notes={[<><b>&#42;</b> Note that those with the <Link to="/domain/charm">Charm</Link> domain have access to this spell earlier.</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-calistria-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 29</Link><br/>Calistria is the most widely worshiped elven goddess on Golarion - an ancient deity with a long memory for old slights, at once mysterious, alluring, temperamental, and passionate. Although most of her worshipers are <Link to="/race/elves">elves</Link>, she is popular with other races as well, for at some point almost everyone has felt the fire of lust, engaged in trickery, or been driven to revenge. She is not so much a spiritual guide for the elven people as a cornerstone for their culture, never pushing them to act but always ready to assist when the time comes for action.</p>
 <p>The Savored Sting is a sultry manifestation of everything in elves that is fascinating to other races, attracting men and women alike with her raw sexual magnetism. Her beauty is typically characterized as sensual, desirable, and arousing, or described in more vulgar terms. Gazing on Calistria's clothed body, viewers wonder what she looks like naked; her nude form drives their curiosity to even more intimate places. Although she considers herself female, Calistria has been known to take on a male form that is attractive enough to make any mortal flushed and weak in the knees.</p>
 <p>She is mischievous, perplexing, devious, and silver-tongued, disarming her most powerful rivals with pretty words that, upon careful reflection, reveal themselves as humiliating insults. She "surrenders" by convincing enemies to hand over their weapons, leads suitors on for decades with hints of outrageous rewards, and outwits the most brilliant mortals as an afterthought. Though her sense of humor is rich and sharp, she considers silly jokes and crude pranks beneath one who can convey an hour's speech in one small gesture and a lifetime of emotion with a careful look. Lies are her meat and drink, half-truths are her favorite wine, and double entendres are a luscious dessert.</p>
 <p>Some mortals, unable to emulate or understand her shifting interests and allegiances, accuse Calistria of being evil, but in truth, she is simply amoral, eschewing right, wrong, and justice because she knows that the universe is not a fair place. If others choose to follow her path, so be it; if some are hurt by such a decision, she stands as a reminder that every creature has the right - and the responsibility - to avenge their injuries.</p>
 <p>Calistria is usually depicted as a beautiful elven woman wearing a figure-hugging black dress accented with gold, often with a black or golden silk drape falling from her arms or drawn seductively across her face. Her eyes are dark and mysterious, but sometimes flash gold with passion or anger. She is commonly shown with giant wasps, her favorite creature - for unlike bees, wasps can sting again and again without dying. In her male form she usually wears a masculine version of her normal shape, with black leggings and a loose golden jerkin and cape, eyes smoldering with barely contained passion. Depending on the views of the surrounding society, Calistria's worshipers are also not afraid of depicting her in more scandalous attire or situations, and sexually explicit art featuring the goddess is common.</p>
-<section data-footnotes>
-<h3 id="faith-calistria-label">Footnotes</h3>
-<ol>
-<li id="faith-calistria-C">
-<p>Note that those with the Charm domain have access to this spell earlier. <InnerLink id="backlink-faith-calistria-ref-C-1" data-hash-target to="faith-calistria-ref-C-1" aria-label="Back to reference C-1">↩</InnerLink> <InnerLink id="backlink-faith-calistria-ref-C-2" data-hash-target to="faith-calistria-ref-C-2" aria-label="Back to reference C-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _camazotz = {hasJL:true,title: "Camazotz", jsx: <><div className="jumpList" id="faith-camazotz-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-camazotz-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Camazotz</div><div className="sub">Master of Black Wings</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 316</Link></p>
@@ -1234,37 +1090,15 @@ const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div classNa
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-cayden_cailean-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 43</Link></p>
-<h4 id="faith-cayden_cailean-bard">Bard</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/knock">Knock</Link> can be prepared as a 1st-level spell <sup><InnerLink showBacklink="backlink-faith-cayden_cailean-ref-K-1" id="faith-cayden_cailean-ref-K-1" data-hash-target to="faith-cayden_cailean-K">1</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-cayden_cailean-cleric-inquisitor-warpriest">Cleric, Inquisitor, Warpriest</h4>
-<ul>
-<li><em>Knock</em> can be prepared as a 1st-level spell <sup><InnerLink showBacklink="backlink-faith-cayden_cailean-ref-K-2" id="faith-cayden_cailean-ref-K-2" data-hash-target to="faith-cayden_cailean-K">1</InnerLink></sup></li>
-<li><Link to="/spell/create_water">Create Water</Link> can be prepared as a 0-level spell [can create simple ale or wine, 1 cup/level]</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/create_food_and_water">Create Food and Water</Link> can be prepared as a 3rd-level spell [can be used to make ale or wine rather than water (which spoils at the same rate the food does)]</li>
-</ul>
+<Grid  cols={["B","C","I","W"]} rows={[["Create Food and Water","",<>3&Dagger;</>,<>3&Dagger;</>,<>3&Dagger;</>],["Create Water","",<>0&dagger;</>,<>0&dagger;</>,<>0&dagger;</>],["Knock",<>1&#42;</>,<>1&#42;</>,<>1&#42;</>,<>1&#42;</>]]} notes={[<><b>&#42;</b> can only be used to open welds, shackles, or chains used to imprison or hobble someone.</>,<><b>&dagger;</b> can create simple ale or wine, 1 cup/level</>,<><b>&Dagger;</b> can be used to make ale or wine rather than water (which spoils at the same rate the food does)</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-cayden_cailean-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 37</Link><br/>Cayden Cailean is one of the Ascended, a mortal man who became a god after passing the grueling tests of the magical <em>Starstone.</em> Three days after entering the Cathedral of the Starstone on a drunken dare, the good-natured sellsword emerged a living god, baffled and amused. His behavior changed little after his ascension: he continued to fight for just causes, sample various drinks, and avoid things he didn't want to do. Thus, Cayden Cailean became the patron of brave souls, alcoholic spirits, and the freedom to choose your own path in life. He expects his followers to be brave in the face of danger, though there is no shame in necessary retreat - he's the god of bravery, not reckless stupidity. Although many assume his faithful will accept any dare, the god's focus on freedom keeps his heroes from being manipulated so easily, and even the dullest hero of Cayden Cailean has the sense not to accept an impossible or suicidal challenge - though it is not uncommon to accept a risky one after a swig or two of "liquid courage."</p>
 <p>When Cayden Cailean appears to his followers, he usually looks much as he did in life: an average-looking bronze-skinned human with a tankard in one hand, often wearing chainmail. In grander art, he is sometimes shown fending off a swarm of devils with his well-worn rapier, all while holding his tankard high. Some artists portray the Drunken Hero with broken shackles hanging loosely from his wrists or fallen at his feet, representing breaking free of mortal concerns - though in areas where his faith has brought freedom from oppression or slavery, the shackles have a more literal interpretation.</p>
 <p>Cayden Cailean is the only major god who uses a surname. In his early years as a god, he insisted that his last name be included in all forms of address, an unusual habit for someone normally so relaxed about formalities. The prevalent opinions on the matter are that he wished to distance himself from another mortal named Cayden (perhaps someone of evil intent) or to honor his parents, said to have died when he was young. This second theory is corroborated by his interest in sponsoring orphanages, perhaps as a thank-you to the long-gone orphanage that raised him. He ignores questions about the matter, insisting that it was decided long ago and there are more important things to talk about.</p>
-<section data-footnotes>
-<h3 id="faith-cayden_cailean-label">Footnotes</h3>
-<ol>
-<li id="faith-cayden_cailean-K">
-<p>Can only be used to open welds, shackles, or chains used to imprison or hobble someone. <InnerLink id="backlink-faith-cayden_cailean-ref-K-1" data-hash-target to="faith-cayden_cailean-ref-K-1" aria-label="Back to reference K-1">↩</InnerLink> <InnerLink id="backlink-faith-cayden_cailean-ref-K-2" data-hash-target to="faith-cayden_cailean-ref-K-2" aria-label="Back to reference K-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _cernunnos = {hasJL:true,title: "Cernunnos", jsx: <><div className="jumpList" id="faith-cernunnos-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cernunnos-associated-with-cernunnos">Associated with Cernunnos</InnerLink></li><li><InnerLink toTop to="faith-cernunnos-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cernunnos</div><div className="sub">The Stag Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
@@ -1346,15 +1180,10 @@ const _chaldira_zuzaristan = {hasJL:true,title: "Chaldira Zuzaristan", jsx: <><d
 <h2 id="faith-chaldira_zuzaristan-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_chaldira_zuzaristan deity="Chaldira Zuzaristan" />
 <h2 id="faith-chaldira_zuzaristan-associated-with-chaldira-zuzaristan" data-hash-target>Associated with Chaldira Zuzaristan</h2>
-<blockquote>
-<h3 id="faith-chaldira_zuzaristan-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 7</Link></p>
-<h4 id="faith-chaldira_zuzaristan-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/mage_hand">Mage Hand</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/expeditious_retreat">Expeditious Retreat</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Expeditious Retreat","1","1"],["Mage Hand","0","0"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-chaldira_zuzaristan-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 6</Link><br/>The demigoddess of luck and lighthearted mischief, Chaldira Zuzaristan is one of two principal <Link to="/race/halfling">halfling</Link> divinities. She is also widely regarded as a companion or servitor of the goddess <Link to="/faith/desna">Desna</Link>. Many theologians consider Chaldira an impulsive firebrand who leaps before looking and gets into trouble she can't escape; the wise and calm Desna must then extricate her hot-headed friend time and again. Halflings and other followers of Chaldira believe this view misrepresents her - she knows the dangers of her actions, but she willingly accepts them rather than compromise against evil, knowing that her luck and her friends are among her greatest assets and won't fail her when she truly needs them.</p>
 <p>Chaldira wanders the planes, looking for opportunities to fight oppression or simply accompany her friends on their travels. She takes a very expansive view of friendship, in that anyone who is not evil is a friend and will be actively treated as such. Divinities such as Desna accept this attitude easily, as they consider Chaldira to be a pleasant and stalwart companion, but more staid divinities such as <Link to="/faith/irori">Irori</Link> and <Link to="/faith/pharasma">Pharasma</Link> don't look forward to the times Chaldira decides to "help" them.</p>
@@ -1495,13 +1324,9 @@ const _chinostes_evil_aspect = {hasJL:true,title: "Chinostes (Evil Aspect)", jsx
 <Tabular format="faithdata" a="NE" g="Unknown" d="Evil,Luck,Nobility" s="Curse,Martyr" w="dagger" o="Chinostes can grant up to 6th-level spells." />
 <FaithInfo pan="iblydan" aoc="Tragedy, sacrifice" cow="Reanpharos" nat="Iblydan" />
 <h2 id="faith-chinostes_evil_aspect-associated-with-chinostes-evil-aspect" data-hash-target>Associated with Chinostes (Evil Aspect)</h2>
-<blockquote>
-<h3 id="faith-chinostes_evil_aspect-unique-spell-rules">Unique Spell Rules</h3>
-<h4 id="faith-chinostes_evil_aspect-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/undead_anatomy_ii">Undead Anatomy II</Link> can be prepared as a 5th-level spell</li>
-</ul>
-</blockquote>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<Grid  cols={["C","O","W"]} rows={[["Undead Anatomy II","5","5","5"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-chinostes_evil_aspect-description" data-hash-target>Description</h2>
 <p>When a Sylirican raiding party struck his village in Pol-Reanpharos, the bold saddler Chinostes drew the assailants away from his unarmed neighbors and slew their leader with his trim knife. Becoming famous for his daring defense, Chinostes governed and defended Reanpharos as the city's hero-god for 13 years, bringing prosperity to the City Between Two Rivers.</p>
 <p>Chinostes perished while hunting a nocturnal beast that he identified too late as a <Link to="/template/vampire">vampire</Link>, and shepherds found and returned his bloodless body to his temple a day later. That night, the hero-god awoke, granted new life and fresh hunger. He killed several of his followers and fled with more in tow. Ever since, Chinostes (male mythic vampire swashbuckler 12) has haunted Reanpharos, occasionally preying on people while also defending his city from more brazen threats. Preferring the rare disappearance or murder to anything worse that might fill the vacuum, the populace has largely accepted this situation.</p>
@@ -1514,13 +1339,9 @@ const _chinostes_good_aspect = {hasJL:true,title: "Chinostes (Good Aspect)", jsx
 <Tabular format="faithdata" a="NG" g="Unknown" d="Good,Luck,Nobility" s="Curse,Martyr" w="wooden stake" o="Chinostes can grant up to 6th-level spells." />
 <FaithInfo pan="iblydan" aoc="Tragedy, sacrifice" cow="Reanpharos" nat="Iblydan" />
 <h2 id="faith-chinostes_good_aspect-associated-with-chinostes-good-aspect" data-hash-target>Associated with Chinostes (Good Aspect)</h2>
-<blockquote>
-<h3 id="faith-chinostes_good_aspect-unique-spell-rules">Unique Spell Rules</h3>
-<h4 id="faith-chinostes_good_aspect-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/halt_undead">Halt Undead</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<Grid  cols={["C","O","W"]} rows={[["Halt Undead","3","3","3"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-chinostes_good_aspect-description" data-hash-target>Description</h2>
 <p>When a Sylirican raiding party struck his village in Pol-Reanpharos, the bold saddler Chinostes drew the assailants away from his unarmed neighbors and slew their leader with his trim knife. Becoming famous for his daring defense, Chinostes governed and defended Reanpharos as the city's hero-god for 13 years, bringing prosperity to the City Between Two Rivers.</p>
 <p>Chinostes perished while hunting a nocturnal beast that he identified too late as a <Link to="/template/vampire">vampire</Link>, and shepherds found and returned his bloodless body to his temple a day later. That night, the hero-god awoke, granted new life and fresh hunger. He killed several of his followers and fled with more in tow. Ever since, Chinostes (male mythic vampire swashbuckler 12) has haunted Reanpharos, occasionally preying on people while also defending his city from more brazen threats. Preferring the rare disappearance or murder to anything worse that might fill the vacuum, the populace has largely accepted this situation.</p>

@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_abadar from '../../components/obediences/abadar';
 import Obedience_abraxas from '../../components/obediences/abraxas';
 import Obedience_achaekek from '../../components/obediences/achaekek';
@@ -345,25 +346,11 @@ const _achaekek = {hasJL:true,title: "Achaekek", jsx: <><div className="jumpList
 <li><Link to="/monster/kaicharek">Kaicharek</Link></li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-achaekek-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 175</Link>, <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 7</Link></p>
-<h4 id="faith-achaekek-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/keen_senses">Keen Senses</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/negate_aroma">Negate Aroma</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/spider_climb">Spider Climb</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-achaekek-druid">Druid</h4>
-<ul>
-<li><Link to="/spell/murderous_command">Murderous Command</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","D","W"]} rows={[["Keen Senses","1","","1"],["Murderous Command","","1",""],["Negate Aroma","1","","1"],["Spider Climb","2","","2"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-achaekek-description" data-hash-target>Description</h2>
 <p>Many theologians, including those who worship the Mantis God, agree that another god, or perhaps a group of them, created Achaekek - yet who exactly is responsible for his genesis is unclear. Certainly, the churches of Asmodeus, Calistria, Lamashtu, Pharasma, Rovagug, and Zon-Kuthon have compelling arguments that point to their patrons as the source of the Mantis God. Even the faiths of Norgorber and Gorum have legends that He Who Walks in Blood was born of their deities, despite legends of Achaekek originating far before either of them came to be. The most cogent belief may well be the one that the church of Achaekek espouses: that the creator of their god is long dead, murdered by the Mantis God for daring to create something so monstrous as himself.</p>
 <p>Although known to his worshipers as He Who Walks in Blood, and commonly attributed by the faithful to be a masculine entity, Achaekek exists beyond conceits of gender, race, or politics. This means his followers come from enormously diverse backgrounds - united only in their common exaltation of the act of murder.</p>
@@ -593,28 +580,11 @@ const _alseta = {hasJL:true,title: "Alseta", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 175</Link>, <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 14</Link></p>
+<Grid  cols={["C","W"]} rows={[["Arcane Lock","2","2"],["Knock","2","2"],["Open/Close","0","0"]]} />
+</div></IonAccordion>
 </IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-alseta-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 175</Link></p>
-<h4 id="faith-alseta-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/open_close">Open/Close</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/arcane_lock">Arcane Lock</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/knock">Knock</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 14</Link></p>
-<h4 id="faith-alseta-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><em>Open/Close</em> can be prepared as a 0-level spell</li>
-<li><em>Arcane Lock</em> can be prepared as a 2nd-level spell</li>
-<li><em>Knock</em> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
 <h2 id="faith-alseta-description" data-hash-target>Description</h2>
 <p>Alseta acts as a guardian of boundaries. She strengthens city gates, shields guards from invaders' arrows, and turns away unwelcome visitors. Alseta is also a guardian of metaphorical boundaries, particularly those related to time and life. Those celebrating birthdays or marriages or embarking on new ventures often invoke Alseta's name. Expectant mothers and mourners of the dead alike often pray to Alseta in the same breath as <Link to="/faith/pharasma">Pharasma</Link>, and indeed, some consider the Welcomer and the Lady of Graves' faiths intrinsically linked.</p>
 <p>Alseta appears as a kindly human woman dressed in simple gray clothing, and she wears a smiling mask on the back of her head. She is even-tempered and considers her words carefully; when she speaks, she does so with an authority and poise that soaks into the very bones of listeners. Alseta is, above all, courteous and treats all beings, from the humblest peasant to the mightiest of the gods, with respect and civility. In return, she expects the same from any who deal with her, and has little patience for those who do not practice such courtesies.</p>
@@ -928,25 +898,11 @@ const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="fa
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-apsu-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 28</Link></p>
-<h4 id="faith-apsu-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/apsus_shining_scales">Apsu's Shining Scales</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/draconic_ally">Draconic Ally</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-apsu-paladin">Paladin</h4>
-<ul>
-<li><em>Apsu's Shining Scales</em> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","P","W"]} rows={[["Apsu's Shining Scales","3","3","3","3","3"],["Draconic Ally","3","3","3","","3"],["Tail Strike","4","4","4","","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-apsu-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 18</Link><br/>According to draconic lore, in the beginning of time there flowed two waters, fresh and salt, which became Apsu and his mate. The couple spawned the dragon-gods who created all the mortal world, but their first child, the destructive <Link to="/faith/dahak">Dahak</Link>, traveled to Hell to revel and rampage, turning it into a place of darkness and ever-burning fire. Dahak then struck out at his siblings, destroying each in turn; the shattered remains of these draconic gods formed the first metallic dragons, who were cast onto the Material Plane as mortals. This enraged the fresh water, who realized that he must take a name so he could descend upon the Material Plane to confront his son. The fresh water then declared the immortal words: "I shall then be Apsu, for I am the first."</p>
 <p>Aiding Apsu in his quest against Dahak were the god's metallic dragon children. The ensuing battle eventually saw Dahak laid low, but at a terrible price, for many of the dragons had sustained dire injuries. Just as Apsu prepared to strike the killing blow against his son, Dahak called out to his mother, the great salt sea. Unwilling to see her first son perish, the still-nameless sea offered to heal the battle's brutalized survivors in exchange for their efforts to save Dahak's life. Weakened and suffering, some accepted, exchanging goodness for evil, and battle raged between the metallic and chromatic dragons.</p>
@@ -1003,29 +959,11 @@ const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-arazni-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_140_eulogy_for_roslars_coffer">Pathfinder #140: Eulogy for Roslar's Coffer pg. 72</Link></p>
-<h4 id="faith-arazni-antipaladin">Antipaladin</h4>
-<ul>
-<li><Link to="/spell/blood_armor">Blood Armor</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/detect_scrying">Detect Scrying</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-arazni-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/anticipate_peril">Anticipate Peril</Link> can be prepared as a 1st-level spell</li>
-<li><em>Detect Scrying</em> can be prepared as a 4th-level spell</li>
-</ul>
-<h4 id="faith-arazni-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/mind_blank">Mind Blank</Link> can be prepared as a 8th-level spell</li>
-</ul>
+<Grid  cols={["A","C","W"]} rows={[["Anticipate Peril","","1","1"],["Blood Armor","2","",""],["Detect Scrying","3","4","4"],["Mind Blank","","8",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-arazni-description" data-hash-target>Description</h2>
 <p>Unlike many divinities, Arazni has a single, fixed form and a finite realm on the Material Plane. Due to the transformations Geb wrought upon her corpse, she is bound into the form of a <Link to="/template/lich">lich</Link>. She has become a gaunt and emaciated figure due to the torments she endured from <Link to="/monster/tar_baphon">Tar-Baphon</Link>, the theft of her organs - now the powerful but lost artifacts known as the <Link to="/magic-artifact/bloodstones_of_arazni">bloodstones of Arazni</Link> - and the decay of her flesh. Unlike most liches, she remains ignorant of the nature and location of her phylactery, an intentional strategy to keep her trapped under Geb's control. Despite it all, she maintains a formidable force of will, and few find themselves able to stand their ground when her wrath is kindled. Common rumor tells that Arazni has embraced her role as Geb's Harlot Queen, taking the <Link to="/template/graveknight">graveknights</Link> who stole her body as champions and making an undead harem of the reanimated knights sent to liberate her remains. Interestingly enough, those rumors are spoken most boldly not in Geb, but in Lastwall and in the remnants of the Taldan empire where she was first known as a crusader.</p>
 <p>Arazni's realm is the nation of Geb, which she rules as the head of state from the Cinerarium, her great obsidian pyramid-palace in Mechitar. She serves as the face of Geb to the outside world and manages the political administration of the realm with a steady, dispassionate hand; most in the region credit the stability of the nation over the past 800 years to her leadership.</p>
@@ -1040,14 +978,10 @@ const _ardad_lili = {hasJL:true,title: "Ardad Lili", jsx: <><div className="jump
 <h2 id="faith-ardad_lili-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ardad_lili deity="Ardad Lili" />
 <h2 id="faith-ardad_lili-associated-with-ardad-lili" data-hash-target>Associated with Ardad Lili</h2>
-<blockquote>
-<h3 id="faith-ardad_lili-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
-<h4 id="faith-ardad_lili-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-ardad_lili-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 22</Link><br/>A being who engenders deliberately coaxed fear and misunderstanding among mortals and mixed admiration and loathing among celestials, Ardad Lili is a plotter, an unparalleled manipulator, and a dark queen of unique ambition. Most mortals think of her as a seducer: a figure of feminine predation who can corrupt victims by her very touch. However, the specter of a lustful serpent-queen is a carefully cultivated, millennia-old campaign of Ardad Lili's aimed at bringing down her former celestial brethren. They never believed that she could become as powerful as she has, and now she shoves their noses in her glorious infamy.</p>
 <p>In the time when mortals were young, Ardad Lili was an angel from Nirvana tasked with visiting the Material Plane and inspiring nascent poets, sculptors, and songwriters on behalf of <Link to="/faith/shelyn">Shelyn</Link>, a then-minor deity. As time wore on, Ardad Lili became distinctly aware that many of her earthly assignments harbored feelings of lust toward her angelic form - particularly foolish youths, who clearly thought themselves worthy of her despite the fact that she was immortal and they were not. Ardad Lili grew to hate these smug mortals and soon burned with disgust for all mortals with their pathetic and shallow egos.</p>
@@ -1257,19 +1191,11 @@ const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-ashava-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_134_it_came_from_hollow_mountain">Pathfinder #134: It Came from Hollow Mountain pg. 72</Link></p>
-<h4 id="faith-ashava-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/dancing_lights">Dancing Lights</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/flare_burst">Flare Burst</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/wandering_star_motes">Wandering Star Motes</Link> can be prepared as a 4th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Dancing Lights","0","0"],["Flare Burst","1","1"],["Wandering Star Motes","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-ashava-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 8</Link><br/>Legend tells that benevolent marsh lights, used for guiding lost travelers to safety, danced in Elysium for countless millennia before one night coalescing into the graceful form of Ashava. Now the empyreal lord known as the True Spark dances in dangerous wilderness and lonely graveyards alike, leading lost spirits home.</p>
 <p>Ashava's every motion is light and unfettered; she moves like the wild wind across the plains. She stands 7 feet tall, and her olive skin holds a perpetual flush, as if she has been dancing outdoors for some time. Ashava's form is always obscured by shadows in the light; her features only shine clearly beneath the luminous moon. She wears a gown woven of starlight, and a wreath of colorful moss encircles her dark brow.</p>
@@ -1415,18 +1341,11 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-asmodeus-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 27</Link></p>
-<h4 id="faith-asmodeus-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/geas_lesser">Geas, Lesser</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/geas_quest">Geas/Quest</Link> can be prepared as a 5th-level spell [variant, allows a Will saving throw]</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Geas, Lesser","4","4"],["Geas/Quest",<>5&#42;</>,<>5&#42;</>]]} notes={[<><b>&#42;</b> variant, allows a Will saving throw</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-asmodeus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 26</Link><br/>Asmodeus reigns as the unquestioned lord of Hell, the emperor and god of the damned. He is the most powerful entity to reside within the infernal realm, and even the other deities who make their home within the Pit do so at the Prince of Darkness's leave. All of Hell is his fortress, each layer serving as a nefarious rampart between Nessus, his sinister keep, and a multiverse that screams in want of order. He is the most dreaded enemy to the freedom and spirit of the multiverse's mortal inhabitants, yet the surest route to a grim but eternal peace.</p>
 <p>Asmodeus can take any form he chooses, yet in the depictions of his faith and visions of his worshipers, he appears as a tall, muscular man with red skin, dark hair, short black horns, arrogant features, and hoofed feet. Whether this is the Archfiend's true form or merely a guise he adopts so his mortal servants can conceive of him, none can say. Some legends tell that he has another form - one that bears a great, endlessly bleeding wound he received during his final battle with his brother Ihys - but if any souls have ever witnessed this shape, they have never been allowed to leave Nessus. He is rarely seen without his symbol of rule, the Archstar, an artifact forged before the diabolic Exodus from Heaven that bears his symbol and often takes the form of a burning ruby mace, rod, or staff.</p>

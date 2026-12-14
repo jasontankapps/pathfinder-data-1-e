@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_shiggarreb from '../../components/obediences/shiggarreb';
 import Obedience_shivaska from '../../components/obediences/shivaska';
 import Obedience_shizuru from '../../components/obediences/shizuru';
@@ -111,40 +112,12 @@ const _shizuru = {hasJL:true,title: "Shizuru", jsx: <><div className="jumpList" 
 <li><Link to="/trait/ancestors_blade">Ancestor's Blade</Link></li>
 <li><Link to="/trait/pristine_reputation">Pristine Reputation</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-shizuru-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
-<h4 id="faith-shizuru-cleric-inquisitor-oracle-warpriest">Cleric, Inquisitor, Oracle, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/tail_strike">Tail Strike</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 55</Link></p>
-<h4 id="faith-shizuru-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/color_spray">Color Spray</Link> can be spontaneously cast as a 1st-level spell</li>
-<li><Link to="/spell/scorching_ray">Scorching ray</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/unbearable_brightness">Unbearable Brightness</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-shizuru-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/prismatic_spray">Prismatic Spray</Link> can be prepared as a 7th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-shizuru-paladin">Paladin</h4>
-<ul>
-<li><Link to="/spell/searing_light">Searing Light</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/heroism">Heroism</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/sunbeam">Sunbeam</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link>, <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 55</Link></p>
+<Grid  cols={["C","I","O","P","W"]} rows={[["Color Spray","1","","","","1"],["Heroism","","","","3",""],["Prismatic Spray","7","","","",""],["Scorching ray","2","","","","2"],["Searing Light","","","","2",""],["Sunbeam","","","","4",""],["Tail Strike","4","4","4","","4"],["Unbearable Brightness","4","","","","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-shizuru-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 54</Link><br/>Shizuru is the perfect sovereign and the perfect warrior, encompassing the glory of Tian Xia. In ancient times, when dragons ruled the Tian empires, even the mightiest of them paid homage to Shizuru; when humans rose to make civilizations of their own, it was Shizuru who taught them her code of honor and her flawless swordplay. She rules with immaculate composure born from the confidence of an empress who has fought and won her own battles; Shizuru's reign is wise, measured, and just, for she has no need to prove herself to others or defend her pride.</p>
 <p>Yet for all her golden glory, a shadow lies upon Shizuru's joy. She loves the moon god <Link to="/faith/tsukiyo">Tsukiyo</Link> with such devotion that when he was slain by his envious brother <Link to="/faith/fumeiyoshi">Fumeiyoshi</Link>, Shizuru convinced the god <Link to="/faith/qi_zhong">Qi Zhong</Link> to return him to life. Tsukiyo was deeply affected by his death and revival, however, and returned as a god of madness as well as the moon. Shizuru found herself unable to fully understand her lover's transformation, and struggling to easily accept the changes in his personality and perspective. Today, she harbors fears that Tsukiyo might resent her actions, guilt that she might have acted against his interests, and grief that she cannot fully comprehend the person he has become. Though Shizuru still loves Tsukiyo deeply, she mourns the loss of the uncomplicated love they once shared, and castigates herself for her inability to embrace everything that Tsukiyo now represents, particularly since she is partially responsible for his transformation.</p>
@@ -213,21 +186,11 @@ const _shyka = {hasJL:true,title: "Shyka", jsx: <><div className="jumpList" id="
 <li><Link to="/spell/temporal_regression">Temporal Regression</Link></li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-shyka-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_the_first_world">Legacy of the First World pg. 30</Link></p>
-<h4 id="faith-shyka-cleric-warpriest">Cleric, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/threefold_aspect">Threefold Aspect</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-shyka-cleric">Cleric</h4>
-<ul>
-<li><Link to="/spell/temporal_regression">Temporal Regression</Link> can be prepared as a 8th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Temporal Regression","8",""],["Threefold Aspect","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-shyka-description" data-hash-target>Description</h2>
 <p>Shyka the Many is not just a name but a title, one granted to the Eldest with mastery over time in all its forms. Over the millennia, many different entities have held it - and continue to do so.</p>
 <p>Long ago, the original Shyka called a convocation stretching across time, contacting all those who would eventually bear the title. There, in a place beyond time's boundaries, they made a deal: rather than restrict themselves to given eras, with one replacing the next in chronological fashion, they would instead share their reign in fits and flickers, that each might experience a representative sampling of eternity. As part of this arrangement - necessary to keep the fabric of time and causality from unraveling - there is never more than one Shyka present at a given time, yet that specific Shyka can change without warning. A single incarnation might remain present for days, only to give way to a dozen others in the space of a single conversation. While the various incarnations retain slight differences in personality, all of them pool their knowledge with the others, and have spent enough millennia living each other's lives that they see little point in maintaining any individuality. They are Shyka, and when they speak, it is with the blessing and insight of all of them, past and future.</p>
@@ -355,18 +318,11 @@ const _sivanah = {hasJL:true,title: "Sivanah", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-sivanah-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 86</Link></p>
-<h4 id="faith-sivanah-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/ghost_sound">Ghost Sound</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/silent_image">Silent Image</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/hypnotic_pattern">Hypnotic Pattern</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/veil">Veil</Link> can be prepared as a 6th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Ghost Sound","0","0"],["Hypnotic Pattern","2","2"],["Silent Image","1","1"],["Veil","6","6"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-sivanah-description" data-hash-target>Description</h2>
 <p>No living being - mortal or immortal - remembers Sivanah's birth, creation, or ascension to godhood, or can even identify when she first appeared, yet all mortal records of her are relatively recent. None predate Earthfall, suggesting that she was unknown to the Azlanti, though a number of outsiders, when questioned, claim they remember her presence at events before the disaster.</p>
 <p>Sivanah is most often recognized by mortals as a goddess of magic: specifically illusion magic. She appears as a veiled figure who takes on a different form as each veil is removed. Under the first shimmering veil appears a human face; yet, when the veil is removed, a gauzy drapery appears to cover an elven woman. Under the third veil is a halfling, and under the fourth, a gnome. For many centuries, the fifth was believed to conceal a <Link to="/monster/cyclops">cyclops</Link>, but in recent centuries, as the power of the cyclopes waned, it has become popular to claim the fifth veil covers an <Link to="/monster/aranea">aranea</Link>. The sixth veil drapes the form of a <Link to="/family/naga">naga</Link>. No mortal knows what lies behind the seventh.</p>
@@ -788,18 +744,11 @@ const _thamir_gixx = {hasJL:true,title: "Thamir Gixx", jsx: <><div className="ju
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-thamir_gixx-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_131_the_reapers_right_hand">Pathfinder #131: The Reaper's Right Hand pg. 72</Link></p>
-<h4 id="faith-thamir_gixx-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/invisibility">Invisibility</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/invisibility_greater">Invisibility, Greater</Link> can be prepared as a 4th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Invisibility","2","2"],["Invisibility, Greater","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-thamir_gixx-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/gods_and_magic">Gods and Magic pg. 52</Link><br/>Halflings consider Thamir the friend, minion, or slave of <Link to="/faith/norgorber">Norgorber</Link> depending on how a particular tale of their "adventures" is told, though he usually plays the role of the overlooked assistant who is just as dangerous as his employer. He represents the darker side of <Link to="/race/halfling">halfling</Link> life that appeals to certain elements - cutpurses, assassins, and mistreated halflings who have been pushed too far. Most good-hearted halflings don't like to talk about him, although the stories circulate among younger halflings. The fact that he shares his last name with the Primarch of Absalom is no coincidence, and the god has changed his name several times in the past to match that of the city's leader.</p>
 </>};
@@ -1197,36 +1146,11 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-torag-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 155</Link></p>
-<h4 id="faith-torag-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/fabricate">Fabricate</Link> can be prepared as a 5th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/major_creation">Major Creation</Link> can be prepared as a 5th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-torag-inquisitor">Inquisitor</h4>
-<ul>
-<li><em>Fabricate</em> can be prepared as a 3rd-level spell</li>
-<li><em>Major Creation</em> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/mending">Mending</Link> can be prepared as a 0-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-torag-paladin">Paladin</h4>
-<ul>
-<li><Link to="/spell/fabricate">Fabricate</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/major_creation">Major Creation</Link> can be prepared as a 3rd-level spell</li>
-<li><em>Mending</em> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","P","W"]} rows={[["Fabricate","5","3","3","5"],["Major Creation","5","3","3","5"],["Mending","","0","1",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-torag-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 149</Link><br/>Torag is an ancient god, and his dwarven followers credit him with the creation of the world at his great forge, striking his new work again and again with his hammer to get the shape he desired. As the rocks tumbled and the sparks flew, the dwarves were born - beings made of stone and with bellies full of fire. Even with setbacks over the millennia, under his stern eye the dwarves found prosperity. Torag is a hard and proud patriarch, a distant but loving father. Though every dwarf who falls in battle pains his heart, he keeps his eye on the future and the countless dwarven lives extending forward into eternity, like golden links in a mighty coat of mail. He is often thought of as a purely dwarven god, yet continues to gain traction among humans.</p>
 <p>Torag loves the dwarven race, and has come to love his non-dwarven worshipers, but withholds most direct aid and affection from both, for he sees life as a hard journey, and if he sheltered his children from all hardship, they would not know the value of their own hard work or the satisfaction of their achievements. He created the dwarves to be tough, stubborn, wise, and creative - traits they would need to persevere and overcome all obstacles - and expects all his worshipers of all races and walks of life to seek to embody those traits. He opposes those who act without thinking, rebel, or place their community at risk.</p>
@@ -1393,36 +1317,10 @@ const _tsukiyo = {hasJL:true,title: "Tsukiyo", jsx: <><div className="jumpList" 
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-tsukiyo-associated-with-tsukiyo" data-hash-target>Associated with Tsukiyo</h2>
-<blockquote>
-<h3 id="faith-tsukiyo-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 61</Link></p>
-<h4 id="faith-tsukiyo-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/faerie_fire">Faerie Fire</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/calm_spirit">Calm Spirit</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/darkvision">Darkvision</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/rainbow_pattern">Rainbow Pattern</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/wandering_star_motes">Wandering Star Motes</Link> can be prepared as a 4th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-tsukiyo-inquisitor">Inquisitor</h4>
-<ul>
-<li><em>Faerie Fire</em> can be prepared as a 1st-level spell</li>
-<li><em>Calm Spirit</em> can be prepared as a 2nd-level spell</li>
-<li><em>Darkvision</em> can be prepared as a 2nd-level spell</li>
-<li><em>Rainbow Pattern</em> can be prepared as a 3rd-level spell</li>
-<li><em>Wandering Star Motes</em> can be prepared as a 3rd-level spell</li>
-</ul>
-<h4 id="faith-tsukiyo-paladin">Paladin</h4>
-<ul>
-<li><Link to="/spell/faerie_fire">Faerie Fire</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/calm_spirit">Calm Spirit</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/darkvision">Darkvision</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","O","P","W"]} rows={[["Calm Spirit","2","2","2","2","2"],["Darkvision","2","2","2","2","2"],["Faerie Fire","1","1","1","1","1"],["Rainbow Pattern","4","3","4","","4"],["Wandering Star Motes","4","3","4","","4"]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-tsukiyo-description" data-hash-target>Description</h2>
 <p>Untold millennia ago, the Prince of the Moon spent as much time roistering with the other gods as he did flying out to vanquish evil. He and his lover <Link to="/faith/shizuru">Shizuru</Link> were the epitome of romantic love, and Tsukiyo's happiness inspired unquenchable envy in his brother, <Link to="/faith/fumeiyoshi">Fumeiyoshi</Link>. In a fit of rage, Fumeiyoshi murdered Tsukiyo, cutting a wound so deep that it left the moon forever scarred. Unwilling to accept her lover's death, Shizuru convinced <Link to="/faith/qi_zhong">Qi Zhong</Link> to ply his greatest medicines undo death itself, and three nights later, life returned to the fallen god. For Fumeiyoshi's crime of fratricide and deicide, the other gods condemned him to live within his brother's grave, from which he would always envy his betters.</p>
 <p>Tsukiyo's death and rebirth changed him into a god of transformations and transitions, from those of the lunar cycle to the shepherding of souls to the afterlife. His personality changes gradually over time, ranging from coolly judgmental to brimming with quiet compassion. Despite occasional outbursts of passion, Tsukiyo is reclusive and even shy. This predilection shapes his divine undertakings; he rarely participates in monumental affairs, but he doesn't hesitate to connect with individual mortals to offer silent support in times of need. Despite his reserved demeanor, he is an unshakable advocate for the frightened, the lost, and the misunderstood - particularly those maligned by society for thinking or perceiving the world differently from their neighbors. Though this often takes him away from the light of mainstream civilization and the sun, his lover Shizuru seems to understand and provide him space, so that both can combat injustice in their own ways.</p>
@@ -1623,63 +1521,22 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 163</Link></p>
+<Grid  cols={["A","C","I","S","W","Z"]} rows={[["Contagion","","","",<>3&#42;</>,"",<>3&dagger;</>],["Ghoul Touch","2","2","2","","2",""],["Purify Food and Drink","1","","0","","",""],["Remove Disease","","","",<>3&#42;</>,"",<>3&dagger;</>]]} notes={[<><b>&#42;</b> Arcane version.</>,<><b>&dagger;</b> Arcane version; must be a necromancer.</>]} />
+</div></IonAccordion>
+<IonAccordion value="Special: Diseases"><IonItem color="light" slot="header"><IonLabel color="tertiary">Special: Diseases</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 163</Link></p>
+<ul>
+<li>Priests who cast <Link to="/spell/remove_disease">remove disease</Link> may draw diseases into themselves as they heal their targets; they become carriers without suffering ill effects.</li>
+<li><Link to="/spell/contagion">Contagion</Link> spells cast by Urgathoa's priests always use the caster's spell DC for the disease's secondary saves.</li>
+</ul>
+</div></IonAccordion>
 </IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-urgathoa-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 163</Link></p>
-<h4 id="faith-urgathoa-antipaladin">Antipaladin</h4>
-<ul>
-<li><Link to="/spell/ghoul_touch">Ghoul Touch</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/purify_food_and_drink">Purify Food and Drink</Link> can be prepared as a 1st-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-urgathoa-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><em>Ghoul Touch</em> can be prepared as a 2nd-level spell</li>
-</ul>
-<h4 id="faith-urgathoa-inquisitor">Inquisitor</h4>
-<ul>
-<li><em>Ghoul Touch</em> can be prepared as a 2nd-level spell</li>
-<li><em>Purify Food and Drink</em> can be prepared as a 0-level spell</li>
-</ul>
-<h4 id="faith-urgathoa-sorcerer">Sorcerer</h4>
-<ul>
-<li><Link to="/spell/contagion">Contagion</Link> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-urgathoa-ref-W-1" id="faith-urgathoa-ref-W-1" data-hash-target to="faith-urgathoa-W">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/remove_disease">Remove Disease</Link> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-urgathoa-ref-W-2" id="faith-urgathoa-ref-W-2" data-hash-target to="faith-urgathoa-W">1</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-urgathoa-wizard">Wizard</h4>
-<ul>
-<li><em>Contagion</em> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-urgathoa-ref-N-1" id="faith-urgathoa-ref-N-1" data-hash-target to="faith-urgathoa-N">2</InnerLink></sup> <sup><InnerLink showBacklink="backlink-faith-urgathoa-ref-W-3" id="faith-urgathoa-ref-W-3" data-hash-target to="faith-urgathoa-W">1</InnerLink></sup></li>
-<li><em>Remove Disease</em> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-urgathoa-ref-N-2" id="faith-urgathoa-ref-N-2" data-hash-target to="faith-urgathoa-N">2</InnerLink></sup> <sup><InnerLink showBacklink="backlink-faith-urgathoa-ref-W-4" id="faith-urgathoa-ref-W-4" data-hash-target to="faith-urgathoa-W">1</InnerLink></sup></li>
-</ul>
-<h3 id="faith-urgathoa-other-rules">Other Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 163</Link></p>
-<ul>
-<li>Priests who cast <Link to="/spell/remove_disease">remove disease</Link> may draw diseases into themselves as they heal their targets; they become carriers without suffering ill effects. <Link to="/spell/contagion">Contagion</Link> spells cast by Urgathoa's priests always use the caster's spell DC for the disease's secondary saves.</li>
-</ul>
-</blockquote>
 <h2 id="faith-urgathoa-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 157</Link><br/>Urgathoa is an utterly amoral, hedonistic goddess, concerned only with satiating her own desires regardless of the consequences others suffer. Like <Link to="/faith/desna">Desna</Link>, she strives for experience and a full appreciation of the world - but her appreciation is utterly selfish. She was once a mortal woman with a tremendous appetite for life, one who rebelled against the notion of being judged by <Link to="/faith/pharasma">Pharasma</Link> and losing the joys of living. Somehow in death she found the strength to tear herself from Pharasma's endless line of souls and return to Golarion, becoming a divine being and the world's first undead creature. Her existence is a corruption of the natural order; some say her first divine footprints upon the soil of the Material Plane birthed plague and infection, and that the first <Link to="/monster/shadow">shadows</Link> and <Link to="/monster/wraith">wraiths</Link> were born of her breath.</p>
 <p>The goddess's half-rotted form limits the sensations she can experience, so she makes up for this lack with gluttonous depravity - she's tasted the brains of human infants to savor their innocence, torn the heart from the last living member of a race just to feel the sensation of its hot blood on her hands, and inflicted boils and leprosy upon handsome princes just to see the unique patterns they form on royal flesh. To her, the dull existence of a dead soul is pointless and tedious compared to the vibrant intensity of mortal or undead sensation, and creatures should cram as much sensation into existence as possible. Asceticism is repugnant to her, and she particularly loathes those who follow the strict taboos of <Link to="/eq-misc/the_prophecies_of_kalistrade">the Prophecies of Kalistrade</Link>.</p>
 <p>Urgathoa is usually depicted as a beautiful, raven-haired woman from the waist up - much like her mortal self, though she's as pale as a hungry vampire. Her lower half is rotted and withered, decaying farther down until only blood-covered bones remain at her feet. When she walks, she leaves bloody, skeletal footprints. Although she sometimes manifests nude in the faithful's visions, she usually appears wearing a sheer red or black gown. From neck to toe, the gown is stained with hideous patches of black, brown, and red. On rare occasions, she assumes a monstrous shape similar to those of the hideous undead creatures known as <Link to="/monster/daughter_of_urgathoa">daughters of Urgathoa</Link>, with one huge arm covered in fanged mouths and a tail made of multiple fused spinal columns.</p>
-<section data-footnotes>
-<h3 id="faith-urgathoa-label">Footnotes</h3>
-<ol>
-<li id="faith-urgathoa-W">
-<p>Arcane version. <InnerLink id="backlink-faith-urgathoa-ref-W-1" data-hash-target to="faith-urgathoa-ref-W-1" aria-label="Back to reference W-1">↩</InnerLink> <InnerLink id="backlink-faith-urgathoa-ref-W-2" data-hash-target to="faith-urgathoa-ref-W-2" aria-label="Back to reference W-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-urgathoa-ref-W-3" data-hash-target to="faith-urgathoa-ref-W-3" aria-label="Back to reference W-3">↩<sup>3</sup></InnerLink> <InnerLink id="backlink-faith-urgathoa-ref-W-4" data-hash-target to="faith-urgathoa-ref-W-4" aria-label="Back to reference W-4">↩<sup>4</sup></InnerLink></p>
-</li>
-<li id="faith-urgathoa-N">
-<p>Only necromancers gain this benefit. <InnerLink id="backlink-faith-urgathoa-ref-N-1" data-hash-target to="faith-urgathoa-ref-N-1" aria-label="Back to reference N-1">↩</InnerLink> <InnerLink id="backlink-faith-urgathoa-ref-N-2" data-hash-target to="faith-urgathoa-ref-N-2" aria-label="Back to reference N-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _uruskreil = {hasJL:true,title: "Uruskreil", jsx: <><div className="jumpList" id="faith-uruskreil-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-uruskreil-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-uruskreil-associated-with-uruskreil">Associated with Uruskreil</InnerLink></li><li><InnerLink toTop to="faith-uruskreil-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Uruskreil</div><div className="sub">The Metal Wing</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>

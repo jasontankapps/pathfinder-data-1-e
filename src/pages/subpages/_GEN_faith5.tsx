@@ -4,6 +4,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_jezelda from '../../components/obediences/jezelda';
 import Obedience_jiraviddain from '../../components/obediences/jiraviddain';
 import Obedience_jubilex from '../../components/obediences/jubilex';
@@ -200,14 +201,13 @@ const _kabriri = {hasJL:true,title: "Kabriri", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-kabriri-other-rules">Other Rules</h3>
+<IonAccordion value="Special: *Create Undead*"><IonItem color="light" slot="header"><IonLabel>Special: *Create Undead*</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/mythic_realms">Mythic Realms pg. 55</Link></p>
 <ul>
 <li>When using <Link to="/spell/create_undead">create undead</Link>, a cleric or oracle of Kabriri can create a <Link to="/monster/ghul">ghul or great ghul</Link> from the corpse of a <Link to="/family/genie">genie</Link> rather than creating a mummy (minimum caster level 15th). When creating a ghoul, ghast, ghul, or great ghul with this spell, a cleric or oracle of Kabriri can also apply the fiendish template to that creature. This requires the caster to double the normal material component cost or sacrifice a living humanoid as an additional material component of casting the spell.</li>
 </ul>
-</blockquote>
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-kabriri-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 62</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 18</Link><br/>It is said that when the first humanoid (an elf, it so happened) to feed upon the flesh of his brother died, he was reborn in the Abyss in the reeking bowels of a vast necropolis that the plane created in his honor. This first ghoul abandoned his previous life and embraced his new undeath, becoming the demon lord Kabriri. For his first few centuries of existence, he traveled among the worlds of the Material Plane, sampling like a gourmand the contents of graveyards and spreading the infectious "word" of his condition to any who would listen - in effect, infecting the inhabitants of innumerable worlds with the first and strongest strain of ghoul fever. Yet wherever Kabriri traveled, he took pains to avoid the burial grounds of elves, and did not spread his word among their kind. Whether his restraint was due to a fragment of shame over his first act of cannibalism or fear of confronting even a tiny fragment of the life he'd left behind, Kabriri left the elven people alone. Repercussions of his avoidance continue to this very day, as the touch of ghouls cannot paralyze elves. In contrast, other humanoids who succumb to the disease find their ears growing long and pointed, as if in some cosmic mockery of the elven form.</p>
 <p>Kabriri appears as a muscular ghoul with pointed ears, sharp teeth, a long tongue, and pale gray flesh. His eyes are beady and red, his hands are talons, and his feet are hooves. (Strangely, the ghouls who revere him generally sport humanoid feet, while it is the ghouls of Leng who walk upon hooves.) His favored weapon is a two-headed flail of iron and bone, its twin heads made from skulls wrapped in strips of spiked iron. This weapon is capable of transforming those it strikes into ghouls, and causes the flesh of the living to rot away. Kabriri's breath can also transform the living into ghouls, and his gaze can instill an unholy cannibalistic hunger that can drive sane folk to go on murderous, gluttonous rampages.</p>
@@ -261,25 +261,10 @@ const _kazutal = {hasJL:true,title: "Kazutal", jsx: <><div className="jumpList" 
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kazutal-associated-with-kazutal" data-hash-target>Associated with Kazutal</h2>
-<blockquote>
-<h3 id="faith-kazutal-unique-spell-rules">Unique Spell Rules</h3>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 31</Link></p>
-<h4 id="faith-kazutal-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/beast_shape_i">Beast Shape I</Link> can be prepared as a 3rd-level spell</li>
-<li><Link to="/spell/beast_shape_ii">Beast Shape II</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/beast_shape_iii">Beast Shape III</Link> can be prepared as a 5th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-kazutal-paladin">Paladin</h4>
-<ul>
-<li><Link to="/spell/blessing_of_fervor">Blessing of Fervor</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/freedom_of_movement">Freedom of Movement</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","P","W"]} rows={[["Beast Shape I","3","","3"],["Beast Shape II","4","","4"],["Beast Shape III","5","","5"],["Blessing of Fervor","","4",""],["Freedom of Movement","","4",""]]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kazutal-description" data-hash-target>Description</h2>
 <p>Kazutal, also known as Lady Jaguar, Mother Jaguar, and She of Grace and Might, was worshipped differently thousands of years ago. In ancient times, the Razatlani spread across Arcadia, subjugating other peoples and establishing their own rigid and tyrannical empire. The Razatlani prayed to Kazutal for strength in battle and protection from injury, much as people do today, but few considered her a goddess who cared at all for society or freedom. In this age of chaos and warfare, most of Kazutal's worship was focused on military might, until the catastrophe of Earthfall disrupted the grasp of the Razatlani Empire.</p>
 <p>After Earthfall, Kazutal's surviving clergy used their forces to help other survivors make it through the first few centuries of darkness. Since people depended upon their neighbors to survive, they called on Kazutal's strength to protect every member of the community, as the loss of one person could spell the death of the rest. Through these efforts, a stronger bond of friendship and family blossomed in Kazutal's church. She became a guardian among the ashes, a patron of defense instead of war. Her church grew during that dark time, as her followers sought to unite Arcadia's survivors in the far reaches where the Razatlani Empire had expanded ages ago.</p>
@@ -337,14 +322,9 @@ const _kelksiomides = {hasJL:true,title: "Kelksiomides", jsx: <><div className="
 <Tabular format="faithdata" a="NG" g="Unknown" d="Good,Plant" w="Sickle" />
 <FaithInfo pan="iblydan" aoc="Hero-god of gardens, orchards, and terraces" symbol="Image of a tree emerging from a home" cow="Aelyosos" nat="Iblydan" />
 <h2 id="faith-kelksiomides-associated-with-kelksiomides" data-hash-target>Associated with Kelksiomides</h2>
-<blockquote>
-<h3 id="faith-kelksiomides-unique-spell-rules">Unique Spell Rules</h3>
-<h4 id="faith-kelksiomides-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/plant_growth">Plant Growth</Link> can be prepared as a 2nd-level spell [only for the spell's enrichment effect]</li>
-<li><Link to="/spell/goodberry">Goodberry</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<Grid  cols={["C","O","W"]} rows={[["Goodberry","1","1","1"],["Plant Growth",<>2&#42;</>,<>2&#42;</>,<>2&#42;</>]]} notes={[<><b>&#42;</b> only for the spell's enrichment effect</>]} />
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kelksiomides-description" data-hash-target>Description</h2>
 <p>Kelksiomides was born in a village of vintners and subsistence farmers in the hills of Pol-Ptirmeios, where he learned the arts of horticulture from his parents and the language of the vines from his grandfather. In turn, he developed labor-saving devices for tilling, irrigating, and fertilizing the soil that quickly earned him a glowing reputation across the city-state. When he came of age, it was his privilege to cart his family's wine to the capital for the annual tasting competition, and when their cask won top honors, the council unilaterally decided that he should receive the cyclopes' blessing.</p>
 <p>The giants spoke of future tragedy that would grant him both immortality and humility. Kelksiomides was puzzled, for typical myth-speakings told of fearless monster slayers and arcane prodigies, whereas his path seemed mundane and depressing. Fate struck when he returned home to find his village burned and his family slain by Sylirican raiders. The forces of Pol-Ptirmeios rounded up the 17 perpetrators and dragged them back to the ruined village. There he forgave them, proclaiming that new life shall always succeed misfortune, and they too would have their chance to redeem themselves for their crimes. With that, a tree emerged from the shattered homes and bore a single fruit infused with mythic power.</p>
@@ -405,19 +385,12 @@ const _ketephys = {hasJL:true,title: "Ketephys", jsx: <><div className="jumpList
 <ul>
 <li><Link to="/trait/favored_prey">Favored Prey</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-ketephys-unique-spell-rules">Unique Spell Rules</h3>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 37</Link></p>
-<h4 id="faith-ketephys-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/arcane_mark">Arcane Mark</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/charm_animal">Charm Animal</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/animal_aspect">Animal Aspect</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/hold_animal">Hold Animal</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/aspect_of_the_stag">Aspect of the Stag</Link> can be prepared as a 4th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Animal Aspect","2","2"],["Arcane Mark","0","0"],["Aspect of the Stag","4","4"],["Charm Animal","1","1"],["Hold Animal","2","2"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-ketephys-description" data-hash-target>Description</h2>
 <p>Though commonly worshipped among the elves of Golarion, Ketephys's power is strongest in Sovyrian, the secret ancestral home of elves, where they retreated after the Starstone struck in -5293 AR. The elves returned to Golarion in 2497 AR out of necessity when the demon <Link to="/monster/treerazer">Treerazer</Link>, Lord of the Blasted Tarn, moved into Kyonin after being exiled from the Abyss, threatening the sacred elf gate known as the Sovyrian Stone. The normally restrained Ketephys was livid to see the corruption of Kyonin's forests, as once-lush, green woods turned to poison and decay, and the earth rotted under the demon's influence. Ketephys personally led a team of expert archers as part of the battle to save Iadara, restore the forests, and drive Treerazer into the Fierani swamps. Though now returned to his normal peaceful state, Ketephys still swears to eliminate Treerazer and his influence from Golarion completely.</p>
 <p>Ketephys's influence is generally weaker on Golarion than in Sovyrian, but nevertheless many elves in Kyonin worship him. Elven rangers and hunters worship him almost exclusively, as do many smaller communities. Some non-elven hunters worship Ketephys, and the open-minded god accepts these followers so long as they respect nature appropriately.</p>
@@ -574,28 +547,11 @@ const _kostchtchie = {hasJL:true,title: "Kostchtchie", jsx: <><div className="ju
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-kostchtchie-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_69_maiden_mother_crone">Pathfinder #69: Maiden, Mother, Crone pg. 66</Link></p>
-<h4 id="faith-kostchtchie-antipaladin">Antipaladin</h4>
-<ul>
-<li><Link to="/spell/hex_ward">Hex Ward</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/chill_metal">Chill Metal</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-kostchtchie-cleric-ranger-warpriest">Cleric, Ranger, Warpriest</h4>
-<ul>
-<li><em>Hex Ward</em> can be prepared as a 1st-level spell</li>
-<li><em>Chill Metal</em> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/litany_of_vengeance">Litany of Vengeance</Link> can be prepared as a 4th-level spell</li>
-</ul>
+<Grid  cols={["A","C","R","W"]} rows={[["Chill Metal","2","2","2","2"],["Hex Ward","1","1","1","1"],["Litany of Vengeance","","4","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-kostchtchie-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 65</Link><br/>Kostchtchie was born of Ulfen parents, and he became a murderer when his father forced him to kill his mother and sisters. Unsatisfied with the fleeting rush of energy and excitement afforded by these slayings, Kostchtchie proceeded to murder his father as well. After this, the man's taste for bloodshed only grew. But with each murder he committed, Kostchtchie grew more and more concerned that some day, he would himself be slain. Later in life, after he had become a ferocious warlord, Kostchtchie confronted the Witch Queen <Link to="/monster/baba_yaga">Baba Yaga</Link> and tried to force her to grant him immortality. The witch agreed, but she twisted his form, turning him into a hideous giant and hiding the last fragment of his mortal soul in a magical torc. Kostchtchie fled to the Abyss to hide his shame and nurture his hatred, eventually finding a new purpose as a patron of those <Link to="/monster/frost_giant">frost giants</Link> who turned away from the god <Link to="/faith/thremyr">Thremyr</Link> in search of an even more warlike deity. His worship is common not only in the Realm of the Mammoth Lords, but also in distant Iobaria and the frozen wastes of the Crown of the World far to the north.</p>
 <p>Kostchtchie appears as an immense, deformed frost giant with twisted legs, tiny white eyes, and a thick, matted beard into which he has woven dozens of skulls: trophies of slain kings and priests of rival faiths. He is never seen without his warhammer, an <Link to="/eq-material/adamantine">adamantine</Link> maul of such prodigious size that even the strongest frost giant would have trouble wielding it, but which appears almost weightless in Kostchtchie's grizzled hands. This nefarious weapon can destroy nearly any object it strikes, and it stuns all but the largest creatures to suffer its crushing blows.</p>
@@ -688,16 +644,11 @@ const _kurgess = {hasJL:true,title: "Kurgess", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-kurgess-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 67</Link></p>
-<h4 id="faith-kurgess-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/expeditious_retreat">Expeditious Retreat</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/jump">Jump</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Expeditious Retreat","1","1"],["Jump","1","1"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-kurgess-description" data-hash-target>Description</h2>
 <p>About 300 years ago, Kurgess was merely a strapping farm boy from Taldor, and his mortal life is well-documented. Born to unknown parents, Kurgess was abandoned as an infant upon the doorstep of a Taldan couple who took him in. His extraordinary strength manifested before he even reached puberty - by the age of eight, he could pull a sleigh loaded with his brothers and sisters back and forth across a field all afternoon. One day, Kurgess spotted a traveling merchant on the road who had gotten his carriage stuck in a ditch. The selfless youth shook hands with the stranger before disconnecting the carriage from its train and heaving the entire vehicle out of the ditch unaided. Impressed by the boy's wondrous brawn, the merchant extended an offer: Kurgess could join him in his travels, and together they would roam Taldor, with Kurgess competing in contests of strength and speed. By the time Kurgess turned 20, he was packing stadiums with peasants as well as aristocrats eager to see the so-called Strong Man best time-honored champions at their own games. Unfortunately, Kurgess's vast talent and good-natured sportsmanship earned him the jealousy and bitterness of many of his more unscrupulous rivals.</p>
 <p>Kurgess's final act as a mortal took place at the third annual Raptor Run in Taldor's capital of Oppara. Before the competition, Kurgess's enemies laid down a vicious trap for the Strong Man and any competitors unfortunate enough to be riding alongside him. Kurgess caught wind of the scheme and sacrificed himself, crashing his chariot onto the trap and saving the other athletes. When the clerics pronounced the gladiator dead, the entire city mourned for the champion, and Kurgess became a martyr.</p>
@@ -900,7 +851,7 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 </ul>
 </div></IonAccordion>
 <IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
-<p><strong>Sources</strong> <Link to="/source/pathfinder_5_sins_of_the_saviors">Pathfinder #5: Sins of the Saviors pg. 71</Link></p>
+<p><strong>Sources</strong> <Link to="/source/pathfinder_5_sins_of_the_saviors">Pathfinder #5: Sins of the Saviors pg. 71</Link>, <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 99</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_iii">Summon Monster III</Link></strong><ul>
@@ -917,29 +868,13 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 </ul>
 </li>
 </ul>
+<p>Druids and Rangers can use <Link to="/spell/summon_natures_ally">summon nature's ally</Link> spells to summon <em>fiendish</em> animals from the same level <em>summon monster</em> list.</p>
+</div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 99</Link></p>
+<Grid  cols={["C","D","W"]} rows={[["Baleful Polymorph","5","5","5"],["Nightmare","6","","6"]]} />
 </div></IonAccordion>
 </IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-lamashtu-unique-spell-rules">Unique Spell Rules</h3>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 99</Link></p>
-<h4 id="faith-lamashtu-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/nightmare">Nightmare</Link> can be prepared as a 6th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/baleful_polymorph">Baleful Polymorph</Link> can be prepared as a 5th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-lamashtu-druid">Druid</h4>
-<ul>
-<li><em>Baleful Polymorph</em> can be prepared as a 5th-level spell</li>
-</ul>
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 99</Link></p>
-<ul>
-<li>Druids and Rangers can use <Link to="/spell/summon_natures_ally">summon nature's ally</Link> spells to summon fiendish animals from the same level summon monster list.</li>
-</ul>
-</blockquote>
 <h2 id="faith-lamashtu-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 66</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 6</Link><br/>Lamashtu appears as a heavily pregnant human woman with the head of a three-eyed jackal, a raven's wings, a snake's tail, and a vulture's feet. Her distended belly is crisscrossed with ragged scars, and she wields twin blades - Chillheart (a blade made of sentient ice) and Redlust (a blade made of sentient fire). The length of these blades can vary from <Link to="/eq-weapon/kukri">kukri</Link> to <Link to="/eq-weapon/falchion">falchion</Link>; in art, she is often depicted with kukris, but in battle, she prefers to wield both as falchions with horrific skill.</p>
 <p>Lamashtu revels in destroying the most innocent, whether by defiling their flesh or tainting their minds. To her, a nursery is a banquet. Although she is a fertility goddess and mothers who pray to her are in fact more likely to survive childbirth, their offspring are inevitably tainted. She is called the Demon Mother, the Demon Queen, and the Mother of Monsters, though despite her titles, she is not the creator of the demon race, merely the first of their kind to achieve true godhood.</p>
@@ -1040,18 +975,11 @@ const _lissala = {hasJL:true,title: "Lissala", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-lissala-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_65_into_the_nightmare_rift">Pathfinder #65: Into the Nightmare Rift pg. 75</Link></p>
-<h4 id="faith-lissala-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/sepia_snake_sigil">Sepia Snake Sigil</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/explosive_runes">Explosive Runes</Link> can be prepared as a 3rd-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Explosive Runes","3","3"],["Sepia Snake Sigil","3","3"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-lissala-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_world_guide">Inner Sea World Guide pg. 235</Link><br/>Lissala was a goddess of runes, fate, and the reward of service, a being of harsh duty and obedience who rewarded her followers well. Her faith was strongest in the ancient empire of Thassilon, and shrines and temples to her can still be found hidden in remote Thassilonian ruins in Varisia and Belkzen. As Thassilon grew more decadent, so did Lissala's faithful - her cult was known for its flagellations, mortifications of the flesh, and extravagant "Feasts of Sigils" on high holidays.</p>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 174</Link><br/>Lissala is the goddess of harsh duty, fate, obedience, and runes, but her time on Golarion has long since passed. With the fall of the empires of Azlant and Thassilon, her worship all but vanished for thousands of years, and only recently has it been rekindled in the Inner Sea region.</p>
@@ -1261,25 +1189,11 @@ const _magdh = {hasJL:true,title: "Magdh", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-magdh-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_the_first_world">Legacy of the First World pg. 25</Link></p>
-<h4 id="faith-magdh-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/threefold_aspect">Threefold Aspect</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/threefold_face">Threefold Face</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/threefold_sight">Threefold Sight</Link> can be prepared as a 3rd-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-magdh-cleric">Cleric</h4>
-<ul>
-<li><Link to="/spell/moment_of_prescience">Moment of Prescience</Link> can be prepared as a 8th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","W"]} rows={[["Moment of Prescience","8",""],["Threefold Aspect","4","4"],["Threefold Face","3","3"],["Threefold Sight","3","3"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-magdh-description" data-hash-target>Description</h2>
 <p>If Pharasma is the goddess of fate, then Magdh is the patron of foreknowledge - and the complications that arise from it. While other Eldest focus on gathering or controlling secrets, time, or forbidden information, Magdh watches the endless tangled lines and interplay between rippling realities, following chains of events back to their origins and into strange culminations on distant planes. She is a seer among seers, the mother of paradox, and even the other Eldest sometimes beseech her for interpretations of her maddeningly opaque visions, for it's said that in her forest pools Magdh has glimpsed the ends of all things, including the Eldest themselves.</p>
 <p>Magdh, often known simply as the Three, takes the form of a robed humanoid woman with three faces set equidistantly around her head, the hair framing those faces by turns black, red, and blonde. These faces swivel to address the object of her attention at seemingly random intervals, sometimes mid-sentence, spinning her head in complete circles without apparent ill effect. Though not actually a collective consciousness like <Link to="/faith/shyka">Shyka</Link>, Madgh's faces appear to represent different aspects of her personality, though not always the same one; a supplicant who notices the red-haired face radiating maternal affection in one interaction might attempt to curry favor with it the next time, only to find it personifying rage or humor. When necessary, Magdh has even been known to split into three separate women in order to accomplish some task, yet the Eldest often seems reserved or less lucid for a time following such separations.</p>
@@ -1314,19 +1228,11 @@ const _magrim = {hasJL:true,title: "Magrim", jsx: <><div className="jumpList" id
 <li><Link to="/spell/invigorating_repose">Invigorating Repose</Link></li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-magrim-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 43</Link></p>
-<h4 id="faith-magrim-cleric-oracle-warpriest">Cleric, Oracle, Warpriest</h4>
-<ul>
-<li><Link to="/spell/arcane_mark">Arcane Mark</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/disrupt_undead">Disrupt Undead</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/symbol_of_mirroring">Symbol of Mirroring</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/brand_greater">Brand, Greater</Link> can be prepared as a 4th-level spell</li>
-<li><Link to="/spell/firebrand">Firebrand</Link> can be prepared as a 7th-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","O","W"]} rows={[["Arcane Mark","0","0","0"],["Brand, Greater","4","4","4"],["Disrupt Undead","0","0","0"],["Firebrand","7","7","7"],["Symbol of Mirroring","2","2","2"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-magrim-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 42</Link><br/>Known as the Taskmaster, Magrim oversees ensuring that dwarven souls have appropriate, fulfilling tasks in life and are prepared for the next step of their existence after death. When dwarves fall short of this state of readiness, Magrim seeks to reshape them through whatever means are necessary to allow them to fulfill their roles. In life, the purpose of these tasks is to build something great and feel satisfaction in having done so, while the labors Magrim provides in the afterlife are meant to give the souls of departed dwarves eternal purpose and contentment.</p>
 <p>Magrim is not a divinity who revels in complex plans or obscure destinies, instead preferring to act as straightforwardly as possible. As a lawgiver and overseer of the dead, Magrim believes in ensuring that all creatures have the tools needed to do all the things asked of them. While Torag created the dwarven race at his forge and sends them riddles and omens to help guide them, it was the more staid Magrim who taught the first dwarves how to properly commune with their gods.</p>
@@ -1365,21 +1271,11 @@ const _mahathallah = {hasJL:true,title: "Mahathallah", jsx: <><div className="ju
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-mahathallah-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_99_dance_of_the_damned">Pathfinder #99: Dance of the Damned pg. 74</Link></p>
-<h4 id="faith-mahathallah-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/ghost_sound">Ghost Sound</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/prestidigitation">Prestidigitation</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/disguise_self">Disguise Self</Link> can be prepared as a 1st-level spell</li>
-<li><Link to="/spell/minor_image">Minor Image</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/major_image">Major Image</Link> can be prepared as a 3rd-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Disguise Self","1","1"],["Ghost Sound","0","0"],["Major Image","3","3"],["Minor Image","2","2"],["Prestidigitation","0","0"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-mahathallah-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 68</Link><br/>Mahathallah knows she will die - she has seen it.</p>
 <p>As a powerful psychopomp in the courts of the Boneyard, she aided Pharasma in judging countless souls. Generations, entire millennia, and whole worlds of spirits passed through her court en route to their afterlives. Mortals called Mahathallah the Maiden of Mists, whose gaze pierced any veil and whose whisper parted any fog. She never sought praise, but she came to be worshiped nonetheless as one of the mysterious leaders of her kind: a psychopomp usher. Though her mistress, <Link to="/faith/pharasma">Pharasma</Link>, the Lady of Graves, never said as much, she was pleased. Mahathallah, however, could never entirely accept the prayers offered in her name. Her faithful claimed she knew every beginning, every act, and every end, but that wasn't true. Mahathallah knew of every mortal's demise and could predict the dooms of far greater beings - but to her own end she was utterly blind.</p>

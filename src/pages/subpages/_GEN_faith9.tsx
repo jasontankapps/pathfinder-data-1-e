@@ -5,6 +5,7 @@ import InnerLink from '../../components/InnerLink';
 import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
+import Grid from '../../components/Grid';
 import Obedience_urxehl from '../../components/obediences/urxehl';
 import Obedience_ushitora from '../../components/obediences/ushitora';
 import Obedience_uzumae from '../../components/obediences/uzumae';
@@ -670,21 +671,11 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-xhamen_dor-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_113_what_grows_within">Pathfinder #113: What Grows Within pg. 66</Link></p>
-<h4 id="faith-xhamen_dor-cleric-warpriest">Cleric, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/wall_of_thorns">Wall of Thorns</Link> can be prepared as a 6th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-xhamen_dor-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/insanity">Insanity</Link> can be prepared as a 7th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Insanity","7",""],["Wall of Thorns","6","6"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-xhamen_dor-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 72</Link><br/>The sentient infestation known as Xhamen-Dor, first cultivated in the sewers of the alien city of Carcosa, infected and transformed countless worlds before some ancient catastrophe or miscalculation nearly destroyed it. Reduced to a single blot of fungoid sentience trapped within a comet, the Great Old One eventually came to Golarion during Earthfall, accidentally plucked from the sky just as the Starstone was in the aboleths' assault upon the doomed nation of Azlant. Where Xhamen-Dor's comet came to rest is unknown, but its cult agrees that the fallen star that bears the Great Old One's core lies in the depths of a large but remote lake somewhere in the world.</p>
 <p>Since that date, Xhamen-Dor has slowly begun wakening, growing and sending filaments of its fungoid body throughout the world to rise up here and there to infest and spread. Those <Link to="/template/seeded">infected</Link> by the Inmost Blot first become sickly, then begin to simultaneously decay and transform, eventually becoming undead monsters animated by a combination of necromantic energy and the alien fungal masses that writhe in their cores. Cultists of Xhamen-Dor often take these parasitic creatures into themselves under the belief that they will live on as part of the creatures that emerge from their bodies, but just as often use unsuspecting sacrifices to serve as hosts.</p>
@@ -811,24 +802,11 @@ const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-yamasoth-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_135_runeplague">Pathfinder #135: Runeplague pg. 74</Link></p>
-<h4 id="faith-yamasoth-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/baleful_polymorph">Baleful Polymorph</Link> can be prepared as a 5th-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/polymorph">Polymorph</Link> can be prepared as a 5th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-yamasoth-cleric">Cleric</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/greater_polymorph">Greater Polymorph</Link> can be prepared as a 7th-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Baleful Polymorph","5","5"],["Polymorph","5","5"],["Polymorph, Greater","7",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-yamasoth-description" data-hash-target>Description</h2>
 <p>Yamasoth, the Polymorph Plague, is a strange beast indeed. His stony body evokes the image of a nightmarish octopus with too many tentacles, each partially connected by a leathery web. Each tentacle ends in a different method of inflicting pain, be it blade, claw, pincer, or serpent's head. Yamasoth's "face" (if it can be called such) consists of a single huge maw filled with teeth and stinging tongues. Several eyes surround this mouth, but one hidden deep in his throat remains closed except in combat, when the lord can open it to use a terrible <Link to="/umr/gaze">gaze</Link> weapon that transforms enemies into feral monsters. Yamasoth rules a vast kingdom in the cavern realm of Sekatar-Seraktis - a kingdom populated entirely by the hideous results of his strange and vile experiments into the secrets of flesh and the heresies of life.</p>
 </>};
@@ -927,44 +905,17 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 </ul>
 <p>&dagger; This creature is summoned with the <Link to="/template/celestial">celestial</Link> template if you are good, or with the <Link to="/template/fiendish">fiendish</Link> template if you are evil; you may choose either if you are neutral.</p>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-ydersius-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_42_sanctum_of_the_serpent_god">Pathfinder #42: Sanctum of the Serpent God pg. 71</Link></p>
-<h4 id="faith-ydersius-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/accelerate_poison">Accelerate Poison</Link> can be prepared as a 2nd-level spell</li>
-<li><Link to="/spell/beast_shape_i">Beast Shape I</Link> can be prepared as a 3rd-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-1" id="faith-ydersius-ref-S-1" data-hash-target to="faith-ydersius-S">1</InnerLink></sup></li>
-<li><Link to="/spell/beast_shape_ii">Beast Shape II</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-2" id="faith-ydersius-ref-S-2" data-hash-target to="faith-ydersius-S">1</InnerLink></sup></li>
-<li><Link to="/spell/beast_shape_iii">Beast Shape III</Link> can be prepared as a 5th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-S-3" id="faith-ydersius-ref-S-3" data-hash-target to="faith-ydersius-S">1</InnerLink></sup></li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/venomous_bolt">Venomous Bolt</Link> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-F-1" id="faith-ydersius-ref-F-1" data-hash-target to="faith-ydersius-F">2</InnerLink></sup></li>
-</ul>
-<blockquote>
-<h4 id="faith-ydersius-druid">Druid</h4>
-<ul>
-<li><em>Venomous Bolt</em> can be prepared as a 4th-level spell <sup><InnerLink showBacklink="backlink-faith-ydersius-ref-F-2" id="faith-ydersius-ref-F-2" data-hash-target to="faith-ydersius-F">2</InnerLink></sup></li>
-</ul>
-</blockquote>
+<Grid  cols={["C","D","W"]} rows={[["Accelerate Poison","2","","2"],["Beast Shape I",<>3&#42;</>,"",<>3&#42;</>],["Beast Shape II",<>4&#42;</>,"",<>4&#42;</>],["Beast Shape III",<>5&#42;</>,"",<>5&#42;</>],["Venomous Bolt",<>4&dagger;</>,<>4&dagger;</>,<>4&dagger;</>]]} notes={[<><b>&#42;</b> Can only be used to take the form of a snake or serpent.</>,<><b>&dagger;</b> The arrow or bolt appears to be a rigid viper that bites its target with poisoned fangs.</>]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-ydersius-description" data-hash-target>Description</h2>
 <p>Long ago, Ydersius took an active role in the affairs of his people. He was the embodiment of the might and power of the serpentfolk empire, a living god who walked among his worshipers and led them to great victories. He commanded serpentfolk armies, raised great cities, and bred with mortal serpentfolk females to produce semidivine offspring that led and ruled the far-flung outposts of the serpentfolk empire in his stead.</p>
 <p>But in the waning days of the Age of Legend, Ydersius was brought low by a mortal champion - the Azlanti heroine Savith led an army into the trackless jungles of Garund, and while her followers battled the serpentfolk armies in the subterranean city of Ilmurea, she faced Ydersius himself in his hallowed sanctum and defeated him. But though she was a paragon of Azlanti warrior spirit whose likes have never been seen since, Savith was still mortal, and no mortal may truly slay a god. Savith cleaved Ydersius's head from his body, but she was unable to kill him. To prevent Ydersius's legendary powers of regeneration from restoring him to full power, Savith banished the god's headless, thrashing body into the depths of the Darklands, and cast his decapitated, still-living head into a lake of fire. But even thus sundered, Ydersius had his final revenge on his vanquisher, for Savith soon succumbed to her wounds, poisoned by the snake-god's virulent threefold venom.</p>
 <p>Although he still lived, after a fashion, Ydersius's defeat spelled the end for the serpentfolk empire. Azlant eventually triumphed over its hated foes, forcing the serpentfolk to abandon their cities on the surface and driving them into their deepest holds in the Darklands. Ydersius's semidivine children were driven mad by their father's defeat or slaughtered by the armies of Azlant. The once-mighty masters of Golarion had become little more than tales to scare wayward children by the time Earthfall ended Azlant as well. Yet the serpentfolk survived, and vowed to someday restore the Headless King.</p>
 <p>Since that time, Ydersius's headless body has mindlessly wandered the endless caverns and tunnels of the Darklands, while his severed head has lain trapped in an uneasy slumber beneath the solidified lake of lava where it was entombed. Now reduced to just a skull, Ydersius continues to send out visions and thoughts to his mortal worshipers, whispering sibilantly in their dreams to rejoin his separated head and body, and in so doing to restore the shattered serpentfolk empire to its former world-spanning glory.</p>
 <p>Ydersius's avatar is a giant, scaled, powerfully muscled humanoid with a snake's head and an impossibly long tail thrashing behind him. His scales are as hard as adamantine and his fangs are like iron, dripping poisonous venom that burns like acid wherever it lands. His regenerative powers can repair almost any damage to his body, and he is known for the threefold venom of his fangs, his toxic blood, and the miasma of noxious poison that he constantly exudes. In statues, Ydersius often stands upon a pedestal formed from the coils of his mighty tail. He is frequently shown wearing a crown or an elaborate headdress of bone and feathers, though his clothing is simple - usually little more than a loincloth. Occasionally, Ydersius is portrayed as a giant monstrous snake with crushing coils and venomous fangs.</p>
-<section data-footnotes>
-<h3 id="faith-ydersius-label">Footnotes</h3>
-<ol>
-<li id="faith-ydersius-S">
-<p>Can only be used to take the form of a snake or serpent. <InnerLink id="backlink-faith-ydersius-ref-S-1" data-hash-target to="faith-ydersius-ref-S-1" aria-label="Back to reference S-1">↩</InnerLink> <InnerLink id="backlink-faith-ydersius-ref-S-2" data-hash-target to="faith-ydersius-ref-S-2" aria-label="Back to reference S-2">↩<sup>2</sup></InnerLink> <InnerLink id="backlink-faith-ydersius-ref-S-3" data-hash-target to="faith-ydersius-ref-S-3" aria-label="Back to reference S-3">↩<sup>3</sup></InnerLink></p>
-</li>
-<li id="faith-ydersius-F">
-<p>The arrow or bolt appears to be a rigid viper that bites its target with poisoned fangs. <InnerLink id="backlink-faith-ydersius-ref-F-1" data-hash-target to="faith-ydersius-ref-F-1" aria-label="Back to reference F-1">↩</InnerLink> <InnerLink id="backlink-faith-ydersius-ref-F-2" data-hash-target to="faith-ydersius-ref-F-2" aria-label="Back to reference F-2">↩<sup>2</sup></InnerLink></p>
-</li>
-</ol>
-</section>
 </>};
 const _yhidothrus = {hasJL:true,title: "Yhidothrus", jsx: <><div className="jumpList" id="faith-yhidothrus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-yhidothrus-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-yhidothrus-associated-with-yhidothrus">Associated with Yhidothrus</InnerLink></li><li><InnerLink toTop to="faith-yhidothrus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Yhidothrus</div><div className="sub">The Ravager Worm</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
@@ -1474,15 +1425,11 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-zon_kuthon-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 171</Link></p>
-<h4 id="faith-zon_kuthon-cleric-inquisitor-warpriest">Cleric, Inquisitor, Warpriest</h4>
-</blockquote>
-<ul>
-<li><Link to="/spell/symbol_of_pain">Symbol of Pain</Link> can be prepared as a 4th-level spell</li>
-</ul>
+<Grid  cols={["C","I","W"]} rows={[["Symbol of Pain","4","4","4"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-zon_kuthon-description" data-hash-target>Description</h2>
 <p>Zon-Kuthon is a twisted, cruel, jealous god who defiles flesh to bring pain and misery. He represents ever-present pain, emotional darkness, consuming envy, and debilitating loss. Unrepentantly evil, he finds only brief joy in the pain he causes others. His very existence is a corruption and parasite upon the world. His alien mind constantly seeks new ways to oppress, humiliate, demoralize, and destroy others. While his true goals are incomprehensible, his stated desire is to flay every living thing until the entire world is an intertwined mass of bleeding flesh writhing in pain-wracked ecstasy. He whips the minds of serial killers, guides the hands of torturers, and plays the nerves of the suffering like a master bard.</p>
 <p>Zon-Kuthon offers no great wisdoms, no promises of universal truth, no guarantee of rewards in the afterlife. His strange mind sees little difference between this life and the next, and he tortures living flesh and dead souls alike with hideous pleasure and delicious pain. It's possible that this bleak nihilism may be part of some more elaborate master plan incomprehensible to even his greatest priests, but so far the method and message is that existence itself is pain. His faith is lawful, following the natural hierarchy of the strong preying upon the weak, whether for food, entertainment, sex, or proof of dominance.</p>
@@ -1576,24 +1523,11 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-zursvaater-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_95_anvil_of_fire">Pathfinder #95: Anvil of Fire pg. 66</Link></p>
-<h4 id="faith-zursvaater-cleric">Cleric</h4>
-<ul>
-<li><Link to="/spell/burning_gaze">Burning Gaze</Link> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/wall_of_lava">Wall of Lava</Link> can be prepared as a 8th-level spell</li>
-</ul>
-<blockquote>
-<h4 id="faith-zursvaater-inquisitor-warpriest">Inquisitor, Warpriest</h4>
-<ul>
-<li><em>Burning Gaze</em> can be prepared as a 2nd-level spell</li>
-</ul>
-</blockquote>
+<Grid  cols={["C","I","W"]} rows={[["Burning Gaze","2","2","2"],["Wall of Lava","8","",""]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-zursvaater-description" data-hash-target>Description</h2>
 <p>This secretive deity shuns contact with most other divine beings, focusing his attention on events in the mortal world. He constantly urges his followers to war on other races, taking slaves and resources so they can improve their own equipment and conduct more effective raids. He discourages fighting between <Link to="/monster/fire_giant">fire giant</Link> clans and has been known to relocate entire settlements to prevent such conflicts. Several fire giant "kings" are <Link to="/template/half_fiend">half-fiends</Link>, usually born of fire giant queens (and apparently the male giants do not object to this cuckolding). Sculptures of Zursvaater depict a mighty, armored fire giant with a closed-faced helm, sometimes holding a heavy chain in one hand.</p>
 </>};
@@ -1659,20 +1593,11 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<blockquote>
-<h3 id="faith-zyphus-unique-spell-rules">Unique Spell Rules</h3>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 92</Link></p>
-<h4 id="faith-zyphus-cleric-warpriest">Cleric, Warpriest</h4>
-<ul>
-<li><Link to="/spell/daze">Daze</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/mage_hand">Mage Hand</Link> can be prepared as a 0-level spell</li>
-<li><Link to="/spell/bungle">Bungle</Link> can be prepared as a 1st-level spell</li>
-</ul>
-</blockquote>
-<ul>
-<li><Link to="/spell/spectral_hand">Spectral Hand</Link> can be prepared as a 2nd-level spell</li>
-</ul>
+<Grid  cols={["C","W"]} rows={[["Bungle","1","1"],["Daze","0","0"],["Mage Hand","0","0"],["Spectral Hand","2","2"]]} />
+</div></IonAccordion>
+</IonAccordionGroup></div>
 <h2 id="faith-zyphus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 90</Link><br/>Unlike <Link to="/faith/pharasma">Pharasma</Link>, who has careful, fated plans for each mortal soul, Zyphus represents chance and the unexpected aspects of mortality. It's said that every accidental death adds to his strength, and that he may someday grow powerful enough to usurp Pharasma's place. Others preach that every soul he claims allows him a brief respite from his rage as he savors its former mortality, and that these shallow sips of life motivate him to keep reaching for more.</p>
 <p>Also known as the Grim Harvestman, Zyphus both loves and hates his worshipers, known as Zyphens. On the one hand, they constantly remind him of his divine nature, feeding his ego and furthering his goals in the mortal world. But the petty deity envies his followers' mortal lives, and resents them for having what he no longer has. Communication with his followers is brief, terse, and often full of bile, encouraging ruthless actions; any apparent kindness in him is merely a lull as he seethes with quiet anger before the next outburst. Some among his faithful believe that once he usurps Pharasma's place, he will allow all souls to wander the planes unsorted and reincarnate himself as a mortal with no memories of his prior existence.</p>
