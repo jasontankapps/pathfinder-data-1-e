@@ -67,7 +67,7 @@
 	"jaguars_pounce": {
 		"name": "Jaguar's Pounce",
 		"compilationSources": [ [ "Heroes of Golarion", 4 ] ],
-		"category": "Studied Target Talents",
+		"category": "Other Sneak Attack Talents",
 		"level": 1,
 		"description": [
 			"::ab{title=\"&L&Jaguar's Pounce (Ex)&FN&\" icon=melee immediate=\"When a slayer with this talent deals sneak attack damage, he can attempt a ‹rule/disarm› or ‹rule/trip› combat maneuver as if the target were ‹rule/flat-footed› (losing its Dexterity bonus to CMD). This combat maneuver does not provoke attacks of opportunity.\" prereq=\"‹slayertalent/Jaguar's grace›\"}"
@@ -76,7 +76,7 @@
 	"jaguars_protection": {
 		"name": "Jaguar's Protection",
 		"compilationSources": [ [ "Heroes of Golarion", 4 ] ],
-		"category": "Studied Target Talents",
+		"category": "Other Sneak Attack Talents",
 		"level": 2,
 		"description": [
 			"::ab{title=\"&L&Jaguar's Protection (Ex)&FN&\" icon=protect ability=\"When a slayer with this talent deals sneak attack damage, he draws the target's attention away from his allies. The affected enemy takes a -2 penalty on attack rolls made against anyone other than the slayer for 1 minute.\" prereq=\"‹slayertalent/Jaguar's pounce›\"}"
@@ -233,7 +233,7 @@
 		"compilationSources": [ [ "Advanced Class Guide", 53 ] ],
 		"category": "Other Talents",
 		"description": [
-			"::ab{title=\"&L&Rogue Talent&FN&\" icon=power ability=\"A slayer can select one of the following ‹ability/rogue talents› in place of a slayer talent: ‹talent/bleeding attack›&#42&, ‹talent/camouflage›, ‹talent/cloying shades›, ‹talent/combat trick›, ‹talent/demand attention›, ‹talent/emboldening strike›, ‹talent/extinguishing strike›, ‹talent/fast stealth›, ‹talent/feint from shadows›, ‹talent/finesse rogue›, ‹talent/firearm training›, ‹talent/focusing attack›, ‹talent/gloom magic›, ‹talent/greater gloom magic›, ‹talent/grit›, ‹talent/hard to fool›, ‹talent/lasting poison›, ‹talent/mien of despair›, ‹talent/obscuring blow›, ‹talent/poison use›, ‹talent/powerful sneak›, ‹talent/rogue crawl›, ‹talent/shadow duplicate›, ‹talent/shadow's chill›, ‹talent/slow reactions›&#42&, ‹talent/snap shot›, ‹talent/sniper's eye›, ‹talent/surprise attack›, ‹talent/swift poison›, ‹talent/terrain mastery›, ‹talent/trap spotter›, ‹talent/umbral gear›, ‹talent/underhanded trick›, ‹talent/unwitting ally›, or ‹talent/weapon training›.~~~Any talent effects based on rogue level use the slayer's class level. If the rogue talent has a prerequisite, the slayer must meet the prerequisite before taking that rogue talent.~~~If the talent is marked with an asterisk (&#42&), the talent is considered a Primary Sneak Attack Talent (only one Primary Sneak Attack Talent can be applied to an individual attack, and the decision must be made before the attack roll is made).\" special=\"This talent can be selected multiple times; each time, it grants the slayer a new rogue talent.\"}"
+			"::ab{title=\"&L&Rogue Talent&FN&\" icon=power ability=\"A slayer can select one of the following ‹ability/rogue talents› in place of a slayer talent: ‹talent/bleeding attack›&#42&, ‹talent/camouflage›, ‹talent/cloying shades›, ‹talent/combat trick›, ‹talent/demand attention›, ‹talent/emboldening strike›&#42&, ‹talent/extinguishing strike›&#42&, ‹talent/fast stealth›, ‹talent/feint from shadows›, ‹talent/finesse rogue›, ‹talent/firearm training›, ‹talent/focusing attack›&#42&, ‹talent/gloom magic›&dagger&, ‹talent/greater gloom magic›&dagger&, ‹talent/grit›, ‹talent/hard to fool›, ‹talent/lasting poison›, ‹talent/mien of despair›, ‹talent/obscuring blow›&#42&, ‹talent/poison use›, ‹talent/powerful sneak›&#42&, ‹talent/rogue crawl›, ‹talent/shadow duplicate›, ‹talent/shadow's chill›&#42&, ‹talent/slow reactions›&#42&, ‹talent/snap shot›, ‹talent/sniper's eye›, ‹talent/surprise attack›, ‹talent/swift poison›, ‹talent/terrain mastery›, ‹talent/trap spotter›, ‹talent/umbral gear›, ‹talent/underhanded trick›, ‹talent/unwitting ally›, or ‹talent/weapon training›.~~~Any talent effects based on rogue level use the slayer's class level. If the rogue talent has a prerequisite, the slayer must meet the prerequisite before taking that rogue talent.~~~If the talent is marked with an asterisk (&#42&), the talent is considered a Primary Sneak Attack Talent (only one Primary Sneak Attack Talent can be applied to an individual attack, and the decision must be made before the attack roll is made).~~~&dagger& *Gloom magic* and *greater gloom magic* both have ‹talent/minor magic› rogue talent as a prerequisite, which is not normally available to slayers.\" special=\"This talent can be selected multiple times; each time, it grants the slayer a new rogue talent.\"}"
 		]
 	},
 	"scrying_familiarity": {
@@ -338,9 +338,11 @@
 			"",
 			"A slayer can select one of the following rogue *advanced talents* or ninja *master tricks* in place of a slayer advanced talent.",
 			"",
-			"@HL[Advanced rogue talents:] ‹talent/aligned disguise›, ‹talent/blinding strike›, ‹talent/dance of disorienting shadows›, ‹talent/deadly sneak›, ‹talent/feat›, ‹talent/hunter's surprise›, ‹talent/improved shadow's chill›, ‹talent/knock-out blow›, ‹talent/master of disguise›, ‹talent/opportunist›, ‹talent/reflexive shadow shield›, ‹talent/see in darkness›, ‹talent/stealthy sniper›.",
+			"@HL[Advanced rogue talents:] ‹talent/aligned disguise›, ‹talent/blinding strike›, ‹talent/dance of disorienting shadows›, ‹talent/deadly sneak›&#42;, ‹talent/feat›, ‹talent/hunter's surprise›, ‹talent/improved shadow's chill›&#42;, ‹talent/knock-out blow›, ‹talent/master of disguise›, ‹talent/opportunist›, ‹talent/reflexive shadow shield›, ‹talent/see in darkness›, ‹talent/stealthy sniper›.",
 			"",
 			"@HL[Master Tricks:] ‹ninjatrick/evasion›, ‹ninjatrick/feat›.",
+			"",
+			"If the talent is marked with an asterisk (&#42;), the talent is considered a Primary Sneak Attack Talent (only one Primary Sneak Attack Talent can be applied to an individual attack, and the decision must be made before the attack roll is made).",
 			"",
 			":::"
 		],

@@ -386,7 +386,7 @@ const _prince_in_chains_the = {title: "The Prince in Chains", jsx: <><p><em>Anim
 <p><strong>Unnerving Gaze (Ex)</strong> A creature that fails its save against the herald's unnerving gaze is staggered for 1 round.</p>
 <p><strong>Vicious Critical (Ex)</strong> If the herald confirms a critical hit, the attack also deals 2 points of Constitution damage.</p>
 <Header sub>Description</Header>
-<p><Link to="/faith/zon_kuthon">Zon-Kuthon</Link> has stripped the flesh from this spirit-wolf and replaced it with haphazard layers of metal, leather, and necrotic tissue to create a terrifying herald. The Prince in Chains stands i8 feet tall and weighs nearly 3 tons.</p>
+<p><Link to="/faith/zon_kuthon">Zon-Kuthon</Link> has stripped the flesh from this spirit-wolf and replaced it with haphazard layers of metal, leather, and necrotic tissue to create a terrifying herald. The Prince in Chains stands 18 feet tall and weighs nearly 3 tons.</p>
 </>};
 const _psychopomp_usher_barzahk = {title: "Barzahk (Psychopomp Usher)", jsx: <><p><em>Feathered arms emerge from the shoulders of this hunched raven, clutching a key of bone.</em></p>
 <Header full><span>Barzahk</span><span>CR 28</span></Header>
