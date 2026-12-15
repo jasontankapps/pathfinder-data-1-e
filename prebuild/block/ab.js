@@ -1,7 +1,7 @@
 import ordinal from "../ordinal.js";
 import writtenNumber from "written-number";
 import romans from "romans";
-import checkForEncodedLink, { convertTextToLink } from "../tests/checkForEncodedLink.js";
+import { convertTextToLink } from "../tests/checkForEncodedLink.js";
 import noteTags from "../noteTags.js";
 import isALink from "../get-all-links.js";
 

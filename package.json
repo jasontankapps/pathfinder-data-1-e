@@ -46,8 +46,6 @@
     "react-window": "^1.8.10",
     "redux-persist": "^6.0.0",
     "rehype-raw": "^7.0.0",
-    "remark-directive": "^4.0.0",
-    "romans": "^3.1.0",
     "uuid": "^11.1.0",
     "wouter": "^3.3.5"
   },
@@ -92,6 +90,7 @@
     "marked-gfm-heading-id": "^4.1.2",
     "object-sizeof": "^2.6.5",
     "remove-markdown": "^0.5.0",
+    "romans": "^3.1.0",
     "terser": "^5.4.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.46.1",
