@@ -53,7 +53,7 @@ const _urxehl = {hasJL:true,title: "Urxehl", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Urxehl" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Fire,Weather" s="Ash,Catastrophe,Demon (Chaos),Demon (Evil),Storms" w="Greatclub" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Evil,Fire,Weather" s="Ash,Catastrophe,Demon (Chaos),Demon (Evil),Storms" w="Greatclub" />
 <FaithInfo pan="demon" aoc="Natural disasters, storms, trolls" symbol="Storm cloud with lightning" animal="Bear" color="Brown, greed" />
 <h2 id="faith-urxehl-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_urxehl deity="Urxehl" />
@@ -87,7 +87,7 @@ const _ushitora = {hasJL:true,title: "Ushitora", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Floater format="faithhead" w="Ushitora" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Destruction,Earth,Evil" s="Catastrophe,Entropy,Metal,Rage" w="Tetsubo" />
+<Tabular format="faithdata" a="CE" g="Female" d="Chaos,Destruction,Earth,Evil" s="Catastrophe,Entropy,Metal,Rage" w="Tetsubo" />
 <FaithInfo pan="oni" aoc="Earthquakes, Keys, Sabotage" />
 <h2 id="faith-ushitora-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ushitora deity="Ushitora" />
@@ -98,7 +98,7 @@ const _uskyeria = {hasJL:true,title: "Uskyeria", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Uskyeria" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NG" g="Unknown" d="Animal,Good,Repose,Strength" s="Agathion,Feather,Ferocity,Fur" w="Scimitar" />
+<Tabular format="faithdata" a="NG" g="Female" d="Animal,Good,Repose,Strength" s="Agathion,Feather,Ferocity,Fur" w="Scimitar" />
 <FaithInfo pan="empyreal" aoc="Hunting, prudence, slumber" symbol="Crossed scimitars" animal="Bear" color="Brown, red" />
 <h2 id="faith-uskyeria-associated-with-uskyeria" data-hash-target>Associated with Uskyeria</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
@@ -120,7 +120,7 @@ const _uzumae = {hasJL:true,title: "Uzumae", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Floater format="faithhead" w="Uzumae" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Death,Evil,Law,Water" s="Fear,Ice,Murder,Undead" w="Urumi" />
+<Tabular format="faithdata" a="LE" g="Male" d="Death,Evil,Law,Water" s="Fear,Ice,Murder,Undead" w="Urumi" />
 <FaithInfo pan="oni" aoc="Blizzards, frozen ghosts, starvation" />
 <h2 id="faith-uzumae-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_uzumae deity="Uzumae" />
@@ -131,7 +131,7 @@ const _valani = {hasJL:true,title: "Valani", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Valani" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CG" g="Unknown" d="Chaos,Earth,Good,Weather" s="Azata (Chaos),Azata (Good),Growth,Seasons,Storms" w="Club" />
+<Tabular format="faithdata" a="CG" g="Male" d="Chaos,Earth,Good,Weather" s="Azata (Chaos),Azata (Good),Growth,Seasons,Storms" w="Club" />
 <FaithInfo pan="empyreal" aoc="Change, growth, primal forces" symbol="Volcano with gold lava" animal="Dinosaur" color="Brown, gold" />
 <h2 id="faith-valani-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_valani deity="Valani" />
@@ -156,7 +156,7 @@ const _vale = {hasJL:true,title: "Vale", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 18</Link></p>
 <Floater format="faithhead" w="Vale" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="N" g="Unknown" d="Community,Knowledge,Nobility,Repose" w="Heavy flail" />
+<Tabular format="faithdata" a="N" g="None" d="Community,Knowledge,Nobility,Repose" w="Heavy flail" />
 <FaithInfo pan="psychopomp" aoc="Consequence, superstition, and tradition" symbol="Three circles bisected by a horizontal line" />
 <h2 id="faith-vale-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vale deity="Vale" />
@@ -178,7 +178,7 @@ const _valmallos = {hasJL:true,title: "Valmallos", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 19</Link></p>
 <Floater format="faithhead" w="Valmallos" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LN" g="Unknown" d="Law,Magic,Rune,Water" w="Kukri" />
+<Tabular format="faithdata" a="LN" g="Male" d="Law,Magic,Rune,Water" w="Kukri" />
 <FaithInfo pan="inevitable" aoc="Ceremonies, magic, and preparation" symbol="Scroll twisting upon itself" />
 <h2 id="faith-valmallos-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_valmallos deity="Valmallos" />
@@ -200,7 +200,7 @@ const _vapula = {hasJL:true,title: "Vapula", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Vapula" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Knowledge,Law,Liberation" s="Devil (Evil),Devil (Law),Language,Memory,Thought" w="Quarterstaff" />
+<Tabular format="faithdata" a="LE" g="Male" d="Evil,Knowledge,Law,Liberation" s="Devil (Evil),Devil (Law),Language,Memory,Thought" w="Quarterstaff" />
 <FaithInfo pan="dukes" aoc="Discovery, hubris, scholarship" symbol="Rearing griffon" animal="Lion" color="White, yellow" />
 <h2 id="faith-vapula-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vapula deity="Vapula" />
@@ -217,7 +217,7 @@ const _varg = {hasJL:true,title: "Varg", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Varg" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Earth,Evil,War" s="Demon (Chaos),Demon (Evil),Fear,Metal,Tactics" w="Greataxe" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Earth,Evil,War" s="Demon (Chaos),Demon (Evil),Fear,Metal,Tactics" w="Greataxe" />
 <FaithInfo pan="orc" aoc="Iron, siege engines, war" symbol="Crumbling, smoking tower" animal="Woolly rhinoceros" color="Green, iron gray" />
 <h2 id="faith-varg-associated-with-varg" data-hash-target>Associated with Varg</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
@@ -239,7 +239,7 @@ const _vavaalrav = {hasJL:true,title: "Vavaalrav", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 20</Link></p>
 <Floater format="faithhead" w="Vavaalrav" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="N" g="Unknown" d="Darkness,Earth,Protection,Repose" w="Shortbow" />
+<Tabular format="faithdata" a="N" g="Male" d="Darkness,Earth,Protection,Repose" w="Shortbow" />
 <FaithInfo pan="psychopomp" aoc="Gargoyles, holy ground, and rest" symbol="Vertical line with a shorter horizontal crossbar near the top, and a circle around the overlap" />
 <h2 id="faith-vavaalrav-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vavaalrav deity="Vavaalrav" />
@@ -261,7 +261,7 @@ const _velgaas = {hasJL:true,title: "Velgaas", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Velgaas" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Charm,Evil,Knowledge,Void" s="Corruption,Fear,Memory,Sahkil,Thought" w="Spiked chain" />
+<Tabular format="faithdata" a="CE" g="Male" d="Charm,Evil,Knowledge,Void" s="Corruption,Fear,Memory,Sahkil,Thought" w="Spiked chain" />
 <FaithInfo pan="sahkil" aoc="Emotional manipulation, emptiness, ignorance" />
 <h2 id="faith-velgaas-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_velgaas deity="Velgaas" />
@@ -272,7 +272,7 @@ const _venkelvore = {hasJL:true,title: "Venkelvore", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Venkelvore" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Death,Destruction,Earth,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Spear" />
+<Tabular format="faithdata" a="NE" g="Female" d="Death,Destruction,Earth,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Spear" />
 <FaithInfo pan="goblin" aoc="Famine, graves, torture" symbol="Half-eaten piece of food" animal="Crow" color="Gray, green" />
 <h2 id="faith-venkelvore-associated-with-venkelvore" data-hash-target>Associated with Venkelvore</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
@@ -297,7 +297,7 @@ const _verex = {hasJL:true,title: "Verex", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Verex" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Charm,Evil,Trickery" s="Deception,Lust,Thievery" w="Battleaxe" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Charm,Evil,Trickery" s="Deception,Lust,Thievery" w="Battleaxe" />
 <FaithInfo pan="orc" aoc="Lust, pillage, plunder" symbol="Rat with gold coin" animal="Dire rat" color="Gold, green" />
 <h2 id="faith-verex-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/belkzen_hold_of_the_orc_hordes">Belkzen, Hold of the Orc Hordes pg. 31</Link><br/>In other cultures, the gods of avarice might lurk in shadows, and their worshipers would do the same, practicing their faith in secret, but not among orcs, for whom greed and lust are practically virtues. Verex is a brazen thief who encourages orcs to take whatever or whomever they desire. He is the patron of plunderers and usurpers who take by force. Yet duplicity and stealth are not beneath Verex, so he is also the god of grifters and thieves. Orcs praise the Despoiler when their raids yield valuable treasures, but they may curse his name when they become the victims of theft or simply misplace an item.</p>
@@ -307,7 +307,7 @@ const _vermilion_mother = {hasJL:true,title: "Vermilion Mother", jsx: <><div cla
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Vermilion Mother~Vermilion%20Mother" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Charm,Evil,Plant,Weather" s="Decay,Fear,Growth,Lust,Sahkil" w="Scythe" />
+<Tabular format="faithdata" a="CE" g="Female" d="Charm,Evil,Plant,Weather" s="Decay,Fear,Growth,Lust,Sahkil" w="Scythe" />
 <FaithInfo pan="sahkil" aoc="Fecundity, overgrown places, psychoactive plants" />
 <h2 id="faith-vermilion_mother-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vermilion_mother deity="Vermilion Mother" />
@@ -318,7 +318,7 @@ const _vevelor = {hasJL:true,title: "Vevelor", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 120</Link></p>
 <Floater format="faithhead" w="Vevelor" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Destruction,Evil,Law,Liberation" s="Freedom,Revolution,Slavery,Torture" w="Whip" />
+<Tabular format="faithdata" a="LE" g="Male" d="Destruction,Evil,Law,Liberation" s="Freedom,Revolution,Slavery,Torture" w="Whip" />
 <FaithInfo pan="kyton" aoc="Illusion of freedom, potential, transcendence" />
 <h2 id="faith-vevelor-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vevelor deity="Vevelor" />
@@ -329,7 +329,7 @@ const _vibhishah = {hasJL:true,title: "Vibhishah", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 130</Link></p>
 <Floater format="faithhead" w="Vibhishah" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
+<Tabular format="faithdata" a="LE" g="Male" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
 <h2 id="faith-vibhishah-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vibhishah deity="Vibhishah" />
@@ -340,7 +340,7 @@ const _vildeis = {hasJL:true,title: "Vildeis", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Vildeis" m="Vildeis" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LG" g="Unknown" d="Destruction,Good,Healing,Law" s="Archon (Good),Archon (Law),Martyr,Rage,Resurrection" w="Dagger" />
+<Tabular format="faithdata" a="LG" g="Female" d="Destruction,Good,Healing,Law" s="Archon (Good),Archon (Law),Martyr,Rage,Resurrection" w="Dagger" />
 <FaithInfo pan="empyreal" aoc="Devotion, sacrifice, scars" symbol="Scarred gold breastplate" animal="Eagle" color="Red, white" />
 <h2 id="faith-vildeis-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vildeis deity="Vildeis" />
@@ -387,7 +387,7 @@ const _vois = {hasJL:true,title: "Vois", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Vois" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Scalykind,Weather" s="Devil (Evil),Devil (Law),Seasons,Storms,Venom" w="Greatclub" />
+<Tabular format="faithdata" a="LE" g="Male" d="Evil,Law,Scalykind,Weather" s="Devil (Evil),Devil (Law),Seasons,Storms,Venom" w="Greatclub" />
 <FaithInfo pan="dukes" aoc="Pollution, swamps, toads" symbol="Smoking swamp pool" animal="Toad" color="Brown, green" />
 <h2 id="faith-vois-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vois deity="Vois" />
@@ -404,7 +404,7 @@ const _vonymos = {hasJL:true,title: "Vonymos", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 20</Link></p>
 <Floater format="faithhead" w="Vonymos" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="N" g="Unknown" d="Fire,Glory,Repose,Weather" w="Scythe" />
+<Tabular format="faithdata" a="N" g="None" d="Fire,Glory,Repose,Weather" w="Scythe" />
 <FaithInfo pan="psychopomp" aoc="Catastrophes, last stands, and suicides" symbol="Hollow circle with three trailing lines curling clockwise from it" />
 <h2 id="faith-vonymos-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vonymos deity="Vonymos" />
@@ -426,7 +426,7 @@ const _vorasha = {hasJL:true,title: "Vorasha", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Vorasha" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Evil,Magic,Scalykind,Water" s="Daemon,Decay,Fear,Venom" w="Spiked chain" />
+<Tabular format="faithdata" a="NE" g="Female" d="Evil,Magic,Scalykind,Water" s="Daemon,Decay,Fear,Venom" w="Spiked chain" />
 <FaithInfo pan="daemon" aoc="Incurable afflictions, poison, toxicity" symbol="Ouroboros and jackal head" animal="Viper" color="Green, yellow" />
 <h2 id="faith-vorasha-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vorasha deity="Vorasha" />
@@ -437,7 +437,7 @@ const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/pathfinder_80_empty_graves">Pathfinder #80: Empty Graves pg. 75</Link></p>
 <Floater format="faithhead" w="Wadjet" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LG" g="Unknown" d="Good,Law,Protection,Travel,Water" s="Archon (Good),Archon (Law),Defense,Exploration,Purity,Rivers,Trade" w="Light mace" />
+<Tabular format="faithdata" a="LG" g="Female" d="Good,Law,Protection,Travel,Water" s="Archon (Good),Archon (Law),Defense,Exploration,Purity,Rivers,Trade" w="Light mace" />
 <FaithInfo pan="osirion" aoc="Good serpents, the River Sphinx, wisdom" symbol="Uraeus" animal="Uraeus" />
 <h2 id="faith-wadjet-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Paladins of Wadjet are stoic yet gentle defenders of the people, devoted especially to those living near rivers and other bodies of water. They are relentless in their crusade against <Link to="/faith/apep">Apep</Link>, the evil god of snakes and darkness. Their tenets include the following affirmations.</p>
@@ -581,7 +581,7 @@ const _winlas = {hasJL:true,title: "Winlas", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Winlas" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LG" g="Unknown" d="Good,Knowledge,Law,Protection" s="Archon (Good),Archon (Law),Defense,Legislation (Law),Loyalty,Purity" w="Heavy mace" />
+<Tabular format="faithdata" a="LG" g="Male" d="Good,Knowledge,Law,Protection" s="Archon (Good),Archon (Law),Defense,Legislation (Law),Loyalty,Purity" w="Heavy mace" />
 <FaithInfo pan="empyreal" aoc="Ceremonies, religiousness, service" symbol="Censer and mace" animal="Egret" color="Green, silver" />
 <h2 id="faith-winlas-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_winlas deity="Winlas" />
@@ -624,7 +624,7 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_113_what_grows_within">Pathfinder #113: What Grows Within pg. 65</Link></p>
 <Floater format="faithhead" w="Xhamen-Dor" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Death,Evil,Plant,Trickery" s="Decay,Deception,Murder,Undead" w="Spear" />
+<Tabular format="faithdata" a="NE" g="None" d="Death,Evil,Plant,Trickery" s="Decay,Deception,Murder,Undead" w="Spear" />
 <FaithInfo pan="old" aoc="Decay, parasites, transformation" symbol="Sphere of tendrils" animal="None" color="Black, dark green" />
 <h2 id="faith-xhamen_dor-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xhamen_dor deity="Xhamen-Dor" />
@@ -687,7 +687,7 @@ const _xhasnaphar = {hasJL:true,title: "Xhasnaphar", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Xhasnaphar" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Liberation,Protection" s="Devil (Evil),Devil (Law),Fear,Freedom,Revolution" w="Hand crossbow" />
+<Tabular format="faithdata" a="LE" g="Male" d="Evil,Law,Liberation,Protection" s="Devil (Evil),Devil (Law),Fear,Freedom,Revolution" w="Hand crossbow" />
 <FaithInfo pan="dukes" aoc="Masks, ugliness, volition" symbol="Hideous leather mask" animal="Sloth" color="Brown, red" />
 <h2 id="faith-xhasnaphar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xhasnaphar deity="Xhasnaphar" />
@@ -704,7 +704,7 @@ const _xiquiripat = {hasJL:true,title: "Xiquiripat", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Xiquiripat" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Air,Destruction,Evil,War" s="Blood,Fear,Rage,Sahkil,Wind" w="Terbutje" />
+<Tabular format="faithdata" a="CE" g="None" d="Air,Destruction,Evil,War" s="Blood,Fear,Rage,Sahkil,Wind" w="Terbutje" />
 <FaithInfo pan="sahkil" aoc="Evisceration, fatal falls, genocide" />
 <h2 id="faith-xiquiripat-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xiquiripat deity="Xiquiripat" />
@@ -715,7 +715,7 @@ const _xoveron = {hasJL:true,title: "Xoveron", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Xoveron" m="Xoveron" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Earth,Evil,Strength" s="Caves,Demon (Chaos),Demon (Evil),Entropy,Ferocity,Petrification›&#42;" w="Ranseur" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Earth,Evil,Strength" s="Caves,Demon (Chaos),Demon (Evil),Entropy,Ferocity,Petrification›&#42;" w="Ranseur" />
 <FaithInfo pan="demon" aoc="Gargoyles, gluttony, ruins" symbol="5-horned gargoyle skull" animal="Boar" color="Black, brown" />
 <h2 id="faith-xoveron-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xoveron deity="Xoveron" />
@@ -749,7 +749,7 @@ const _xsistaid = {hasJL:true,title: "Xsistaid", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Xsistaid" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Charm,Destruction,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Dart" />
+<Tabular format="faithdata" a="NE" g="None" d="Animal,Charm,Destruction,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Dart" />
 <FaithInfo pan="daemon" aoc="Maggots, myiasis, parasites" symbol="Mouthful of maggots" animal="Botfly" color="Brown, white" />
 <h2 id="faith-xsistaid-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xsistaid deity="Xsistaid" />
@@ -760,7 +760,7 @@ const _yabu = {hasJL:true,title: "Yabu", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 126</Link></p>
 <Floater format="faithhead" w="Yabu" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Destruction,Evil,Fire,Luck" s="Ash,Catastrophe,Curse,Smoke" w="Meteor hammer" />
+<Tabular format="faithdata" a="NE" g="Male" d="Destruction,Evil,Fire,Luck" s="Ash,Catastrophe,Curse,Smoke" w="Meteor hammer" />
 <FaithInfo pan="oni" aoc="Curses, promises, volcanoes" />
 <h2 id="faith-yabu-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yabu deity="Yabu" />
@@ -771,7 +771,7 @@ const _yaezhing = {hasJL:true,title: "Yaezhing", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Floater format="faithhead" w="Yaezhing" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Artifice,Death,Evil,Law,Trickery" s="Construct,Deception,Demodand (Evil),Devil (Evil),Devil (Law),Murder,Toil,Undead" w="Shuriken" />
+<Tabular format="faithdata" a="LE" g="Male" d="Artifice,Death,Evil,Law,Trickery" s="Construct,Deception,Demodand (Evil),Devil (Evil),Devil (Law),Murder,Toil,Undead" w="Shuriken" />
 <FaithInfo pan="tian" aoc="Harsh justice, murder, punishment" symbol="Bloody shuriken" animal="Tiger" cow="Goka, Kaoling, Lingshen, Nagajor" nat="Tian-Shu" />
 <h2 id="faith-yaezhing-description" data-hash-target>Description</h2>
 <p>Yaezhing is the god of murder and death. But as the Minister of Blood, he is also the punisher of the gods, the enforcer of divine justice. His dual roles sometimes conflict with one another, as when Yaezhing had to carry out <Link to="/faith/shizuru">Shizuru's</Link> punishment against <Link to="/faith/fumeiyoshi">Fumeiyoshi</Link>, who had murdered his brother Tsukiyo. This duality is also reflected in Yaezhing's temples, where his priests are often contracted to mete out punishments for convicted criminals, but are also available for murder for hire. Yaezhing is the patron of ninja and assassins, but he is also worshiped by executioners, judges, and those constables for whom inflicting punishment is more important than determining guilt. He appears as a shadowy humanoid figure swathed in darkness. His head is that of a tiger with human eyes.</p>
@@ -780,7 +780,7 @@ const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Yamasoth" m="Yamasoth" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Artifice,Chaos,Earth,Evil" s="Caves,Construct,Toil,Torture" w="Halberd" />
+<Tabular format="faithdata" a="CE" g="Male" d="Artifice,Chaos,Earth,Evil" s="Caves,Construct,Toil,Torture" w="Halberd" />
 <FaithInfo pan="qlip" aoc="Cursed kingdoms, vile experiments" symbol="Circular rune with eyes" animal="None" color="Red" />
 <h2 id="faith-yamasoth-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yamasoth deity="Yamasoth" />
@@ -816,7 +816,7 @@ const _yamatsumi = {hasJL:true,title: "Yamatsumi", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/dragon_empires_gazetteer">Dragon Empires Gazetteer pg. 58</Link></p>
 <Floater format="faithhead" w="Yamatsumi" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="N" g="Unknown" d="Earth,Fire,Protection,Strength,Water" s="Ash,Caves,Defense,Fist,Flowing,Ice,Resolve,Smoke,Solitude" w="Tetsubo" />
+<Tabular format="faithdata" a="N" g="Male" d="Earth,Fire,Protection,Strength,Water" s="Ash,Caves,Defense,Fist,Flowing,Ice,Resolve,Smoke,Solitude" w="Tetsubo" />
 <FaithInfo pan="tian" aoc="Mountains, volcanoes, winter" symbol="Snow-capped erupting volcano" animal="Ram" cow="Dtang Ma, Hongal, Minkai, Nagajor, Wall of Heaven, Zi Ha" nat="Tian-Min" />
 <h2 id="faith-yamatsumi-description" data-hash-target>Description</h2>
 <p>Yamatsumi is the god of mountains, volcanoes, and winter. Every snow-capped mountain peak is a temple to him, and every volcanic eruption a sign of his wrath. Yet Yamatsumi is also a god of renewal, for his winter snows feed the rivers running through green valleys, and ash from his volcanoes fertilizes the fields of farmers. Ascetic mountain monks, or yamabushi, make up a majority of his faithful, but people from all walks of life pray to Yamatsumi to avert his wrath when the first winds of winter blow, or the nearby volcano belches smoke. Yamatsumi appears as a giant man with ice for skin, lava for hair and a beard, and two pairs of ram's horns on his head.</p>
@@ -825,7 +825,7 @@ const _yan_gant_y_tan = {hasJL:true,title: "Yan-gant-y-tan", jsx: <><div classNa
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Yan-gant-y-tan" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Darkness,Evil,Law,Weather" s="Devil (Evil),Devil (Law),Moon,Night,Storms" w="Guisarme" />
+<Tabular format="faithdata" a="LE" g="Male" d="Darkness,Evil,Law,Weather" s="Devil (Evil),Devil (Law),Moon,Night,Storms" w="Guisarme" />
 <FaithInfo pan="dukes" aoc="Hellspawn, misdirection, night" symbol="Burning moon" animal="Bat" color="Black, orange" />
 <h2 id="faith-yan_gant_y_tan-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yan_gant_y_tan deity="Yan-gant-y-tan" />
@@ -842,7 +842,7 @@ const _ydajisk = {hasJL:true,title: "Ydajisk", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/concordance_of_rivals">Concordance of Rivals pg. 21</Link></p>
 <Floater format="faithhead" w="Ydajisk" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Knowledge,Rune,Trickery" v="v" w={<>Bite or <Link to="/eq-weapon/greatclub">greatclub</Link></>} />
+<Tabular format="faithdata" a="CN" g="Female" d="Chaos,Knowledge,Rune,Trickery" v="v" w={<>Bite or <Link to="/eq-weapon/greatclub">greatclub</Link></>} />
 <FaithInfo pan="protean" aoc="Language evolution, lost words, and slang" symbol="Yawning maw drawn in lines of protean poetry" />
 <h2 id="faith-ydajisk-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ydajisk deity="Ydajisk" />
@@ -863,7 +863,7 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 192</Link></p>
 <Floater format="faithhead" w="Ydersius" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Nobility,Scalykind,War" s="Demon (Chaos),Demon (Evil),Hubris (Nobility)&#42;,Leadership,Martyr,Saurian,Tactics" w="Dagger" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Evil,Nobility,Scalykind,War" s="Demon (Chaos),Demon (Evil),Hubris (Nobility)&#42;,Leadership,Martyr,Saurian,Tactics" w="Dagger" />
 <FaithInfo pan="other" otherPan={["scale"]} aoc="Serpentfolk, immortality, poison" symbol="Snake skull and ouroboros" animal="Snake" color="Green, red" />
 <h2 id="faith-ydersius-associated-with-ydersius" data-hash-target>Associated with Ydersius</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
@@ -924,7 +924,7 @@ const _yhidothrus = {hasJL:true,title: "Yhidothrus", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Yhidothrus" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Repose" s="Ancestors,Demon (Chaos),Demon (Evil),Entropy,Murder" w="Spiked chain" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Death,Evil,Repose" s="Ancestors,Demon (Chaos),Demon (Evil),Entropy,Murder" w="Spiked chain" />
 <FaithInfo pan="demon" aoc="Age, time, worms" symbol="Worm-filled hourglass" animal="Worm" color="Black, pale yellow" />
 <h2 id="faith-yhidothrus-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yhidothrus deity="Yhidothrus" />
@@ -958,7 +958,7 @@ const _yig = {hasJL:true,title: "Yig", jsx: <><div className="jumpList" id="fait
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 73</Link></p>
 <Floater format="faithhead" w="Yig" m="Yig" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CN" g="Unknown" d="Chaos,Community,Protection,Scalykind" s="Defense,Dragon,Revelry,Venom" w="Punching dagger" />
+<Tabular format="faithdata" a="CN" g="Male" d="Chaos,Community,Protection,Scalykind" s="Defense,Dragon,Revelry,Venom" w="Punching dagger" />
 <FaithInfo pan="old" aoc="Cycles, procreation, serpents" symbol="Coiled serpent with a crescent mark on its head" />
 <h2 id="faith-yig-associated-with-yig" data-hash-target>Associated with Yig</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
@@ -991,7 +991,7 @@ const _ylimancha = {hasJL:true,title: "Ylimancha", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Ylimancha" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NG" g="Unknown" d="Air,Animal,Good,Water" s="Agathion,Feather,Oceans,Wind" w="Longbow" />
+<Tabular format="faithdata" a="NG" g="Female" d="Air,Animal,Good,Water" s="Agathion,Feather,Oceans,Wind" w="Longbow" />
 <FaithInfo pan="empyreal" aoc="Coastal waters, fisherfolk, flying creatures" symbol="Golden seagull" animal="Seagull" color="Blue, gold" />
 <h2 id="faith-ylimancha-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ylimancha deity="Ylimancha" />
@@ -1025,7 +1025,7 @@ const _ymeri = {hasJL:true,title: "Ymeri", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Ymeri" m="Ymeri" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Destruction,Evil,Fire,War" s="Ash,Catastrophe,Fear,Tactics" w="Longsword" />
+<Tabular format="faithdata" a="NE" g="Female" d="Destruction,Evil,Fire,War" s="Ash,Catastrophe,Fear,Tactics" w="Longsword" />
 <FaithInfo pan="elemental" aoc="Deserts, fire, volcanoes" symbol="Four flaming swords" animal="Megalania" color="Orange, yellow" />
 <h2 id="faith-ymeri-associated-with-ymeri" data-hash-target>Associated with Ymeri</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
@@ -1047,7 +1047,7 @@ const _yog_sothoth = {hasJL:true,title: "Yog-Sothoth", jsx: <><div className="ju
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 73</Link></p>
 <Floater format="faithhead" w="Yog-Sothoth" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CN" g="Unknown" d="Darkness,Chaos,Knowledge,Travel,Void" s="Dark Tapestry,Exploration,Memory,Night,Portal&#42;,Stars,Thought" w="Dagger" />
+<Tabular format="faithdata" a="CN" g="Male" d="Darkness,Chaos,Knowledge,Travel,Void" s="Dark Tapestry,Exploration,Memory,Night,Portal&#42;,Stars,Thought" w="Dagger" />
 <FaithInfo pan="outer" aoc="Gates, space, time" symbol="Black spiral" animal="None" color="None" />
 <h2 id="faith-yog_sothoth-associated-with-yog-sothoth" data-hash-target>Associated with Yog-Sothoth</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
@@ -1070,7 +1070,7 @@ const _yuelral = {hasJL:true,title: "Yuelral", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 322</Link></p>
 <Floater format="faithhead" w="Yuelral" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NG" g="Unknown" d="Artifice,Earth,Good,Knowledge,Magic" s="Arcane,Azata (Good),Caves,Construct,Divine,Memory" w="Dagger" />
+<Tabular format="faithdata" a="NG" g="Female" d="Artifice,Earth,Good,Knowledge,Magic" s="Arcane,Azata (Good),Caves,Construct,Divine,Memory" w="Dagger" />
 <FaithInfo pan="elf" aoc="Crystals, jewelers, magic" symbol="Three overlapping crystals" animal="Panther" color="Blue, green, red" />
 <h2 id="faith-yuelral-paladin-code" data-hash-target>Paladin Code</h2>
 <p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 20</Link><br/>The paladins of Yuelral are protectors of elven magical knowledge and of natural and magical wonders such as the <Link to="/spell/aiudara_activation">aiudara</Link>. Their tenets include the following affirmations.</p>
@@ -1107,7 +1107,7 @@ const _zaebos = {hasJL:true,title: "Zaebos", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Zaebos" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Destruction,Evil,Law,Nobility" s="Devil (Evil),Devil (Law),Leadership,Martyr,Torture" w="light_&gt;Flail" />
+<Tabular format="faithdata" a="LE" g="Male" d="Destruction,Evil,Law,Nobility" s="Devil (Evil),Devil (Law),Leadership,Martyr,Torture" w="light_&gt;Flail" />
 <FaithInfo pan="dukes" aoc="Arrogance, nobility, sexual perversion" symbol="Glass shards cutting flesh" animal="Crocodile" color="Black, green" />
 <h2 id="faith-zaebos-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zaebos deity="Zaebos" />
@@ -1124,7 +1124,7 @@ const _zagresh = {hasJL:true,title: "Zagresh", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Zagresh" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Destruction,Evil" s="Catastrophe,Demon (Chaos),Demon (Evil),Murder,Undead" w="Greatclub" />
+<Tabular format="faithdata" a="CE" g="Male" d="Chaos,Death,Destruction,Evil" s="Catastrophe,Demon (Chaos),Demon (Evil),Murder,Undead" w="Greatclub" />
 <FaithInfo pan="orc" aoc="Death, destruction, disaster" symbol="Stack of severed heads" animal="Cave bear" color="Black, green" />
 <h2 id="faith-zagresh-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/belkzen_hold_of_the_orc_hordes">Belkzen, Hold of the Orc Hordes pg. 30</Link><br/>The shamans say Zagresh was the first god of the orcs. Indeed, the Destroyer represents the primal nature of orcs, before they learned to use technology or magic. Unlike other orc gods who desire glory and power, Zagresh is a nihilist who fights only for survival, and lives only to destroy. Even orcs who profess a higher purpose revere Zagresh as the god of violent death, a fate to which all orcs aspire (those who die of natural causes are instead relegated to Dretha).</p>
@@ -1134,7 +1134,7 @@ const _zaigasnar = {hasJL:true,title: "Zaigasnar", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Zaigasnar" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Charm,Destruction,Evil,Liberation" s="Daemon,Freedom,Lust,Torture" w="Javelin" />
+<Tabular format="faithdata" a="NE" g="Female" d="Charm,Destruction,Evil,Liberation" s="Daemon,Freedom,Lust,Torture" w="Javelin" />
 <FaithInfo pan="daemon" aoc="Body modification, destructive vanity, pins" symbol="Stitched together fingers" animal="None" color="Iron gray, red" />
 <h2 id="faith-zaigasnar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zaigasnar deity="Zaigasnar" />
@@ -1145,7 +1145,7 @@ const _zarongel = {hasJL:true,title: "Zarongel", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Zarongel" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Evil,Fire,Travel" s="Arson,Daemon,Fur,Smoke" w="Dogslicer" />
+<Tabular format="faithdata" a="NE" g="Male" d="Animal,Evil,Fire,Travel" s="Arson,Daemon,Fur,Smoke" w="Dogslicer" />
 <FaithInfo pan="goblin" aoc="Dog killing, fire, mounted combat" symbol="Severed dog's paw" animal="Goblin dog" color="Orange, yellow" />
 <h2 id="faith-zarongel-associated-with-zarongel" data-hash-target>Associated with Zarongel</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
@@ -1169,7 +1169,7 @@ const _zelishkar = {hasJL:true,title: "Zelishkar", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 318</Link></p>
 <Floater format="faithhead" w="Zelishkar" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Animal,Evil,Fire,War" s="Arson,Ash,Daemon,Tactics" w="Ranseur" />
+<Tabular format="faithdata" a="NE" g="Male" d="Animal,Evil,Fire,War" s="Arson,Ash,Daemon,Tactics" w="Ranseur" />
 <FaithInfo pan="daemon" aoc="Arson, burning alive, cremation" symbol="Crossed pikes over a pyre" animal="Tiger" color="Orange, red" />
 <h2 id="faith-zelishkar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zelishkar deity="Zelishkar" />
@@ -1180,7 +1180,7 @@ const _zepar = {hasJL:true,title: "Zepar", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 326</Link></p>
 <Floater format="faithhead" w="Zepar" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Charm,Evil,Law,Trickery" s="Devil (Evil),Devil (Law),Fear,Lust,Torture" w="Bolas" />
+<Tabular format="faithdata" a="LE" g="Male" d="Charm,Evil,Law,Trickery" s="Devil (Evil),Devil (Law),Fear,Lust,Torture" w="Bolas" />
 <FaithInfo pan="dukes" aoc="Abduction, rape, transformation" symbol="Leering goat face" animal="Goat" color="Pink, white" />
 <h2 id="faith-zepar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zepar deity="Zepar" />
@@ -1197,7 +1197,7 @@ const _zevgavizeb = {hasJL:true,title: "Zevgavizeb", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Zevgavizeb" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Animal,Chaos,Evil,Strength" s="Demon (Chaos),Demon (Evil),Ferocity,Resolve,Saurian" w="Spiked gauntlet" />
+<Tabular format="faithdata" a="CE" g="Male" d="Animal,Chaos,Evil,Strength" s="Demon (Chaos),Demon (Evil),Ferocity,Resolve,Saurian" w="Spiked gauntlet" />
 <FaithInfo pan="demon" aoc="Caverns, reptiles, troglodytes" symbol="Twisted, taloned tentacle" animal="Dinosaur" color="Black, green" />
 <h2 id="faith-zevgavizeb-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zevgavizeb deity="Zevgavizeb" />
@@ -1231,7 +1231,7 @@ const _zipacna = {hasJL:true,title: "Zipacna", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 132</Link></p>
 <Floater format="faithhead" w="Zipacna" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Earth,Evil,Fire,Strength" s="Ash,Corruption,Fear,Ferocity,Sahkil" w="Tepoztopilli" />
+<Tabular format="faithdata" a="CE" g="Male" d="Earth,Evil,Fire,Strength" s="Ash,Corruption,Fear,Ferocity,Sahkil" w="Tepoztopilli" />
 <FaithInfo pan="sahkil" aoc="Avoiding responsibility, shifting earth, violence" />
 <h2 id="faith-zipacna-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zipacna deity="Zipacna" />
@@ -1242,7 +1242,7 @@ const _zogmugot = {hasJL:true,title: "Zogmugot", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Zogmugot" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Evil,Trickery,Water" s="Demon (Chaos),Demon (Evil),Flotsam,Oceans,Thievery" w="Sickle" />
+<Tabular format="faithdata" a="CE" g="Female" d="Chaos,Evil,Trickery,Water" s="Demon (Chaos),Demon (Evil),Flotsam,Oceans,Thievery" w="Sickle" />
 <FaithInfo pan="goblin" aoc="Drowning, flotsam, scavenging" symbol="Seaweed draped chest" animal="Crab" color="Blue, brown" />
 <h2 id="faith-zogmugot-associated-with-zogmugot" data-hash-target>Associated with Zogmugot</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
@@ -1266,7 +1266,7 @@ const _zohls = {hasJL:true,title: "Zohls", jsx: <><div className="jumpList" id="
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 324</Link></p>
 <Floater format="faithhead" w="Zohls" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LG" g="Unknown" d="Good,Knowledge,Law,Travel" s="Archon (Good),Archon (Law),Exploration,Judgment,Thought" w="Heavy crossbow" />
+<Tabular format="faithdata" a="LG" g="Female" d="Good,Knowledge,Law,Travel" s="Archon (Good),Archon (Law),Exploration,Judgment,Thought" w="Heavy crossbow" />
 <FaithInfo pan="empyreal" aoc="Determination, investigation, truth" symbol="Book with checkered page" animal="Wren" color="Black, white" />
 <h2 id="faith-zohls-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zohls deity="Zohls" />
@@ -1293,7 +1293,7 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 164</Link></p>
 <Floater format="faithhead" w="Zon-Kuthon" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Darkness,Death,Destruction,Evil,Law" s="Catastrophe,Devil (Evil),Devil (Law),Kyton (Evil),Kyton (Law),Loss,Murder,Night,Shadow (Darkness),Shadow (Death),Sovereignty,Undead" i="Damnation,Heresy,Oblivion,Sin,Torture" w="Spiked chain" t="Special" o={<>A Kuthite priest's <Link to="/main/inflict_spells">inflict spells</Link> always cause visible open wounds that look as though they were caused by slashing damage, though the actual cause of the damage is still negative energy.</>} />
+<Tabular format="faithdata" a="LE" g="Male" d="Darkness,Death,Destruction,Evil,Law" s="Catastrophe,Devil (Evil),Devil (Law),Kyton (Evil),Kyton (Law),Loss,Murder,Night,Shadow (Darkness),Shadow (Death),Sovereignty,Undead" i="Damnation,Heresy,Oblivion,Sin,Torture" w="Spiked chain" t="Special" o={<>A Kuthite priest's <Link to="/main/inflict_spells">inflict spells</Link> always cause visible open wounds that look as though they were caused by slashing damage, though the actual cause of the damage is still negative energy.</>} />
 <FaithInfo pan="core" aoc="Darkness, envy, loss, pain" realm="Xovaikain, the Shadow Plane" ally={["Urgathoa"]} rel="Shelyn (sister)" enemy={["Desna","Rovagug","Shelyn"]} minions={<><Link to="/family/kyton">kytons</Link>, shadow creatures, undead</>} herald={<><Link to="/monster/the_prince_in_chains">the Prince in Chains</Link> (chain-shrouded wolf)</>} temple="abandoned graveyards, cathedrals, caverns, haunted woodland clearings, laboratories, ruined city squares, torture chambers" days="Joymaking (day of amputations and body modifications applied to willing volunteers and captives alike, date varies), Eternal Kiss (sacrifice of a prisoner who was first pampered for several days, first new moon of the year)" symbol="Chained skull" animal="Bat" color="Dark gray, red" cow="Belkzen, Cheliax, Geb, Irrisen, Nidal, Varisia" nat="alien" />
 <h2 id="faith-zon_kuthon-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zon_kuthon deity="Zon-Kuthon" />
@@ -1443,7 +1443,7 @@ const _zura = {hasJL:true,title: "Zura", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 320</Link></p>
 <Floater format="faithhead" w="Zura" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="CE" g="Unknown" d="Chaos,Death,Evil,Madness" s="Blood,Demon (Chaos),Demon (Evil),Murder,Undead" w="Rapier" />
+<Tabular format="faithdata" a="CE" g="Female" d="Chaos,Death,Evil,Madness" s="Blood,Demon (Chaos),Demon (Evil),Murder,Undead" w="Rapier" />
 <FaithInfo pan="demon" aoc="Blood, cannibalism, vampires" symbol="Crimson fanged skull rune" animal="Vampire bat" color="Red" />
 <h2 id="faith-zura-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zura deity="Zura" />
@@ -1478,7 +1478,7 @@ const _zurapadyn = {hasJL:true,title: "Zurapadyn", jsx: <><div className="jumpLi
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 110</Link></p>
 <Floater format="faithhead" w="Zurapadyn" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Destruction,Evil,Fire,Law" s="Arson,Ash,Catastrophe,Rage" w="Kukri" />
+<Tabular format="faithdata" a="LE" g="Male" d="Destruction,Evil,Fire,Law" s="Arson,Ash,Catastrophe,Rage" w="Kukri" />
 <FaithInfo pan="asura" aoc="Fire, injustice, vendetts" />
 <h2 id="faith-zurapadyn-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zurapadyn deity="Zurapadyn" />
@@ -1489,7 +1489,7 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_95_anvil_of_fire">Pathfinder #95: Anvil of Fire pg. 66</Link></p>
 <Floater format="faithhead" w="Zursvaater" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Fire,Law,Trickery,War" s="Ash,Blood,Slavery,Tyranny" w="Greatsword" />
+<Tabular format="faithdata" a="LE" g="Male" d="Evil,Fire,Law,Trickery,War" s="Ash,Blood,Slavery,Tyranny" w="Greatsword" />
 <FaithInfo pan="giant" aoc="Conquest, slavery, weapons" symbol="Helm with huge fangs" animal="Saber-toothed tiger" color="Black, orange" />
 <h2 id="faith-zursvaater-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zursvaater deity="Zursvaater" />
@@ -1538,7 +1538,7 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 89</Link></p>
 <Floater format="faithhead" w="Zyphus" />
 <div style={{clear:"both"}}></div>
-<Tabular format="faithdata" a="NE" g="Unknown" d="Death,Destruction,Evil,Plant,War" s="Blood,Catastrophe,Daemon,Decay,Murder,Thorns&#42;,Undead" w="Heavy pick" />
+<Tabular format="faithdata" a="NE" g="Male" d="Death,Destruction,Evil,Plant,War" s="Blood,Catastrophe,Daemon,Decay,Murder,Thorns&#42;,Undead" w="Heavy pick" />
 <FaithInfo pan="other" aoc="Accidental death, graveyards, tragedy" symbol="Pick axe made of bones" animal="Vulture" color="Ivory, red" cow="Galt, Nidal, Qadira, Taldor, Ustalav, Varisia" nat="Kelishite" />
 <h2 id="faith-zyphus-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zyphus deity="Zyphus" />
