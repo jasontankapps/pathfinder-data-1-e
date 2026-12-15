@@ -440,7 +440,7 @@ const _swamp = {title: "Swamp", jsx: <><h2 id="druiddomain-swamp-swamp-domain">S
 </>};
 const _the_uskbond = {title: "The Uskbond", jsx: <><h2 id="druiddomain-the_uskbond-the-uskbond-domain">The Uskbond Domain</h2>
 <p><strong>Sources</strong> <Link to="/source/horror_realms">Horror Realms pg. 45</Link></p>
-<div className="sideNoteWrap startAlign singular delist"><ScrollContainer id="druiddomain-the_uskbond--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must be neutral evil, worship <Link to="/faith/zon_kuthon">Zon-Kuthon</Link>, and have the <em>nature bond</em> class feature.</td></tr></tbody></table></ScrollContainer></div><p><strong className="hl">Granted Powers:</strong> The Uskbond functions as a unique domain with the granted powers and domain spells below.</p>
+<div className="sideNoteWrap roundish startAlign singular delist"><ScrollContainer id="druiddomain-the_uskbond--table-0"><table><tbody><tr><ThLink scope="row" to="/icons/confirmed"><IonIcon aria-label="Prerequisites" icon="/icons/confirmed.svg" /></ThLink><td>Must be neutral evil, worship <Link to="/faith/zon_kuthon">Zon-Kuthon</Link>, and have the <em>nature bond</em> class feature.</td></tr></tbody></table></ScrollContainer></div><p><strong className="hl">Granted Powers:</strong> The Uskbond functions as a unique domain with the granted powers and domain spells below.</p>
 <Ability id="absorb-pain-su" icon={["def"]}>
 <Pair single id="absorb-pain-su">Absorb Pain (Su)</Pair>
 <Pair title="Usage">3 + Wisdom modifier times/day</Pair>
