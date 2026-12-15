@@ -749,7 +749,7 @@ const _rage_powers = {hasJL:true,title: "Rage Powers", topLink: ["Barbarian","cl
 <div className="abilityGroup">
 <Ability id="ragepowerelementalrage-elemental-rage-su-fn9-6" icon={["boost"]}>
 <Pair single id="ragepowerelementalrage-elemental-rage-su-fn9-6"><Link to="/ragepower/elemental_rage">⮞</Link> Elemental Rage (Su) <sup><InnerLink showBacklink="backlink-ability-rage_powers-fake-fn-9.6" id="ability-rage_powers-fake-fn-9.6" data-hash-target to="ability-rage_powers-fake-fn-9-target">9</InnerLink></sup></Pair>
-<Pair title="Prerequisites">8th-level barbarian,<Link to="/ragepower/lesser_elemental_rage">lesser elemental rage</Link></Pair>
+<Pair title="Prerequisites">8th-level barbarian, <Link to="/ragepower/lesser_elemental_rage">lesser elemental rage</Link></Pair>
 <Pair title="Passive Ability">While <em>raging,</em> all of the barbarian's melee attacks deal an additional 1d6 points of energy damage (acid, cold, electricity, or fire). The type is chosen when the barbarian begins her <em>rage.</em></Pair>
 <Pair title="Special">The barbarian can still use her <em>lesser elemental rage</em> power while using this rage power, but she must select a different energy type.</Pair>
 </Ability>

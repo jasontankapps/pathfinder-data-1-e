@@ -209,7 +209,7 @@
 		"compilationSources": [ [ "Advanced Class Guide", 53 ] ],
 		"category": "Other Talents",
 		"description": [
-			"::ab{title=\"&L&Ranger Combat Style (Ex)&FN&\" icon=power ability=\"The slayer selects a ranger ‹ability/combat style<s› (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.\" imp6=\"He may select this talent again and add the 6th-level ranger combat feats from his chosen style to the list.\" imp10=\"He may select this talent again and add the 10th-level ranger combat feats from his chosen style to the list.\"}"
+			"::ab{title=\"&L&Ranger Combat Style (Ex)&FN&\" icon=power ability=\"The slayer selects a ranger ‹ability/combat style› (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.\" imp6=\"He may select this talent again and add the 6th-level ranger combat feats from his chosen style to the list.\" imp10=\"He may select this talent again and add the 10th-level ranger combat feats from his chosen style to the list.\"}"
 		]
 	},
 	"recall_training": {

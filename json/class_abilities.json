@@ -832,6 +832,7 @@
 		],
 		"topLink": [ "Ranger", "class/ranger" ]
 	},
+	"combat_style": { "redirect": "combat_styles" },
 	"composite_kinetic_blasts": {
 		"name": "Composite Blasts",
 		"sources": [ "Occult Adventures" ],

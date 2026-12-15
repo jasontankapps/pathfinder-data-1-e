@@ -1349,7 +1349,7 @@ const _unchained_rogue_talents = {hasJL:true,title: "Unchained Rogue Talents", t
 <Pair title="Ability">A rogue who selects this talent gains <Link to="/feat/improved_steal">Improved Steal</Link> as a bonus feat.</Pair>
 <Pair title="At 6th Level">She is treated as if she met all the prerequisites for <Link to="/feat/greater_steal">Greater Steal</Link> (although she must take the feat as normal).</Pair>
 </Ability>
-<div className="sideNoteWrap singular optional elephant"><ScrollContainer id="ability-unchained_rogue_talents--table-1"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p>This talent does not exist.</p>
+<div className="sideNoteWrap constrained roundish singular optional elephant"><ScrollContainer id="ability-unchained_rogue_talents--table-1"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p>This talent does not exist.</p>
 </td></tr></tbody></table></ScrollContainer></div><Ability id="talentcombattrick-combat-trick-fn2-5" icon={["power"]}>
 <Pair single id="talentcombattrick-combat-trick-fn2-5"><Link to="/talent/combat_trick">⮞</Link> Combat Trick <sup><InnerLink showBacklink="backlink-ability-unchained_rogue_talents-fake-fn-2.5" id="ability-unchained_rogue_talents-fake-fn-2.5" data-hash-target to="ability-unchained_rogue_talents-fake-fn-2-target">2</InnerLink></sup></Pair>
 <Pair title="Ability">A rogue that selects this talent gains a bonus <Link to="/main/combat_feat">combat feat</Link>.</Pair>

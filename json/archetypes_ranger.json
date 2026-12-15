@@ -112,7 +112,7 @@
 			"",
 			"::ab[Twin Bows (Ex)]{l=1 icon=ranged ability=\"A bow nomad can simultaneously wield a combination of two of any of the following ranged weapons: ‹eq-weapon/shortbow›, ‹eq-weapon/longbow›, and their ‹eq-weapon/composite« versions<_bow›.\" special=\"When a bow nomad makes a full attack with two bows, two-weapon penalties apply and can be offset with Two-Weapon Fighting feats. Since bows aren't light weapons, a bow nomad with ‹feat/Two-Weapon Fighting› takes a -4 penalty on attacks with each of her bows. Extra attacks from other sources, such as those granted by ‹feat/Manyshot› or ‹feat/Rapid Shot›, can be applied to only one of the wielded bows per round.\" replace=\"Wild empathy\"}",
 			"",
-			"::ab[Combat Style (Ex)]{l=2 icon=down choice=\"A bow nomad must select archery as her ‹ability/combat style<s›.\"}",
+			"::ab[Combat Style (Ex)]{l=2 icon=down choice=\"A bow nomad must select archery as her ‹ability/combat style›.\"}",
 			"",
 			"::ab[Agile Maneuvers]{l=3 icon=power ability=\"A bow nomad gains ‹feat/Agile Maneuvers› as a bonus feat.\" replace=Endurance}",
 			"",
@@ -558,7 +558,7 @@
 			"",
 			"::ab[Hooded Champion's Initiative (Ex)]{next icon=boost-power l3=\"While the hooded champion has at least 1 panache point, he gains a +2 bonus on initiative checks. In addition, if he has the ‹feat/Quick Draw› feat, his hands are free and unrestrained, and his weapon isn't hidden, he can draw a single bow as part of the initiative check.\"}",
 			"",
-			"::ab[Combat Style]{icon=down-power l2=\"The hooded champion must select the archery ‹ability/combat style<s›.\" l9=\"The hooded champion gains the ‹swashdeed/swashbuckler's grace› and ‹swashdeed/evasive› deeds.\" l16=\"The hooded champion gains the ‹swashdeed/swashbuckler's edge› and ‹swashdeed/cheat death› deeds.\" replace=\"Wild empathy~endurance~evasion~improved evasion\"}"
+			"::ab[Combat Style]{icon=down-power l2=\"The hooded champion must select the archery ‹ability/combat style›.\" l9=\"The hooded champion gains the ‹swashdeed/swashbuckler's grace› and ‹swashdeed/evasive› deeds.\" l16=\"The hooded champion gains the ‹swashdeed/swashbuckler's edge› and ‹swashdeed/cheat death› deeds.\" replace=\"Wild empathy~endurance~evasion~improved evasion\"}"
 		]
 	},
 	"horse_lord": {
@@ -570,7 +570,7 @@
 			"‹SOURCE Advanced Player's Guide/125›  ",
 			"Rangers of the plains use horses or other riding beasts to hunt their lands, forging a near-mystical relationship with their mounts. Horse lords are unparalleled mounted combatants, the envy of even the most dedicated cavalier. Though called \"horse lords\" as a generic term, these rangers are not restricted to horses for their animal companions - any creature the ranger can ride is included in these abilities. A horse lord has the following class features.",
 			"",
-			"::ab[Combat Style Feat (Ex)]{l=2 icon=down choice=\"A horse lord must choose the mounted ‹ability/combat style<s›.\"}",
+			"::ab[Combat Style Feat (Ex)]{l=2 icon=down choice=\"A horse lord must choose the mounted ‹ability/combat style›.\"}",
 			"",
 			"::ab[Mounted Bond (Ex)]{l=4 icon=power-boost order=ap ability=\"The horse lord forms a bond with an animal he can use as a mount, which becomes his ‹sidekick/animal companion›. A Medium ranger can select a ‹companion/camel› or a ‹companion/horse›. A small ranger can select a ‹companion/pony› or ‹companion/wolf›, but can also select a ‹companion/boar› or ‹companion/dog› if he is at least 7th level. This ability functions like the druid ‹ability/animal companion› ability except that the ranger's effective druid level is equal to his ranger level - 3.\" passive=\"The ranger gains a +2 bonus on Handle Animal and Ride checks with his animal companion mount.\" replace=\"Hunter's bond\"}",
 			"",
@@ -590,7 +590,7 @@
 			"",
 			"::ab[Bullseye Shot (Ex)]{l=1 icon=power ability=\"An Ilsurian archer gains ‹feat/Bullseye Shot› as a bonus feat. He need not meet its prerequisites.\" replace=\"Track~wild empathy\"}",
 			"",
-			"::ab[Archery Style (Ex)]{l=2 icon=down choice=\"An Ilsurian archer must select the archery ‹ability/combat style<s›.\" alter=\"Combat style\"}",
+			"::ab[Archery Style (Ex)]{l=2 icon=down choice=\"An Ilsurian archer must select the archery ‹ability/combat style›.\" alter=\"Combat style\"}",
 			"",
 			"::ab[Vicious Aim (Ex)]{l=4 icon=boost passive=\"An Ilsurian archer adds half his highest *favored enemy* bonus to all attack rolls and damage rolls for attacks made with ranged weapons. This does not stack with his normal *favored enemy* bonus when targeting a creature that qualifies as a *favored enemy.*\" replace=\"Spellcasting ability\"}",
 			"",
@@ -892,7 +892,7 @@
 			"‹SOURCE Inner Sea Combat/43;Paizo Blog - Sable Company Marine›  ",
 			"Sable Company marines receive their training at the elite Endrin Military Academy in Korvosa. A large portion of their education is the handling and riding of hippogriffs, the iconic mounts of members of the company.",
 			"",
-			"::ab[Hippogriff Companion]{l=2 icon=power replace=\"Hunter's bond (but see text)\" ability=\"A Sable Company marine adds ‹feat/Monstrous Mount› to the list of bonus feats made available to him by his chosen ‹ability/combat style<s›, regardless of the style chosen. He can only use this feat to select a ‹companion/hippogriff› mount. If he does so, he treats his ranger level - 1 as his effective druid level. **A marine who takes this option does not gain the *hunter's bond* class feature at 4th level.**\" imp6=\"A Sable Company marine adds ‹feat/Monstrous Mount Mastery› to the list of available bonus feats granted by his chosen combat style. If he takes this feat as his 6th-level combat style bonus feat, note that he must wait until 8th level before he meets the effective druid level prerequisite to utilize his mount's *mastery* abilities.\"}"
+			"::ab[Hippogriff Companion]{l=2 icon=power replace=\"Hunter's bond (but see text)\" ability=\"A Sable Company marine adds ‹feat/Monstrous Mount› to the list of bonus feats made available to him by his chosen ‹ability/combat style›, regardless of the style chosen. He can only use this feat to select a ‹companion/hippogriff› mount. If he does so, he treats his ranger level - 1 as his effective druid level. **A marine who takes this option does not gain the *hunter's bond* class feature at 4th level.**\" imp6=\"A Sable Company marine adds ‹feat/Monstrous Mount Mastery› to the list of available bonus feats granted by his chosen combat style. If he takes this feat as his 6th-level combat style bonus feat, note that he must wait until 8th level before he meets the effective druid level prerequisite to utilize his mount's *mastery* abilities.\"}"
 		]
 	},
 	"sentinel": {
@@ -922,7 +922,7 @@
 			"‹SOURCE Advanced Player's Guide/126›  ",
 			"Most rangers venture into the wilderness, but there are some who let the wilderness seep into them. Whether by curse, disease, ancient rite, a slight lycanthropic influence in the blood, or the corrupting influence of chaos, these rangers embrace the wild to transform themselves into something untamed and feral. Shapeshifters are often held in awe, but are even more often feared. A shapeshifter has the following class features.",
 			"",
-			"::ab[Combat Style Feat (Ex)]{l=2 icon=down ability=\"A shapeshifter ranger must choose the natural weapon ‹ability/combat style<s›.\"}",
+			"::ab[Combat Style Feat (Ex)]{l=2 icon=down ability=\"A shapeshifter ranger must choose the natural weapon ‹ability/combat style›.\"}",
 			"",
 			"::ab[Shifter's Blessing (Su)]{head l=3 icon=magic swift=\"The shapeshifter can take on the aspects of a wild creature once per day. He can remain in this form for a number of rounds equal to his ranger level + his Wisdom modifier. While in one of his *shifter's blessing* forms, the ranger gains the ‹subtype/shapechanger› subtype.\" order=wc choice=\"The shapeshifter must choose one of the following forms. Once this choice is made, it cannot be changed.\" incrementUse=\"The ranger may select an additional form for his *shifter's blessing* and~3~5\" special=\"This is not a polymorph ability; a ranger with *shifter's blessing* in one of his shifted forms can be affected by a polymorph ability and retain his bonus and traits gained by the class feature.\" replace=\"Favored terrain\"}",
 			"",
@@ -1042,7 +1042,7 @@
 			"‹SOURCE Ultimate Wilderness/72›  ",
 			"Rangers who walk in the tempest unafraid draw the power of the storm into themselves and become stormwalkers.",
 			"",
-			"::ab[Combat Style Feat (Ex)]{l=2 icon=down ability=\"A stormwalker must choose the archery ‹ability/combat style<s›.\" alter=\"Combat style\"}",
+			"::ab[Combat Style Feat (Ex)]{l=2 icon=down ability=\"A stormwalker must choose the archery ‹ability/combat style›.\" alter=\"Combat style\"}",
 			"",
 			"::ab[Thundershot (Su)]{l=4 icon=boost flavor=\"A stormwalker can wreathe his weapon in lightning.\" standard=\"He can grant a single weapon he holds the ‹magic-enh/shock› special ability for 1 minute; while under this effect, the weapon counts as magic for the purpose of overcoming damage reduction.\" useMod=Wisdom3 imp12=\"Weapons affected by this ability gain the ‹magic-enh/shocking burst› special ability, instead.\" replace=\"Hunter's bond\"}",
 			"",
@@ -1094,7 +1094,7 @@
 			"",
 			"::ab[Untouchable (Ex)]{l=4 icon=def-warning flavor=\"The sword-devil's confidence and personality distract her foes in combat, making her more difficult to hit.\" ability=\"The sword-devil may add her Charisma bonus (if any) to her AC and her CMD.\" imp6=\"The sword-devil gains a +1 dodge bonus to AC.\" increment=\"The dodge bonus~6~3\" special=\"She loses these bonuses when she wears any armor, when she carries a shield, or when she carries a medium or heavy load.\" replace=\"Spellcasting ability\"}",
 			"",
-			"::ab[Second Combat Style (Ex)]{l=11 icon=power ability=\"The sword-devil chooses a second ranger ‹ability/combat style<s›. When she recieves a bonus combat feat, she may select any feat from either combat style's list.\" replace=Quarry}",
+			"::ab[Second Combat Style (Ex)]{l=11 icon=power ability=\"The sword-devil chooses a second ranger ‹ability/combat style›. When she recieves a bonus combat feat, she may select any feat from either combat style's list.\" replace=Quarry}",
 			"",
 			"::ab[Seething Fury (Ex)]{l=19 icon=boost flavor=\"The sword-devil's countless battles harden her soul and make her lose touch with her humanity. Her growing lack of control over her wrath fuels the potency of her *death vow.*\" ability=\"She adds her Charisma bonus on weapon attack and damage rolls against targets of her *death vow,* and automatically confirms threatened critical hits against them.\" replace=\"Improved quarry\"}",
 			"",

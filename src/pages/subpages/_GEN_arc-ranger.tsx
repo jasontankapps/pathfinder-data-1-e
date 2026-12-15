@@ -180,7 +180,7 @@ const _bow_nomad = {title: "Bow Nomad", jsx: <><h2 id="arc-ranger-bow_nomad-bow-
 <Ability id="combat-style-ex" icon={["down"]}>
 <Pair single id="combat-style-ex">Combat Style (Ex)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Choice">A bow nomad must select archery as her <Link to="/ability/combat_styles">combat style</Link>.</Pair>
+<Pair title="Choice">A bow nomad must select archery as her <Link to="/ability/combat_style">combat style</Link>.</Pair>
 </Ability>
 <Ability id="agile-maneuvers" icon={["power"]}>
 <Pair single id="agile-maneuvers">Agile Maneuvers</Pair>
@@ -908,7 +908,7 @@ const _hooded_champion = {title: "Hooded Champion", jsx: <><h2 id="arc-ranger-ho
 <Ability id="combat-style" icon={["down","power"]}>
 <Pair single id="combat-style">Combat Style</Pair>
 <Pair hl title="Replaces">Wild empathy, endurance, evasion, improved evasion</Pair>
-<Pair title="At 2nd Level">The hooded champion must select the archery <Link to="/ability/combat_styles">combat style</Link>.</Pair>
+<Pair title="At 2nd Level">The hooded champion must select the archery <Link to="/ability/combat_style">combat style</Link>.</Pair>
 <Pair title="At 9th Level">The hooded champion gains the <Link to="/swashdeed/swashbucklers_grace">swashbuckler's grace</Link> and <Link to="/swashdeed/evasive">evasive</Link> deeds.</Pair>
 <Pair title="At 16th Level">The hooded champion gains the <Link to="/swashdeed/swashbucklers_edge">swashbuckler's edge</Link> and <Link to="/swashdeed/cheat_death">cheat death</Link> deeds.</Pair>
 </Ability>
@@ -918,7 +918,7 @@ const _horse_lord = {title: "Horse Lord", jsx: <><h2 id="arc-ranger-horse_lord-h
 <Ability id="combat-style-feat-ex" icon={["down"]}>
 <Pair single id="combat-style-feat-ex">Combat Style Feat (Ex)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Choice">A horse lord must choose the mounted <Link to="/ability/combat_styles">combat style</Link>.</Pair>
+<Pair title="Choice">A horse lord must choose the mounted <Link to="/ability/combat_style">combat style</Link>.</Pair>
 </Ability>
 <Ability id="mounted-bond-ex" icon={["power","boost"]}>
 <Pair single id="mounted-bond-ex">Mounted Bond (Ex)</Pair>
@@ -952,7 +952,7 @@ const _ilsurian_archer = {title: "Ilsurian Archer", jsx: <><h2 id="arc-ranger-il
 <Pair single id="archery-style-ex">Archery Style (Ex)</Pair>
 <Pair hl title="Alters">Combat style</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Choice">An Ilsurian archer must select the archery <Link to="/ability/combat_styles">combat style</Link>.</Pair>
+<Pair title="Choice">An Ilsurian archer must select the archery <Link to="/ability/combat_style">combat style</Link>.</Pair>
 </Ability>
 <Ability id="vicious-aim-ex" icon={["boost"]}>
 <Pair single id="vicious-aim-ex">Vicious Aim (Ex)</Pair>
@@ -1474,7 +1474,7 @@ const _sable_company_marine = {title: "Sable Company Marine", jsx: <><h2 id="arc
 <Pair single id="hippogriff-companion">Hippogriff Companion</Pair>
 <Pair hl title="Replaces">Hunter's bond (but see text)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Ability">A Sable Company marine adds <Link to="/feat/monstrous_mount">Monstrous Mount</Link> to the list of bonus feats made available to him by his chosen <Link to="/ability/combat_styles">combat style</Link>, regardless of the style chosen. He can only use this feat to select a <Link to="/companion/hippogriff">hippogriff</Link> mount. If he does so, he treats his ranger level - 1 as his effective druid level. <strong>A marine who takes this option does not gain the <em>hunter's bond</em> class feature at 4th level.</strong></Pair>
+<Pair title="Ability">A Sable Company marine adds <Link to="/feat/monstrous_mount">Monstrous Mount</Link> to the list of bonus feats made available to him by his chosen <Link to="/ability/combat_style">combat style</Link>, regardless of the style chosen. He can only use this feat to select a <Link to="/companion/hippogriff">hippogriff</Link> mount. If he does so, he treats his ranger level - 1 as his effective druid level. <strong>A marine who takes this option does not gain the <em>hunter's bond</em> class feature at 4th level.</strong></Pair>
 <Pair title="At 6th Level">A Sable Company marine adds <Link to="/feat/monstrous_mount_mastery">Monstrous Mount Mastery</Link> to the list of available bonus feats granted by his chosen combat style. If he takes this feat as his 6th-level combat style bonus feat, note that he must wait until 8th level before he meets the effective druid level prerequisite to utilize his mount's <em>mastery</em> abilities.</Pair>
 </Ability>
 </>};
@@ -1514,7 +1514,7 @@ const _shapeshifter = {title: "Shapeshifter", jsx: <><h2 id="arc-ranger-shapeshi
 <Ability id="combat-style-feat-ex" icon={["down"]}>
 <Pair single id="combat-style-feat-ex">Combat Style Feat (Ex)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Ability">A shapeshifter ranger must choose the natural weapon <Link to="/ability/combat_styles">combat style</Link>.</Pair>
+<Pair title="Ability">A shapeshifter ranger must choose the natural weapon <Link to="/ability/combat_style">combat style</Link>.</Pair>
 </Ability>
 <Ability id="shifters-blessing-su" extraClasses="hasSubs" icon={["magic"]}>
 <Pair single id="shifters-blessing-su">Shifter's Blessing (Su)</Pair>
@@ -1734,7 +1734,7 @@ const _stormwalker = {title: "Stormwalker", jsx: <><h2 id="arc-ranger-stormwalke
 <Pair single id="combat-style-feat-ex">Combat Style Feat (Ex)</Pair>
 <Pair hl title="Alters">Combat style</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Ability">A stormwalker must choose the archery <Link to="/ability/combat_styles">combat style</Link>.</Pair>
+<Pair title="Ability">A stormwalker must choose the archery <Link to="/ability/combat_style">combat style</Link>.</Pair>
 </Ability>
 <Ability id="thundershot-su" icon={["boost"]}>
 <Pair single id="thundershot-su" flavor="A stormwalker can wreathe his weapon in lightning.">Thundershot (Su)</Pair>
@@ -1859,7 +1859,7 @@ const _sword_devil = {title: "Sword-Devil", jsx: <><h2 id="arc-ranger-sword_devi
 <Pair single id="second-combat-style-ex">Second Combat Style (Ex)</Pair>
 <Pair hl title="Replaces">Quarry</Pair>
 <Pair title="Gained">At 11th Level</Pair>
-<Pair title="Ability">The sword-devil chooses a second ranger <Link to="/ability/combat_styles">combat style</Link>. When she recieves a bonus combat feat, she may select any feat from either combat style's list.</Pair>
+<Pair title="Ability">The sword-devil chooses a second ranger <Link to="/ability/combat_style">combat style</Link>. When she recieves a bonus combat feat, she may select any feat from either combat style's list.</Pair>
 </Ability>
 <Ability id="seething-fury-ex" icon={["boost"]}>
 <Pair single id="seething-fury-ex" flavor={<>The sword-devil's countless battles harden her soul and make her lose touch with her humanity. Her growing lack of control over her wrath fuels the potency of her <em>death vow.</em></>}>Seething Fury (Ex)</Pair>

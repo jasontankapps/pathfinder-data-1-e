@@ -175,7 +175,7 @@ const _focused_poison = {title: "Focused Poison", jsx: <><p><strong>Sources</str
 const _ranger_combat_style = {title: "Ranger Combat Style", jsx: <><p><strong>Sources</strong> <Link to="/source/advanced_class_guide">Advanced Class Guide pg. 53</Link></p>
 <Ability id="ranger-combat-style-ex" icon={["power"]}>
 <Pair single id="ranger-combat-style-ex">Ranger Combat Style (Ex)</Pair>
-<Pair title="Ability">The slayer selects a ranger <Link to="/ability/combat_styles">combat style</Link> (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.</Pair>
+<Pair title="Ability">The slayer selects a ranger <Link to="/ability/combat_style">combat style</Link> (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.</Pair>
 <Pair title="At 6th Level">He may select this talent again and add the 6th-level ranger combat feats from his chosen style to the list.</Pair>
 <Pair title="At 10th Level">He may select this talent again and add the 10th-level ranger combat feats from his chosen style to the list.</Pair>
 </Ability>

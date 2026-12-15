@@ -1245,7 +1245,7 @@ const _slayer_talents = {hasJL:true,title: "Slayer Talents", topLink: ["Slayer",
 </div>
 <Ability id="slayertalentrangercombatstyle-ranger-combat-style-ex-fn2-4" icon={["power"]}>
 <Pair single id="slayertalentrangercombatstyle-ranger-combat-style-ex-fn2-4"><Link to="/slayertalent/ranger_combat_style">⮞</Link> Ranger Combat Style (Ex) <sup><InnerLink showBacklink="backlink-ability-slayer_talents-fake-fn-2.4" id="ability-slayer_talents-fake-fn-2.4" data-hash-target to="ability-slayer_talents-fake-fn-2-target">2</InnerLink></sup></Pair>
-<Pair title="Ability">The slayer selects a ranger <Link to="/ability/combat_styles">combat style</Link> (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.</Pair>
+<Pair title="Ability">The slayer selects a ranger <Link to="/ability/combat_style">combat style</Link> (such as archery or two-weapon combat) and gains a combat feat from the first feat list of that style. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.</Pair>
 <Pair title="At 6th Level">He may select this talent again and add the 6th-level ranger combat feats from his chosen style to the list.</Pair>
 <Pair title="At 10th Level">He may select this talent again and add the 10th-level ranger combat feats from his chosen style to the list.</Pair>
 </Ability>

@@ -333,7 +333,7 @@ const _ranger = {hasJL:true,title: "Ranger", jsx: <><div className="jumpList" id
 <Ability id="combat-style-feat-ex" icon={["power"]}>
 <Pair single id="combat-style-feat-ex">Combat Style Feat (Ex)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Ability">You must select a <Link to="/ability/combat_styles">combat style</Link> to pursue. Once you select a combat style, it cannot be changed. Your expertise manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. You can choose feats from your selected combat style, even if you do not have the normal prerequisites.</Pair>
+<Pair title="Ability">You must select a <Link to="/ability/combat_style">combat style</Link> to pursue. Once you select a combat style, it cannot be changed. Your expertise manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. You can choose feats from your selected combat style, even if you do not have the normal prerequisites.</Pair>
 <Pair title="Special">The benefits of your chosen style feats apply only when you wear light, medium, or no armor. You loses all benefits of your combat style feats when wearing heavy armor.</Pair>
 </Ability>
 <div className="sideNoteWrap constrained roundish singular optional elephant"><ScrollContainer id="class-ranger--table-1"><table><tbody><tr><ThLink scope="row" to="/rule/the_elephant_in_the_room"><IonIcon aria-label="The Elephant in the Room" icon="/icons/elephant.svg" /></ThLink><td><p><strong>Sources</strong> <Link to="/source/the_elephant_in_the_room_feat_taxes_in_pathfinder">The Elephant in the Room: Feat Taxes in Pathfinder</Link><br/>You can pick archery or two-weapon combat as a combat style, <Link to="/rule/teitr_ranger">as described here</Link>.</p>
