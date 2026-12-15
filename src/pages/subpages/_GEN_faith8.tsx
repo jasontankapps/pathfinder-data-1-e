@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_shiggarreb from '../../components/obediences/shiggarreb';
 import Obedience_shivaska from '../../components/obediences/shivaska';
 import Obedience_shizuru from '../../components/obediences/shizuru';
@@ -112,12 +113,11 @@ const _shizuru = {hasJL:true,title: "Shizuru", jsx: <><div className="jumpList" 
 <li><Link to="/trait/ancestors_blade">Ancestor's Blade</Link></li>
 <li><Link to="/trait/pristine_reputation">Pristine Reputation</Link></li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link>, <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 55</Link></p>
 <Grid  cols={["C","I","O","P","W"]} rows={[["Color Spray","1","","","","1"],["Heroism","","","","3",""],["Prismatic Spray","7","","","",""],["Scorching ray","2","","","","2"],["Searing Light","","","","2",""],["Sunbeam","","","","4",""],["Tail Strike","4","4","4","","4"],["Unbearable Brightness","4","","","","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-shizuru-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 54</Link><br/>Shizuru is the perfect sovereign and the perfect warrior, encompassing the glory of Tian Xia. In ancient times, when dragons ruled the Tian empires, even the mightiest of them paid homage to Shizuru; when humans rose to make civilizations of their own, it was Shizuru who taught them her code of honor and her flawless swordplay. She rules with immaculate composure born from the confidence of an empress who has fought and won her own battles; Shizuru's reign is wise, measured, and just, for she has no need to prove herself to others or defend her pride.</p>
 <p>Yet for all her golden glory, a shadow lies upon Shizuru's joy. She loves the moon god <Link to="/faith/tsukiyo">Tsukiyo</Link> with such devotion that when he was slain by his envious brother <Link to="/faith/fumeiyoshi">Fumeiyoshi</Link>, Shizuru convinced the god <Link to="/faith/qi_zhong">Qi Zhong</Link> to return him to life. Tsukiyo was deeply affected by his death and revival, however, and returned as a god of madness as well as the moon. Shizuru found herself unable to fully understand her lover's transformation, and struggling to easily accept the changes in his personality and perspective. Today, she harbors fears that Tsukiyo might resent her actions, guilt that she might have acted against his interests, and grief that she cannot fully comprehend the person he has become. Though Shizuru still loves Tsukiyo deeply, she mourns the loss of the uncomplicated love they once shared, and castigates herself for her inability to embrace everything that Tsukiyo now represents, particularly since she is partially responsible for his transformation.</p>
@@ -186,11 +186,11 @@ const _shyka = {hasJL:true,title: "Shyka", jsx: <><div className="jumpList" id="
 <li><Link to="/spell/temporal_regression">Temporal Regression</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_the_first_world">Legacy of the First World pg. 30</Link></p>
 <Grid  cols={["C","W"]} rows={[["Temporal Regression","8",""],["Threefold Aspect","4","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-shyka-description" data-hash-target>Description</h2>
 <p>Shyka the Many is not just a name but a title, one granted to the Eldest with mastery over time in all its forms. Over the millennia, many different entities have held it - and continue to do so.</p>
 <p>Long ago, the original Shyka called a convocation stretching across time, contacting all those who would eventually bear the title. There, in a place beyond time's boundaries, they made a deal: rather than restrict themselves to given eras, with one replacing the next in chronological fashion, they would instead share their reign in fits and flickers, that each might experience a representative sampling of eternity. As part of this arrangement - necessary to keep the fabric of time and causality from unraveling - there is never more than one Shyka present at a given time, yet that specific Shyka can change without warning. A single incarnation might remain present for days, only to give way to a dozen others in the space of a single conversation. While the various incarnations retain slight differences in personality, all of them pool their knowledge with the others, and have spent enough millennia living each other's lives that they see little point in maintaining any individuality. They are Shyka, and when they speak, it is with the blessing and insight of all of them, past and future.</p>
@@ -267,7 +267,7 @@ const _sinashakti = {hasJL:true,title: "Sinashakti", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 24</Link><br/>Sinashakti embodies perfect joy. He is an inveterate wanderer and delights in meeting long-lost friends along the road. Sinashakti carries missives of great import between empyreal lords; legend tells that Sinashakti once descended to Abaddon to bring a declaration of war to the <Link to="/family/div">divs</Link>, though he denies such audacious claims.</p>
 <p>Sinashakti is typically depicted as a handsome man with deep blue skin and a constant smile. He often wears his long black hair in a braided knot and his dark eyes gleam with felicity. Sinashakti favors silk trousers and colorful tunics, and it is known among his followers that he adores jewelry - bangles bedeck his arms and jeweled ropes hang from his shoulders. In battle, Sinashakti produces a shortbow studded with yellow sapphires from which he fires emerald-headed arrows.</p>
 </>};
-const _sithhud = {hasJL:true,title: "Sithhud", jsx: <><div className="jumpList" id="faith-sithhud-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sithhud-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-sithhud-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-sithhud-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sithhud</div><div className="sub">The Frozen Lord</div></div>
+const _sithhud = {hasJL:true,title: "Sithhud", jsx: <><div className="jumpList" id="faith-sithhud-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sithhud-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-sithhud-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sithhud</div><div className="sub">The Frozen Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Sithhud" />
 <div style={{clear:"both"}}></div>
@@ -275,12 +275,6 @@ const _sithhud = {hasJL:true,title: "Sithhud", jsx: <><div className="jumpList" 
 <FaithInfo pan="nDemon" aoc="Blizzards, the frozen dead" symbol="Icy 3-fingered bone hand" animal="Wolf" color="Blue, white" />
 <h2 id="faith-sithhud-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_sithhud deity="Sithhud" />
-<h2 id="faith-sithhud-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 125</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-sithhud-description" data-hash-target>Description</h2>
 <p>Once the master of the frozen realm of Jhuvumirak, Sithhud lost his realm to <Link to="/faith/kostchtchie">Kostchtchie</Link> eons ago. Sithhud survived by retreating into the frozen, labyrinthine valleys of the highest peaks of Jhuvumirak. Sithhud's defeat resulted in that rarest of events - an Abyssal "demotion" back to the status of a nascent demon lord. Sithhud appears as an icy skeleton of a horrifically deformed, horned humanoid whose lower body consists of three spidery legs.</p>
 </>};
@@ -318,11 +312,11 @@ const _sivanah = {hasJL:true,title: "Sivanah", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 86</Link></p>
 <Grid  cols={["C","W"]} rows={[["Ghost Sound","0","0"],["Hypnotic Pattern","2","2"],["Silent Image","1","1"],["Veil","6","6"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-sivanah-description" data-hash-target>Description</h2>
 <p>No living being - mortal or immortal - remembers Sivanah's birth, creation, or ascension to godhood, or can even identify when she first appeared, yet all mortal records of her are relatively recent. None predate Earthfall, suggesting that she was unknown to the Azlanti, though a number of outsiders, when questioned, claim they remember her presence at events before the disaster.</p>
 <p>Sivanah is most often recognized by mortals as a goddess of magic: specifically illusion magic. She appears as a veiled figure who takes on a different form as each veil is removed. Under the first shimmering veil appears a human face; yet, when the veil is removed, a gauzy drapery appears to cover an elven woman. Under the third veil is a halfling, and under the fourth, a gnome. For many centuries, the fifth was believed to conceal a <Link to="/monster/cyclops">cyclops</Link>, but in recent centuries, as the power of the cyclopes waned, it has become popular to claim the fifth veil covers an <Link to="/monster/aranea">aranea</Link>. The sixth veil drapes the form of a <Link to="/family/naga">naga</Link>. No mortal knows what lies behind the seventh.</p>
@@ -600,7 +594,8 @@ const _szuriel = {hasJL:true,title: "Szuriel", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_71_rasputin_must_die">Pathfinder #71: Rasputin Must Die! pg. 70</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -618,8 +613,7 @@ const _szuriel = {hasJL:true,title: "Szuriel", jsx: <><div className="jumpList" 
 </ul>
 </li>
 </ul>
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-szuriel-description" data-hash-target>Description</h2>
 <p>More entities have borne the title of Horseman of War than that of any of the other three Horsemen - as is only fitting for such a violent role. The current Horseman of War, Szuriel, the Angel of Desolation, is reported to have held the title longer than any previous Horseman, though it's unclear whether this is a matter of record or a deliberate distortion. Certainly very few can (or are willing to) say who the previous Horseman of War was, though it is widely told that Szuriel slew him at the summit of the Cinder Furnace, elevating her to her current status and granting her a reputation that discourages any rivals within her ranks.</p>
 <p>At first glance, Szuriel seems a triumphant angelic figure standing 20 feet tall. With ivory skin, flowing golden hair, a flawless and powerful body clothed in a coil of immaculate silk, and the wings the blue-black of a raven, she appears as a personification of glory from on high - an awe-inspiring goddess of war. Up close, however, this impression quickly fades. Mirrored and black as onyx, Szuriel's eyes bleed constantly, with rivulets of blood running down her cheeks and falling to the ground, leaving behind the twin trails of crimson. When she deigns to smile, she reveals a mouth full of jagged, razor-sharp fangs more fitting for a shark or dragon than anything humanoid.</p>
@@ -730,7 +724,8 @@ const _thamir_gixx = {hasJL:true,title: "Thamir Gixx", jsx: <><div className="ju
 <li><Link to="/monster/fantionette">Fantionette</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_131_the_reapers_right_hand">Pathfinder #131: The Reaper's Right Hand pg. 72</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1004,7 +999,7 @@ const _tolc = {hasJL:true,title: "Tolc", jsx: <><div className="jumpList" id="fa
 <p>Tolc stands 7 feet tall and has a stout but muscular figure. His light brown skin always holds a rosy flush, as though the empyreal lord had just stepped in from the cold. Numerous scars mar his broad face, which constantly sports a stern expression, though a kind light occasionally warms his hardened gaze. From his back stretch two arching tusks carved from celestial ice.</p>
 <p>Snow-Strider and his agents help worthy individuals struggling to live in cold, inhospitable climes. Many northern cultures credit Tolc with teaching their people to build shelters from ice. Tolc is a sworn enemy of <Link to="/faith/kostchtchie">Kostchtchie</Link>, and Tolc's champions hone their skills in battle to best combat <Link to="/monster/frost_giant">frost giants</Link> and <Link to="/family/white_dragon">white dragons</Link>. On occasion, a mortal champion catches Tolc's attention long enough for the empyreal lord to grant this mortal divine strength and tactical knowledge with which to defend her kinsfolk.</p>
 </>};
-const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="faith-torag-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-torag-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-torag-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-torag-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-torag-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-torag-associated-with-torag">Associated with Torag</InnerLink></li><li><InnerLink toTop to="faith-torag-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Torag</div><div className="sub">Father of Creation</div></div>
+const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="faith-torag-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-torag-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-torag-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-torag-associated-with-torag">Associated with Torag</InnerLink></li><li><InnerLink toTop to="faith-torag-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Torag</div><div className="sub">Father of Creation</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 148</Link></p>
 <Floater format="faithhead" w="Torag" />
 <div style={{clear:"both"}}></div>
@@ -1012,10 +1007,6 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 <FaithInfo pan="core" otherPan={["dwarf","gnome","godclaw"]} aoc="Forges, protection, strategy" realm="Forgeheart, Heaven" ally={["Abadar","Cayden Cailean","Erastil","Iomedae"]} enemy={["Rovagug"]} minions={<><Link to="/subtype/archon">archons</Link>, <Link to="/monster/azer">azers</Link>, constructs</>} herald={<><Link to="/monster/grand_defender">Grand Defender</Link> (a massive dwarf-shaped golem)</>} temple="cathedrals, caverns, castles, battlefields, forges, fortresses, warehouses" days="Skylost (day of mourning for lost dwarven Sky Citadels, date varies)" symbol="Iron hammer" animal="Badger" color="Gold, gray" cow="Druma, Five Kings Mountains, Lands of the Linnorm Kings, Mana Wastes" nat="dwarf" />
 <h2 id="faith-torag-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_torag deity="Torag" />
-<h2 id="faith-torag-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) to gain divine insight into defense and strategic situations for the next 24 hours. During this time, the character gains a pool of 20 defense points. She can allocate these points among any number of recipients as untyped bonuses to AC or on saving throws, to a maximum of 5 points per target (a single target can receive this bonus only to AC or to saving throws, not both). She can reallocate these points as a standard action any point during these 24 hours, but each time she does so, the total pool of defense points available for the next allocation is reduced by 5.</p>
-</blockquote>
 <h2 id="faith-torag-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Paladins of Torag are dedicated to protecting not just the lives but the way of life for those under their charge, and hold the ways of their chosen people as holy, especially when they are the centuries-old works and traditions of an entire race. Their tenets include the following affirmations.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -1026,16 +1017,18 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 <li>Against my people's enemies, I will show no mercy. I will not allow their surrender, except when strategy warrants. I will defeat them, yet even in the direst struggle, I will act in a way that brings honor to Torag.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-torag-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-torag-torags-patient-strikes">Torag's Patient Strikes</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Copies of Lessons of the Father, the divine fighting manual of Torag, are somewhat rare outside of the Five Kings Mountains, as tradition mandates that all copies of Lessons of the Father must be scribed by hand in Dwarven on iron sheets and bound between slabs of stone hand-carved by a cleric of Torag. As a result, these tomes are somewhat cumbersome to transport (even the smallest copy of the book weighs 50 pounds, and most exceed 100 pounds in weight). Those who have mastered the Lessons of the Father are highly respected within the faith.</p>
-<p><strong>Initial Benefit:</strong> Whenever you wield a warhammer, add your Wisdom bonus to the total number of attacks of opportunity that you can make per round. These additional attacks of opportunity don't stack with those granted by <Link to="/feat/combat_reflexes">Combat Reflexes</Link>, but this benefit counts as Combat Reflexes for the purpose of satisfying feat prerequisites and prestige class requirements. In addition, you can make attacks of opportunity while you're flat-footed.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/vital_strike">Vital Strike</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (warhammer), Base Attack Bonus +10.</p>
-<p><strong>Advanced Benefit:</strong> Once per round, before you make an attack of opportunity with a warhammer, you can declare an opportunistic strike. If the attack hits, you can apply the effects of your Vital Strike feat. You can apply the <Link to="/feat/improved_vital_strike">Improved Vital Strike</Link> or <Link to="/feat/greater_vital_strike">Greater Vital Strike</Link> feat instead if you have either of those feats. If you confirm a critical hit with an opportunistic strike, you can attempt a disarm or trip combat maneuver check against the target as a free action - this combat maneuver does not provoke an attack of opportunity.</p>
-</blockquote>
 <h2 id="faith-torag-associated-with-torag" data-hash-target>Associated with Torag</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/><Icons id="faith-torag-protect-icons" wrapper="prefixIcon" list={["protect"]} /> The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) to gain divine insight into defense and strategic situations for the next 24 hours. During this time, the character gains a pool of 20 defense points. She can allocate these points among any number of recipients as untyped bonuses to AC or on saving throws, to a maximum of 5 points per target (a single target can receive this bonus only to AC or to saving throws, not both). She can reallocate these points as a <strong className="hl">standard action</strong> any point during these 24 hours, but each time she does so, the total pool of defense points available for the next allocation is reduced by 5.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Torag's Patient Strikes</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 31</Link><br/>Copies of <em>Lessons of the Father,</em> the divine fighting manual of Torag, are somewhat rare outside of the Five Kings Mountains, as tradition mandates that all copies of <em>Lessons of the Father</em> must be scribed by hand in Dwarven on iron sheets and bound between slabs of stone hand-carved by a cleric of Torag. As a result, these tomes are somewhat cumbersome to transport (even the smallest copy of the book weighs 50 pounds, and most exceed 100 pounds in weight). Those who have mastered the <em>Lessons of the Father</em> are highly respected within the faith.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-torag-melee-power-icons" wrapper="prefixIcon" list={["melee","power"]} /> Whenever you wield a warhammer, add your Wisdom bonus to the total number of attacks of opportunity that you can make per round. These additional attacks of opportunity don't stack with those granted by <Link to="/feat/combat_reflexes">Combat Reflexes</Link>, but this benefit counts as Combat Reflexes for the purpose of satisfying feat prerequisites and prestige class requirements. In addition, you can make attacks of opportunity while you're flat-footed.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/vital_strike">Vital Strike</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (warhammer), Base Attack Bonus +10.</p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-torag-boost-icons" wrapper="postfixIcon" list={["boost"]} /> Once per round, before you make an attack of opportunity with a warhammer, you can declare an <em>opportunistic strike.</em> If the attack hits, you can apply the effects of your Vital Strike feat. You can apply the <Link to="/feat/improved_vital_strike">Improved Vital Strike</Link> or <Link to="/feat/greater_vital_strike">Greater Vital Strike</Link> feat instead if you have either of those feats. If you confirm a critical hit with an <em>opportunistic strike,</em> you can attempt a <Link to="/rule/disarm">disarm</Link> or <Link to="/rule/trip">trip</Link> combat maneuver check against the target as a <strong className="hl">free action</strong> - this combat maneuver does not provoke an attack of opportunity.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1131,7 +1124,8 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 <li><Link to="/monster/grand_defender_the">Grand Defender, The</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_62_curse_of_the_ladys_light">Pathfinder #62: Curse of the Lady's Light pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1387,7 +1381,7 @@ const _urazra = {hasJL:true,title: "Urazra", jsx: <><div className="jumpList" id
 <h2 id="faith-urazra-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/gods_and_magic">Gods and Magic pg. 50</Link><br/>This god has gained much popularity among the younger and more brutal <Link to="/monster/stone_giant">stone giants</Link>, particularly young males who tire of herding and long for the excitement of raiding. He promises his followers strength, fortitude, and immunity to pain in exchange for acts of savagery and living sacrifices (typically creatures captured during raids). Elder giants oppose this faith, as it rejects wisdom and civilization in favor of the most bestial aspects of giant nature, things best left behind ages before. Persuasive younger priests attract followers who accept the controversial idea that strength and force of will are more important than knowledge or history. Followers of Urazra identify with bear totems, and most champions of the faith have levels in the <Link to="/class/barbarian">barbarian</Link> class.</p>
 </>};
-const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList" id="faith-urgathoa-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-urgathoa-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-associated-with-urgathoa">Associated with Urgathoa</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Urgathoa</div><div className="sub">The Pallid Princess</div></div>
+const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList" id="faith-urgathoa-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-urgathoa-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-associated-with-urgathoa">Associated with Urgathoa</InnerLink></li><li><InnerLink toTop to="faith-urgathoa-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Urgathoa</div><div className="sub">The Pallid Princess</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 156</Link></p>
 <Floater format="faithhead" w="Urgathoa" />
 <div style={{clear:"both"}}></div>
@@ -1395,10 +1389,6 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 <FaithInfo pan="core" aoc="Disease, gluttony, undeath" realm="Bloodrot, Abaddon" ally={["Zon-Kuthon"]} enemy={["Erastil","Gorum","Gozreh","Pharasma","Sarenrae","Shelyn"]} minions={<><Link to="/subtype/daemon">daemons</Link>, disease carriers, undead</>} herald={<><Link to="/monster/mothers_maw">Mother's Maw</Link> (giant winged vampire skull)</>} temple="cathedrals, feast halls, graveyards" days="Night of the Pale (night of morbid revelry and hauntings, December 31), various regional holidays" symbol="Skull-decorated fly" animal="Fly" color="Red, green" cow="Darklands, Geb, Osirion, Ustalav, Varisia" nat="Varisian" />
 <h2 id="faith-urgathoa-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_urgathoa deity="Urgathoa" />
-<h2 id="faith-urgathoa-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/>The recipient dies and rises at the next sunset (or after 12 hours have passed, whichever comes first, but never in a situation that would result in the gift being granted during the day) as a <Link to="/template/vampire">vampire</Link>. (At the GM's discretion, other vampire templates, such as jiang-shi or nosferatu, can be applied rather than the standard vampire template.) If the character is already a vampire, he does not suffer any of the traditional vampire weaknesses (such as sunlight or running water) for 24 hours.</p>
-</blockquote>
 <h2 id="faith-urgathoa-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>The antipaladins of Urgathoa are creatures of the night, plague-bearers and bringers of death. They seek to spread Urgathoa's gifts by the sword and by emulating their goddess. Their tenets include the following affirmations.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
@@ -1409,16 +1399,18 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 <li>Existence is hunger. Both life and death feed on life. I am an instrument of transition.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-urgathoa-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-urgathoa-urgathoas-hunger">Urgathoa's Hunger</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>The grisly content of Pallid Cravings can be found in many places where the Pallid Princess maintains a significant presence, especially within the undead nation of Geb. The pages of this manuscript are said to be tattooed onto a humanoid and flensed off while the victim is still alive; the swaths of skin are then carefully preserved for presentation in the book. Pallid Cravings details hundreds of ways for a member of Urgathoa's faithful to satisfy her depraved urges for an opponent's flesh and blood while in battle.</p>
-<p><strong>Initial Benefit:</strong> A number of times per day equal to your Wisdom bonus, you can feast upon the life essence of a creature that you hit with a scythe. Activating this ability is a swift action. When you do so, you gain a number of <Link to="/rule/temporary_hit_points">temporary hit points</Link> equal to the damage you dealt with the scythe attack. These temporary hit points last for 1 minute and don't stack.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, 10 ranks in <Link to="/skill/heal">Heal</Link>, Base Attack Bonus +7.</p>
-<p><strong>Advanced Benefit:</strong> A number of times per day equal to your Wisdom bonus, you can exacerbate any lingering contagions within a target's body upon making a successful melee attack with a scythe. Activating this ability is a swift action, and causes the target to immediately attempt additional saving throws against all diseases with which it is currently afflicted. Any failed saves cause the target to immediately take the effects of that disease, while a successful save does not count toward the number of consecutive saves that the target must succeed at in order to cure the disease.</p>
-</blockquote>
 <h2 id="faith-urgathoa-associated-with-urgathoa" data-hash-target>Associated with Urgathoa</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/><Icons id="faith-urgathoa-power-boost-icons" wrapper="prefixIcon" list={["power","boost"]} /> The recipient dies and rises at the next sunset (or after 12 hours have passed, whichever comes first, but never in a situation that would result in the gift being granted during the day) as a <Link to="/template/vampire">vampire</Link>. (At the GM's discretion, other vampire templates, such as jiang-shi or nosferatu, can be applied rather than the standard vampire template.) If the character is already a vampire, he does not suffer any of the traditional vampire weaknesses (such as sunlight or running water) for 24 hours.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Urgathoa's Hunger</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 31</Link><br/>The grisly content of <em>Pallid Cravings</em> can be found in many places where the Pallid Princess maintains a significant presence, especially within the undead nation of Geb. The pages of this manuscript are said to be tattooed onto a humanoid and flensed off while the victim is still alive; the swaths of skin are then carefully preserved for presentation in the book. <em>Pallid Cravings</em> details hundreds of ways for a member of Urgathoa's faithful to satisfy her depraved urges for an opponent's flesh and blood while in battle.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-urgathoa-aid-icons" wrapper="postfixIcon" list={["aid"]} /> A number of times per day equal to your Wisdom bonus, you can feast upon the life essence of a creature that you hit with a scythe. Activating this ability is a <strong className="hl">swift action</strong>. When you do so, you gain a number of <Link to="/rule/temporary_hit_points">temporary hit points</Link> equal to the damage you dealt with the scythe attack. These temporary hit points last for 1 minute and don't stack.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, 10 ranks in <Link to="/skill/heal">Heal</Link>, Base Attack Bonus +7.</p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-urgathoa-lower-icons" wrapper="postfixIcon" list={["lower"]} /> A number of times per day equal to your Wisdom bonus, you can exacerbate any lingering contagions within a target's body upon making a successful melee attack with a scythe. Activating this ability is a <strong className="hl">swift action</strong>, and causes the target to immediately attempt additional saving throws against all diseases with which it is currently afflicted. Any failed saves cause the target to immediately take the effects of that disease, while a successful save does not count toward the number of consecutive saves that the target must succeed at in order to cure the disease.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1507,7 +1499,8 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 <li><Link to="/monster/sarcovalt">Sarcovalt</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_47_ashes_at_dawn">Pathfinder #47: Ashes at Dawn pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>

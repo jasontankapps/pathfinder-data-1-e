@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_gozreh from '../../components/obediences/gozreh';
 import Obedience_graffiacane from '../../components/obediences/graffiacane';
 import Obedience_grandmother_spider from '../../components/obediences/grandmother_spider';
@@ -41,7 +42,7 @@ import Obedience_jacarkas from '../../components/obediences/jacarkas';
 import Obedience_jaidz from '../../components/obediences/jaidz';
 import Obedience_jalaijatali from '../../components/obediences/jalaijatali';
 import Obedience_jerishall from '../../components/obediences/jerishall';
-const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id="faith-gozreh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-gozreh-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-gozreh-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-gozreh-associated-with-gozreh">Associated with Gozreh</InnerLink></li><li><InnerLink toTop to="faith-gozreh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Gozreh</div><div className="sub">The Wind and the Waves</div></div>
+const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id="faith-gozreh-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-gozreh-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-gozreh-associated-with-gozreh">Associated with Gozreh</InnerLink></li><li><InnerLink toTop to="faith-gozreh-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Gozreh</div><div className="sub">The Wind and the Waves</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 68</Link></p>
 <Floater format="faithhead" w="Gozreh" />
 <div style={{clear:"both"}}></div>
@@ -49,11 +50,11 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <FaithInfo pan="core" otherPan={["gnome","sandpoint"]} aoc="Nature, the sea, weather" realm="nomadic, Material Plane" ally={["Desna","Erastil"]} enemy={["Rovagug","Urgathoa"]} minions="animals, elementals, plant creatures" herald={<><Link to="/monster/personification_of_fury">Personification of Fury</Link> (an amalgamation of all four types of elemental)</>} temple="areas of great natural beauty, lighthouses, mills, standing stones, windmills" days="Currentseve (a daylong fast in anticipation of the new year and prayer for safe passage on the water, April 7th), Firstbloom (celebration of the coming spring with dances and fertility rites, vernal equinox)" symbol="Dripping leaf" animal="All" color="Blue, green" cow="Mwangi Expanse, Sargava, The Shackles, Sodden Lands, Thuvia, Varisia" nat="Mwangi" />
 <h2 id="faith-gozreh-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_gozreh deity="Gozreh" />
-<h2 id="faith-gozreh-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 77</Link><br/>The recipient gains the ability to call down nature's wrath by casting one of the following spells as a spell-like ability (CL 20th): <Link to="/spell/earthquake">earthquake</Link>, <Link to="/spell/storm_of_vengeance">storm of vengeance</Link>, <Link to="/spell/tsunami">tsunami</Link>, or <Link to="/spell/whirlwind">whirlwind</Link>.</p>
-</blockquote>
 <h2 id="faith-gozreh-associated-with-gozreh" data-hash-target>Associated with Gozreh</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 77</Link><br/><Icons id="faith-gozreh-magic-icons" wrapper="prefixIcon" list={["magic"]} /> The recipient gains the ability to call down nature's wrath by casting one of the following spells as a spell-like ability (CL 20th): <Link to="/spell/earthquake">earthquake</Link>, <Link to="/spell/storm_of_vengeance">storm of vengeance</Link>, <Link to="/spell/tsunami">tsunami</Link>, or <Link to="/spell/whirlwind">whirlwind</Link>.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -144,7 +145,8 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 <li><Link to="/monster/xocothian">Xocothian</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_38_racing_to_ruin">Pathfinder #38: Racing to Ruin pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -281,7 +283,8 @@ const _green_faith = {hasJL:true,title: "Green Faith", jsx: <><div className="ju
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_75_demons_heresy">Pathfinder #75: Demon's Heresy pg. 64</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -315,8 +318,7 @@ const _green_faith = {hasJL:true,title: "Green Faith", jsx: <><div className="ju
 </ul>
 </li>
 </ul>
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-green_faith-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_and_philosophies">Faiths and Philosophies pg. 10</Link><br/>The Green Faith is a multifaceted set of beliefs centered on the natural world which grew out of an ancient conflict between <Link to="/class/druid">druids</Link> that worshiped different elemental aspects of the world. As a druidic belief system, it is shamanistic, but also has elements of the ecclesiastical in its strong hierarchy and an underlying current of worship of <Link to="/faith/gozreh">Gozreh</Link>. It teaches that all things are connected and that the natural changes of the weather, the world, and individuals over time are to be respected and celebrated rather than feared. Even death is just another change. The Green Faith is most prominent in Andoran, Nirmathas, Taldor, and Sevenarches in the River Kingdoms, but was once strongest in Sarkoris before that nation fell to the Worldwound. Though Sarkoris is believed by many to be the birthplace of the Green Faith, much of the Sarkorian druid's knowledge now lies hidden in the Worldwound or in isolated troves across the Inner Sea region.</p>
 <p>Members of the Green Faith typically recognize and accept that all things change in time, show impartiality among people, and try to protect the natural world from exploitation by humanoids as well as from defilement by the presence of undead, aberrations, and other unnatural forces. In addition to druids, barbarians and rangers are common followers of the Green Faith.</p>
@@ -357,7 +359,8 @@ const _groetus = {hasJL:true,title: "Groetus", jsx: <><div className="jumpList" 
 <li><Link to="/monster/ends_voice">End's Voice</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_64_beyond_the_doomsday_door">Pathfinder #64: Beyond the Doomsday Door pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -475,11 +478,11 @@ const _gyronna = {hasJL:true,title: "Gyronna", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 56</Link></p>
 <Grid  cols={["C","W"]} rows={[["Eyebite","6","6"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-gyronna-description" data-hash-target>Description</h2>
 <p>Few sources agree on Gyronna's origin, and her cults quietly hunt anyone who investigates it. Many place her origins in the First World, as a malicious fey princess who delighted in manipulation for her own amusement. After crossing a powerful rival - <Link to="/monster/baba_yaga">Baba Yaga</Link> or <Link to="/faith/magdh">Magdh</Link>, by most accounts - the immortal dilettante was punished with deformities and cast into the mortal realm. Other stories describe her as a trio of bickering sisters who befell the same fate, and were so mutilated that they were forced to lean on one another to even stand, eventually growing together into one loathsome, hateful whole. In the wake of such exile, kindness and civility are, to her, dribbles of poisoned honey, and Gyronna would burn all the world to ash to eradicate such mockery and deception.</p>
 <p>Gyronna's complete figure is rarely depicted; she is more often represented as the same bloodshot eye her followers use as their unholy symbol. Her rare manifestations are chaotic, shifting form mid-conversation - sometimes decrepit, other times vibrantly young, beautiful, withered and dead, jubilant, weeping, or raging. According to ancient tales, the Angry Hag has no true form beyond the singular bulging eye through which she sees the shadows cast by even the brightest lights. Only her gender remains constant - though she presents vastly differing images of womanhood - as do the ragged vestments in which she wraps herself.</p>
@@ -563,7 +566,8 @@ const _hadregash = {hasJL:true,title: "Hadregash", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_117_assault_on_longshadow">Pathfinder #117: Assault on Longshadow pg. 77</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -648,12 +652,11 @@ const _hanspur = {hasJL:true,title: "Hanspur", jsx: <><div className="jumpList" 
 <li><Link to="/trait/light_sleeper">Light Sleeper</Link></li>
 <li><Link to="/trait/river_freedom">River Freedom</Link></li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 62</Link></p>
 <Grid  cols={["D","R"]} rows={[["Water Breathing","","2"],["Water Walk","3",""]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-hanspur-description" data-hash-target>Description</h2>
 <p>Clerics of Hanspur, who are indoctrinated in the deeper mysteries of his faith, know that their god was not merely murdered by a traveling companion. The companion was a priest of the daemonic harbinger <Link to="/faith/corosbel">Corosbel</Link>, and the murder was a sacrificial ritual intended to consign Hanspur's soul to the Horseman of Death, <Link to="/faith/charon">Charon</Link>, with whom Corosbel wished to gain favor. However, the ritual sacrifice did not proceed as planned. Though the details of what went awry are unclear, Hanspur's clerics believe <Link to="/faith/gozreh">Gozreh</Link> subtly interceded, preventing Corosbel from claiming the entirety of Hanspur's soul for Abaddon. The remainder was bound within Hanspur's dire rat companion, Ashkaelae. Hanspur returned from death a week after the attempted sacrifice, rising from the Sellen River as a demigod with his latent mortal soul fractured. This transformation left him callous and cold. It is unclear whether Gozreh intended for Hanspur to emerge from the waters as a divine being or merely as a divine servitor; the inscrutable nature deity's lukewarm support of Hanspur suggests either that she did not intend for the Water Rat to ascend or that she is not entirely pleased with Hanspur's subsequent actions and attitudes.</p>
 <p>Hanspur's mortal identity is a matter of contention among his priests, with different sects of his faithful claiming he was born to their people. Most notably, among Hanspur's Kellid followers, he is depicted as a legendary and ancient Kellid king whose death and attempted sacrifice signaled the fall of the Kellid people and the coming encroachment of southerners. Such followers of Hanspur believe that he ruled the region of the world now known as the River Kingdoms, and that by conquering the rivers in his name, they can reclaim their lost lands for themselves.</p>
@@ -704,7 +707,8 @@ const _hastur = {hasJL:true,title: "Hastur", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_110_the_thrushmoor_terror">Pathfinder #110: The Thrushmoor Terror pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -776,12 +780,11 @@ const _hei_feng = {hasJL:true,title: "Hei Feng", jsx: <><div className="jumpList
 </ul>
 </li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 25</Link></p>
 <Grid  cols={["A","C","W"]} rows={[["Gust of Wind","2","2","2"],["Hydraulic Push","3","3","3"],["Lightning Bolt","3","3","3"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-hei_feng-description" data-hash-target>Description</h2>
 <p>Hei Feng is the patron deity of the <Link to="/race/tengu">tengu</Link> race, commonly depicted as a tengu with smoldering black feathers, glowing eyes, and a nine-ring broadsword that crackles with lightning. His manners are rude and his speech uncouth, and although he is capable of conducting himself with a courtier's polish when required, Hei Feng views such pretensions as ridiculous. When summoned to the Heavenly Court for official functions, he frequently interrupts his own flowery speeches with a belch or eruption of laughter. Yet the Duke of Thunder is no mere buffoon. He is a terrifying adversary, capable of unleashing massive destruction through the wind and waves. Whether his answer comes swiftly or slowly, Hei Feng answers provocations with overwhelming retaliation, and for this he is widely feared.</p>
 <p>On occasion, Hei Feng regrets his excesses, particularly when they catch unintended victims. Sometimes the morning tide carries a lustrous pearl to the foundation stones of a home torn down by the past night's storms, or a child who loses her parents to the sea finds her nets filled with fish for the rest of her life. In such instances, people say, the Duke of Thunder is making amends.</p>
@@ -1047,7 +1050,7 @@ const _inma = {hasJL:true,title: "Inma", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-inma-description" data-hash-target>Description</h2>
 <p>The most powerful of the oni daimyo of Tian Xia is Inma, the Empress of the World. She dwells in a fortress nestled in a hidden valley under the highest peak in the oni-ruled nation of Chu Ye. She appears as dark-skinned, three-eyed, four-armed <Link to="/monster/void_yai">void yai</Link>.</p>
 </>};
-const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" id="faith-iomedae-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-iomedae-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-iomedae-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-iomedae-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-iomedae-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-iomedae-associated-with-iomedae">Associated with Iomedae</InnerLink></li><li><InnerLink toTop to="faith-iomedae-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Iomedae</div><div className="sub">The Inheritor</div></div>
+const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" id="faith-iomedae-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-iomedae-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-iomedae-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-iomedae-associated-with-iomedae">Associated with Iomedae</InnerLink></li><li><InnerLink toTop to="faith-iomedae-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Iomedae</div><div className="sub">The Inheritor</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 76</Link></p>
 <Floater format="faithhead" w="Iomedae" />
 <div style={{clear:"both"}}></div>
@@ -1055,10 +1058,6 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <FaithInfo pan="core" otherPan={["ascended","halfling","godclaw"]} aoc="Honor, justice, rulership, valor" realm="Swordhome, Heaven" ally={["Abadar","Sarenrae","Torag"]} rel={<><Link to="/faith/cayden_cailean">Cayden Cailean</Link> (ascended brother), Norgorber (ascended brother)</>} enemy={["Asmodeus","Norgorber","Lamashtu"]} minions={<><Link to="/subtype/angel">angels</Link>, <Link to="/subtype/archon">archons</Link>, <Link to="/monster/lammasu">lammasus</Link></>} herald={<><Link to="/monster/hand_of_the_inheritor">Hand of the Inheritor</Link> (a golden-skinned angel)</>} temple="castles, cathedrals, churches" days="Armasse (a day devoted to the training of new soldiers and studying history, August 16th), Ascendance Day (a day of singing and forgiving old grievances in honor of Iomedae's divine ascension, October 6th), Remembrance Moon (somber celebration of those who fought in past crusades, first full moon of May)" symbol="Sword and sun" animal="Lion" color="Red, white" cow="Absalom, Andoran, Cheliax, Galt, Lastwall, Mendev, Molthune, Nirmathas, Sargava" nat="Chelaxian" />
 <h2 id="faith-iomedae-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_iomedae deity="Iomedae" />
-<h2 id="faith-iomedae-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 77</Link><br/>By spending 10 minutes in prayer to Iomedae (this may take place during daily preparation of spells), a character can activate a <Link to="/spell/holy_aura">holy aura</Link> or <Link to="/spell/shield_of_law">shield of law</Link> effect on himself (CL 20th) that lasts for the next 12 hours.</p>
-</blockquote>
 <h2 id="faith-iomedae-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Iomedae are just and strong, crusaders who live for the joy of righteous battle. Their mission is to right wrongs and eliminate evil at its root. They serve as examples to others, and their code demands they protect the weak and innocent by eliminating sources of oppression, rather than merely the symptoms. They may back down or withdraw from a fight if they are overmatched, but if their lives will buy time for others to escape, they must give them. Their tenets include the following affirmations.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -1075,18 +1074,20 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <li>I will be temperate in my actions and moderate in my behavior. I will strive to emulate Iomedae's perfection.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-iomedae-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-iomedae-iomedaes-inspiring-sword">Iomedae's Inspiring Sword</h3>
-<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook</Link></p>
-<p>Iomedae demonstrates how to turn a longsword into a shining beacon of hope.</p>
-<p><strong>Optional Replacement:</strong> A paladin who worships Iomedae can replace a mercy with this initial benefit, even if she doesn't meets its prerequisites.</p>
-<p><strong>Initial Benefit:</strong> While wielding a longsword, you can perform an impressive display of prowess as a full-round action. All allies within 30 feet who can see your display gain a +2 sacred bonus on attack rolls, saving throws, and skill checks for 1 round + 1 round per 5 points of base attack bonus you have.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/dazzling_display">Dazzling Display</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (longsword), Base Attack Bonus +10.</p>
-<p><strong>Optional Advanced Replacement:</strong> A paladin of at least 9th level who worships Iomedae can replace a mercy with the following advanced benefit, even if she doesn't meet the benefit's prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> As a standard action or at the end of a charge, you can make an attack against a foe with a longsword. If you succeed, you grant all allies who can see your attack a +2 sacred bonus on attack rolls, saving throws, and skill checks for 1 minute.</p>
-</blockquote>
 <h2 id="faith-iomedae-associated-with-iomedae" data-hash-target>Associated with Iomedae</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 77</Link><br/><Icons id="faith-iomedae-magic-def-icons" wrapper="prefixIcon" list={["magic","def"]} /> By spending 10 minutes in prayer to Iomedae (this may take place during daily preparation of spells), a character can activate a <Link to="/spell/holy_aura">holy aura</Link> or <Link to="/spell/shield_of_law">shield of law</Link> effect on himself (CL 20th) that lasts for the next 12 hours.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Iomedae's Inspiring Sword</strong></p>
+<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 11</Link><br/>Iomedae demonstrates how to turn a longsword into a shining beacon of hope.</p>
+<aside><p><strong>Special:</strong> A paladin who worships Iomedae can replace a mercy with this initial benefit, even if she doesn't meets its prerequisites.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-iomedae-boost-aura-icons" wrapper="postfixIcon" list={["boost","aura"]} /> While wielding a longsword, you can perform an impressive display of prowess as a <strong className="hl">full-round action</strong>. All allies within 30 feet who can see your display gain a +2 sacred bonus on attack rolls, saving throws, and skill checks for 1 round + 1 round per 5 points of base attack bonus you have.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/dazzling_display">Dazzling Display</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (longsword), Base Attack Bonus +10.</p>
+<aside><p><strong>Special:</strong> A paladin of at least 9th level who worships Iomedae can replace a mercy with the following advanced benefit, even if she doesn't meet the benefit's prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-iomedae-boost-icons" wrapper="postfixIcon" list={["boost"]} /> As a <strong className="hl">standard action</strong> or at the end of a charge, you can make an attack against a foe with a longsword. If you succeed, you grant all allies who can see your attack a +2 sacred bonus on attack rolls, saving throws, and skill checks for 1 minute.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1193,7 +1194,8 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 <li><Link to="/monster/iophanite">Iophanite</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_26_the_sixfold_trial">Pathfinder #26: The Sixfold Trial pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1257,7 +1259,7 @@ const _irez = {hasJL:true,title: "Irez", jsx: <><div className="jumpList" id="fa
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 15</Link><br/>Irez emerged from the reeds along the coast of the Sea of No Shadows in Nirvana. She understands the mystical symbolism behind runes, particularly how runes can empower arcane magic. Harrow readers and gamblers pay homage to the Lady of Inscribed Wonder, and her agents teach the exacting art of calligraphy to favored mortals.</p>
 <p>Irez still makes her home among the reeds where she first appeared. Her palace is a fantastical amalgamation of woven reed floors, paper walls, and bamboo roofs, and while it looks fragile enough to blow away in a stiff breeze, it has stood undamaged for thousands of years.</p>
 </>};
-const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="faith-irori-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-irori-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-irori-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-irori-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-irori-associated-with-irori">Associated with Irori</InnerLink></li><li><InnerLink toTop to="faith-irori-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Irori</div><div className="sub">Master of Masters</div></div>
+const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="faith-irori-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-irori-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-irori-associated-with-irori">Associated with Irori</InnerLink></li><li><InnerLink toTop to="faith-irori-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Irori</div><div className="sub">Master of Masters</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 84</Link></p>
 <Floater format="faithhead" w="Irori" />
 <div style={{clear:"both"}}></div>
@@ -1265,22 +1267,20 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 <FaithInfo pan="core" otherPan={["ascended","tian","godclaw","vudrani"]} aoc="History, knowledge, self-perfection" realm="Serene Circle, Axis" ally={["Abadar"]} enemy={["Asmodeus","Norgorber"]} minions={<><Link to="/family/aeon">aeons</Link>, <Link to="/monster/guardian_naga">guardian nagas</Link>, <Link to="/subtype/inevitable">inevitables</Link></>} herald={<><Link to="/monster/the_old_man">the Old Man</Link> (an elderly but spry human)</>} temple="dojos, fighting academies, libraries, monasteries" days="various regional holidays" symbol="Blue hand" animal="Snail" color="Blue, white" cow="Absalom, Jalmeray, Katapesh, Mana Wastes, Nex, Osirion, Qadira" nat="Vudrani" />
 <h2 id="faith-irori-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_irori deity="Irori" />
-<h2 id="faith-irori-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/>Irori grants a permanent +1 untyped bonus to Constitution.</p>
-</blockquote>
-<h2 id="faith-irori-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-irori-iroris-perfected-fist">Irori's Perfected Fist</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Practically synonymous with Irori and his faith, The Woven Fist is among the best known of all diving fighting manuals. Many learned monks were taught their first martial techniques using drills and regiments from this manual, which some claim was written by Irori's own hand before his ascension to divinity. Although most commonly found in temples to Irori and secluded monasteries, copies of The Woven Fist often make their way into less scrupulous hands because of their effectiveness.</p>
-<p><strong>Optional Replacement:</strong> A lawful neutral brawler or monk can replace a bonus feat with the following initial benefit.</p>
-<p><strong>Initial Benefit:</strong> You can take a -2 penalty on all attack rolls made with your unarmed strikes in order to deal the average amount of damage with each successful attack instead of rolling your weapon damage. For instance, if your unarmed strike would normally deal 1d4 points of weapon damage, you instead deal 2 points of weapon damage. Apply bonuses and modifiers to this result as if you had rolled your damage normally. You must choose to use this benefit before making an attack roll, and its effects last until your next turn. You do not average additional damage dice (such as those granted by a sneak attack) when using this ability.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/critical_focus">Critical Focus</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (unarmed strike), either Base Attack Bonus +10 or 10 levels in the <Link to="/class/monk">monk</Link> class.</p>
-<p><strong>Optional Advanced Replacement:</strong> A lawful neutral brawler or monk of at least 10th level who worships Irori and has the Divine Fighting Technique feat can replace a bonus feat with the following advanced benefit without meeting its prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> You no longer take a -2 penalty on attack rolls with your unarmed strikes when you choose to deal the average amount of damage. If you critically hit a creature when using this ability, you automatically inflict maximum weapon damage for that critical hit (although you must still roll sneak attack dice or any other dice-based additional damage).</p>
-</blockquote>
 <h2 id="faith-irori-associated-with-irori" data-hash-target>Associated with Irori</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/><Icons id="faith-irori-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Irori grants a permanent +1 untyped bonus to Constitution.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Irori's Perfected Fist</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 29</Link><br/>Practically synonymous with Irori and his faith, <em>The Woven Fist</em> is among the best known of all diving fighting manuals. Many learned monks were taught their first martial techniques using drills and regiments from this manual, which some claim was written by Irori's own hand before his ascension to divinity. Although most commonly found in temples to Irori and secluded monasteries, copies of <em>The Woven Fist</em> often make their way into less scrupulous hands because of their effectiveness.</p>
+<aside><p><strong>Special:</strong> A lawful neutral brawler or monk can replace a bonus feat with the following initial benefit.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-irori-boost-down-melee-icons" wrapper="postfixIcon" list={["boost","down","melee"]} /> You can take a -2 penalty on all attack rolls made with your unarmed strikes in order to deal the average amount of damage with each successful attack instead of rolling your weapon damage. For instance, if your unarmed strike would normally deal 1d4 points of weapon damage, you instead deal 2 points of weapon damage. Apply bonuses and modifiers to this result as if you had rolled your damage normally. You must choose to use this benefit before making an attack roll, and its effects last until your next turn. You do not average additional damage dice (such as those granted by a <Link to="/ability/sneak_attack">sneak attack</Link>) when using this ability.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/critical_focus">Critical Focus</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (unarmed strike), either Base Attack Bonus +10 or 10 levels in the <Link to="/class/monk">monk</Link> class.</p>
+<aside><p><strong>Special:</strong> A lawful neutral brawler or monk of at least 10th level who worships Irori and has the Divine Fighting Technique feat can replace a bonus feat with the following advanced benefit without meeting its prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-irori-boost-icons" wrapper="postfixIcon" list={["boost"]} /> You no longer take a -2 penalty on attack rolls with your unarmed strikes when you choose to deal the average amount of damage. If you critically hit a creature when using this ability, you automatically inflict maximum weapon damage for that critical hit (although you must still roll sneak attack dice or any other dice-based additional damage).</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1384,7 +1384,8 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 <li><Link to="/monster/pavbagha">Pavbagha</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_53_tide_of_honor">Pathfinder #53: Tide of Honor pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1395,16 +1396,16 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 91</Link></p>
+<Grid  cols={["C","I","W"]} rows={[["Astral Projection","8","6",""],["Haste","4","4","4"],["Legend Lore","6","4","6"],["Moment of Prescience","8","6",""],["Stone Fist","1","1","1"],["Transformation","6","5","6"]]} />
+</div></IonAccordion>
 <IonAccordion value="Special: Monks"><IonItem color="light" slot="header"><IonLabel>Special: Monks</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_53_tide_of_honor">Pathfinder #53: Tide of Honor pg. 73</Link></p>
 <ul>
 <li><Link to="/class/monk">Monks</Link> with access to the <em>quivering palm</em> ability may use it to render a target comatose for an extended period (lasting until the target receives a <Link to="/spell/heal">heal</Link>, <Link to="/spell/restoration">restoration</Link>, or <Link to="/spell/greater_restoration">greater restoration</Link> spell) rather than kill, chosen at the time the <em>quivering palm</em> is activated.</li>
 <li>Monks may use their <em>wholeness of body</em> ability on a willing creature as a <strong className="hl">standard action</strong>. The monk must touch the target, and the target becomes <Link to="/misc/fatigued">fatigued</Link> from this aid.</li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 91</Link></p>
-<Grid  cols={["C","I","W"]} rows={[["Astral Projection","8","6",""],["Haste","4","4","4"],["Legend Lore","6","4","6"],["Moment of Prescience","8","6",""],["Stone Fist","1","1","1"],["Transformation","6","5","6"]]} />
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <h2 id="faith-irori-description" data-hash-target>Description</h2>
@@ -1468,7 +1469,7 @@ const _ithaqua = {hasJL:true,title: "Ithaqua", jsx: <><div className="jumpList" 
 <p>Ithaqua is known by many names in icy regions. He appears humanoid in form, yet his limbs are long and gaunt, and his feet are often concealed in gusts and blasts of blizzard winds. When he visits, despite these winds that surround him, he leaves monstrous tracks in the snow that show webbing between the toes. Those who gaze upon the Wind-Walker often don't remember his shape at all, only the two points of light &mdash; so like strange sparkling stars in the night sky &mdash; that are in fact his eyes.</p>
 <p>Note that while Ithaqua does not grant the domain of Water, his clerics can take the subdomain of Ice.</p>
 </>};
-const _izyagna = {hasJL:true,title: "Izyagna", jsx: <><div className="jumpList" id="faith-izyagna-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-izyagna-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-izyagna-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-izyagna-associated-with-izyagna">Associated with Izyagna</InnerLink></li><li><InnerLink toTop to="faith-izyagna-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Izyagna</div><div className="sub">She of the Sevenfold Swarm</div></div>
+const _izyagna = {hasJL:true,title: "Izyagna", jsx: <><div className="jumpList" id="faith-izyagna-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-izyagna-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-izyagna-associated-with-izyagna">Associated with Izyagna</InnerLink></li><li><InnerLink toTop to="faith-izyagna-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Izyagna</div><div className="sub">She of the Sevenfold Swarm</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Izyagna" />
 <div style={{clear:"both"}}></div>
@@ -1476,12 +1477,6 @@ const _izyagna = {hasJL:true,title: "Izyagna", jsx: <><div className="jumpList" 
 <FaithInfo pan="nDemon" aoc="Angry mobs, ants" symbol="Ouroboros of seven ants" animal="Ant" color="Black, red" />
 <h2 id="faith-izyagna-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_izyagna deity="Izyagna" />
-<h2 id="faith-izyagna-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 124</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-izyagna-associated-with-izyagna" data-hash-target>Associated with Izyagna</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>

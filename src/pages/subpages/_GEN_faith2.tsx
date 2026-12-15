@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_atropos from '../../components/obediences/atropos';
 import Obedience_baalzebul from '../../components/obediences/baalzebul';
 import Obedience_baphomet from '../../components/obediences/baphomet';
@@ -171,7 +172,8 @@ const _baphomet = {hasJL:true,title: "Baphomet", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_77_herald_of_the_ivory_labyrinth">Pathfinder #77: Herald of the Ivory Labyrinth pg. 70</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -272,7 +274,8 @@ const _barzahk = {hasJL:true,title: "Barzahk", jsx: <><div className="jumpList" 
 <li><Link to="/spell/open_the_dead_roads">Open the Dead Roads</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_143_borne_by_the_suns_grace">Pathfinder #143: Borne by the Sun's Grace pg. 79</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -444,7 +447,8 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_55_the_wormwood_mutiny">Pathfinder #55: The Wormwood Mutiny pg. 72</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -462,16 +466,16 @@ const _besmara = {hasJL:true,title: "Besmara", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 176</Link></p>
+<p>Clerics and warpriests of Bermara may prepare and cast <Link to="/spell/lesser_geas">Lesser Geas</Link> as a 4th-level spell and <Link to="/spell/curse_of_disgust">Curse of Disgust</Link> as a 5th-level spell. However, these spells can only be used to cause an aversion to boats, ships, or open bodies of water.</p>
+</div></IonAccordion>
 <IonAccordion value="Special: Familiar"><IonItem color="light" slot="header"><IonLabel>Special: Familiar</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_55_the_wormwood_mutiny">Pathfinder #55: The Wormwood Mutiny pg. 72</Link></p>
 <ul>
 <li>A cleric of Besmara may give up one domain in exchange for a bird, <Link to="/monster/blue_ringed_octopus">blue-ringed octopus</Link>, <Link to="/monster/king_crab">king crab</Link>, <Link to="/monster/monkey">monkey</Link>, or any of the <Link to="/ability/familiar">familiars</Link> presented in the Core Rulebook. The cleric uses her cleric level as her effective wizard level for this purpose.</li>
 <li>A ranger who worships Besmara may select any of the creatures listed above as a familiar instead of choosing an animal companion. The ranger's effective wizard level for this ability is equal to his ranger level - 3.</li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 176</Link></p>
-<p>Clerics and warpriests of Bermara may prepare and cast <Link to="/spell/lesser_geas">Lesser Geas</Link> as a 4th-level spell and <Link to="/spell/curse_of_disgust">Curse of Disgust</Link> as a 5th-level spell. However, these spells can only be used to cause an aversion to boats, ships, or open bodies of water.</p>
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <h2 id="faith-besmara-description" data-hash-target>Description</h2>
@@ -682,7 +686,8 @@ const _brigh = {hasJL:true,title: "Brigh", jsx: <><div className="jumpList" id="
 <li><Link to="/monster/latten_mechanism">Latten Mechanism</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_86_lords_of_rust">Pathfinder #86: Lords of Rust pg. 74</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -774,7 +779,7 @@ const _calcabrina = {hasJL:true,title: "Calcabrina", jsx: <><div className="jump
 <h2 id="faith-calcabrina-description" data-hash-target>Description</h2>
 <p>The Mistress of Twilight leads her armies in acts of manipulation rather than physical aggression. She has great power over dreams.</p>
 </>};
-const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpList" id="faith-calistria-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-calistria-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-calistria-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-calistria-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-calistria-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-calistria-associated-with-calistria">Associated with Calistria</InnerLink></li><li><InnerLink toTop to="faith-calistria-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Calistria</div><div className="sub">The Savored Sting</div></div>
+const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpList" id="faith-calistria-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-calistria-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-calistria-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-calistria-associated-with-calistria">Associated with Calistria</InnerLink></li><li><InnerLink toTop to="faith-calistria-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Calistria</div><div className="sub">The Savored Sting</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 28</Link></p>
 <Floater format="faithhead" w="Calistria" />
 <div style={{clear:"both"}}></div>
@@ -782,10 +787,6 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 <FaithInfo pan="core" otherPan={["elf"]} aoc="Lust, revenge, trickery" realm="Gardens of Deceit and Delight, Elysium" ally={["Cayden Cailean","Desna","Norgorber","Shelyn"]} rel="Cayden Cailean (intermittent lover)" enemy={["Rovagug"]} minions={<><Link to="/family/azata">azatas</Link>, <Link to="/monster/chaos_beast">chaos beasts</Link>, <Link to="/monster/empusa">empusas</Link>, fey, <Link to="/monster/giant_wasp">giant wasps</Link>, <Link to="/monster/valkyrie">valkyries</Link></>} herald={<><Link to="/monster/menotherian">Menotherian</Link> (a bear-sized wasp)</>} temple="brothels, churches, hideouts, mansions, taverns" days="none (individual temples have their own holidays to commemorate significant acts of revenge or trickery)" symbol="Three daggers" animal="Wasp" color="Black, yellow" cow="Absalom, Galt, Kyonin, Nex, The River Kingdoms, The Shackles, Taldor, Varisia" nat="elf" />
 <h2 id="faith-calistria-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_calistria deity="Calistria" />
-<h2 id="faith-calistria-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>The character can cast quickened <Link to="/spell/dominate_person">dominate person</Link> (CL 20th). If the target is someone whom the character seeks revenge against for a past humiliation or injury visited on her, she can increase the save DC of this spell-like ability by an amount equal to her Charisma modifier.</p>
-</blockquote>
 <h2 id="faith-calistria-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>Antipaladins of Calistria do not demand great things of others, but rather seek to emulate the Savored Sting in their manner. Most are women; their ranks are filled with those devoted to bloody vengeance and the shining lusts that spark it. Their tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
@@ -797,18 +798,20 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 <li>I am the instrument of my own justice. If I am wronged, I will take vengeance with my own hands.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-calistria-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-calistria-calistrias-poisoned-lash">Calistria's Poisoned Lash</h3>
-<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook</Link></p>
-<p>Calistria inspires creative ways to poison foes.</p>
-<p><strong>Optional Replacement:</strong> A chaotic neutral <Link to="/class/rogue">rogue</Link> or <Link to="/class/slayer">slayer</Link> who worships Calistria can replace one talent with the following initial benefit.</p>
-<p><strong>Initial Benefit:</strong> You can apply poison (your choice) to a whip as a move action. You do not risk poisoning yourself when applying poison to a whip. A whip you wield can deliver contact poison upon a successful combat maneuver check as well as upon a successful attack roll, regardless of whether you deal damage.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/whip_mastery">Whip Mastery</Link>, Base Attack Bonus +10.</p>
-<p><strong>Optional Advanced Replacement:</strong> A chaotic neutral rogue or slayer who worships Calistria can replace one advanced talent with the following advanced benefit even if she doesn't meet the prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> You can apply poison to a whip as a swift action. You can apply up to 3 doses of the same poison to a whip at a time. Foes are exposed to only 1 dose of poison from any one attack.</p>
-</blockquote>
 <h2 id="faith-calistria-associated-with-calistria" data-hash-target>Associated with Calistria</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/><Icons id="faith-calistria-magic-boost-icons" wrapper="prefixIcon" list={["magic","boost"]} /> The character can cast <Link to="/feat/quickened">quickened</Link> <Link to="/spell/dominate_person">dominate person</Link> (CL 20th). If the target is someone whom the character seeks revenge against for a past humiliation or injury visited on her, she can increase the save DC of this spell-like ability by an amount equal to her Charisma modifier.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Calistria's Poisoned Lash</strong></p>
+<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 10</Link><br/>Calistria inspires creative ways to poison foes.</p>
+<aside><p><strong>Special:</strong> A chaotic neutral <Link to="/class/rogue">rogue</Link> or <Link to="/class/slayer">slayer</Link> who worships Calistria can replace one talent with the following initial benefit.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-calistria-melee-def-power-icons" wrapper="postfixIcon" list={["melee","def","power"]} /> You can apply poison (your choice) to a whip as a <strong className="hl">move action</strong>. You do not risk poisoning yourself when applying poison to a whip. A whip you wield can deliver contact poison upon a successful combat maneuver check as well as upon a successful attack roll, regardless of whether you deal damage.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/whip_mastery">Whip Mastery</Link>, Base Attack Bonus +10.</p>
+<aside><p><strong>Special:</strong> A chaotic neutral rogue or slayer who worships Calistria can replace one advanced talent with the following advanced benefit even if she doesn't meet the prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-calistria-boost-icons" wrapper="postfixIcon" list={["boost"]} /> You can apply poison to a whip as a <strong className="hl">swift action</strong>. You can apply up to 3 doses of the same poison to a whip at a time. Foes are exposed to only 1 dose of poison from any one attack.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -903,7 +906,8 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 <li><Link to="/monster/vendenopterix">Vendenopterix</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_17_a_memory_of_darkness">Pathfinder #17: A Memory of Darkness pg. 60</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -948,7 +952,7 @@ const _camazotz = {hasJL:true,title: "Camazotz", jsx: <><div className="jumpList
 <p>Following their deity's example, the cult of Camazotz seeks to spread fear and undermine the comforts of civilization. They revel in the night and revere nocturnal predators, especially bats in all of their gigantic varieties, though jaguars, vultures, spiders, and wolves are also venerated. Ceremonies to the bat god always involve blood sacrifices - preferably drawn by the fangs of living beasts - that are offered or directly fed to fearful statues or icons of Camazotz.</p>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 203</Link><br/>Although the god of bats and blood is not widely worshiped in the Inner Sea region, Camazotz is noteworthy in that he maintains not one but three different divine realms - one known as Argahoz in <Link to="/rule/the_abyss">the Abyss</Link>, the House of the Bat in the demiplane of Xibalba, and a region in the Darklands beneath Arcadia on Golarion called the Land of the Eleven Deaths.</p>
 </>};
-const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div className="jumpList" id="faith-cayden_cailean-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cayden_cailean-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-associated-with-cayden-cailean">Associated with Cayden Cailean</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cayden Cailean</div><div className="sub">The Drunken Hero</div></div>
+const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div className="jumpList" id="faith-cayden_cailean-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-cayden_cailean-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-associated-with-cayden-cailean">Associated with Cayden Cailean</InnerLink></li><li><InnerLink toTop to="faith-cayden_cailean-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Cayden Cailean</div><div className="sub">The Drunken Hero</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 36</Link></p>
 <Floater format="faithhead" w="Cayden Cailean~Cayden%20Cailean" />
 <div style={{clear:"both"}}></div>
@@ -956,22 +960,20 @@ const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div classNa
 <FaithInfo pan="core" otherPan={["ascended","gnome","halfling","taldan"]} aoc="Ale, bravery, freedom, wine" realm="Hero's Heart, Elysium" ally={["Calistria","Desna","Sarenrae","Shelyn","Torag"]} rel="Calistria (intermittent lover), Iomedae (ascended sister), Norgorber (ascended brother)" enemy={["Asmodeus","Norgorber"]} minions={<><Link to="/family/azata">azatas</Link>, fey</>} herald={<><Link to="/monster/thais">Thais</Link> (a five-winged woman)</>} temple="alehouses, breweries, taverns" days="Ascension Day (drinking celebration of Cayden Cailean's ascension to godhood, December 11), First Brewing (community tasting of the year's brewing, typically 1 month after harvest time), Merrymead (sharing of stories and drinks around a fire or during pub crawls, February 2)" symbol="Tankard" animal="Hound" color="Silver, tan" cow="Absalom, Andoran, Galt, River Kingdoms, The Shackles, Taldor, Varisia" nat="Taldan" />
 <h2 id="faith-cayden_cailean-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_cayden_cailean deity="Cayden Cailean" />
-<h2 id="faith-cayden_cailean-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 75</Link><br/>When the character is affected by an effect that <Link to="/spell/freedom">freedom</Link> can prevent, he can immediately avoid that effect. He must choose to use this gift the instant the effect occurs; if he opts not to use the gift to avoid such a fate, he can save it for use against a future immobilization effect, but he cannot use it to escape the ongoing effect he chose not to avoid.</p>
-</blockquote>
-<h2 id="faith-cayden_cailean-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-cayden_cailean-cayden-caileans-blade-and-tankard">Cayden Cailean's Blade and Tankard</h3>
-<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook</Link></p>
-<p>Cayden Cailean is famous for wading into battle with a tankard in his off hand.</p>
-<p><strong>Optional Replacement:</strong> A chaotic good fighter or swashbuckler who worships Cayden Cailean can replace proficiency with shields or bucklers with the following initial benefit.</p>
-<p><strong>Initial Benefit:</strong> You can wield a tankard (or mug) as a weapon, treating it in all ways as a light mace appropriate for your size. If you engage in two-weapon fighting with a rapier or light weapon in one hand and a tankard in the other, you can drink a potion or other liquid from the tankard or attempt to toss liquid from the tankard as a dirty trick combat maneuver (such as to blind a foe) in place of attacking with it. You do not provoke attacks of opportunity for attempting a dirty trick maneuver with a tankard.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/two_weapon_fighting">Two-Weapon Fighting</Link>, <Link to="/feat/improved_two_weapon_fighting">Improved Two-Weapon Fighting</Link>, Base Attack Bonus +10.</p>
-<p><strong>Optional Advanced Replacement:</strong> A chaotic good fighter or swashbuckler of at least 10th level who worships Cayden Cailean can replace a bonus feat or deed with the following advanced benefit, even if he doesn't meet the prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> You can refill your tankard with a beverage, potion, or other liquid from a bottle or vial as a swift action. You gain a +2 bonus on combat maneuver checks to perform dirty tricks with tankards. The effects of such a dirty trick lasts for 1d4 rounds + 1 round for every 5 points by which the result of your combat maneuver check exceeds the target's CMD; a standard action is required for the target to remove this penalty.</p>
-</blockquote>
 <h2 id="faith-cayden_cailean-associated-with-cayden-cailean" data-hash-target>Associated with Cayden Cailean</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 75</Link><br/><Icons id="faith-cayden_cailean-def-icons" wrapper="prefixIcon" list={["def"]} /> When the character is affected by an effect that <Link to="/spell/freedom">freedom</Link> can prevent, he can immediately avoid that effect. He must choose to use this gift the instant the effect occurs; if he opts not to use the gift to avoid such a fate, he can save it for use against a future immobilization effect, but he cannot use it to escape the ongoing effect he chose not to avoid.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Cayden Cailean's Blade and Tankard</strong></p>
+<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 11</Link><br/>Cayden Cailean is famous for wading into battle with a tankard in his off hand.</p>
+<aside><p><strong>Special:</strong> A chaotic good fighter or swashbuckler who worships Cayden Cailean can replace proficiency with shields or bucklers with the following initial benefit.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> You can wield a tankard (or mug) as a weapon, treating it in all ways as a light mace appropriate for your size. If you engage in <Link to="/rule/two_weapon_fighting">two-weapon fighting</Link> with a <Link to="/eq-weapon/rapier">rapier</Link> or light weapon in one hand and a tankard in the other, you can drink a potion or other liquid from the tankard or attempt to toss liquid from the tankard as a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver (such as to blind a foe) in place of attacking with it. You do not provoke attacks of opportunity for attempting a dirty trick maneuver with a tankard.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/two_weapon_fighting">Two-Weapon Fighting</Link>, <Link to="/feat/improved_two_weapon_fighting">Improved Two-Weapon Fighting</Link>, Base Attack Bonus +10.</p>
+<aside><p><strong>Special:</strong> A chaotic good fighter or swashbuckler of at least 10th level who worships Cayden Cailean can replace a bonus feat or deed with the following advanced benefit, even if he doesn't meet the prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> You can refill your tankard with a beverage, potion, or other liquid from a bottle or vial as a <strong className="hl">swift action</strong>. You gain a +2 bonus on combat maneuver checks to perform dirty tricks with tankards. The effects of such a dirty trick lasts for 1d4 rounds + 1 round for every 5 points by which the result of your combat maneuver check exceeds the target's CMD; a <strong className="hl">standard action</strong> is required for the target to remove this penalty.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1071,7 +1073,8 @@ const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div classNa
 <li><Link to="/monster/thais">Thais</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_14_children_of_the_void">Pathfinder #14: Children of the Void pg. 61</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1583,7 +1586,8 @@ const _cyth_vsug = {hasJL:true,title: "Cyth-V'sug", jsx: <><div className="jumpL
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_119_prisoners_of_the_blight">Pathfinder #119: Prisoners of the Blight pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1596,8 +1600,7 @@ const _cyth_vsug = {hasJL:true,title: "Cyth-V'sug", jsx: <><div className="jumpL
 </ul>
 </li>
 </ul>
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-cyth_vsug-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 39</Link><br/>When mortal life came into being, so did all of its associated sins, and as sinful souls passed into the afterlife, the Abyss transformed some of them into demons. Thanks to the fertility of mortals and their boundless potential for cruelty, the Abyss over time filled with legions of demons. The belligerent demons clashed with the qlippoth for control over the plane, and though they were relatively young, the demons had the advantage of numbers. They won skirmish after skirmish and, in doing so, increased their strength until some became demon lords to rival the most powerful of the qlippoth.</p>
 <p>The qlippoth lord Cyth-V'sug wanted no part in this endless war and so stayed within his realm. He slew those demons that attempted to invade his sanctuary, but the constant onslaught soon began to wear him down. After careful observation, he realized that his more potent foes were worshiped by self-destructive mortals. He sent tendrils of his consciousness onto the Material Plane and, when he found desperate creatures longing for someone (or something) to answer their prayers, he responded to these pleas. However, while this helped to increase his strength, Cyth-V'sug was still ultimately forced into the Abyss's deepest, most remote areas alongside the other qlippoth.</p>

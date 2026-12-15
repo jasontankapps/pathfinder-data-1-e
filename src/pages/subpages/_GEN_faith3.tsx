@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_dachzerul from '../../components/obediences/dachzerul';
 import Obedience_daclau_sar from '../../components/obediences/daclau_sar';
 import Obedience_dagon from '../../components/obediences/dagon';
@@ -50,7 +51,7 @@ const _dachzerul = {hasJL:true,title: "Dachzerul", jsx: <><div className="jumpLi
 <h2 id="faith-dachzerul-description" data-hash-target>Description</h2>
 <p>Dachzerul, the Darkness Behind You, is among the most rambunctious and outwardly pleasant of the tormentors, but he can turn murderous and obsessive in a flash.</p>
 </>};
-const _daclau_sar = {hasJL:true,title: "Daclau-Sar", jsx: <><div className="jumpList" id="faith-daclau_sar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-daclau_sar-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-daclau_sar-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-daclau_sar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Daclau-Sar</div><div className="sub">Lord of Carrion</div></div>
+const _daclau_sar = {hasJL:true,title: "Daclau-Sar", jsx: <><div className="jumpList" id="faith-daclau_sar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-daclau_sar-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-daclau_sar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Daclau-Sar</div><div className="sub">Lord of Carrion</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Daclau-Sar" />
 <div style={{clear:"both"}}></div>
@@ -58,12 +59,6 @@ const _daclau_sar = {hasJL:true,title: "Daclau-Sar", jsx: <><div className="jump
 <FaithInfo pan="nDemon" aoc="Carrion, scavengers" symbol="Hyena jaws eating bones" animal="Hyena" color="Black, tan" />
 <h2 id="faith-daclau_sar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_daclau_sar deity="Daclau-Sar" />
-<h2 id="faith-daclau_sar-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 124</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-daclau_sar-description" data-hash-target>Description</h2>
 <p>The powerful nascent demon lord Daclau-Sar, the Lord of Carrion, is content - for now - to rule over the beasts that lurk in the Xorian Mountains in Lamashtu's realm of Kurnugia. Feral and bestial, Daclau-Sar has little time or interest in politics or trickery. He appears as a six-legged, two-headed hyena with vulture's wings.</p>
 </>};
@@ -141,11 +136,11 @@ const _dahak = {hasJL:true,title: "Dahak", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 28</Link></p>
 <Grid  cols={["A","G","C","I","O","W"]} rows={[["Dahak's Release","4","4","4","4","","4"],["Draconic Ally","","","3","3","3","3"],["Tail Strike","","","4","4","4","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-dahak-description" data-hash-target>Description</h2>
 <p>Left to fend for himself after his birth, Dahak roamed the fields of primeval Hell. He eventually emerged and came into contact with his siblings - the numerous draconic divinities living under <Link to="/faith/apsu">Apsu's</Link> guiding talons. Irrational rage filled Dahak at the prosperity and friendship those deities shared, and so he shattered each of them in turn. He then ensured that they returned as mortals to be tormented again. Each of the broken deities filled the Material Plane with countless draconic progeny, which became the first metallic dragons.</p>
 <p>Apsu eventually confronted his wayward son and found that Dahak hunted the metallic dragons for sport. Father and son warred in a terrifying aerial battle, flying between worlds, with Dahak slowly gaining the upper hand. Only the metallic dragons' intervention turned the tide, and Apsu wrestled Dahak to the surface of the Material Plane and irrevocably scarred the raging dragon. But before Apsu could strike the final blow, his mother intervened, saving her son and betraying the noble Apsu. Dahak escaped, along with the first chromatic dragons.</p>
@@ -270,7 +265,8 @@ const _deskari = {hasJL:true,title: "Deskari", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_78_city_of_locusts">Pathfinder #78: City of Locusts pg. 70</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -298,7 +294,7 @@ const _deskari = {hasJL:true,title: "Deskari", jsx: <><div className="jumpList" 
 <p>Cults of Deskari continue to prosper and cause problems in Brevoy, Mendev, and northeastern Numeria, but it is in the Worldwound itself that the presence of the Lord of the Locust Host can most strongly be felt. There, powerful demons lead armies of bickering fiends, and the land itself shakes in pain. Even far beyond the regions directly affected by the Worldwound, Deskari's cult is known and abhorred. His worshipers constantly seek to amass power and then use it to further their demonic patron's plans for domination over the Material Plane, one small town or realm at a time.</p>
 <p>Deskari's Abyssal realm, a horrific maze of chasms known as the Rasping Rifts, features many direct portals to the growing rift of the Worldwound. Deskari himself appears as an insectoid creature, humanoid above the waist and locust-like below, with wings made of swarming insects. He can breathe out a noxious acidic slime, poison those normally immune to toxins, and control swarms. He wields a terrible scythe known as the Riftcarver, a powerful weapon that can cause earthquakes and cut chasms in the ground.</p>
 </>};
-const _desna = {hasJL:true,title: "Desna", jsx: <><div className="jumpList" id="faith-desna-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-desna-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-desna-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-desna-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-desna-associated-with-desna">Associated with Desna</InnerLink></li><li><InnerLink toTop to="faith-desna-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Desna</div><div className="sub">Song of the Spheres</div></div>
+const _desna = {hasJL:true,title: "Desna", jsx: <><div className="jumpList" id="faith-desna-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-desna-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-desna-associated-with-desna">Associated with Desna</InnerLink></li><li><InnerLink toTop to="faith-desna-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Desna</div><div className="sub">Song of the Spheres</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 44</Link></p>
 <Floater format="faithhead" w="Desna" />
 <div style={{clear:"both"}}></div>
@@ -306,22 +302,20 @@ const _desna = {hasJL:true,title: "Desna", jsx: <><div className="jumpList" id="
 <FaithInfo pan="core" otherPan={["tian","elf","gnome","halfling","sandpoint"]} aoc="Dreams, luck, stars, travelers" realm="Cynosure and Sevenfold Cynosure, Elysium" ally={["Calistria","Cayden Cailean","Gozreh","Sarenrae","Shelyn"]} rel="Sarenrae (lover), Shelyn (lover)" enemy={["Lamashtu","Rovagug","Zon-Kuthon"]} minions={<>aliens, <Link to="/subtype/azata">azatas</Link></>} herald={<><Link to="/monster/night_monarch">Night Monarch</Link> (a huge moth-like creature)</>} temple="hilltops, observatories, standing stones, towers" days="Ritual of Stardust (night of song, bonfires, and sharing of love and friendship; summer and winter solstices), Swallowtail Festival (day of feasting, storytelling, and public release of a wagonload of butterflies; autumnal equinox)" symbol="Butterfly" animal="Butterfly" color="Blue, white" cow="Kyonin, Lands of the Linnorm Kings, Nidal, Numeria, River Kingdoms, Ustalav, Varisia" nat="Varisian" />
 <h2 id="faith-desna-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_desna deity="Desna" />
-<h2 id="faith-desna-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 75</Link><br/>The character gains 20 luck points that can be spent at any time as a free action to increase the rolled result of a single d20 roll on a one-to-one basis. This ability can be used as many times as the character wishes as long as she retains luck points to spend, but only once per roll. These luck points can be spent after the result of the roll is determined, but must be spent immediately or the opportunity to adjust the luck of that roll is lost.</p>
-</blockquote>
-<h2 id="faith-desna-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-desna-desnas-shooting-star">Desna's Shooting Star</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Among the divine fighting manuals of the Inner Sea, few are as ancient as Clamor of the Spheres, a collection of fighting techniques favored by Desna's faithful. True to its name, the manual focuses on interpreting the chaos and sounds of combat, but nevertheless provides insightful and downright brilliant methods of defense with Desna's favored weapon, using techniques that treat a fight with a starknife more as a beautiful dance than a battle.</p>
-<p><strong>Optional Replacement:</strong> A chaotic good bard of at least 2nd level who worships Desna can replace a versatile performance with the following initial benefit.</p>
-<p><strong>Initial Benefit:</strong> You can add your Charisma bonus to attack rolls and damage rolls when wielding a starknife. If you do so, you don't modify attack rolls and damage rolls with your starknife with your Strength modifier, your Dexterity modifier (if you have <Link to="/feat/weapon_finesse">Weapon Finesse</Link>), or any other ability score (if you have an ability that allows you to modify attack rolls and damage rolls with that ability score).</p>
-<p><strong>Advanced Prerequisite:</strong> Dexterity 17, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/point_blank_shot">Point-Blank Shot</Link>, <Link to="/feat/rapid_shot">Rapid Shot</Link>, either Base Attack Bonus +11 or 11 ranks in <Link to="/skill/sleight_of_hand">Sleight of Hand</Link>.</p>
-<p><strong>Optional Advanced Replacement:</strong> A chaotic good bard of at least 10th level who worships Desna can replace a versatile performance with the following advanced benefit without meeting its prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> You can impart a powerful spin to a thrown starknife so that multiple blades strike the target rather than just a single blade of the four, dealing extra damage with the other blades. As a full-round action, you can make a single attack with a thrown starknife, rolling 1d4 to determine how many effective strikes you gain with the attack (if you roll a 1, then only one blade strikes). If the attack hits, all of the effective strikes damage the target. Apply <Link to="/misc/precision_damage">precision-based damage</Link> (such as sneak attack damage) and critical hit damage only once for this attack. The damage bonus from your appropriate ability score modifier applies to each strike, as do other damage bonuses, such as a bard's inspire competence bonus. Damage reduction and resistances apply separately to each strike.</p>
-</blockquote>
 <h2 id="faith-desna-associated-with-desna" data-hash-target>Associated with Desna</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 75</Link><br/><Icons id="faith-desna-roll-icons" wrapper="prefixIcon" list={["roll"]} /> The character gains 20 luck points that can be spent at any time as a <strong className="hl">free action</strong> to increase the rolled result of a single d20 roll on a one-to-one basis. This ability can be used as many times as the character wishes as long as she retains luck points to spend, but only once per roll. These luck points can be spent after the result of the roll is determined, but must be spent immediately or the opportunity to adjust the luck of that roll is lost.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Desna's Shooting Star</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 28</Link><br/>Among the divine fighting manuals of the Inner Sea, few are as ancient as <em>Clamor of the Spheres,</em> a collection of fighting techniques favored by Desna's faithful. True to its name, the manual focuses on interpreting the chaos and sounds of combat, but nevertheless provides insightful and downright brilliant methods of defense with Desna's favored weapon, using techniques that treat a fight with a starknife more as a beautiful dance than a battle.</p>
+<aside><p><strong>Special:</strong> A chaotic good bard of at least 2nd level who worships Desna can replace a versatile performance with the following initial benefit.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-desna-boost-icons" wrapper="postfixIcon" list={["boost"]} /> You can add your Charisma bonus to attack rolls and damage rolls when wielding a starknife. If you do so, you don't modify attack rolls and damage rolls with your starknife with your Strength modifier, your Dexterity modifier (if you have <Link to="/feat/weapon_finesse">Weapon Finesse</Link>), or any other ability score (if you have an ability that allows you to modify attack rolls and damage rolls with that ability score).</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> Dexterity 17, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/point_blank_shot">Point-Blank Shot</Link>, <Link to="/feat/rapid_shot">Rapid Shot</Link>, either Base Attack Bonus +11 or 11 ranks in <Link to="/skill/sleight_of_hand">Sleight of Hand</Link>.</p>
+<aside><p><strong>Special:</strong> A chaotic good bard of at least 10th level who worships Desna can replace a versatile performance with the following advanced benefit without meeting its prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-desna-boost-ranged-icons" wrapper="postfixIcon" list={["boost","ranged"]} /> You can impart a powerful spin to a thrown starknife so that multiple blades strike the target rather than just a single blade of the four, dealing extra damage with the other blades. As a <strong className="hl">full-round action</strong>, you can make a single attack with a thrown starknife, rolling 1d4 to determine how many effective strikes you gain with the attack (if you roll a 1, then only one blade strikes). If the attack hits, all of the effective strikes damage the target. Apply <Link to="/misc/precision_damage">precision-based damage</Link> (such as sneak attack damage) and critical hit damage only once for this attack. The damage bonus from your appropriate ability score modifier applies to each strike, as do other damage bonuses, such as a bard's <Link to="/performance/inspire_competence">inspire competence</Link> bonus. Damage reduction and resistances apply separately to each strike.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -422,7 +416,8 @@ const _desna = {hasJL:true,title: "Desna", jsx: <><div className="jumpList" id="
 <li><Link to="/monster/thyrlien">Thyrlien</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_2_the_skinsaw_murders">Pathfinder #2: The Skinsaw Murders pg. 72</Link>, <Link to="/source/monster_summoners_handbook">Monster Summoner's Handbook pg. 30</Link></p>
 <blockquote>
 </blockquote>
@@ -556,12 +551,11 @@ const _draghignazzo = {hasJL:true,title: "Draghignazzo", jsx: <><div className="
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
 <Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-draghignazzo-description" data-hash-target>Description</h2>
 <p>The Devil-Dragon of Devastation inhabits a mighty infernal castle with <Link to="/faith/scarmiglione">Scarmiglione</Link>, his sibling and fellow malebranche.</p>
 </>};
@@ -748,7 +742,7 @@ const _elion = {hasJL:true,title: "Elion", jsx: <><div className="jumpList" id="
 <p>While there are still a few scattered pockets of those who worship Elion, he is mostly unknown on Golarion today. Some believe that Elion became distracted from Golarion after Earthfall and ventured off for the edges of the multiverse.</p>
 <p>Elion and <Link to="/faith/myr">Myr</Link> have a passionate yet difficult relationship. They are wildly in love, but Elion's need to constantly explore often keeps him away from home, and their shared guilt at their daughter <Link to="/faith/sicva">Sicva's</Link> corruption of their areas of concern has strained their relationship.</p>
 </>};
-const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" id="faith-erastil-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-erastil-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-erastil-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-erastil-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-erastil-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-erastil-associated-with-erastil">Associated with Erastil</InnerLink></li><li><InnerLink toTop to="faith-erastil-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Erastil</div><div className="sub">Old Deadeye</div></div>
+const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" id="faith-erastil-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-erastil-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-erastil-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-erastil-associated-with-erastil">Associated with Erastil</InnerLink></li><li><InnerLink toTop to="faith-erastil-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Erastil</div><div className="sub">Old Deadeye</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 52</Link></p>
 <Floater format="faithhead" w="Erastil" />
 <div style={{clear:"both"}}></div>
@@ -756,10 +750,6 @@ const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" 
 <FaithInfo pan="core" otherPan={["gnome","halfling","sandpoint"]} aoc="Family, farming, hunting, trade" realm="Summerlands, Heaven" ally={["Abadar","Gozreh","Shelyn","Torag"]} enemy={["Urgathoa"]} minions={<><Link to="/subtype/archon">archons</Link>, plant creatures, wild animals</>} herald={<><Link to="/monster/the_grim_white_stag">The Grim White Stag</Link> (a stag of flesh and plant matter)</>} temple="barns, fallow fields, hunting lodges, longhouses, town halls, village squares" days="Archerfeast (a day of feasting and good-natured competitions, July 3rd)" symbol="Bow and arrow" animal="Stag" color="Brown, green" cow="Andoran, Cheliax, Galt, Isger, Lands of the Linnorm Kings, Mana Wastes, Molthune, Nirmathas, River Kingdoms, Varisia" nat="Ulfen" />
 <h2 id="faith-erastil-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_erastil deity="Erastil" />
-<h2 id="faith-erastil-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 76</Link><br/>The character gains three <Link to="/magic-weapon/greater_slaying_arrow">greater slaying arrows</Link>. The designated creatures for each of these three arrows is determined by the GM. The magic of these greater slaying arrows vanishes if they are sold, but they can be given to others in trade for goods or as a gift. If a worshiper of Erastil fires one of these greater slaying arrows and misses, the arrow vanishes and a <Link to="/magic-weapon/slaying_arrow">slaying arrow</Link> of the same type appears in the gifted character's quiver. If this regular slaying arrow is then fired, only to miss its target, it has a 50% chance to be lost, as normal.</p>
-</blockquote>
 <h2 id="faith-erastil-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Erastil are gruff, strict traditionalists. They seek to preserve the integrity of rural life and communities. Their tenets include the following affirmations.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -773,18 +763,20 @@ const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" 
 <li>I am honest, trustworthy, and stable. If I must leave my lands and community, before I go, I ensure that they will be tended in my absence. Even when duty calls, my duties to my home come first - letting them lapse makes me a burden on my people.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-erastil-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-erastil-erastils-distracting-shot">Erastil's Distracting Shot</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Sometimes used as a companion piece to the Parables of Erastil, the lesser-known Horns of the Elk is a manual completely dedicated to archery. Lacking the folktales that the Parables are celebrated for, the Horns of the Elk instead focuses on covering a wide array of beginner and advanced archery tactics. A copy of the manual can be found virtually anywhere a shrine to Erastil exists.</p>
-<p><strong>Optional Replacement:</strong> A lawful good ranger who worships Erastil can choose <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link> as the bonus feat granted by his combat style if he chooses archery as his combat style.</p>
-<p><strong>Initial Benefit:</strong> As a standard action, you can fire a distracting shot from your longbow or shortbow; when you do, select one ally who is adjacent to the creature you are targeting with the distracting shot. If you hit the creature, the chosen ally gains a +2 bonus to her Armor Class against that creature. This bonus to her Armor Class lasts until the start of your next turn.</p>
-<p><strong>Advanced Prerequisite:</strong> Dexterity 17, Divine Fighting Technique, <Link to="/feat/point_blank_shot">Point-Blank Shot</Link>, <Link to="/feat/precise_shot">Precise Shot</Link>, Base Attack Bonus +10.</p>
-<p><strong>Optional Advanced Replacement:</strong> A lawful good ranger who worships Erastil and has the Divine Fighting Technique feat can replace the bonus feat granted by his combat style at 10th level with the following advanced benefit without meeting its prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> When you fire a distracting shot at a creature and hit the creature, you grant a +4 Armor Class bonus to the selected adjacent ally and a +2 Armor Class bonus to all other allies within 30 feet of the selected adjacent ally against attacks by the targeted creature.</p>
-</blockquote>
 <h2 id="faith-erastil-associated-with-erastil" data-hash-target>Associated with Erastil</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 76</Link><br/><Icons id="faith-erastil-power-icons" wrapper="prefixIcon" list={["power"]} /> The character gains three <Link to="/magic-weapon/greater_slaying_arrow">greater slaying arrows</Link>. The designated creatures for each of these three arrows is determined by the GM. The magic of these <em>greater slaying arrows</em> vanishes if they are sold, but they can be given to others in trade for goods or as a gift. If a worshiper of Erastil fires one of these <em>greater slaying arrows</em> and misses, the arrow vanishes and a <Link to="/magic-weapon/slaying_arrow">slaying arrow</Link> of the same type appears in the gifted character's quiver. If this regular <em>slaying arrow</em> is then fired, only to miss its target, it has a 50% chance to be lost, as normal.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Erastil's Distracting Shot</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 29</Link><br/>Sometimes used as a companion piece to the <em>Parables of Erastil,</em> the lesser-known <em>Horns of the Elk</em> is a manual completely dedicated to archery. Lacking the folktales that the <em>Parables</em> are celebrated for, the <em>Horns of the Elk</em> instead focuses on covering a wide array of beginner and advanced archery tactics. A copy of the manual can be found virtually anywhere a shrine to Erastil exists.</p>
+<aside><p><strong>Special:</strong> A lawful good ranger who worships Erastil can choose Divine Fighting Technique as the bonus feat granted by his <Link to="/ability/combat_style">combat style</Link> if he chooses archery as his combat style.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-erastil-protect-ranged-icons" wrapper="postfixIcon" list={["protect","ranged"]} /> As a <strong className="hl">standard action</strong>, you can fire a <em>distracting shot</em> from your longbow or shortbow; when you do, select one ally who is adjacent to the creature you are targeting with the <em>distracting shot.</em> If you hit the creature, the chosen ally gains a +2 bonus to her Armor Class against that creature. This bonus to her Armor Class lasts until the start of your next turn.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> Dexterity 17, Divine Fighting Technique, <Link to="/feat/point_blank_shot">Point-Blank Shot</Link>, <Link to="/feat/precise_shot">Precise Shot</Link>, Base Attack Bonus +10.</p>
+<aside><p><strong>Special:</strong> A lawful good ranger who worships Erastil and has the Divine Fighting Technique feat can replace the bonus feat granted by his combat style at 10th level with the following advanced benefit without meeting its prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-erastil-boom-protect-icons" wrapper="postfixIcon" list={["boom","protect"]} /> When you fire a <em>distracting shot</em> at a creature and hit the creature, you grant a +4 Armor Class bonus to the selected adjacent ally and a +2 Armor Class bonus to all other allies within 30 feet of the selected adjacent ally against attacks by the targeted creature.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -874,7 +866,8 @@ const _erastil = {hasJL:true,title: "Erastil", jsx: <><div className="jumpList" 
 <li><Link to="/monster/stag_archon">Stag Archon</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_32_rivers_run_red">Pathfinder #32: Rivers Run Red pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1232,7 +1225,8 @@ const _geryon = {hasJL:true,title: "Geryon", jsx: <><div className="jumpList" id
 <li><Link to="/spell/heretics_tongue">Heretic's Tongue</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_107_scourge_of_the_godclaw">Pathfinder #107: Scourge of the Godclaw pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1351,7 +1345,8 @@ const _ghlaunder = {hasJL:true,title: "Ghlaunder", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Special: Vermin Affinity"><IonItem color="light" slot="header"><IonLabel>Special: Vermin Affinity</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Special: Vermin Affinity"><IonItem color="light" slot="header"><IonLabel>Special: Vermin Affinity</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 44</Link></p>
 <ul>
 <li>Clerics, druids, and rangers of Ghlaunder, upon first gaining the ability to cast divine spells, may choose to affect vermin instead of animals when using animal-oriented spells (such as <Link to="/spell/animal_shapes">animal shapes</Link>, <Link to="/spell/detect_animals_or_plants">detect animals or plants</Link>, and <Link to="/spell/hide_from_animals">hide from animals</Link>); these spells can no longer be used to affect animals.</li>
@@ -1400,7 +1395,7 @@ const _gogunta = {hasJL:true,title: "Gogunta", jsx: <><div className="jumpList" 
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 55</Link><br/>Gogunta, goddess of the <Link to="/monster/boggard">boggards</Link>, is said to have begun her life as a mighty <Link to="/monster/mobogo">mobogo</Link>. The boggards believe she became a demon lord by spending her life slaughtering just the right creatures and feeding on just the right parts of their bodies. Scholars of the demonic believe it more likely that she was instead a <Link to="/monster/hezrou">hezrou</Link> in <Link to="/faith/dagon">Dagon's</Link> service who ascended to the role of demon lord by more traditional means. Certainly she favors the hezrous as guardians and lovers, and she often sends them to guard or even lead boggard tribes on the Material Plane, especially in the River Kingdoms, the Sodden Lands, and Varisia's Mushfens.</p>
 <p>Gogunta can appear either as an immense, multiheaded frog with many eyes and even more tongues, or - as in some boggard artwork - as an immense boggard queen. In truth, both of these appearances constitute her true form; she favors neither one over the other. In the form of a frog, she has the ability to unleash a soul-shattering croak that can carry for miles through swamplands, even seeping across planar boundaries to lure or drive mad those who hear it. This is the legendary song of the swamp, and few that listen to it are left unchanged, their thoughts increasingly obsessed with tracking down the source of the song to offer themselves to Gogunta as meals - or as something more unspeakable. When confronted by those she simply wishes to kill rather than feed upon or mate with, Gogunta can attack with her multiple acid-dripping tongues, her many fanged maws, and her sharp talons. Those swallowed by Gogunta spend ages in stasis in one of her many stomachs, and when she belches them up, it is as twisted, frog-like mutants who serve as her minions forevermore.</p>
 </>};
-const _gorum = {hasJL:true,title: "Gorum", jsx: <><div className="jumpList" id="faith-gorum-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-gorum-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-gorum-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-gorum-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-gorum-associated-with-gorum">Associated with Gorum</InnerLink></li><li><InnerLink toTop to="faith-gorum-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Gorum</div><div className="sub">Our Lord in Iron</div></div>
+const _gorum = {hasJL:true,title: "Gorum", jsx: <><div className="jumpList" id="faith-gorum-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-gorum-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-gorum-associated-with-gorum">Associated with Gorum</InnerLink></li><li><InnerLink toTop to="faith-gorum-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Gorum</div><div className="sub">Our Lord in Iron</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 60</Link></p>
 <Floater format="faithhead" w="Gorum" />
 <div style={{clear:"both"}}></div>
@@ -1408,21 +1403,20 @@ const _gorum = {hasJL:true,title: "Gorum", jsx: <><div className="jumpList" id="
 <FaithInfo pan="core" aoc="Battle, strength, weapons" realm="Clashing Shore, Elysium" enemy={["Norgorber","Urgathoa"]} minions={<>giants, <Link to="/subtype/protean">proteans</Link>, <Link to="/monster/valkyrie">valkyries</Link></>} herald={<><Link to="/monster/the_first_blade">First Blade</Link> (a giant, armor-clad creature)</>} temple="armories, battlefields, fortresses" days="none (some worshipers denote impromptu holy days)" symbol="Sword in mountain" animal="Rhinoceros" color="Gray, red" cow="Brevoy, Lastwall, Lands of the Linnorm Kings, Nirmathas, Numeria, Realm of the Mammoth Lords, River Kingdoms" nat="Kellid" />
 <h2 id="faith-gorum-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_gorum deity="Gorum" />
-<h2 id="faith-gorum-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 76</Link><br/>Gorum grants a permanent +1 untyped bonus to Strength.</p>
-</blockquote>
-<h2 id="faith-gorum-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-gorum-gorums-swordmanship">Gorum's Swordmanship</h3>
-<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook</Link></p>
-<p><strong>Optional Replacement:</strong> A chaotic neutral barbarian or fighter who worships Gorum can replace a bonus feat or rage power with the following initial benefit.</p>
-<p><strong>Initial Benefit:</strong> If you have the <Link to="/feat/vital_strike">Vital Strike</Link> feat, you can apply its effect to an attack you make with a greatsword at the end of a charge. If you don't have the Vital Strike feat, that attack deals 1 additional point of damage instead. The first time you make an attack of opportunity with a greatsword after using Vital Strike with a greatsword on your turn, you can apply Vital Strike to that attack of opportunity.</p>
-<p><strong>Advanced Prerequisite:</strong> Strength 13, <Link to="/feat/cleave">Cleave</Link>, <Link to="/feat/power_attack">Power Attack</Link>, Vital Strike, Base Attack Bonus +10.</p>
-<p><strong>Optional Advanced Replacement:</strong> A chaotic neutral barbarian or fighter of at least 10th level who worships Gorum can replace a bonus feat or rage power with the following advanced benefit, even if she doesn't meet the prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> When you use Vital Strike, <Link to="/feat/improved_vital_strike">Improved Vital Strike</Link>, or <Link to="/feat/greater_vital_strike">Greater Vital Strike</Link> with a greatsword, the damage counts as continuous damage from an injury for the purpose of determining whether a target must attempt a <Link to="/rule/concentration">concentration</Link> check to cast spells.</p>
-</blockquote>
 <h2 id="faith-gorum-associated-with-gorum" data-hash-target>Associated with Gorum</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 76</Link><br/><Icons id="faith-gorum-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Gorum grants a permanent +1 untyped bonus to Strength.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Gorum's Swordmanship</strong></p>
+<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 11</Link><br/>Gorum teaches devastating greatsword techniques.</p>
+<aside><p><strong>Special:</strong> A chaotic neutral barbarian or fighter who worships Gorum can replace a bonus feat or rage power with the following initial benefit.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-gorum-boost-melee-icons" wrapper="postfixIcon" list={["boost","melee"]} /> If you have the <Link to="/feat/vital_strike">Vital Strike</Link> feat, you can apply its effect to an attack you make with a greatsword at the end of a <Link to="/rule/charge">charge</Link>. If you don't have the Vital Strike feat, that attack deals 1 additional point of damage instead. The first time you make an attack of opportunity with a greatsword after using Vital Strike with a greatsword on your turn, you can apply Vital Strike to that attack of opportunity.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> Strength 13, <Link to="/feat/cleave">Cleave</Link>, <Link to="/feat/power_attack">Power Attack</Link>, Vital Strike, Base Attack Bonus +10.</p>
+<aside><p><strong>Special:</strong> A chaotic neutral barbarian or fighter of at least 10th level who worships Gorum can replace a bonus feat or rage power with the following advanced benefit, even if she doesn't meet the prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-gorum-lower-icons" wrapper="postfixIcon" list={["lower"]} /> When you use Vital Strike, <Link to="/feat/improved_vital_strike">Improved Vital Strike</Link>, or <Link to="/feat/greater_vital_strike">Greater Vital Strike</Link> with a greatsword, the damage counts as continuous damage from an injury for the purpose of determining whether a target must attempt a <Link to="/rule/concentration">concentration</Link> check to cast spells.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1500,7 +1494,8 @@ const _gorum = {hasJL:true,title: "Gorum", jsx: <><div className="jumpList" id="
 <li><Link to="/monster/zentragt">Zentragt</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_35_war_of_the_river_kings">Pathfinder #35: War of the River Kings pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1522,15 +1517,15 @@ const _gorum = {hasJL:true,title: "Gorum", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 67</Link></p>
+<Grid  cols={["C","D","I","W"]} rows={[["Heat Metal","3","","","3"],["Iron Body","8","8","",""],["Lead Blades","3","","3","3"],["Rage","3","3","","3"]]} />
+</div></IonAccordion>
 <IonAccordion value="Special: Druids"><IonItem color="light" slot="header"><IonLabel>Special: Druids</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_35_war_of_the_river_kings">Pathfinder #35: War of the River Kings pg. 73</Link></p>
 <ul>
 <li>Druids are permitted to wear metal armor, though they do not automatically gain proficiency in any other categories of armor. They cannot cast spells while wearing metal armor, nor does it meld with them when they use wild shape; druids interested in metal armor acquire a set for a specific beast form and have allies put it on them when it is time to fight.</li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
-<p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 67</Link></p>
-<Grid  cols={["C","D","I","W"]} rows={[["Heat Metal","3","","","3"],["Iron Body","8","8","",""],["Lead Blades","3","","3","3"],["Rage","3","3","","3"]]} />
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <h2 id="faith-gorum-description" data-hash-target>Description</h2>

@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_abadar from '../../components/obediences/abadar';
 import Obedience_abraxas from '../../components/obediences/abraxas';
 import Obedience_achaekek from '../../components/obediences/achaekek';
@@ -38,7 +39,7 @@ import Obedience_asmodeus from '../../components/obediences/asmodeus';
 const _not_found = {title: "Unknown", jsx: <><h2 id="faith-not_found-error">Error</h2>
 <p>Unable to find the requested faith.</p>
 </>};
-const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id="faith-abadar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abadar-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-abadar-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-abadar-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-abadar-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-abadar-associated-with-abadar">Associated with Abadar</InnerLink></li><li><InnerLink toTop to="faith-abadar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abadar</div><div className="sub">Master of the First Vault</div></div>
+const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id="faith-abadar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-abadar-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-abadar-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-abadar-associated-with-abadar">Associated with Abadar</InnerLink></li><li><InnerLink toTop to="faith-abadar-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Abadar</div><div className="sub">Master of the First Vault</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 12</Link></p>
 <Floater format="faithhead" w="Abadar" />
 <div style={{clear:"both"}}></div>
@@ -46,10 +47,6 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 <FaithInfo pan="core" otherPan={["tian","halfling","godclaw","sandpoint","taldan"]} aoc="Cities, laws, merchants, wealth" realm="Aktun, Axis" ally={["Asmodeus","Erastil","Iomedae","Irori","Shelyn","Torag"]} enemy={["Lamashtu","Norgorber","Rovagug"]} minions={<><Link to="/subtype/archon">archons</Link>, <Link to="/monster/axiomite">axiomites</Link>, <Link to="/subtype/inevitable">inevitables</Link></>} herald={<><Link to="/monster/lawgiver">Lawgiver</Link> (a massive golden golem-like creature)</>} temple="banks, cathedrals, courthouses" days="Market's Door (blessing of the fall marketplace and the year's harvest trade, first day markets receive goods from the fall harvest), Taxfest (annual collection of city taxes followed by public feast with civic leaders, date varies by city)" symbol="Golden key" animal="Monkey" color="Gold, silver" cow="Absalom, Andoran, Brevoy, Cheliax, Katapesh, Mana Wastes, Molthune, Nex, Osirion, Sargava, Taldor, Varisia" nat="Taldan" />
 <h2 id="faith-abadar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_abadar deity="Abadar" />
-<h2 id="faith-abadar-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>The character gains the ability to cast <Link to="/spell/word_of_recall">word of recall</Link> as a spell-like ability (CL 20th). This version of <em>word of recall</em> can transport the caster across planar boundaries, but it still doesn't function in areas that bar teleportation effects. When a character gains this gift, the GM designates as the spell's sanctuary: a specific temple of Abadar located in a city of at least 1,000 inhabitants.</p>
-</blockquote>
 <h2 id="faith-abadar-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Of all the neutral gods, only Abadar supports and promotes a holy order of paladins. As the god of civilization and order, Abadar recognizes the value of holy warriors in advancing society's aims. His paladins follow the standard paladin code of protecting the innocent, acting with honor and honesty, and respecting lawful authority. In addition, an Abadaran paladin upholds the following creed.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -61,16 +58,18 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 <li>I make opportunities, and teach others to recognize them. When I aid others, I open the way for them, but will not carry them - they must take responsibility.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-abadar-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-abadar-abadars-crossbow">Abadar's Crossbow</h3>
-<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook</Link></p>
-<p>Abadar teaches complex crossbow techniques.</p>
-<p><strong>Initial Benefit:</strong> You can attempt a ranged <Link to="/rule/steal">steal</Link> combat maneuver check with a crossbow, using your Dexterity modifier in place of your Strength modifier to calculate your Combat Maneuver Bonus. If you succeed, the stolen item is knocked away by the bolt; if the bolt can pierce any part of the item and the item weighs 2 pounds or less, the bolt continues past the creature and carries the item up to one range increment away, pinning it to whatever surface it lands on.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/rapid_reload">Rapid Reload</Link>, Base Attack Bonus +10.</p>
-<p><strong>Advanced Benefit:</strong> When fighting a foe adjacent to a firm surface, you can attempt a ranged <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver check with a crossbow, using your Dexterity modifier in place of your Strength modifier to calculate your Combat Maneuver Bonus. If you succeed, your bolt pins the target's clothing (or feathers, hide, or the like) to the surface, preventing the target from leaving that space until it breaks free by destroying the bolt or removing it with a successful Strength check (DC = the result of your combat maneuver check to pin it).</p>
-</blockquote>
 <h2 id="faith-abadar-associated-with-abadar" data-hash-target>Associated with Abadar</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/><Icons id="faith-abadar-magic-icons" wrapper="prefixIcon" list={["magic"]} /> The character gains the ability to cast <Link to="/spell/word_of_recall">word of recall</Link> as a spell-like ability (CL 20th). This version of <em>word of recall</em> can transport the caster across planar boundaries, but it still doesn't function in areas that bar teleportation effects. When a character gains this gift, the GM designates as the spell's sanctuary: a specific temple of Abadar located in a city of at least 1,000 inhabitants.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Abadar's Crossbow</strong></p>
+<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 10</Link><br/>Abadar teaches complex crossbow techniques.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-abadar-ranged-icons" wrapper="postfixIcon" list={["ranged"]} /> You can attempt a ranged <Link to="/rule/steal">steal</Link> combat maneuver check with a crossbow, using your Dexterity modifier in place of your Strength modifier to calculate your Combat Maneuver Bonus. If you succeed, the stolen item is knocked away by the bolt; if the bolt can pierce any part of the item and the item weighs 2 pounds or less, the bolt continues past the creature and carries the item up to one range increment away, pinning it to whatever surface it lands on.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/rapid_reload">Rapid Reload</Link>, Base Attack Bonus +10.</p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-abadar-lower-ranged-icons" wrapper="postfixIcon" list={["lower","ranged"]} /> When fighting a foe adjacent to a firm surface, you can attempt a ranged <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver check with a crossbow, using your Dexterity modifier in place of your Strength modifier to calculate your Combat Maneuver Bonus. If you succeed, your bolt pins the target's clothing (or feathers, hide, or the like) to the surface, preventing the target from leaving that space until it breaks free by destroying the bolt or removing it with a successful Strength check (DC = the result of your combat maneuver check to pin it).</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -168,7 +167,8 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 <li><Link to="/monster/orsheval">Orsheval</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_8_seven_days_to_the_grave">Pathfinder #8: Seven Days to the Grave pg. 67</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -346,11 +346,11 @@ const _achaekek = {hasJL:true,title: "Achaekek", jsx: <><div className="jumpList
 <li><Link to="/monster/kaicharek">Kaicharek</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 175</Link>, <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 7</Link></p>
 <Grid  cols={["C","D","W"]} rows={[["Keen Senses","1","","1"],["Murderous Command","","1",""],["Negate Aroma","1","","1"],["Spider Climb","2","","2"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-achaekek-description" data-hash-target>Description</h2>
 <p>Many theologians, including those who worship the Mantis God, agree that another god, or perhaps a group of them, created Achaekek - yet who exactly is responsible for his genesis is unclear. Certainly, the churches of Asmodeus, Calistria, Lamashtu, Pharasma, Rovagug, and Zon-Kuthon have compelling arguments that point to their patrons as the source of the Mantis God. Even the faiths of Norgorber and Gorum have legends that He Who Walks in Blood was born of their deities, despite legends of Achaekek originating far before either of them came to be. The most cogent belief may well be the one that the church of Achaekek espouses: that the creator of their god is long dead, murdered by the Mantis God for daring to create something so monstrous as himself.</p>
 <p>Although known to his worshipers as He Who Walks in Blood, and commonly attributed by the faithful to be a masculine entity, Achaekek exists beyond conceits of gender, race, or politics. This means his followers come from enormously diverse backgrounds - united only in their common exaltation of the act of murder.</p>
@@ -580,11 +580,11 @@ const _alseta = {hasJL:true,title: "Alseta", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 175</Link>, <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 14</Link></p>
 <Grid  cols={["C","W"]} rows={[["Arcane Lock","2","2"],["Knock","2","2"],["Open/Close","0","0"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-alseta-description" data-hash-target>Description</h2>
 <p>Alseta acts as a guardian of boundaries. She strengthens city gates, shields guards from invaders' arrows, and turns away unwelcome visitors. Alseta is also a guardian of metaphorical boundaries, particularly those related to time and life. Those celebrating birthdays or marriages or embarking on new ventures often invoke Alseta's name. Expectant mothers and mourners of the dead alike often pray to Alseta in the same breath as <Link to="/faith/pharasma">Pharasma</Link>, and indeed, some consider the Welcomer and the Lady of Graves' faiths intrinsically linked.</p>
 <p>Alseta appears as a kindly human woman dressed in simple gray clothing, and she wears a smiling mask on the back of her head. She is even-tempered and considers her words carefully; when she speaks, she does so with an authority and poise that soaks into the very bones of listeners. Alseta is, above all, courteous and treats all beings, from the humblest peasant to the mightiest of the gods, with respect and civility. In return, she expects the same from any who deal with her, and has little patience for those who do not practice such courtesies.</p>
@@ -898,11 +898,11 @@ const _apsu = {hasJL:true,title: "Apsu", jsx: <><div className="jumpList" id="fa
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 28</Link></p>
 <Grid  cols={["C","I","O","P","W"]} rows={[["Apsu's Shining Scales","3","3","3","3","3"],["Draconic Ally","3","3","3","","3"],["Tail Strike","4","4","4","","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-apsu-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 18</Link><br/>According to draconic lore, in the beginning of time there flowed two waters, fresh and salt, which became Apsu and his mate. The couple spawned the dragon-gods who created all the mortal world, but their first child, the destructive <Link to="/faith/dahak">Dahak</Link>, traveled to Hell to revel and rampage, turning it into a place of darkness and ever-burning fire. Dahak then struck out at his siblings, destroying each in turn; the shattered remains of these draconic gods formed the first metallic dragons, who were cast onto the Material Plane as mortals. This enraged the fresh water, who realized that he must take a name so he could descend upon the Material Plane to confront his son. The fresh water then declared the immortal words: "I shall then be Apsu, for I am the first."</p>
 <p>Aiding Apsu in his quest against Dahak were the god's metallic dragon children. The ensuing battle eventually saw Dahak laid low, but at a terrible price, for many of the dragons had sustained dire injuries. Just as Apsu prepared to strike the killing blow against his son, Dahak called out to his mother, the great salt sea. Unwilling to see her first son perish, the still-nameless sea offered to heal the battle's brutalized survivors in exchange for their efforts to save Dahak's life. Weakened and suffering, some accepted, exchanging goodness for evil, and battle raged between the metallic and chromatic dragons.</p>
@@ -941,7 +941,8 @@ const _arazni = {hasJL:true,title: "Arazni", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_140_eulogy_for_roslars_coffer">Pathfinder #140: Eulogy for Roslar's Coffer pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1177,7 +1178,8 @@ const _ashava = {hasJL:true,title: "Ashava", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_134_it_came_from_hollow_mountain">Pathfinder #134: It Came from Hollow Mountain pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1213,7 +1215,7 @@ const _ashukharma = {hasJL:true,title: "Ashukharma", jsx: <><div className="jump
 <p>The Azvadeva Pujila tells of Ashukharma's battles with her former lover Dinehdal, god of mountain peaks. Spurned when he chose the trio of goddesses known as the Cloud Sisters over her, Ashukharma vowed to travel as far from Dinehdal as possible. Thus she walked the earth as a mortal, leaving a trail of crevasses in her wake, marring the very mountains atop which Dinehdal found his solace. When Ashukharma reached the bank of the mighty Matra River, she found the waterway's patron, <Link to="/faith/matravash">Matravash</Link>, beset by <Link to="/faith/gavidya">Gavidya</Link> the Numberless, an asura rana who took the form of a seemingly endless host of foul creatures. Overwhelmed by Gavidya's power, Matravash pled for aid from Ashukharma. The Divine Divide assented and formed steep walls around Matravash to protect her. Together the goddesses drove the asura rana back into Hell. In so doing, Ashukharma found the wounds on her heart healed, and she took the river as her new lover, thanking Matravash for showing her that Dinehdal's betrayal did not mean the end of love.</p>
 <p>Scorned lovers, or those who feel a rift forming between themselves and friends or family, also commonly pray to the Divine Divide, in the hopes that they can safely weather the dangerous emotional terrain through which their life path leads them. Members of Matravash's cult also hold Ashukharma in particular reverence, even along the long stretches of the river that do not flow through a canyon. Prayers to Ashukharma often involve contemplation on the palms of the hand, as followers believe that the creases and lines therein hold signs from the goddess - miniature canyons formed through the toil of daily life yet capable of serving those who know how to read their meaning.</p>
 </>};
-const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList" id="faith-asmodeus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-asmodeus-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-associated-with-asmodeus">Associated with Asmodeus</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Asmodeus</div><div className="sub">Prince of Darkness</div></div>
+const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList" id="faith-asmodeus-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-asmodeus-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-associated-with-asmodeus">Associated with Asmodeus</InnerLink></li><li><InnerLink toTop to="faith-asmodeus-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Asmodeus</div><div className="sub">Prince of Darkness</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 20</Link></p>
 <Floater format="faithhead" w="Asmodeus" />
 <div style={{clear:"both"}}></div>
@@ -1221,20 +1223,18 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 <FaithInfo pan="core" otherPan={["devil","kobold","godclaw"]} aoc="Contracts, pride, slavery, tyranny" realm="Nessus, Hell" ally={["Abadar"]} enemy={["Cayden Cailean","Iomedae","Irori","Lamashtu","Rovagug","Sarenrae","Shelyn"]} minions={<><Link to="/monster/cerberi">cerberi</Link>, <Link to="/subtype/devil">devils</Link> (including <Link to="/family/archdevil">archdevils</Link>), <Link to="/monster/hell_hound">hell hounds</Link></>} herald={<><Link to="/monster/basileus">Basileus</Link> (a corrupted, angel-like creature)</>} temple="cathedrals, libraries" days="none (but many worshipers celebrate on holidays sacred to good deities in ways intended to blaspheme)" symbol="Red pentagram" animal="Serpent" color="Black, red" cow="Cheliax, Isger, Nidal" nat="devil" />
 <h2 id="faith-asmodeus-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_asmodeus deity="Asmodeus" />
-<h2 id="faith-asmodeus-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/>Asmodeus grants the service of a <Link to="/family/devil">devil</Link> to aid in a specific task (which can last no longer than 9 nights). The type of devil is generally one whose CR is equal to the character's level (or in the case of an NPC, the character's CR).</p>
-</blockquote>
-<h2 id="faith-asmodeus-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-asmodeus-asmodeuss-mandate">Asmodeus's Mandate</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Although soldiers and mercenaries alike in Cheliax claim that the martial techniques detailed within Wrath and Punishment, the most well-known fighting manual of the Church of Asmodeus, are as old as time itself, martial experts across the Inner Sea region note that Wrath and Punishment is less than 3 decades old. Of course, few in Cheliax dare to publicly make such claims. Outside of Cheliax, copies of Wrath and Punishment tend to be found in <Link to="/rule/hellknights">Hellknight</Link> enclaves.</p>
-<p><strong>Initial Benefit:</strong> Whenever you threaten a critical hit with a light mace or heavy mace on a foe, that foe becomes <Link to="/misc/sickened">sickened</Link> for 1 round. If you confirm the critical hit, the sickened effect lasts for 2 rounds. The duration of the sickened effect doesn't stack with multiple critical threats.</p>
-<p><strong>Advanced Prerequisite:</strong> Intelligence 13, <Link to="/feat/combat_expertise">Combat Expertise</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/improved_feint">Improved Feint</Link>, either Base Attack Bonus +10 or 10 ranks in <Link to="/skill/bluff">Bluff</Link>.</p>
-<p><strong>Advanced Benefit:</strong> An opponent that you hit with a light mace or heavy mace who is denied his Dexterity bonus to AC is also hindered by the attack. You can attempt a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver check as a swift action that doesn't provoke an attack of opportunity immediately after damage from the attack is resolved.</p>
-</blockquote>
 <h2 id="faith-asmodeus-associated-with-asmodeus" data-hash-target>Associated with Asmodeus</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 74</Link><br/><Icons id="faith-asmodeus-power-icons" wrapper="prefixIcon" list={["power"]} /> Asmodeus grants the service of a <Link to="/family/devil">devil</Link> to aid in a specific task (which can last no longer than 9 nights). The type of devil is generally one whose CR is equal to the character's level (or in the case of an NPC, the character's CR).</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Asmodeus's Mandate</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 28</Link><br/>Although soldiers and mercenaries alike in Cheliax claim that the martial techniques detailed within <em>Wrath and Punishment,</em> the most well-known fighting manual of the Church of Asmodeus, are as old as time itself, martial experts across the Inner Sea region note that <em>Wrath and Punishment</em> is less than 3 decades old. Of course, few in Cheliax dare to publicly make such claims. Outside of Cheliax, copies of <em>Wrath and Punishment</em> tend to be found in <Link to="/rule/hellknights">Hellknight</Link> enclaves.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-asmodeus-lower-icons" wrapper="postfixIcon" list={["lower"]} /> Whenever you threaten a critical hit with a light mace or heavy mace on a foe, that foe becomes <Link to="/misc/sickened">sickened</Link> for 1 round. If you confirm the critical hit, the sickened effect lasts for 2 rounds. The duration of the sickened effect doesn't stack with multiple critical threats.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> Intelligence 13, <Link to="/feat/combat_expertise">Combat Expertise</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/improved_feint">Improved Feint</Link>, either Base Attack Bonus +10 or 10 ranks in <Link to="/skill/bluff">Bluff</Link>.</p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-asmodeus-melee-icons" wrapper="postfixIcon" list={["melee"]} /> An opponent that you hit with a light mace or heavy mace who is denied his Dexterity bonus to AC is also hindered by the attack. You can attempt a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver check as a <strong className="hl">swift action</strong> that doesn't provoke an attack of opportunity immediately after damage from the attack is resolved.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1323,7 +1323,8 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 <li><Link to="/monster/basileus">Basileus</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_29_mother_of_flies">Pathfinder #29: Mother of Flies pg. 67</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>

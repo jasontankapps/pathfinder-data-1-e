@@ -6,6 +6,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_mephistopheles from '../../components/obediences/mephistopheles';
 import Obedience_mestama from '../../components/obediences/mestama';
 import Obedience_milani from '../../components/obediences/milani';
@@ -64,7 +65,8 @@ const _mephistopheles = {hasJL:true,title: "Mephistopheles", jsx: <><div classNa
 <li><Link to="/spell/seers_bane">Seer's Bane</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_102_breaking_the_bones_of_hell">Pathfinder #102: Breaking the Bones of Hell pg. 72</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -232,7 +234,8 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_68_the_shackled_hut">Pathfinder #68: The Shackled Hut pg. 69</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -246,6 +249,10 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
+<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 74</Link></p>
+<Grid  cols={["C","I","R","W"]} rows={[["Coordinated Effort","3","","3","3"],["Good Hope","3","3","3","3"],["Imbue with Spell Ability","","","3",""],["Remove Fear","","","1",""]]} />
+</div></IonAccordion>
 <IonAccordion value="Special: Past Lives"><IonItem color="light" slot="header"><IonLabel>Special: Past Lives</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 72</Link></p>
 <p>Milani's priests understand that a revolutionary's work is often rewarded with death, and they accept that they may one day be called to die for a cause. Fortunately, the goddess teaches that the truly devout who are martyred saving other people from death or tyranny will rise again in some way - perhaps even immediately, though being reborn in the faith is much more likely.</p>
@@ -255,10 +262,6 @@ const _milani = {hasJL:true,title: "Milani", jsx: <><div className="jumpList" id
 <li>The first time a caster attempts this use of the spell, he rolls 1d4-1 to determine the number of specific followers of Milani whose memories he accesses; each time he uses the spell, it reveals only information known to those individuals.</li>
 <li>If the result of the roll is 0, the caster can access no memories, either because he is not a reincarnated follower of Milani or because the goddess has not made his past lives' memories available.</li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
-<p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 74</Link></p>
-<Grid  cols={["C","I","R","W"]} rows={[["Coordinated Effort","3","","3","3"],["Good Hope","3","3","3","3"],["Imbue with Spell Ability","","","3",""],["Remove Fear","","","1",""]]} />
 </div></IonAccordion>
 </IonAccordionGroup></div>
 <h2 id="faith-milani-description" data-hash-target>Description</h2>
@@ -288,7 +291,8 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 <li><Link to="/monster/great_elder_iuu">Great Elder Iuu</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
 <li><strong className="hl"><Link to="/spell/summon_monster_vii">Summon Monster VII</Link></strong><ul>
@@ -346,7 +350,8 @@ const _moloch = {hasJL:true,title: "Moloch", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_105_the_inferno_gate">Pathfinder #105: The Inferno Gate pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -482,7 +487,7 @@ const _mrtyu = {hasJL:true,title: "Mrtyu", jsx: <><div className="jumpList" id="
 <p>Mrtyu was the first mortal to die with love on his lips, and Pharasma found the concept intriguing. She wooed the soldier's soul, and through him she came to understand the emotions of the living. Death's Consort is a being of strong passions - a commodity often in short supply in the Boneyard - and embraces the souls of those who died in the grips of extreme emotion. He is the usher of soldiers and murder victims, but also those who die of suicide, and Mrtyu feels the rising of each <Link to="/template/ghost">ghost</Link>, <Link to="/monster/wight">wight</Link>, and other malcontent undead as the pang of personal failure. As much a fighter as a lover, the usher also commands Pharasma's defenses, often working alongside the <Link to="/faith/pale_horse">Pale Horse</Link> to hunt those few who would make an enemy of the Gray Lady.</p>
 <p>Still resembling his mortal origins, Mrtyu appears as a beautiful young man bearing deep and dark sunken eyes, adorned in rock-rose blossoms and perpetually bleeding from a large wound in his stomach. He carries a basket of fresh fruit or flowers in one hand, and his rusted greatsword, <em>Ardor,</em> in the other. He maintains his realm, the Garden Anima, among Pharasma's Court as a quiet refuge for souls who need time to reflect and talk after particularly traumatic deaths. While he can occasionally be found at Pharasma's side, the usher's intimate connection with the goddess is more an emotional one than a physical one.</p>
 </>};
-const _murnath = {hasJL:true,title: "Murnath", jsx: <><div className="jumpList" id="faith-murnath-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-murnath-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-murnath-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-murnath-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Murnath</div><div className="sub">The Horned Rat</div></div>
+const _murnath = {hasJL:true,title: "Murnath", jsx: <><div className="jumpList" id="faith-murnath-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-murnath-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-murnath-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Murnath</div><div className="sub">The Horned Rat</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Murnath" />
 <div style={{clear:"both"}}></div>
@@ -490,12 +495,6 @@ const _murnath = {hasJL:true,title: "Murnath", jsx: <><div className="jumpList" 
 <FaithInfo pan="nDemon" aoc="Rats, sewers" symbol="Horned rat with long tail" animal="Rat" color="Brown, gray" />
 <h2 id="faith-murnath-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_murnath deity="Murnath" />
-<h2 id="faith-murnath-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 124</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-murnath-description" data-hash-target>Description</h2>
 <p>Lumbering Murnath, the Horned Rat, dwells in the foul sewers below the Abyssal city of Yanaron. Served by rats, chaotic evil wererats, and sewer-dwelling beasts, Murnath himself appears as a muscular horned rat the size of a horse, with a series of thin venomous spines at the tip of his tail and paws that bear a hideous resemblance to human hands.</p>
 </>};
@@ -561,11 +560,11 @@ const _naderi = {hasJL:true,title: "Naderi", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 80</Link></p>
 <Grid  cols={["C","I","W"]} rows={[["Confusion, Lesser","1","1","1"],["Crushing Despair","3","3","3"],["Suffocation","5","5","5"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-naderi-description" data-hash-target>Description</h2>
 <p>Three centuries ago, as one of <Link to="/faith/shelyn">Shelyn's</Link> divine servitors, Naderi learned that a pair of lovers in Taldor who had long entreated the Eternal Rose for protection were quickly losing hope. She appeared in person to them in the mist of a great waterfall, affirming love's transcendence over mortal obstacles. Further, to hearten the lovers, she explained that love is one of the few bonds that sometimes endures beyond the end of mortal life, drawing souls together in the afterlife. To her shock, the young lovers took her words quite literally; they embraced and threw themselves into the falls, giving her thanks for showing them a way to truly be together at last.</p>
 <p>This sacrifice propelled the dismayed Naderi - who had not intended to drive the lovers to their deaths - into godhood as the patron of suicide, especially for the cause of love. Her ascension burned away those elements of her nature not connected to this area of concern. Most forms of beauty ceased to touch her, though the beauty of love and the allure of tragic romance still called to her. Much of her capacity for true happiness was left behind as well, leaving her able to experience only bittersweet joy. Terrified of the changes she felt within herself, and believing she had betrayed Shelyn by accidentally turning two of her followers to her own worship and simultaneously driving them to suicide, Naderi fled Shelyn's realm.</p>
@@ -723,7 +722,7 @@ const _neshen = {hasJL:true,title: "Neshen", jsx: <><div className="jumpList" id
 <h2 id="faith-neshen-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 54</Link><br/>Neshen's followers are those who desire to turn their lives around and embrace the path of light. The Knight of the Steel Lash may require them to undergo physical duress and difficult obedience, in a process that can take years, but those who come to him eventually reach their coveted atonement.</p>
 </>};
-const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id="faith-nethys-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nethys-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-nethys-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-nethys-associated-with-nethys">Associated with Nethys</InnerLink></li><li><InnerLink toTop to="faith-nethys-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nethys</div><div className="sub">The All-Seeing Eye</div></div>
+const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id="faith-nethys-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nethys-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-nethys-associated-with-nethys">Associated with Nethys</InnerLink></li><li><InnerLink toTop to="faith-nethys-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nethys</div><div className="sub">The All-Seeing Eye</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 100</Link></p>
 <Floater format="faithhead" w="Nethys" />
 <div style={{clear:"both"}}></div>
@@ -731,11 +730,11 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <FaithInfo pan="core" otherPan={["ascended","elf","gnome","kobold"]} aoc="Magic" realm="Ahkanefti, Maelstrom" minions={<><Link to="/family/aeon">aeons</Link>, elementals, <Link to="/family/sphinx">sphinxes</Link></>} herald={<><Link to="/monster/arcanotheign">Arcanotheign</Link> (a feminine cloud of energy)</>} temple="cathedrals, libraries, towers" days="Abjurant Day (traditional day for the testing of apprentices, November 8), Evoking Day (festival of fireworks and trading of spells, November 18), Transmutatum (day of reflection; November 28)" symbol="Two-toned mask" animal="Zebra" color="Black, white" cow="Absalom, Geb, Katapesh, Kyonin, Nex, Numeria, Osirion, Thuvia" nat="Garundi" />
 <h2 id="faith-nethys-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_nethys deity="Nethys" />
-<h2 id="faith-nethys-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/>Nethys grants a permanent +1 untyped bonus to Intelligence.</p>
-</blockquote>
 <h2 id="faith-nethys-associated-with-nethys" data-hash-target>Associated with Nethys</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/><Icons id="faith-nethys-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Nethys grants a permanent +1 untyped bonus to Intelligence.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -820,7 +819,8 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 <li><Link to="/monster/burleev">Burleev</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_41_the_thousand_fangs_below">Pathfinder #41: The Thousand Fangs Below pg. 73</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -895,7 +895,7 @@ const _nhimbaloth = {hasJL:true,title: "Nhimbaloth", jsx: <><div className="jump
 <p>Nhimbaloth's presence is most often felt in tangled swamps, desolate shorelines, or remote stretches of river. Her cultists hold that <Link to="/monster/will_o_wisp">will-o'-wisps</Link> are her eyes and believe that the fear one endures when one knows death is near is her breath. While those who die know grief and pain, their souls can one day go on to be something greater. But those touched by Nhimbaloth know only the agony of death. They do not go on. They simply end.</p>
 <p>The Empty Death is shapeless, yet evidence of her presence can be seen in the tortured, faceless undead that often haunt places she has brushed against. Wildlife rows more antagonistic in these areas, and plants grow strangely hateful to the eye and eager to tear the flesh. Strange markings on riverbanks or island shores &mdash; clusters of seven perfectly spaced divots of crumbling dry earth &mdash; are thought to be her fingerprints. Where Nhimbaloth has hunted, the world itself recoils.</p>
 </>};
-const _nightripper = {hasJL:true,title: "Nightripper", jsx: <><div className="jumpList" id="faith-nightripper-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nightripper-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-nightripper-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-nightripper-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nightripper</div><div className="sub">The Promise of Pain</div></div>
+const _nightripper = {hasJL:true,title: "Nightripper", jsx: <><div className="jumpList" id="faith-nightripper-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-nightripper-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-nightripper-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Nightripper</div><div className="sub">The Promise of Pain</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Nightripper" m="Nightripper" />
 <div style={{clear:"both"}}></div>
@@ -903,12 +903,6 @@ const _nightripper = {hasJL:true,title: "Nightripper", jsx: <><div className="ju
 <FaithInfo pan="nDemon" aoc="Botched executions, pits" symbol="Knife-fingered bone hand" animal="Trap-door spider" color="Black, red" />
 <h2 id="faith-nightripper-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_nightripper deity="Nightripper" />
-<h2 id="faith-nightripper-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 124</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-nightripper-description" data-hash-target>Description</h2>
 <p>The prolific killer known as Nightripper claimed to have murdered 953 innocents, and it took 13 attempts to finally execute him. He retains his living memories still in his role as <Link to="/faith/lamashtu">Lamashtu's</Link> favored torturer and assassin. He appears as a hideously burned and mutilated sword-wielding human wrapped in blood-soaked strips of black cloth.</p>
 </>};
@@ -934,11 +928,11 @@ const _nivi_rhombodazzle = {hasJL:true,title: "Nivi Rhombodazzle", jsx: <><div c
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 49</Link></p>
 <Grid  cols={["C","W"]} rows={[["Expeditious Excavation","1","1"],["Invisibility, Greater","4","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-nivi_rhombodazzle-description" data-hash-target>Description</h2>
 <p>According to legend, Nivi Rhombodazzle was a gnome who loved the thrill of high-stakes gambling. While she was successful more often than not, she discovered, as most gamblers do, that luck inevitably runs out. Nivi's love of gambling was born not from the rush of victory, but from the excitement of the bet itself, an attitude that ultimately brought her into a situation where her debts outweighed her charms. Keeping one step ahead of her creditors, Nivi fled beneath the earth and into the Darklands. While the exact details of her early adventures underground are shrouded in mystery (mystery that some say is perpetuated by Nivi herself), what is known is that she ultimately became the first member of the <Link to="/race/svirfneblin">svirfneblin</Link> race. Whether her transformation into a svirfneblin was a result of strange eldritch energies in the Darklands, or was part of the blessing she received when she was granted divinity by <Link to="/faith/torag">Torag</Link> in exchange for a special gemstone, is unknown.</p>
 <p>Some of Nivi's most fervent, if desperate, worshippers include those unfortunate <Link to="/race/gnome">gnomes</Link> who have begun to succumb to the Bleaching due to a lack of novelty and excitement in their lives. These unfortunate souls often turn to the Gray Polychrome in the hope that a divinity whose faith and existence are founded upon chance can provide them with new and exciting experiences. Some of Nivi's worshippers who have suffered the Bleaching repeat second-hand legends passed down by gnome storytellers that Nivi suffered the Bleaching during her time in the Darklands before becoming a svirfneblin; these stories often allude to the idea that even if a gnome cannot come back from the Bleaching, she might achieve new life as a svirfneblin with Nivi's blessing.</p>
@@ -994,7 +988,7 @@ const _nocticula = {hasJL:true,title: "Nocticula", jsx: <><div className="jumpLi
 <p>Even demon lords aren't safe from her deadly temptations; the number of demon lords she's seduced and then assassinated is impressive. Among her greatest triumphs was Vyriavaxus, the demon lord of shadows, from whom she won the grudging loyalty of the shadow demons. Other notable victims include several of her prior competitors for the position of Queen of the Succubi, including Marah (once a demigoddess of shame and scandal) and Alinythia (a demon lord of harpies, music, and seduction, and the most powerful demon lord she's slain). Her first such victim, Nahyndri, was a demigod of gems, prisons, and slavery; it was his attempt to enslave Nocticula that resulted in his death at her hands - an event that opened her eyes to the startling fact that she had the power to murder her demonic brothers and sisters. From that first death, Nocticula's lust for slaying rivals has only grown. When they die at her hands, something in her nature disrupts what usually happens to dead demon lords - rather than their essence merging with the quintessence of the Rift of Repose, her victims' energy and lives form islands in her realm of the Midnight Isles.</p>
 <p>A cult of heretics preaches that Nocticula is working toward her own redemption, slaying demon lords in a bid to ascend to true divinity as a goddess of artists, outcasts, and the glories of midnight. Though the Cult of the Redeemer Queen's claims are open to dispute (particularly for those who worship Nocticula in her more traditional role as a demon lord of assassins, darkness, and lust), the cult's clerics not only continue to gain divine support from their goddess but also seem to be thriving. Their good fortune suggests there may be more than blind faith at work, and that Nocticula is indeed on the verge of being the next demon lord to attain full divinity.</p>
 </>};
-const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpList" id="faith-norgorber-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-norgorber-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-norgorber-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-norgorber-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-norgorber-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-norgorber-associated-with-norgorber">Associated with Norgorber</InnerLink></li><li><InnerLink toTop to="faith-norgorber-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Norgorber</div><div className="sub">The Reaper of Reputation</div></div>
+const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpList" id="faith-norgorber-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-norgorber-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-norgorber-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-norgorber-associated-with-norgorber">Associated with Norgorber</InnerLink></li><li><InnerLink toTop to="faith-norgorber-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Norgorber</div><div className="sub">The Reaper of Reputation</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 108</Link></p>
 <Floater format="faithhead" w="Norgorber" />
 <div style={{clear:"both"}}></div>
@@ -1002,10 +996,6 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 <FaithInfo pan="core" otherPan={["ascended","halfling","taldan"]} aoc="Greed, murder, poison, secrets" realm="Duskfathom, Axis" ally={["Calistria"]} rel="Cayden Cailean (ascended brother), Iomedae (ascended sister)" enemy={["Abadar","Cayden Cailean","Iomedae","Irori","Gorum"]} minions={<><Link to="/monster/jorogumo">jorogumos</Link>, <Link to="/monster/soul_eater">soul eaters</Link>, <Link to="/monster/xill">xills</Link></>} herald={<><Link to="/monster/the_stabbing_beast">the Stabbing Beast</Link> (a scorpion-like humanoid)</>} temple="hidden complexes, thieves' guilds, warehouses" days="Ascendance Day (celebration of Norgorber's ascension to divinity, traditionally worshiped on the winter solstice)" symbol="One-eyed mask" animal="Spider" color="Black, gray" cow="Absalom, Galt, Nex, Osirion, River Kingdoms, The Shackles, Taldor, Varisia" nat="Taldan" />
 <h2 id="faith-norgorber-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_norgorber deity="Norgorber" />
-<h2 id="faith-norgorber-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/>Norgorber grants a permanent +1 untyped bonus to Dexterity.</p>
-</blockquote>
 <h2 id="faith-norgorber-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>Antipaladins who serve Norgorber are secretive and cunning. They prefer to strike from the shadows, even when the odds are already in their favor. They rely on traps, tricks, ambushes, and poison to weaken their foes. Their code reflects a cold and honest assessment of the human condition, and its tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
@@ -1018,18 +1008,20 @@ const _norgorber = {hasJL:true,title: "Norgorber", jsx: <><div className="jumpLi
 <li>Each life I take shapes the future to my lord's desires.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-norgorber-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-norgorber-norgorbers-silent-shiv">Norgorber's Silent Shiv</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Entombed within a volume known as The Reaper's Hand, the divine fighting techniques of Norgorber are among the most elusive in the Inner Sea region, but are theorized to cover the techniques that acolytes of Father Skinsaw use to move and strike unseen. Copies of this manual are rare, and those who spill its secrets to anyone unworthy often meet a swift and bloody end at the hands of the faith's inquisitors.</p>
-<p><strong>Optional Replacement:</strong> A neutral evil rogue of at least 2nd level who worships Norgorber can replace a <Link to="/ability/rogue_talents">rogue talent</Link> with the following initial benefit.</p>
-<p><strong>Initial Benefit:</strong> Whenever you attack an opponent that is completely unaware of your presence (such as when you are using the Stealth skill or invisible), your attack deals damage as if you were <Link to="/misc/one_size_category_larger">one size category larger</Link>. This benefit applies only to the first attack that you make against the target, and only with attacks made with light or one-handed weapons intended for creatures of your size (including thrown attacks).</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, 10 ranks in Stealt/stealth).</p>
-<p><strong>Optional Advanced Replacement:</strong> A neutral evil rogue of at least 10th level who worships Norgorber can replace an <Link to="/ability/advanced_rogue_talents">advanced rogue talent</Link> with the following advanced benefit without meeting its prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> At the start of each round, choose one opponent that you can see and attempt a Stealth check as a swift action. If the result of your check exceeds the target's CMD, treat the target as if it were completely unaware of your presence for the purpose of the initial benefit of this divine fighting technique. If you beat the target's CMD by 5 or more, you also treat it as being completely unaware of your presence for the purposes of all class features and feats you have.</p>
-</blockquote>
 <h2 id="faith-norgorber-associated-with-norgorber" data-hash-target>Associated with Norgorber</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/><Icons id="faith-norgorber-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Norgorber grants a permanent +1 untyped bonus to Dexterity.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Norgorber's Silent Shiv</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 30</Link><br/>Entombed within a volume known as <em>The Reaper's Hand,</em> the divine fighting techniques of Norgorber are among the most elusive in the Inner Sea region, but are theorized to cover the techniques that acolytes of Father Skinsaw use to move and strike unseen. Copies of this manual are rare, and those who spill its secrets to anyone unworthy often meet a swift and bloody end at the hands of the faith's inquisitors.</p>
+<aside><p><strong>Special:</strong> A neutral evil rogue of at least 2nd level who worships Norgorber can replace a <Link to="/ability/rogue_talents">rogue talent</Link> with the following initial benefit.</p>
+</aside><p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-norgorber-boost-icons" wrapper="postfixIcon" list={["boost"]} /> Whenever you attack an opponent that is completely unaware of your presence (such as when you are using the <Link to="/skill/stealth">Stealth</Link> skill or invisible), your attack deals damage as if you were <Link to="/misc/one_size_category_larger">one size category larger</Link>. This benefit applies only to the first attack that you make against the target, and only with attacks made with light or one-handed weapons intended for creatures of your size (including thrown attacks).</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, 10 ranks in Stealt/stealth).</p>
+<aside><p><strong>Special:</strong> A neutral evil rogue of at least 10th level who worships Norgorber can replace an <Link to="/ability/advanced_rogue_talents">advanced rogue talent</Link> with the following advanced benefit without meeting its prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-norgorber-lower-icons" wrapper="postfixIcon" list={["lower"]} /> At the start of each round, choose one opponent that you can see and attempt a Stealth check as a <strong className="hl">swift action</strong>. If the result of your check exceeds the target's CMD, treat the target as if it were completely unaware of your presence for the purpose of the initial benefit of this divine fighting technique. If you beat the target's CMD by 5 or more, you also treat it as being completely unaware of your presence for the purposes of all class features and feats you have.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_59_the_price_of_infamy">Pathfinder #59: The Price of Infamy pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>

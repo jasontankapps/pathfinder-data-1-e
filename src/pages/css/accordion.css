@@ -5,6 +5,7 @@ ion-accordion::part(expanded content) {
 
 ion-accordion-group ion-accordion ion-item[slot=header] ion-label {
 	text-align: start !important;
+	font-weight: bold;
 }
 
 ion-accordion-group ion-accordion ion-item.endAlign[slot=header] ion-label {

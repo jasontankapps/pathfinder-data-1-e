@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_jezelda from '../../components/obediences/jezelda';
 import Obedience_jiraviddain from '../../components/obediences/jiraviddain';
 import Obedience_jubilex from '../../components/obediences/jubilex';
@@ -164,7 +165,8 @@ const _kabriri = {hasJL:true,title: "Kabriri", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/mythic_realms">Mythic Realms pg. 55</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -200,14 +202,13 @@ const _kabriri = {hasJL:true,title: "Kabriri", jsx: <><div className="jumpList" 
 </ul>
 </li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Special: *Create Undead*"><IonItem color="light" slot="header"><IonLabel>Special: *Create Undead*</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Special: *Create Undead*"><IonItem color="light" slot="header"><IonLabel>Special: *Create Undead*</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/mythic_realms">Mythic Realms pg. 55</Link></p>
 <ul>
 <li>When using <Link to="/spell/create_undead">create undead</Link>, a cleric or oracle of Kabriri can create a <Link to="/monster/ghul">ghul or great ghul</Link> from the corpse of a <Link to="/family/genie">genie</Link> rather than creating a mummy (minimum caster level 15th). When creating a ghoul, ghast, ghul, or great ghul with this spell, a cleric or oracle of Kabriri can also apply the fiendish template to that creature. This requires the caster to double the normal material component cost or sacrifice a living humanoid as an additional material component of casting the spell.</li>
 </ul>
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kabriri-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 62</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 18</Link><br/>It is said that when the first humanoid (an elf, it so happened) to feed upon the flesh of his brother died, he was reborn in the Abyss in the reeking bowels of a vast necropolis that the plane created in his honor. This first ghoul abandoned his previous life and embraced his new undeath, becoming the demon lord Kabriri. For his first few centuries of existence, he traveled among the worlds of the Material Plane, sampling like a gourmand the contents of graveyards and spreading the infectious "word" of his condition to any who would listen - in effect, infecting the inhabitants of innumerable worlds with the first and strongest strain of ghoul fever. Yet wherever Kabriri traveled, he took pains to avoid the burial grounds of elves, and did not spread his word among their kind. Whether his restraint was due to a fragment of shame over his first act of cannibalism or fear of confronting even a tiny fragment of the life he'd left behind, Kabriri left the elven people alone. Repercussions of his avoidance continue to this very day, as the touch of ghouls cannot paralyze elves. In contrast, other humanoids who succumb to the disease find their ears growing long and pointed, as if in some cosmic mockery of the elven form.</p>
 <p>Kabriri appears as a muscular ghoul with pointed ears, sharp teeth, a long tongue, and pale gray flesh. His eyes are beady and red, his hands are talons, and his feet are hooves. (Strangely, the ghouls who revere him generally sport humanoid feet, while it is the ghouls of Leng who walk upon hooves.) His favored weapon is a two-headed flail of iron and bone, its twin heads made from skulls wrapped in strips of spiked iron. This weapon is capable of transforming those it strikes into ghouls, and causes the flesh of the living to rot away. Kabriri's breath can also transform the living into ghouls, and his gaze can instill an unholy cannibalistic hunger that can drive sane folk to go on murderous, gluttonous rampages.</p>
@@ -385,12 +386,11 @@ const _ketephys = {hasJL:true,title: "Ketephys", jsx: <><div className="jumpList
 <ul>
 <li><Link to="/trait/favored_prey">Favored Prey</Link></li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 37</Link></p>
 <Grid  cols={["C","W"]} rows={[["Animal Aspect","2","2"],["Arcane Mark","0","0"],["Aspect of the Stag","4","4"],["Charm Animal","1","1"],["Hold Animal","2","2"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-ketephys-description" data-hash-target>Description</h2>
 <p>Though commonly worshipped among the elves of Golarion, Ketephys's power is strongest in Sovyrian, the secret ancestral home of elves, where they retreated after the Starstone struck in -5293 AR. The elves returned to Golarion in 2497 AR out of necessity when the demon <Link to="/monster/treerazer">Treerazer</Link>, Lord of the Blasted Tarn, moved into Kyonin after being exiled from the Abyss, threatening the sacred elf gate known as the Sovyrian Stone. The normally restrained Ketephys was livid to see the corruption of Kyonin's forests, as once-lush, green woods turned to poison and decay, and the earth rotted under the demon's influence. Ketephys personally led a team of expert archers as part of the battle to save Iadara, restore the forests, and drive Treerazer into the Fierani swamps. Though now returned to his normal peaceful state, Ketephys still swears to eliminate Treerazer and his influence from Golarion completely.</p>
 <p>Ketephys's influence is generally weaker on Golarion than in Sovyrian, but nevertheless many elves in Kyonin worship him. Elven rangers and hunters worship him almost exclusively, as do many smaller communities. Some non-elven hunters worship Ketephys, and the open-minded god accepts these followers so long as they respect nature appropriately.</p>
@@ -516,7 +516,8 @@ const _kostchtchie = {hasJL:true,title: "Kostchtchie", jsx: <><div className="ju
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_69_maiden_mother_crone">Pathfinder #69: Maiden, Mother, Crone pg. 66</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -644,11 +645,11 @@ const _kurgess = {hasJL:true,title: "Kurgess", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 67</Link></p>
 <Grid  cols={["C","W"]} rows={[["Expeditious Retreat","1","1"],["Jump","1","1"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-kurgess-description" data-hash-target>Description</h2>
 <p>About 300 years ago, Kurgess was merely a strapping farm boy from Taldor, and his mortal life is well-documented. Born to unknown parents, Kurgess was abandoned as an infant upon the doorstep of a Taldan couple who took him in. His extraordinary strength manifested before he even reached puberty - by the age of eight, he could pull a sleigh loaded with his brothers and sisters back and forth across a field all afternoon. One day, Kurgess spotted a traveling merchant on the road who had gotten his carriage stuck in a ditch. The selfless youth shook hands with the stranger before disconnecting the carriage from its train and heaving the entire vehicle out of the ditch unaided. Impressed by the boy's wondrous brawn, the merchant extended an offer: Kurgess could join him in his travels, and together they would roam Taldor, with Kurgess competing in contests of strength and speed. By the time Kurgess turned 20, he was packing stadiums with peasants as well as aristocrats eager to see the so-called Strong Man best time-honored champions at their own games. Unfortunately, Kurgess's vast talent and good-natured sportsmanship earned him the jealousy and bitterness of many of his more unscrupulous rivals.</p>
 <p>Kurgess's final act as a mortal took place at the third annual Raptor Run in Taldor's capital of Oppara. Before the competition, Kurgess's enemies laid down a vicious trap for the Strong Man and any competitors unfortunate enough to be riding alongside him. Kurgess caught wind of the scheme and sacrificed himself, crashing his chariot onto the trap and saving the other athletes. When the clerics pronounced the gladiator dead, the entire city mourned for the champion, and Kurgess became a martyr.</p>
@@ -700,7 +701,7 @@ const _lalaci = {hasJL:true,title: "Lalaci", jsx: <><div className="jumpList" id
 <p>To mortal eyes, Lalaci appears to be fair-skinned with white-blonde hair and yellow-white eyes. He tucks the two prismatic wings that curve from his shoulders down so that he appears to wear a beautiful multicolored cloak, though among his own kind he walks in his true naked form, with crystalline flesh that refracts light as golden rays.</p>
 <p>He of Motley Repose provides rest to the hardworking and shade to those exhausted from the sun. Glassblowers and illusionists often find creative inspiration in Lalaci's rainbows; particularly gifted glass artists and light-weavers who lead worthy lives sometimes find small prisms at their workstations - tokens of Lalaci's favor. His devotees claim that the reflections of rainbows in natural bodies of water create portals to his celestial domain: an enormous, warped glass palace that floats on a cloud across the surface of Elysium.</p>
 </>};
-const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList" id="faith-lamashtu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-lamashtu-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-demonicfiendish-obedience">Demonic/Fiendish Obedience</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-associated-with-lamashtu">Associated with Lamashtu</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Lamashtu</div><div className="sub">Mother of Monsters</div></div>
+const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList" id="faith-lamashtu-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-lamashtu-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-associated-with-lamashtu">Associated with Lamashtu</InnerLink></li><li><InnerLink toTop to="faith-lamashtu-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Lamashtu</div><div className="sub">Mother of Monsters</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 92</Link></p>
 <Floater format="faithhead" w="Lamashtu" />
 <div style={{clear:"both"}}></div>
@@ -708,35 +709,6 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 <FaithInfo pan="core" otherPan={["tian","demon"]} aoc="Madness, monsters, nightmares" realm="Kurnugia, the Abyss" enemy={["Abadar","Asmodeus","Desna","Iomedae","Rovagug","Sarenrae"]} minions={<><Link to="/monster/barghest">barghests</Link>, <Link to="/subtype/demon">demons</Link>, <Link to="/monster/yeth_hound">yeth hounds</Link></>} herald={<><Link to="/monster/yethazmari">Yethazmari</Link> (a snake-tailed jackal-like fiend)</>} temple="abandoned orphanages, caverns, ruined buildings" days="Night of the Pale (night of grim revelry, December 31)" symbol="Three-eyed jackal" animal="Jackal" color="Red, yellow" cow="Belkzen, Irrisen, Katapesh, Nex, Osirion, River Kingdoms, Varisia, Worldwound" nat="demon" />
 <h2 id="faith-lamashtu-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_lamashtu deity="Lamashtu" />
-<h2 id="faith-lamashtu-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/>The recipient can disgorge a servitor monster from her body as a full-round action. The monster views the character as its mother and follows her general commands, although it can't be directly controlled. The exact type of monster spawned is chosen by the GM, but is generally one whose CR is equal to the character's level (or in the case of an NPC, the character's own CR). The monster lives for 9 days, after which it dies in a spectacular shower of gore.</p>
-</blockquote>
-<h2 id="faith-lamashtu-demonicfiendish-obedience" data-hash-target>Demonic/Fiendish Obedience</h2>
-<blockquote>
-<p><em><Link to="/feat/demonic_obedience">Demonic Obedience</Link> and <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> have the same obedience:</em><br/>Engage in a tryst with the sincere intention of being impregnated or impregnating your partner, or sacrifice a creature that has been alive for no more than a week. Gain a +4 profane bonus on saves against insanity, confusion, and polymorph effects.</p>
-<h3 id="faith-lamashtu-boons-evangelist-or-demonic-obedience">Boons: Evangelist or Demonic Obedience</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 66</Link></p>
-<ol>
-<li><strong>Lunatic's Gift (Sp)</strong> <Link to="/spell/lesser_confusion">lesser confusion</Link> 3/day, <Link to="/spell/touch_of_idiocy">touch of idiocy</Link> 2/day, or <Link to="/spell/summon_monster_iii">summon monster III</Link> 1/day</li>
-<li><strong>Teratoma (Ex)</strong> You gain a beneficial deformity. Generally, this deformity grants you a secondary natural bite, claw, tail, or tentacle attack dealing 1d6 points of damage (1d4 if you are Small). You gain an additional ability with this extra attack, chosen from the following special features: <Link to="/umr/bleed">bleed</Link> 3, <Link to="/umr/grab">grab</Link>, <Link to="/umr/trip">trip</Link>, or a 5-foot increase to reach with the natural attack.</li>
-<li><strong>Third Eye (Su)</strong> A third eye opens in your forehead. This eye grants you darkvision to a range of 60 feet (if you already have darkvision, it extends the range of your darkvision by 60 feet) and a +4 profane bonus on Perception checks. Three times per day, as a swift action you can activate a <Link to="/umr/gaze">gaze</Link> attack that lasts for 1 round. This gaze attack has a range of 30 feet, and it drives those who fail to resist its effects with a Will save permanently insane, as per the spell <Link to="/spell/insanity">insanity</Link> (DC = 10 + half your Hit Dice + your Charisma modifier).</li>
-</ol>
-<h3 id="faith-lamashtu-boons-exalted">Boons: Exalted</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 66</Link></p>
-<ol>
-<li><strong>Howling Terror (Sp)</strong> <Link to="/spell/cause_fear">cause fear</Link> 3/day, <Link to="/spell/mad_hallucination">mad hallucination</Link> 2/day, or <Link to="/spell/waters_of_lamashtu">waters of Lamashtu</Link> 1/day</li>
-<li><strong>Maddening Thoughts (Su)</strong> Your mind constantly swirls with dark whispers and disturbing thoughts. You gain a +4 profane bonus on saving throws against mind-affecting (compulsion) spells and effects and against divination spells and effects that attempt to read your thoughts. Anyone who targets you with such a spell or effect must succeed at a Will saving throw (DC = 10 + half your Hit Dice + your Wisdom modifier) or take 1d4 points of Wisdom damage.</li>
-<li><strong>Monstrous Transformation (Sp)</strong> Once per day, you can cast <Link to="/spell/baleful_polymorph">baleful polymorph</Link> as a swift action, except you change the target into a horribly mutated form of the chosen animal. In addition to the other effects of the spell, the subject is in constant pain due to its twisted and disfigured form, and it takes a -2 penalty on ability checks, attack rolls, damage rolls, saving throws, and skill checks.</li>
-</ol>
-<h3 id="faith-lamashtu-boons-sentinel">Boons: Sentinel</h3>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 66</Link></p>
-<ol>
-<li><strong>Ferocious Battler (Sp)</strong> <Link to="/spell/stone_fist">stone fist</Link> 3/day, <Link to="/spell/bears_endurance">bear's endurance</Link> 2/day, or <Link to="/spell/greater_magic_fang">greater magic fang</Link> 1/day</li>
-<li><strong>Bestial Jaws (Ex)</strong> Your body has reacted to your faith in the Demon Queen, and as a result, your jaw distends slightly and you grow prominent canines. You gain a bite attack that deals 1d4 points of damage if you're Medium or 1d3 points of damage if you're Small, plus half your Strength bonus. When part of a full attack, the bite attack is made at your full base attack bonus - 5. You can also make a bite attack as part of the action to maintain or break free from a grapple. This attack is resolved before the grapple check is attempted. If the bite attack hits, you gain a +2 bonus on your grapple check and any subsequent grapple checks against the same creature this round.</li>
-<li><strong>Scarred Form (Su)</strong> An armor-like epidermis of thick scars covers you. You take a -2 penalty on Charisma checks and Charisma-based skill checks. You gain damage reduction 5/-. If you already had damage reduction with no method of bypass (such as from the barbarian's damage reduction class feature), you instead increase that damage reduction by 5.</li>
-</ol>
-</blockquote>
 <h2 id="faith-lamashtu-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>The leaders of Lamashtu's children are proud of their deformities and rage against civilization. They seek to tear the blinders from the eyes of the world and show them the nightmare of nature, the writhing and endlessly fecund truth. Their code is one of bloodshed and howling madness. Its tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
@@ -748,16 +720,18 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 <li>I will spread the Mother's seed. If the blind cannot be taught to see, their children can.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-lamashtu-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-lamashtu-lamashtus-carving">Lamashtu's Carving</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>One of the grisliest divine fighting manuals is Fecundity of Corpses, a harrowing tome that depicts the fighting styles favored by the followers of Lamashtu, the Mother of Monsters. In addition to detailing many of the more gruesome rites favored by the Demon Queen, Fecundity of Corpses includes hundreds of techniques recorded in blood by cultists of Lamashtu from across the Inner Sea region. Though no standardized edition of this manual exists because of the cult's discordant hierarchy, each tome manages to perfectly capture similar techniques for sowing fear and blood in Lamashtu's name.</p>
-<p><strong>Initial Benefit:</strong> As a standard action, you can make a single attack with a falchion or a kukri in order to deal <Link to="/rule/bleed">bleed</Link> damage to the target. When you make this attack, you do not apply your ability modifier (normally Strength, but potentially other modifiers) to the hit point damage dealt by your attack - instead, add an amount of bleed damage equal to this modifier. The bleeding can be stopped by a successful DC 15 Heal check or any amount of magical healing. Bleed damage from this benefit doesn't stack with itself.</p>
-<p><strong>Advanced Prerequisite:</strong> Strength 13, <Link to="/feat/dazing_assault">Dazing Assault</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/power_attack">Power Attack</Link></p>
-<p><strong>Advanced Benefit:</strong> Whenever you hit a bleeding creature with a melee attack using a falchion or a kukri, that creature must succeed at a Fortitude save (DC = 10 + your base attack bonus) or become <Link to="/misc/staggered">staggered</Link> for 1 round. Multiple attacks do not cause this condition to stack, and a creature that successfully saves against this staggering effect is immune to this effect for 1 round.</p>
-</blockquote>
 <h2 id="faith-lamashtu-associated-with-lamashtu" data-hash-target>Associated with Lamashtu</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 78</Link><br/><Icons id="faith-lamashtu-power-icons" wrapper="prefixIcon" list={["power"]} /> The recipient can disgorge a servitor monster from her body as a <strong className="hl">full-round action</strong>. The monster views the character as its mother and follows her general commands, although it can't be directly controlled. The exact type of monster spawned is chosen by the GM, but is generally one whose CR is equal to the character's level (or in the case of an NPC, the character's own CR). The monster lives for 9 days, after which it dies in a spectacular shower of gore.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Lamashtu's Carving</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 29</Link><br/>One of the grisliest divine fighting manuals is <em>Fecundity of Corpses,</em> a harrowing tome that depicts the fighting styles favored by the followers of Lamashtu, the Mother of Monsters. In addition to detailing many of the more gruesome rites favored by the Demon Queen, <em>Fecundity of Corpses</em> includes hundreds of techniques recorded in blood by cultists of Lamashtu from across the Inner Sea region. Though no standardized edition of this manual exists because of the cult's discordant hierarchy, each tome manages to perfectly capture similar techniques for sowing fear and blood in Lamashtu's name.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-lamashtu-boost-melee-icons" wrapper="postfixIcon" list={["boost","melee"]} /> As a <strong className="hl">standard action</strong>, you can make a single attack with a falchion or a <Link to="/eq-weapon/kukri">kukri</Link> in order to deal <Link to="/rule/bleed">bleed</Link> damage to the target. When you make this attack, you do not apply your ability modifier (normally Strength, but potentially other modifiers) to the hit point damage dealt by your attack - instead, add an amount of bleed damage equal to this modifier. The bleeding can be stopped by a successful DC 15 <Link to="/skill/heal">Heal</Link> check or any amount of magical healing. Bleed damage from this benefit doesn't stack with itself.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> Strength 13, <Link to="/feat/dazing_assault">Dazing Assault</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, <Link to="/feat/power_attack">Power Attack</Link></p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-lamashtu-lower-icons" wrapper="postfixIcon" list={["lower"]} /> Whenever you hit a bleeding creature with a melee attack using a falchion or a kukri, that creature must succeed at a Fortitude save (DC = 10 + your base attack bonus) or become <Link to="/misc/staggered">staggered</Link> for 1 round. Multiple attacks do not cause this condition to stack, and a creature that successfully saves against this staggering effect is immune to this effect for 1 round.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -850,7 +824,8 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 <li><Link to="/monster/yethazmari">Yethazmari</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_5_sins_of_the_saviors">Pathfinder #5: Sins of the Saviors pg. 71</Link>, <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 99</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -964,7 +939,8 @@ const _lissala = {hasJL:true,title: "Lissala", jsx: <><div className="jumpList" 
 <li><Link to="/spell/lissalan_snake_sigil">Lissalan Snake Sigil</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_65_into_the_nightmare_rift">Pathfinder #65: Into the Nightmare Rift pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1189,11 +1165,11 @@ const _magdh = {hasJL:true,title: "Magdh", jsx: <><div className="jumpList" id="
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_the_first_world">Legacy of the First World pg. 25</Link></p>
 <Grid  cols={["C","W"]} rows={[["Moment of Prescience","8",""],["Threefold Aspect","4","4"],["Threefold Face","3","3"],["Threefold Sight","3","3"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-magdh-description" data-hash-target>Description</h2>
 <p>If Pharasma is the goddess of fate, then Magdh is the patron of foreknowledge - and the complications that arise from it. While other Eldest focus on gathering or controlling secrets, time, or forbidden information, Magdh watches the endless tangled lines and interplay between rippling realities, following chains of events back to their origins and into strange culminations on distant planes. She is a seer among seers, the mother of paradox, and even the other Eldest sometimes beseech her for interpretations of her maddeningly opaque visions, for it's said that in her forest pools Magdh has glimpsed the ends of all things, including the Eldest themselves.</p>
 <p>Magdh, often known simply as the Three, takes the form of a robed humanoid woman with three faces set equidistantly around her head, the hair framing those faces by turns black, red, and blonde. These faces swivel to address the object of her attention at seemingly random intervals, sometimes mid-sentence, spinning her head in complete circles without apparent ill effect. Though not actually a collective consciousness like <Link to="/faith/shyka">Shyka</Link>, Madgh's faces appear to represent different aspects of her personality, though not always the same one; a supplicant who notices the red-haired face radiating maternal affection in one interaction might attempt to curry favor with it the next time, only to find it personifying rage or humor. When necessary, Magdh has even been known to split into three separate women in order to accomplish some task, yet the Eldest often seems reserved or less lucid for a time following such separations.</p>
@@ -1228,11 +1204,11 @@ const _magrim = {hasJL:true,title: "Magrim", jsx: <><div className="jumpList" id
 <li><Link to="/spell/invigorating_repose">Invigorating Repose</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 43</Link></p>
 <Grid  cols={["C","O","W"]} rows={[["Arcane Mark","0","0","0"],["Brand, Greater","4","4","4"],["Disrupt Undead","0","0","0"],["Firebrand","7","7","7"],["Symbol of Mirroring","2","2","2"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-magrim-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/faiths_of_golarion">Faiths of Golarion pg. 42</Link><br/>Known as the Taskmaster, Magrim oversees ensuring that dwarven souls have appropriate, fulfilling tasks in life and are prepared for the next step of their existence after death. When dwarves fall short of this state of readiness, Magrim seeks to reshape them through whatever means are necessary to allow them to fulfill their roles. In life, the purpose of these tasks is to build something great and feel satisfaction in having done so, while the labors Magrim provides in the afterlife are meant to give the souls of departed dwarves eternal purpose and contentment.</p>
 <p>Magrim is not a divinity who revels in complex plans or obscure destinies, instead preferring to act as straightforwardly as possible. As a lawgiver and overseer of the dead, Magrim believes in ensuring that all creatures have the tools needed to do all the things asked of them. While Torag created the dwarven race at his forge and sends them riddles and omens to help guide them, it was the more staid Magrim who taught the first dwarves how to properly commune with their gods.</p>
@@ -1252,8 +1228,8 @@ const _mahathallah = {hasJL:true,title: "Mahathallah", jsx: <><div className="ju
 <ul>
 <li><Link to="/spell/create_drug">Create Drug</Link></li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_99_dance_of_the_damned">Pathfinder #99: Dance of the Damned pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1422,7 +1398,7 @@ const _mazmezz = {hasJL:true,title: "Mazmezz", jsx: <><div className="jumpList" 
 <p>Mazmezz has the ability to wrap herself in gauzy swaths of webbing that can magically alter her form to anything she can imagine. She often chooses the form of a beautiful woman or female drider when she deals with victims she wishes to capture and keep as trophies in her horrific harem. Yet when punishing foes or in battle, the Creeping Queen reverts to her nauseating true form, in which she is capable of making a bewildering number of attacks, lashing out with her multitude of web-tangled limbs at every creature within her considerable reach.</p>
 <p>She can make only one bite attack per round, but in addition to injecting a paralytic toxin, she can use this attack to lay eggs within her victims. When the eggs hatch, the writhing spiders that matured within burst from her victims' bodies, causing great agony. The multitudinous offspring create swarming hordes capable of consuming flesh and bone with alarming speed.</p>
 </>};
-const _menxyr = {hasJL:true,title: "Menxyr", jsx: <><div className="jumpList" id="faith-menxyr-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-menxyr-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-menxyr-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-menxyr-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Menxyr</div><div className="sub">The Coffin Groom</div></div>
+const _menxyr = {hasJL:true,title: "Menxyr", jsx: <><div className="jumpList" id="faith-menxyr-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-menxyr-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-menxyr-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Menxyr</div><div className="sub">The Coffin Groom</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Menxyr" />
 <div style={{clear:"both"}}></div>
@@ -1430,12 +1406,6 @@ const _menxyr = {hasJL:true,title: "Menxyr", jsx: <><div className="jumpList" id
 <FaithInfo pan="nDemon" aoc="Grave robbing, necrophilia" symbol="Skull with wedding veil" animal="Maggot" color="Brown, green" />
 <h2 id="faith-menxyr-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_menxyr deity="Menxyr" />
-<h2 id="faith-menxyr-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 124</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-menxyr-description" data-hash-target>Description</h2>
 <p>Cadaverous Menxyr, known to many as the Coffin Groom, stands nearly 12 feet tall but weighs barely 100 pounds. Despite his emaciated and seemingly fragile frame, which he can fold up to appear like little more than a tangled mess of old bones, he has great strength. He can pull forth bones from living creatures, animate the dead to serve his foul lusts, and even climb inside the bodies of the freshly dead to animate them and seduce those who mourn the loss of a loved one.</p>
 </>};

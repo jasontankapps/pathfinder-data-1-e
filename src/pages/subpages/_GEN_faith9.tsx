@@ -6,6 +6,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_urxehl from '../../components/obediences/urxehl';
 import Obedience_ushitora from '../../components/obediences/ushitora';
 import Obedience_uzumae from '../../components/obediences/uzumae';
@@ -653,7 +654,8 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_113_what_grows_within">Pathfinder #113: What Grows Within pg. 65</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -787,8 +789,8 @@ const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList
 <ul>
 <li><Link to="/spell/qlippoth_appearance">Qlippoth Appearance</Link></li>
 </ul>
-</div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_135_runeplague">Pathfinder #135: Runeplague pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -882,7 +884,8 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_42_sanctum_of_the_serpent_god">Pathfinder #42: Sanctum of the Serpent God pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1286,7 +1289,7 @@ const _zohls = {hasJL:true,title: "Zohls", jsx: <><div className="jumpList" id="
 <p>Investigators and researchers - who both seek the truth in their own ways - pay homage to the empyreal lord sometimes known simply as "Verity." Her agents often appear incognito to give a crucial hint or provide a key piece of evidence to the faithful. Those who hide criminal deeds capture Zohls's ire most strongly, but anyone who seeks to keep acts, lore, or objects hidden may encounter interference from Zohls's agents. Zohls uses her abilities and her agents to uncover fiendish plots and unravel the machinations of evil, particularly devils.</p>
 <p>Zohls's palace on Heaven is filled with endless halls full of labeled evidence, research notes, maps covered in check marks, sketches of interesting individuals, and laboratory equipment. She rarely visits her fellow empyreal lords, finding them largely uninteresting and difficult to talk to. Her sense of superiority leaves her somewhat lonely, and she greatly enjoys interacting with individuals - be they mortal or divine - who can match her in intelligent conversation.</p>
 </>};
-const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jumpList" id="faith-zon_kuthon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zon_kuthon-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-associated-with-zon-kuthon">Associated with Zon-Kuthon</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zon-Kuthon</div><div className="sub">The Midnight Lord</div></div>
+const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jumpList" id="faith-zon_kuthon-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-zon_kuthon-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-associated-with-zon-kuthon">Associated with Zon-Kuthon</InnerLink></li><li><InnerLink toTop to="faith-zon_kuthon-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Zon-Kuthon</div><div className="sub">The Midnight Lord</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 164</Link></p>
 <Floater format="faithhead" w="Zon-Kuthon" />
 <div style={{clear:"both"}}></div>
@@ -1294,20 +1297,18 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 <FaithInfo pan="core" aoc="Darkness, envy, loss, pain" realm="Xovaikain, the Shadow Plane" ally={["Urgathoa"]} rel="Shelyn (sister)" enemy={["Desna","Rovagug","Shelyn"]} minions={<><Link to="/family/kyton">kytons</Link>, shadow creatures, undead</>} herald={<><Link to="/monster/the_prince_in_chains">the Prince in Chains</Link> (chain-shrouded wolf)</>} temple="abandoned graveyards, cathedrals, caverns, haunted woodland clearings, laboratories, ruined city squares, torture chambers" days="Joymaking (day of amputations and body modifications applied to willing volunteers and captives alike, date varies), Eternal Kiss (sacrifice of a prisoner who was first pampered for several days, first new moon of the year)" symbol="Chained skull" animal="Bat" color="Dark gray, red" cow="Belkzen, Cheliax, Geb, Irrisen, Nidal, Varisia" nat="alien" />
 <h2 id="faith-zon_kuthon-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zon_kuthon deity="Zon-Kuthon" />
-<h2 id="faith-zon_kuthon-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/>The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) involving self-flagellation or other forms of self-inflicted pain to replace her body with a shadowy duplicate of her true form for 24 hours. During this time, the character exists as a strange, shadowy incarnation of her normal self, and is immune to <Link to="/misc/precision_damage">precision damage</Link> and <Link to="/rule/bleed">bleed</Link>, fear, negative energy, and pain effects, and she treats all piercing and slashing damage as nonlethal damage. The character is treated as undead for the purposes of determining the effects of damage or healing caused by negative or positive energy.</p>
-</blockquote>
-<h2 id="faith-zon_kuthon-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-zon_kuthon-zon-kuthons-flensing">Zon-Kuthon's Flensing</h3>
-<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook</Link></p>
-<p>Zon-Kuthon invites all mortals to join in inflicting and suffering pain.</p>
-<p><strong>Initial Benefit:</strong> Once per round, when you hit a foe with a spiked chain, you can twist the chain so it painfully flenses both of you. You and your target are both <Link to="/misc/sickened">sickened</Link> for 1 round, and the target must succeed at a Fortitude save (DC = 10 + 1/2 your character level + your Wisdom bonus) or be sickened for an additional 1d4+1 rounds.</p>
-<p><strong>Advanced Prerequisite:</strong> Base Attack Bonus +10.</p>
-<p><strong>Advanced Benefit:</strong> Whenever you sicken a foe with pain using a spiked chain (whether by flensing, as a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver, or otherwise), the victim must succeed at a Fortitude save (DC = 10 + 1/2 your character level + your Wisdom bonus) or be <Link to="/misc/nauseated">nauseated</Link> for the first round of the duration.</p>
-</blockquote>
 <h2 id="faith-zon_kuthon-associated-with-zon-kuthon" data-hash-target>Associated with Zon-Kuthon</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/><Icons id="faith-zon_kuthon-power-def-icons" wrapper="prefixIcon" list={["power","def"]} /> The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) involving self-flagellation or other forms of self-inflicted pain to replace her body with a shadowy duplicate of her true form for 24 hours. During this time, the character exists as a strange, shadowy incarnation of her normal self, and is immune to <Link to="/misc/precision_damage">precision damage</Link> and <Link to="/rule/bleed">bleed</Link>, fear, negative energy, and pain effects, and she treats all piercing and slashing damage as nonlethal damage. The character is treated as undead for the purposes of determining the effects of damage or healing caused by negative or positive energy.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Zon-Kuthon's Flensing</strong></p>
+<p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 11</Link><br/>Zon-Kuthon invites all mortals to join in inflicting and suffering pain.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-zon_kuthon-lower-down-icons" wrapper="postfixIcon" list={["lower","down"]} /> Once per round, when you hit a foe with a spiked chain, you can twist the chain so it painfully flenses both of you. You and your target are both <Link to="/misc/sickened">sickened</Link> for 1 round, and the target must succeed at a Fortitude save (DC = 10 + 1/2 your character level + your Wisdom bonus) or be sickened for an additional 1d4+1 rounds.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> Base Attack Bonus +10.</p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-zon_kuthon-lower-icons" wrapper="postfixIcon" list={["lower"]} /> Whenever you sicken a foe with pain using a spiked chain (whether by <em>flensing,</em> as a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver, or otherwise), the victim must succeed at a Fortitude save (DC = 10 + 1/2 your character level + your Wisdom bonus) or be <Link to="/misc/nauseated">nauseated</Link> for the first round of the duration.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1406,7 +1407,8 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 <li><Link to="/monster/prince_in_chains_the">Prince in Chains, The</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_11_skeletons_of_scarwall">Pathfinder #11: Skeletons of Scarwall pg. 69</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1505,7 +1507,8 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 <li><Link to="/spell/stoke_the_inner_fire">Stoke the Inner Fire</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_95_anvil_of_fire">Pathfinder #95: Anvil of Fire pg. 67</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1575,7 +1578,8 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <li><Link to="/monster/gravedragger">Gravedragger</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_89_palace_of_fallen_stars">Pathfinder #89: Palace of Fallen Stars pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>

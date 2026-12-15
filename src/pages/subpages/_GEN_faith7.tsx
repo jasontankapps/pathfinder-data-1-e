@@ -5,6 +5,7 @@ import Tabular from '../../components/Tabular';
 import Floater from '../../components/Floater';
 import FaithInfo from '../../components/FaithInfo';
 import Grid from '../../components/Grid';
+import Icons from '../../components/Icons';
 import Obedience_orcus from '../../components/obediences/orcus';
 import Obedience_ose from '../../components/obediences/ose';
 import Obedience_osolmyr from '../../components/obediences/osolmyr';
@@ -210,7 +211,7 @@ const _otolmens = {hasJL:true,title: "Otolmens", jsx: <><div className="jumpList
 <p>Physics is at the heart of the cosmos, spawning nebulae, destroying stars, maintaining orbits, and more. Yet supernatural forces like magic, souls, outsiders, and deities introduce variations that both warp a logical universe and even gnaw at the foundation of mathematics itself. Otolmens watches the universe from Axis with the help of thousands of <Link to="/monster/axiomite">axiomites</Link> who tirelessly process the vast stream of data and observations she records. Where her predictions encounter anomalies, she dispatches teams of outsiders - or, rarely, mortals - to investigate, report back, and even correct the disturbance directly. Sites where the cosmic calculus is at risk are especially high priorities, and her agents as often clash with <Link to="/family/aeon">aeons</Link> over how to amend disturbances as they cooperate.</p>
 <p>Otolmens regularly submits reports to a host of deities, summarizing her findings and the means by which she intends to correct the errors. After millions of such dispatches, these reports are largely formalities - not only because the divine host has largely grown inured to these messages, but also because there's little a divinity might say in response that would discourage her. On a cosmic scale, her recalibrations are subtle and ultimately help sustain the multiverse, so she continues her calculations virtually uninterrupted, with the assistance of thousands of devoted axiomites and visiting mortal mathematicians.</p>
 </>};
-const _ovonovo = {hasJL:true,title: "Ovonovo", jsx: <><div className="jumpList" id="faith-ovonovo-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ovonovo-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ovonovo-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-ovonovo-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ovonovo</div><div className="sub">Gluttontide</div></div>
+const _ovonovo = {hasJL:true,title: "Ovonovo", jsx: <><div className="jumpList" id="faith-ovonovo-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-ovonovo-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-ovonovo-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Ovonovo</div><div className="sub">Gluttontide</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Ovonovo" />
 <div style={{clear:"both"}}></div>
@@ -218,12 +219,6 @@ const _ovonovo = {hasJL:true,title: "Ovonovo", jsx: <><div className="jumpList" 
 <FaithInfo pan="nDemon" aoc="Sharks, shipwrecks" symbol="Ship eaten by shark" animal="Shark" color="Blue, red" />
 <h2 id="faith-ovonovo-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ovonovo deity="Ovonovo" />
-<h2 id="faith-ovonovo-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 125</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-ovonovo-description" data-hash-target>Description</h2>
 <p>A vast, pale shark the size of the largest ships, Ovonovo can appear as a human when she wills. She often does so to take command of a ship, only to deliberately drive it aground. She then enjoys the panic of sailors aboard the sinking ship before she slips into the sea to assume her true form and feed on the unfortunate crew.</p>
 </>};
@@ -284,7 +279,7 @@ const _pazuzu = {hasJL:true,title: "Pazuzu", jsx: <><div className="jumpList" id
 <p>Although Pazuzu can indeed hear his name whenever it is spoken, locate a creature if his name is spoken three times in the same breath, and possess those he so pinpoints when he and the speaker are on the same plane, it is in fact relatively rare for Pazuzu to act upon these opportunities. Typically, he takes advantage of this ability when the speaker is in a region where he feels his reputation needs bolstering, but in most cases he only does so when the speaker does so innocently or out of ignorance. One of Pazuzu's great joys is possessing and destroying the life of an innocent, be it a holy warrior, a naive prince, or a very young person. When he takes control of such a victim, Pazuzu takes his time in taking apart all that victim holds dear. Friends, family, and loved ones bear the brunt of Pazuzu's wrath, and it is only when, often several months or even years later, the victim's life has been reduced to shambles that Pazuzu relinquishes his spiritual hold over the victim. In most cases, the victim has been driven to despair or has even grown to see Pazuzu as her only ally, and gratefully continues to serve even after release from possession.</p>
 <p>The demon lord can hear his name spoken by his cultists as well but rarely comes to their aid or answers their call - cultists who cannot fend for themselves or bolster Pazuzu's reputation on their own, after all, hardly deserve aid. More often than not, when a cultist begs for help or attempts to attract Pazuzu's attention in this way, the demon lord becomes enraged and sends an agent to smite the speaker - or at least to look on and mock as the desperate cultist fails.</p>
 </>};
-const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList" id="faith-pharasma-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-pharasma-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-pharasma-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-pharasma-associated-with-pharasma">Associated with Pharasma</InnerLink></li><li><InnerLink toTop to="faith-pharasma-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Pharasma</div><div className="sub">Lady of Graves</div></div>
+const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList" id="faith-pharasma-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-pharasma-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-pharasma-associated-with-pharasma">Associated with Pharasma</InnerLink></li><li><InnerLink toTop to="faith-pharasma-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Pharasma</div><div className="sub">Lady of Graves</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 116</Link></p>
 <Floater format="faithhead" w="Pharasma" />
 <div style={{clear:"both"}}></div>
@@ -292,11 +287,11 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 <FaithInfo pan="core" otherPan={["tian"]} aoc="Birth, death, fate, prophecy" realm="Boneyard" enemy={["Urgathoa"]} minions={<><Link to="/monster/einherji">einherji</Link>, <Link to="/monster/norn">norns</Link>, <Link to="/family/psychopomp">psychopomps</Link></>} herald={<><Link to="/monster/steward_of_the_skein">Steward of the Skein</Link> (an armored, winged, faceless woman)</>} temple="cathedrals, graveyards, river islands" days="Day of Bones (day for displaying the dead and for free interment of the dead, March 5)" symbol="Spiraling comet" animal="Whippoorwill" color="Blue, white" cow="Brevoy, Nex, Osirion, The Shackles, Thuvia, Ustalav, Varisia" nat="Garundi" />
 <h2 id="faith-pharasma-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_pharasma deity="Pharasma" />
-<h2 id="faith-pharasma-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 79</Link><br/>The recipient is not affected by the next effect, damage, or other event that would otherwise kill him.</p>
-</blockquote>
 <h2 id="faith-pharasma-associated-with-pharasma" data-hash-target>Associated with Pharasma</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 79</Link><br/><Icons id="faith-pharasma-def-icons" wrapper="prefixIcon" list={["def"]} /> The recipient is not affected by the next effect, damage, or other event that would otherwise kill him.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -398,7 +393,8 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 <li><Link to="/monster/steward_of_the_skein">Steward of the Skein</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_44_trial_of_the_beast">Pathfinder #44: Trial of the Beast pg. 69</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -676,11 +672,11 @@ const _ragadahn = {hasJL:true,title: "Ragadahn", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Variant Spellcasting"><IonItem color="light" slot="header"><IonLabel>Variant Spellcasting</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 31</Link></p>
 <Grid  cols={["C","I","O","W"]} rows={[["Tail Strike","4","4","4","4"]]} />
-</div></IonAccordion>
-</IonAccordionGroup></div>
+</div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-ragadahn-description" data-hash-target>Description</h2>
 <p>Many adjectives can describe Ragadahn, but "humble" is not one of them. Fond of titles, he is also called the Serpent King, the Water Lord, and even the Father of Dragons. This last is considered heretical by most metallic and chromatic dragons, yet many <Link to="/family/linnorm">linnorms</Link> pay homage to him as their progenitor, and few of the great dragons - or anyone else - would dare enter the First World's deep seas and oceans without his permission.</p>
 <p>Ragadahn himself resembles an enormous, streamlined linnorm with flippers instead of legs, his scales a deep, shimmering blue-green. While his home is the deep trench-city of Karaphas, he claims all of the seas and lakes of the First World - and, to some extent, of the Material Plane - as his personal realm. All creatures who live in or enter deep waters are thus subject to his authority, though in truth he cares little for the dealings of ordinary fey or mortals, and few ever glimpse his majesty. That said, any land-dwellers wishing to speak with him are best advised to call his name from a sea cliff or peninsula rather than approach his home directly, lest they be accused of trespassing.</p>
@@ -855,7 +851,7 @@ const _roqorolos = {hasJL:true,title: "Roqorolos", jsx: <><div className="jumpLi
 <h2 id="faith-roqorolos-description" data-hash-target>Description</h2>
 <p>Roqorolos, Prince of the Wracked, appears as a giant partially-rotted elven man drained of all color, wreathed in corroded iron chains, with tentacles rather than arms.</p>
 </>};
-const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" id="faith-rovagug-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-rovagug-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-rovagug-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-rovagug-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-rovagug-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-rovagug-associated-with-rovagug">Associated with Rovagug</InnerLink></li><li><InnerLink toTop to="faith-rovagug-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Rovagug</div><div className="sub">The Rough Beast</div></div>
+const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" id="faith-rovagug-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-rovagug-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-rovagug-antipaladin-code">Antipaladin Code</InnerLink></li><li><InnerLink toTop to="faith-rovagug-associated-with-rovagug">Associated with Rovagug</InnerLink></li><li><InnerLink toTop to="faith-rovagug-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Rovagug</div><div className="sub">The Rough Beast</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 124</Link></p>
 <Floater format="faithhead" w="Rovagug" />
 <div style={{clear:"both"}}></div>
@@ -863,10 +859,6 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 <FaithInfo pan="core" aoc="Destruction, disaster, wrath" realm="The Dead Vault" enemy={["Abadar","Asmodeus","Calistria","Desna","Gozreh","Lamashtu","Sarenrae","Shelyn","Torag","Zon-Kuthon"]} minions={<><Link to="/subtype/demon">demons</Link>, fiendish vermin, <Link to="/family/qlippoth">qlippoth</Link></>} herald={<><Link to="/monster/tarrasque">the Tarrasque</Link> (towering destructive monster)</>} temple="caverns, chasms, fortresses, pits" days="Lastday (planetary alignments symbolizing the weakening of Rovagug's prison, typically in early Fall), the Waking (celebration of the destruction wreaked by Earthfall, typically in early Spring)" symbol="Fanged spider" animal="Scorpion" color="Brown, red" cow="Belkzen, Darklands, Katapesh, Realm of the Mammoth Lords, Osirion, Qadira" nat="monster" />
 <h2 id="faith-rovagug-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_rovagug deity="Rovagug" />
-<h2 id="faith-rovagug-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 79</Link><br/>The recipient gains the ability to bring destruction by casting one of the following spells as a spell-like ability (CL 20th): <Link to="/spell/implosion">implosion</Link>, <Link to="/spell/meteor_swarm">meteor swarm</Link>, <Link to="/spell/storm_of_vengeance">storm of vengeance</Link>, or <Link to="/spell/tsunami">tsunami</Link>.</p>
-</blockquote>
 <h2 id="faith-rovagug-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>The antipaladins of Rovagug seek their master's Great Awakening, and bend all their efforts toward the eventual decay of the prison that holds their god. Their code is simple, brutal, and direct, and its tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
@@ -879,17 +871,19 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 <li>I will die standing.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-rovagug-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-rovagug-rovagugs-thunder">Rovagug's Thunder</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Most copies of Ravage and Ruin, the divine fighting manual of the Rough Beast Rovagug, are scrawled in blood upon flensed skins by orc priests - and indeed the vile techniques described within originated from the Hold of Belkzen not long after the orcs first seized that land as their own. Reviled across the Inner Sea, Ravage and Ruin sees additional use among savage Ulfen clans who have fallen to the Rough Beast's urges to become corrupt, lunatic cannibals who relish despoiling beauty in Rovagug's name.</p>
-<p><strong>Initial Benefit:</strong> Whenever you succeed at a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver check against an opponent, you deal an amount of nonlethal damage equal to 1d6 + your Charisma modifier. In addition, whenever your dirty trick combat maneuver check beats an opponent's CMD by 5 or more, you can forgo increasing the duration of your condition by 1 or more rounds to instead impose a -2 penalty on all of that opponent's Charisma-based checks. This penalty doesn't stack with itself, and it lasts for a number of minutes equal to your Charisma modifier (minimum of 1 minute) or until the target receives any form of magical healing.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/power_attack">Power Attack</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, Base Attack Bonus +10.</p>
-<p><strong>Optional Advanced Replacement:</strong> A chaotic evil barbarian of at least 10th level who worships Rovagug can replace a <Link to="/ability/rage_powers">rage power</Link> with the following advanced benefit without meeting its prerequisites.</p>
-<p><strong>Advanced Benefit:</strong> Anytime you use Power Attack with a great axe or a natural attack, you ignore an amount of the target's hardness or damage reduction equal to the penalty Power Attack imparts to your attack roll. This benefit stacks with <Link to="/feat/penetrating_strike">Penetrating Strike</Link> and <Link to="/feat/greater_penetrating_strike">Greater Penetrating Strike</Link>.</p>
-</blockquote>
 <h2 id="faith-rovagug-associated-with-rovagug" data-hash-target>Associated with Rovagug</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 79</Link><br/><Icons id="faith-rovagug-magic-icons" wrapper="prefixIcon" list={["magic"]} /> The recipient gains the ability to bring destruction by casting one of the following spells as a spell-like ability (CL 20th): <Link to="/spell/implosion">implosion</Link>, <Link to="/spell/meteor_swarm">meteor swarm</Link>, <Link to="/spell/storm_of_vengeance">storm of vengeance</Link>, or <Link to="/spell/tsunami">tsunami</Link>.</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Rovagug's Thunder</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 30</Link><br/>Most copies of <em>Ravage and Ruin,</em> the divine fighting manual of the Rough Beast Rovagug, are scrawled in blood upon flensed skins by orc priests - and indeed the vile techniques described within originated from the Hold of Belkzen not long after the orcs first seized that land as their own. Reviled across the Inner Sea, <em>Ravage and Ruin</em> sees additional use among savage Ulfen clans who have fallen to the Rough Beast's urges to become corrupt, lunatic cannibals who relish despoiling beauty in Rovagug's name.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-rovagug-lower-boost-icons" wrapper="postfixIcon" list={["lower","boost"]} /> Whenever you succeed at a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver check against an opponent, you deal an amount of nonlethal damage equal to 1d6 + your Charisma modifier. In addition, whenever your dirty trick combat maneuver check beats an opponent's CMD by 5 or more, you can forgo increasing the duration of your condition by 1 or more rounds to instead impose a -2 penalty on all of that opponent's Charisma-based checks. This penalty doesn't stack with itself, and it lasts for a number of minutes equal to your Charisma modifier (minimum of 1 minute) or until the target receives any form of magical healing.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/power_attack">Power Attack</Link>, <Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link>, Base Attack Bonus +10.</p>
+<aside><p><strong>Special:</strong> A chaotic evil barbarian of at least 10th level who worships Rovagug can replace a <Link to="/ability/rage_powers">rage power</Link> with the following advanced benefit without meeting its prerequisites.</p>
+</aside><p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-rovagug-boost-icons" wrapper="postfixIcon" list={["boost"]} /> Anytime you use Power Attack with a great axe or a natural attack, you ignore an amount of the target's hardness or damage reduction equal to the penalty Power Attack imparts to your attack roll. This benefit stacks with <Link to="/feat/penetrating_strike">Penetrating Strike</Link> and <Link to="/feat/greater_penetrating_strike">Greater Penetrating Strike</Link>.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -982,7 +976,8 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 <li><Link to="/monster/thognorok">Thognorok</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_23_the_impossible_eye">Pathfinder #23: The Impossible Eye pg. 65</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1139,7 +1134,7 @@ const _saloc = {hasJL:true,title: "Saloc", jsx: <><div className="jumpList" id="
 <p>The ultimate accounting of mortal agency, Saloc revels in the plasticity of the soul and the living's endless capacity. The Minder of Immortals provides legal defense for souls at trial, arguing that a soul's intentions and recounting of its own experiences must be weighed as heavily as the consequences. A poor loser, Saloc has resurrected mortals whose souls' judgments the usher finds wholly unfair, giving the creatures an opportunity to demonstrate their truest selves. This disregard for etiquette makes Saloc an unpopular usher among psychopomps and especially reviled by <Link to="/faith/vale">Vale</Link>, who finds the Minder of Immortals' tactics ironically juvenile. As the solicitor of will over context, Saloc is also the ultimate authority over deities and similar beings whose existence defines morality rather than caters to it - but they rarely have call to exercise this judgment.</p>
 <p>Born from the mortal need to defend actions and decisions, Saloc predates most other ushers and even many gods. They manifest as a roughly humanoid figure, with a featureless face crowned by stag horns and orbited by two eye-lined golden rings. The Minder of Immortals rules a massive domain: the twisting planar metropolis of Spire's Edge, where the Boneyard's least-developed souls dwell to either find purpose or rot away into cosmic dust.</p>
 </>};
-const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList" id="faith-sarenrae-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sarenrae-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-divine-fighting-technique">Divine Fighting Technique</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-associated-with-sarenrae">Associated with Sarenrae</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sarenrae</div><div className="sub">The Dawnflower</div></div>
+const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList" id="faith-sarenrae-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-sarenrae-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-associated-with-sarenrae">Associated with Sarenrae</InnerLink></li><li><InnerLink toTop to="faith-sarenrae-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Sarenrae</div><div className="sub">The Dawnflower</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 132</Link></p>
 <Floater format="faithhead" w="Sarenrae" />
 <div style={{clear:"both"}}></div>
@@ -1147,10 +1142,6 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 <FaithInfo pan="core" otherPan={["halfling","sandpoint"]} aoc="Healing, honesty, redemption, the sun" realm="Everlight, Nirvana" ally={["Cayden Cailean","Desna","Iomedae","Shelyn"]} rel="Desna (lover), Shelyn (lover)" enemy={["Asmodeus","Lamashtu","Rovagug","Urgathoa"]} minions={<><Link to="/family/angel">angels</Link>, <Link to="/monster/peri">peris</Link>, <Link to="/monster/phoenix">phoenixes</Link></>} herald={<><Link to="/monster/sunlord_thalachos">Sunlord Thalachos</Link> (shining angelic being)</>} temple="cathedrals, churches, infirmaries, standing stones" days="Burning Blades (festival of dancing and fire, June 10), Candlemark (individual celebration of when one first joined the faith, winter solstice), Sunwrought Festival (acts of kindness, dancing, gift giving, and kites; summer solstice)" symbol="Angelic ankh" animal="Dove" color="Blue, gold" cow="Absalom, Katapesh, Osirion, Qadira, Taldor, Thuvia" nat="Keleshite" />
 <h2 id="faith-sarenrae-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_sarenrae deity="Sarenrae" />
-<h2 id="faith-sarenrae-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>As the sun rises over the recipient's home world, he can perform a 10-minute prayer (this may be part of his daily ritual to prepare spells) to invoke the Dawnflower. For the next 24 hours, all healing effects the character generates heal the maximum amount of damage possible. In addition, during this time he can cast <Link to="/spell/breath_of_life">breath of life</Link> and <Link to="/spell/heal">heal</Link> as spell-like abilities 3 times each (CL 20th).</p>
-</blockquote>
 <h2 id="faith-sarenrae-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of the Dawnflower are fierce warriors, like their goddess. They provide hope to the weak and support to the righteous. Their tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -1165,16 +1156,18 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 <li>Each day is another step toward perfection. I will not turn back into the dark.</li>
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
-<h2 id="faith-sarenrae-divine-fighting-technique" data-hash-target><Link to="/feat/divine_fighting_technique">Divine Fighting Technique</Link></h2>
-<blockquote>
-<h3 id="faith-sarenrae-sarenraes-mercy">Sarenrae's Mercy</h3>
-<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology</Link></p>
-<p>Although the Dawnflower is the goddess of healing and redemption, she is not a goddess of peace, and her followers are taught that combat may be the only way to ensure the safety of those who look to the faith for protection. In such situations, the faithful of Sarenrae are expected to end combat swiftly and efficiently, to avoid drawing out the pain and agony of battle. When one can end a battle without resorting to killing, the opportunity for redemption of the defeated foe still remains. The pages of Dawnflower's Mercies teach methods by which those who serve Sarenrae as soldiers can vanquish enemies in combat without killing them, and encourage those who follow the teachings held within to offer those they take prisoner the chance to be welcomed into Sarenrae's arms.</p>
-<p><strong>Initial Benefit:</strong> You take no penalty on attack rolls for using a scimitar to deal nonlethal damage. If your attack with the scimitar would normally deal additional damage (such as via <Link to="/ability/sneak_attack">sneak attack</Link>, the <Link to="/magic-enh/flaming">flaming</Link> weapon special ability, or the like), this additional damage can be nonlethal damage. You can also alter spells with the fire, good, or light descriptor and <Link to="/main/inflict_spells">inflict spells</Link> so that the damage they deal is nonlethal damage instead. You can choose to apply this effect as the spell is cast.</p>
-<p><strong>Advanced Prerequisite:</strong> <Link to="/feat/great_fortitude">Great Fortitude</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (scimitar), 10 ranks in <Link to="/skill/heal">Heal</Link>.</p>
-<p><strong>Advanced Benefit:</strong> Once per round as you strike a foe with a weapon and deal nonlethal damage with that attack, you regain 1d6 hit points as the warmth of Sarenrae's approval and the conviction that you are doing the right thing to minimize suffering infuses your body and soul. If the attack that dealt nonlethal damage was from a scimitar, you instead regain 2d6 hit points. You can gain the benefit of this healing only once per round, regardless of how many successful attacks you make with the weapon.</p>
-</blockquote>
 <h2 id="faith-sarenrae-associated-with-sarenrae" data-hash-target>Associated with Sarenrae</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/><Icons id="faith-sarenrae-boost-magic-icons" wrapper="prefixIcon" list={["boost","magic"]} /> As the sun rises over the recipient's home world, he can perform a 10-minute prayer (this may be part of his daily ritual to prepare spells) to invoke the Dawnflower. For the next 24 hours, all healing effects the character generates heal the maximum amount of damage possible. In addition, during this time he can cast <Link to="/spell/breath_of_life">breath of life</Link> and <Link to="/spell/heal">heal</Link> as spell-like abilities 3 times each (CL 20th).</p>
+</div></IonAccordion></IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+<p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Sarenrae's Mercy</strong></p>
+<p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 30</Link><br/>Although the Dawnflower is the goddess of healing and redemption, she is not a goddess of peace, and her followers are taught that combat may be the only way to ensure the safety of those who look to the faith for protection. In such situations, the faithful of Sarenrae are expected to end combat swiftly and efficiently, to avoid drawing out the pain and agony of battle. When one can end a battle without resorting to killing, the opportunity for redemption of the defeated foe still remains. The pages of Dawnflower's Mercies teach methods by which those who serve Sarenrae as soldiers can vanquish enemies in combat without killing them, and encourage those who follow the teachings held within to offer those they take prisoner the chance to be welcomed into Sarenrae's arms.</p>
+<p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-sarenrae-magic-boost-icons" wrapper="postfixIcon" list={["magic","boost"]} /> You take no penalty on attack rolls for using a scimitar to deal nonlethal damage. If your attack with the scimitar would normally deal additional damage (such as via <Link to="/ability/sneak_attack">sneak attack</Link>, the <Link to="/magic-enh/flaming">flaming</Link> weapon special ability, or the like), this additional damage can be nonlethal damage. You can also alter spells with the fire, good, or light descriptor and <Link to="/main/inflict_spells">inflict spells</Link> so that the damage they deal is nonlethal damage instead. You can choose to apply this effect as the spell is cast.</p>
+<p><strong className="hl">Advanced Prerequisite:</strong> <Link to="/feat/great_fortitude">Great Fortitude</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link> (scimitar), 10 ranks in <Link to="/skill/heal">Heal</Link>.</p>
+<p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-sarenrae-aid-icons" wrapper="postfixIcon" list={["aid"]} /> Once per round as you strike a foe with a weapon and deal nonlethal damage with that attack, you regain 1d6 hit points as the warmth of Sarenrae's approval and the conviction that you are doing the right thing to minimize suffering infuses your body and soul. If the attack that dealt nonlethal damage was from a scimitar, you instead regain 2d6 hit points. You can gain the benefit of this healing only once per round, regardless of how many successful attacks you make with the weapon.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1276,7 +1269,8 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 <li><Link to="/monster/yhohm">Yhohm</Link></li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_20_house_of_the_beast">Pathfinder #20: House of the Beast pg. 62</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1412,7 +1406,7 @@ const _sezelrian = {hasJL:true,title: "Sezelrian", jsx: <><div className="jumpLi
 <p>Sezelrian is depicted as an orc witch doctor wielding a mace that continually emits smoke and sparks without burning. Often his true face is hidden behind a mask of a demonic visage wreathed in fire. Sezelrian rarely leads attacks against his fellow orc gods, but often serves as an adviser to one of his brothers against another, usual in conflicts he himself instigated. Sezelrian is least likely to ally with the bestial <Link to="/faith/nulgreth">Nulgreth</Link>; he instead favors <Link to="/faith/zagresh">Zagresh</Link>, who at least appreciates the destructive power of fire.</p>
 <p>Regardless of which god they hold highest, all orc spellcasters - whether arcane or divine - owe thanks to Sezelrian. They show their respect with fire, integrating bonfires, burnt offerings, candles, and torches into their rituals. Tribes dedicated to the Fire God are generally more accepting of magic-users in their midst. Burns and brands often mark the flesh of those dedicated to Sezelrian.</p>
 </>};
-const _shamira = {hasJL:true,title: "Shamira", jsx: <><div className="jumpList" id="faith-shamira-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shamira-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-shamira-nascent-demon-lords">Nascent Demon Lords</InnerLink></li><li><InnerLink toTop to="faith-shamira-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shamira</div><div className="sub">Princess of the Porphyry City</div></div>
+const _shamira = {hasJL:true,title: "Shamira", jsx: <><div className="jumpList" id="faith-shamira-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shamira-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-shamira-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shamira</div><div className="sub">Princess of the Porphyry City</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 328</Link></p>
 <Floater format="faithhead" w="Shamira" m="Shamira" />
 <div style={{clear:"both"}}></div>
@@ -1420,12 +1414,6 @@ const _shamira = {hasJL:true,title: "Shamira", jsx: <><div className="jumpList" 
 <FaithInfo pan="nDemon" aoc="Lost dreams, seduction of the pure" symbol="Upside-down ankh" animal="Cardinal" color="Red, orange" />
 <h2 id="faith-shamira-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_shamira deity="Shamira" />
-<h2 id="faith-shamira-nascent-demon-lords" data-hash-target>Nascent Demon Lords</h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 125</Link></p>
-<p>With very few exceptions, a demon lord is never born fully formed. Instead, each must build power and resources during an extended period of transformation. Demons in this transitional stage are known as nascent demon lords.</p>
-<p>At any one time, there exist hundreds - if not thousands - of nascent demon lords in the Abyss. All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they grant are less complex than those granted by demon lords, manifesting as spell-like abilities usable twice per day each.</p>
-</blockquote>
 <h2 id="faith-shamira-description" data-hash-target>Description</h2>
 <p>Shamira specializes in the seduction of pure souls, and she often travels to the Material Plane in the guise of a priestess of a good faith to invade the dreams and secret lusts of mortals. She has a strange obsession with <Link to="/faith/sarenrae">Sarenrae</Link> and her faith in particular; whispers that Shamira may be that goddess's wayward daughter are not tolerated among Sarenrae's devout.</p>
 </>};
@@ -1512,7 +1500,7 @@ const _shelyn_pre_earthfall = {hasJL:true,title: "Shelyn (pre-Earthfall)", jsx: 
 <p>As all great art changes throughout time, so has Shelyn. In the early days of Azlant, Shelyn was a minor goddess of art, beauty, and music. After the death of her mother, a goddess of love, Shelyn took on her area of concern. She also shared the space in Azlanti religion with her brother <Link to="/faith/zon_kuthon">Dou-Bral</Link>, and the two were worshiped as one in many cases. They were inseparable for ages, and ancient depictions show the siblings creating brilliant masterpieces and singing duets that could bring even the most surly curmudgeon to tears. However, one day the two had a terrible fight and Dou-Bral departed for spaces unknown. Shelyn was utterly devastated about losing her brother and feared the worst for his fate. From that point forward, up until the end of the empire, depictions of Shelyn showed her wearing a veil and dark clothing to mourn the loss of her sibling. Art in the empire took on a more somber tone in those years. Painters produced works using dull shades, and musicians played slow introspective songs in somber keys.</p>
 <p>Though in the Age of Darkness the Song of the Prism would wrest her brother Dou-Bral's glaive from him to serve as her favored weapon, in the age of ancient Azlant she favored using a dagger.</p>
 </>};
-const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id="faith-shelyn-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shelyn-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-shelyn-divine-gift">Divine Gift</InnerLink></li><li><InnerLink toTop to="faith-shelyn-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-shelyn-associated-with-shelyn">Associated with Shelyn</InnerLink></li><li><InnerLink toTop to="faith-shelyn-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shelyn</div><div className="sub">The Eternal Rose</div></div>
+const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id="faith-shelyn-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="faith-shelyn-obedience-feats">Obedience Feats</InnerLink></li><li><InnerLink toTop to="faith-shelyn-paladin-code">Paladin Code</InnerLink></li><li><InnerLink toTop to="faith-shelyn-associated-with-shelyn">Associated with Shelyn</InnerLink></li><li><InnerLink toTop to="faith-shelyn-description">Description</InnerLink></li></ul></div><div className="headerLike"><div>Shelyn</div><div className="sub">The Eternal Rose</div></div>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 140</Link></p>
 <Floater format="faithhead" w="Shelyn" />
 <div style={{clear:"both"}}></div>
@@ -1520,10 +1508,6 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 <FaithInfo pan="core" otherPan={["tian","gnome","halfling","sandpoint","taldan"]} aoc="Art, beauty, love, music" realm="Blossomheart, Nirvana" ally={["Abadar","Calistria","Cayden Cailean","Desna","Erastil","Sarenrae"]} rel="Desna (lover), Sarenrae (lover), Zon-Kuthon (brother)" enemy={["Asmodeus","Rovagug","Urgathoa","Zon-Kuthon"]} minions={<><Link to="/family/agathion">agathions</Link>, <Link to="/family/azata">azatas</Link>, fey</>} herald={<><Link to="/monster/spirit_of_adoration">Spirit of Adoration</Link> (armored winged woman)</>} temple="art galleries, cathedrals, gardens, museums, opera houses, theaters" days="Crystalhue (day of artistic creation and romantic proposals, Winter solstice)" symbol="Multicolored songbird" animal="Songbird" color="All" cow="Absalom, Galt, Sargava, Taldor" nat="Taldan" />
 <h2 id="faith-shelyn-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_shelyn deity="Shelyn" />
-<h2 id="faith-shelyn-divine-gift" data-hash-target><Link to="/rule/divine_gifts">Divine Gift</Link></h2>
-<blockquote>
-<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/>Shelyn grants a permanent +1 untyped bonus to Charisma.</p>
-</blockquote>
 <h2 id="faith-shelyn-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Shelyn are peaceable promoters of art and beauty. They see the ugliness in evil, even when cloaked in the form of beauty, and their mission is to defend those who devote their lives to the creation of beauty, bring it forth themselves, and prevent the weak and foolish from being seduced by false promises. Their tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -1537,6 +1521,10 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 </ul>
 </div></IonAccordion></IonAccordionGroup></div>
 <h2 id="faith-shelyn-associated-with-shelyn" data-hash-target>Associated with Shelyn</h2>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
+<p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 80</Link><br/><Icons id="faith-shelyn-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Shelyn grants a permanent +1 untyped bonus to Charisma.</p>
+</div></IonAccordion></IonAccordionGroup></div>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
@@ -1622,7 +1610,8 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 <li><Link to="/monster/spirit_of_adoration_the">Spirit of Adoration, The</Link> (Herald)›</li>
 </ul>
 </div></IonAccordion>
-<IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</IonAccordionGroup></div>
+<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_50_night_of_frozen_shadows">Pathfinder #50: Night of Frozen Shadows pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
