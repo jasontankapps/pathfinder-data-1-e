@@ -684,10 +684,10 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 				churn(n, attrs, [
 					"clear", "jl"
 				], [], logError);
-				const {obedienceImports = [], currentItemName} = flags;
+				const {obedienceImports = []} = flags;
 				const {currentProp} = $;
 				flags.obedienceImports = [...obedienceImports, currentProp];
-				const obedienceLine = `<Obedience_${currentProp} deity="${currentItemName}" />\n`;
+				const obedienceLine = `<Obedience_${currentProp} />\n`;
 				if(attrs.jl) {
 					const content = "Obedience Feats";
 					const id = prefix + makeValidID(content);

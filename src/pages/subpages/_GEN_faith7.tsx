@@ -70,7 +70,7 @@ const _orcus = {hasJL:true,title: "Orcus", jsx: <><div className="jumpList" id="
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Death,Evil,Magic" s="Demon (Chaos),Demon (Evil),Divine,Murder,Undead" w="Heavy mace" />
 <FaithInfo pan="demon" aoc="Death, necromancy, wrath" symbol="Four-horned goat head" animal="Goat" color="Ivory, red" />
 <h2 id="faith-orcus-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_orcus deity="Orcus" />
+<Obedience_orcus />
 <h2 id="faith-orcus-associated-with-orcus" data-hash-target>Associated with Orcus</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -137,7 +137,7 @@ const _ose = {hasJL:true,title: "Ose", jsx: <><div className="jumpList" id="fait
 <Tabular format="faithdata" a="LE" g="Male" d="Artifice,Evil,Law,Madness" s="Devil (Evil),Devil (Law),Insanity,Nightmare,Toil" w="Spiked gauntlet" />
 <FaithInfo pan="dukes" aoc="Betrayal, doom, obsession" symbol="Claws and tiger face" animal="Tiger" color="Black, orange" />
 <h2 id="faith-ose-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ose deity="Ose" />
+<Obedience_ose />
 <h2 id="faith-ose-associated-with-ose" data-hash-target>Associated with Ose</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -175,7 +175,7 @@ const _osolmyr = {hasJL:true,title: "Osolmyr", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="NE" g="Female" d="Evil,Glory,Healing,Madness" s="Daemon,Heroism,Insanity,Resurrection" w="light_&gt;Flail" />
 <FaithInfo pan="daemon" aoc="Flagellation, repression, self denial" symbol="Bloody scourge" animal="Albion peacock" color="Pink, white" />
 <h2 id="faith-osolmyr-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_osolmyr deity="Osolmyr" />
+<Obedience_osolmyr />
 <h2 id="faith-osolmyr-description" data-hash-target>Description</h2>
 <p>Osolmyr, the One True Dream, appears as a bloody, scourged woman, her mouth stitched shut and hands amputated. She walks on a set of tentacles ending in grasping, clawed hands</p>
 </>};
@@ -186,7 +186,7 @@ const _otikaya = {hasJL:true,title: "Otikaya", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="LE" g="Male" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
 <h2 id="faith-otikaya-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_otikaya deity="Otikaya" />
+<Obedience_otikaya />
 <h2 id="faith-otikaya-description" data-hash-target>Description</h2>
 <p>A mighty hawk-headed rakshasa, Otikaya the Spirit Archer can supposedly split his spirit into a thousand pieces and use them to fire on his enemies simultaneously. Some say his true body is trapped somewhere in the Worldwound and the form he presents is merely a projected image.</p>
 </>};
@@ -197,7 +197,7 @@ const _otolmens = {hasJL:true,title: "Otolmens", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="LN" g="Female" d="Artifice,Fire,Knowledge,Law" w="light_&gt;Mace" />
 <FaithInfo pan="inevitable" aoc="Machinery, math, and physics" symbol="Planet held within a geometrical compass" />
 <h2 id="faith-otolmens-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_otolmens deity="Otolmens" />
+<Obedience_otolmens />
 <h2 id="faith-otolmens-associated-with-otolmens" data-hash-target>Associated with Otolmens</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
@@ -218,7 +218,7 @@ const _ovonovo = {hasJL:true,title: "Ovonovo", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="CE" g="Female" d="Animal,Chaos,Evil,Water" s="Blood,Catastrophe,Demon (Chaos),Demon (Evil),Oceans" w="Punching dagger" />
 <FaithInfo pan="nDemon" aoc="Sharks, shipwrecks" symbol="Ship eaten by shark" animal="Shark" color="Blue, red" />
 <h2 id="faith-ovonovo-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ovonovo deity="Ovonovo" />
+<Obedience_ovonovo />
 <h2 id="faith-ovonovo-description" data-hash-target>Description</h2>
 <p>A vast, pale shark the size of the largest ships, Ovonovo can appear as a human when she wills. She often does so to take command of a ship, only to deliberately drive it aground. She then enjoys the panic of sailors aboard the sinking ship before she slips into the sea to assume her true form and feed on the unfortunate crew.</p>
 </>};
@@ -229,7 +229,7 @@ const _ozranvial = {hasJL:true,title: "Ozranvial", jsx: <><div className="jumpLi
 <Tabular format="faithdata" a="CE" g="Female" d="Destruction,Evil,Madness,Repose" s="Fear,Nightmare,Sahkil,Souls,Torture" w="Scorpion whip" />
 <FaithInfo pan="sahkil" aoc="Despair, restless spirits, sadism" />
 <h2 id="faith-ozranvial-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ozranvial deity="Ozranvial" />
+<Obedience_ozranvial />
 <h2 id="faith-ozranvial-description" data-hash-target>Description</h2>
 <p>Never content with a simple dose of fright or dread, Ozranvial enjoys the long game. Despair's Smile especially likes befriending her victims and sabotaging the relationship repeatedly, slowly breaking down her opponents' sense of self-worth.</p>
 </>};
@@ -240,7 +240,7 @@ const _pavnuri = {hasJL:true,title: "Pavnuri", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="NE" g="Male" d="Death,Evil,Knowledge,Travel" s="Daemon,Language,Murder,Thought" w="Morningstar" />
 <FaithInfo pan="daemon" aoc="Cacodaemons, cannibalism, secret messages" symbol="Maw and fiery pyramid" animal="Ape" color="Black" />
 <h2 id="faith-pavnuri-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_pavnuri deity="Pavnuri" />
+<Obedience_pavnuri />
 <h2 id="faith-pavnuri-description" data-hash-target>Description</h2>
 <p>Pavnuri, the Lord of Nothing, takes the form of a massive cacodaemon. Abaddon's foremost information dealer, Pavnuri claims to be able to obtain reports from any world or plane within a single hour.</p>
 </>};
@@ -251,7 +251,7 @@ const _pazuzu = {hasJL:true,title: "Pazuzu", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="CE" g="Male" d="Air,Chaos,Evil,Trickery" s="Cloud,Deception,Demon (Chaos),Demon (Evil),Wind" w="Longsword" />
 <FaithInfo pan="demon" aoc="The sky, temptation, winged creatures" symbol="Himself, right hand raised" animal="All flying animals" color="Brown, red" />
 <h2 id="faith-pazuzu-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_pazuzu deity="Pazuzu" />
+<Obedience_pazuzu />
 <h2 id="faith-pazuzu-associated-with-pazuzu" data-hash-target>Associated with Pazuzu</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -286,7 +286,7 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="N" g="Female" d="Death,Healing,Knowledge,Repose,Water" s="Ancestors,Flowing,Ice,Memory,Psychopomp (Death),Psychopomp (Repose),Resurrection,Souls,Thought" i="Damnation,Execution,Fate,Final Rest,Heresy,Justice,Oblivion,True Death,Truth" w="Dagger" o={<>Since Pharasma despises undead, Pharasmin clerics with the <strong>Death</strong> domain replace the <em>animate dead</em> domain spell with <Link to="/spell/speak_with_dead">speak with dead</Link>, replace <em>create undead</em> with <em>antilife shell,</em> and replace <em>create greater undead</em> with <em>symbol of death.</em> Clerics with the <strong>Souls</strong> subdomain replace the <em>animate dead</em> domain spell with <em>speak with dead.</em></>} t="Death Domain" />
 <FaithInfo pan="core" otherPan={["tian"]} aoc="Birth, death, fate, prophecy" realm="Boneyard" enemy={["Urgathoa"]} minions={<><Link to="/monster/einherji">einherji</Link>, <Link to="/monster/norn">norns</Link>, <Link to="/family/psychopomp">psychopomps</Link></>} herald={<><Link to="/monster/steward_of_the_skein">Steward of the Skein</Link> (an armored, winged, faceless woman)</>} temple="cathedrals, graveyards, river islands" days="Day of Bones (day for displaying the dead and for free interment of the dead, March 5)" symbol="Spiraling comet" animal="Whippoorwill" color="Blue, white" cow="Brevoy, Nex, Osirion, The Shackles, Thuvia, Ustalav, Varisia" nat="Garundi" />
 <h2 id="faith-pharasma-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_pharasma deity="Pharasma" />
+<Obedience_pharasma />
 <h2 id="faith-pharasma-associated-with-pharasma" data-hash-target>Associated with Pharasma</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
 <p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
@@ -442,7 +442,7 @@ const _phlegyas = {hasJL:true,title: "Phlegyas", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="N" g="Female" d="Artifice,Earth,Knowledge,Repose" w="Longbow" />
 <FaithInfo pan="psychopomp" aoc="Atheists, legacies, and reincarnation" symbol="Two circles overlapping vertically" />
 <h2 id="faith-phlegyas-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_phlegyas deity="Phlegyas" />
+<Obedience_phlegyas />
 <h2 id="faith-phlegyas-associated-with-phlegyas" data-hash-target>Associated with Phlegyas</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
@@ -465,7 +465,7 @@ const _picoperi = {hasJL:true,title: "Picoperi", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="CG" g="Male" d="Chaos,Charm,Good,Trickery" s="Azata (Chaos),Azata (Good),Deception,Revelry,Whimsy" w="Blowgun" />
 <FaithInfo pan="empyreal" aoc="Jokes, pranks, surprises" symbol="Snake on a tree branch" animal="Tree snake" color="Brown, green" />
 <h2 id="faith-picoperi-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_picoperi deity="Picoperi" />
+<Obedience_picoperi />
 <h2 id="faith-picoperi-associated-with-picoperi" data-hash-target>Associated with Picoperi</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -492,7 +492,7 @@ const _pirias = {hasJL:true,title: "Pirias", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="LE" g="Unknown" d="Evil,Law,Madness,Plant" s="Devil (Evil),Devil (Law),Growth,Insanity,Nightmare" w="Throwing axe" />
 <FaithInfo pan="dukes" aoc="Denial, drugs, wonder" symbol="Vial with runes escaping" animal="Yellow jacket" color="Black, yellow" />
 <h2 id="faith-pirias-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_pirias deity="Pirias" />
+<Obedience_pirias />
 <h2 id="faith-pirias-associated-with-pirias" data-hash-target>Associated with Pirias</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -509,7 +509,7 @@ const _prihasta = {hasJL:true,title: "Prihasta", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="LE" g="Female" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
 <h2 id="faith-prihasta-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_prihasta deity="Prihasta" />
+<Obedience_prihasta />
 <h2 id="faith-prihasta-description" data-hash-target>Description</h2>
 <p>The General Between Heaven and Hell can change her face's appearance from that of a hell hound to that of a blink dog depending on her locale.</p>
 </>};
@@ -547,7 +547,7 @@ const _pulura = {hasJL:true,title: "Pulura", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="CG" g="Female" d="Air,Chaos,Good,Weather" s="Azata (Chaos),Azata (Good),Cloud,Seasons,Stars" w="Sling" />
 <FaithInfo pan="empyreal" aoc="Constellations, homesickness, northern lights" symbol="Face in northern lights" animal="Firefly" color="Midnight blue" />
 <h2 id="faith-pulura-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_pulura deity="Pulura" />
+<Obedience_pulura />
 <h2 id="faith-pulura-associated-with-pulura" data-hash-target>Associated with Pulura</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
@@ -604,7 +604,7 @@ const _quindiovatos = {hasJL:true,title: "Quindiovatos", jsx: <><div className="
 <Tabular format="faithdata" a="LE" g="Male" d="Glory,Earth,Evil,Law" s="Devil (Evil),Devil (Law),Exploration,Honor,Metal" w="Rapier" />
 <FaithInfo pan="dukes" aoc="Exploration, gems, legends" symbol="Handful of bloody gems" animal="Cuckoo" color="Green, red" />
 <h2 id="faith-quindiovatos-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_quindiovatos deity="Quindiovatos" />
+<Obedience_quindiovatos />
 <h2 id="faith-quindiovatos-associated-with-quindiovatos" data-hash-target>Associated with Quindiovatos</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -632,7 +632,7 @@ const _raetorgash = {hasJL:true,title: "Raetorgash", jsx: <><div className="jump
 <Tabular format="faithdata" a="LE" g="Female" d="Evil,Healing,Law,Luck" s="Curse,Fate,Fear,Restoration" w="Halberd" />
 <FaithInfo pan="kyton" aoc="Evolution, mutation, skulls" />
 <h2 id="faith-raetorgash-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_raetorgash deity="Raetorgash" />
+<Obedience_raetorgash />
 <h2 id="faith-raetorgash-description" data-hash-target>Description</h2>
 <p>As the history of a world is written in stone, the history of life is written in bone. Raetorgash reads the trajectory of perfection in the slow evolution of countless beings. In mutations, in ages-long changes, in the story of bones, the Skull-Hoarder sees the past and predicts futures. She searches for bloodlines, species, and worlds that may be perfected. What she finds, she keeps, anticipating greatness - but those she finds lacking she ends.</p>
 </>};
@@ -643,7 +643,7 @@ const _ragadahn = {hasJL:true,title: "Ragadahn", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Evil,Scalykind,Water" s="Ancestors,Dragon,Oceans,Venom" w="Whip" />
 <FaithInfo pan="eldest" aoc="Linnorms, oceans, spirals" symbol="Blue ouroboros" animal="Sea snake" color="Blue" />
 <h2 id="faith-ragadahn-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ragadahn deity="Ragadahn" />
+<Obedience_ragadahn />
 <h2 id="faith-ragadahn-associated-with-ragadahn" data-hash-target>Associated with Ragadahn</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
@@ -688,7 +688,7 @@ const _ragathiel = {hasJL:true,title: "Ragathiel", jsx: <><div className="jumpLi
 <Tabular format="faithdata" a="LG" g="Male" d="Destruction,Good,Law,Nobility" s="Archon (Good),Archon (Law),Judgment,Martyr,Rage" w="Bastard sword" />
 <FaithInfo pan="empyreal" aoc="Chivalry, duty, vengeance" symbol="Sword crossed with wing" animal="Mastiff" color="Crimson, gold" />
 <h2 id="faith-ragathiel-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ragathiel deity="Ragathiel" />
+<Obedience_ragathiel />
 <h2 id="faith-ragathiel-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Ragathiel are shining beacons of furious resolve on the battlefield, and they are careful stewards of valor everywhere. These paladins disproportionately come from cultures that are typically hostile to paladin training, including those of half-orcs, hobgoblins, Gebbites, and the Nidalese. The tenets of Ragathiel's paladins include the following affirmations.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -753,7 +753,7 @@ const _rahu = {hasJL:true,title: "Rahu", jsx: <><div className="jumpList" id="fa
 <Tabular format="faithdata" a="LE" g="Male" d="Darkness,Death,Evil,Law" s="Fear,Loss,Murder,Night" w="Morningstar" />
 <FaithInfo pan="asura" aoc="Eclipses, Executions, Gluttony" />
 <h2 id="faith-rahu-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_rahu deity="Rahu" />
+<Obedience_rahu />
 <h2 id="faith-rahu-description" data-hash-target>Description</h2>
 <p>Rahu appears as the severed head of an immense serpent, yet he remains capable of supernatural flight. His cult sees his work in every execution and every eclipse, viewing both as expressions of gluttony for life and light.</p>
 </>};
@@ -764,7 +764,7 @@ const _rasvocel = {hasJL:true,title: "Rasvocel", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="LE" g="Male" d="Animal,Evil,Law,Weather" s="Devil (Evil),Devil (Law),Feather,Seasons,Storms" w="Sickle" />
 <FaithInfo pan="dukes" aoc="Carrion, patience, storms" symbol="Vulture in flight" animal="Turkey vulture" color="Black, red" />
 <h2 id="faith-rasvocel-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_rasvocel deity="Rasvocel" />
+<Obedience_rasvocel />
 <h2 id="faith-rasvocel-associated-with-rasvocel" data-hash-target>Associated with Rasvocel</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -781,7 +781,7 @@ const _ravana = {hasJL:true,title: "Ravana", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="LE" g="Male" d="Animal,Evil,Law,Trickery" s="Deception,Fear,Fur,Tyranny" w="Kukri" />
 <FaithInfo pan="rakshasa" aoc="N/A" />
 <h2 id="faith-ravana-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ravana deity="Ravana" />
+<Obedience_ravana />
 <h2 id="faith-ravana-description" data-hash-target>Description</h2>
 <p>By far the oldest rakshasa immortal, Ravana has four arms and a tiger's head with three extra faces. Most rakshasas know of the rumor that the First and Last knows the thoughts and intentions of all their kind at any given moment and can influence them as he wishes.</p>
 </>};
@@ -847,7 +847,7 @@ const _roqorolos = {hasJL:true,title: "Roqorolos", jsx: <><div className="jumpLi
 <Tabular format="faithdata" a="NE" g="Male" d="Evil,Travel,Water,Weather" s="Daemon,Isolation,Oceans,Storms" w="Net" />
 <FaithInfo pan="daemon" aoc="Castaways, fouled water, oceans" symbol="Sinking ship" animal="Shark" color="Blue, yellow" />
 <h2 id="faith-roqorolos-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_roqorolos deity="Roqorolos" />
+<Obedience_roqorolos />
 <h2 id="faith-roqorolos-description" data-hash-target>Description</h2>
 <p>Roqorolos, Prince of the Wracked, appears as a giant partially-rotted elven man drained of all color, wreathed in corroded iron chains, with tentacles rather than arms.</p>
 </>};
@@ -858,7 +858,7 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Destruction,Evil,War,Weather" s="Blood,Cannibalism,Catastrophe,Corruption,Demodand (Chaos),Demodand (Evil),Demon (Chaos),Demon (Evil),Hatred,Lightning&#42;,Protean,Rage,Storms" i="Anger,Heresy,Sin,Vengeance" w="Greataxe" />
 <FaithInfo pan="core" aoc="Destruction, disaster, wrath" realm="The Dead Vault" enemy={["Abadar","Asmodeus","Calistria","Desna","Gozreh","Lamashtu","Sarenrae","Shelyn","Torag","Zon-Kuthon"]} minions={<><Link to="/subtype/demon">demons</Link>, fiendish vermin, <Link to="/family/qlippoth">qlippoth</Link></>} herald={<><Link to="/monster/tarrasque">the Tarrasque</Link> (towering destructive monster)</>} temple="caverns, chasms, fortresses, pits" days="Lastday (planetary alignments symbolizing the weakening of Rovagug's prison, typically in early Fall), the Waking (celebration of the destruction wreaked by Earthfall, typically in early Spring)" symbol="Fanged spider" animal="Scorpion" color="Brown, red" cow="Belkzen, Darklands, Katapesh, Realm of the Mammoth Lords, Osirion, Qadira" nat="monster" />
 <h2 id="faith-rovagug-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_rovagug deity="Rovagug" />
+<Obedience_rovagug />
 <h2 id="faith-rovagug-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>The antipaladins of Rovagug seek their master's Great Awakening, and bend all their efforts toward the eventual decay of the prison that holds their god. Their code is simple, brutal, and direct, and its tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
@@ -1009,7 +1009,7 @@ const _rowdrosh = {hasJL:true,title: "Rowdrosh", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="NG" g="Male" d="Animal,Good,Protection,Travel" s="Agathion,Defense,Fur,Trade" w="Quarterstaff" />
 <FaithInfo pan="empyreal" aoc="Herd animals, husbandry, shepherds" symbol="Double-headed crook" animal="Sheep" color="Green, ivory" />
 <h2 id="faith-rowdrosh-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_rowdrosh deity="Rowdrosh" />
+<Obedience_rowdrosh />
 <h2 id="faith-rowdrosh-associated-with-rowdrosh" data-hash-target>Associated with Rowdrosh</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1036,7 +1036,7 @@ const _ruapceras = {hasJL:true,title: "Ruapceras", jsx: <><div className="jumpLi
 <Tabular format="faithdata" a="NE" g="Male" d="Evil,Nobility,Strength,War" s="Daemon,Leadership,Resolve,Tactics" w="Heavy flail" />
 <FaithInfo pan="daemon" aoc="Cyclical revenge, crusades, intolerance" symbol="Red and yellow ouroboros" animal="Cicada" color="Red, yellow" />
 <h2 id="faith-ruapceras-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ruapceras deity="Ruapceras" />
+<Obedience_ruapceras />
 <h2 id="faith-ruapceras-description" data-hash-target>Description</h2>
 <p>Ruapceras, the Scarlet Promise, wears tarnished plate armor. An executioner's hood covers his horned head, but holes cut in the fabric expose his bestial, bloody maw and black, empty eye sockets.</p>
 </>};
@@ -1047,7 +1047,7 @@ const _rubicante = {hasJL:true,title: "Rubicante", jsx: <><div className="jumpLi
 <Tabular format="faithdata" a="LE" g="Male" d="Evil,Fire,Glory,Law" s="Ash,Devil (Evil),Devil (Law),Honor,Smoke" w="Starknife" />
 <FaithInfo pan="malebranche" aoc="Fire, honor, nobility" symbol="Burning throne" animal="Mandril" color="Gold, orange" />
 <h2 id="faith-rubicante-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_rubicante deity="Rubicante" />
+<Obedience_rubicante />
 <h2 id="faith-rubicante-associated-with-rubicante" data-hash-target>Associated with Rubicante</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1074,7 +1074,7 @@ const _ruzel = {hasJL:true,title: "Ruzel", jsx: <><div className="jumpList" id="
 <Tabular format="faithdata" a="LE" g="Male" d="Death,Evil,Law,Trickery" s="Devil (Evil),Devil (Law),Murder,Thievery,Undead" w="Kukri" />
 <FaithInfo pan="dukes" aoc="Blasphemy, humor, undeath" symbol="Laughing skull" animal="Hyena" color="Brown, ivory" />
 <h2 id="faith-ruzel-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_ruzel deity="Ruzel" />
+<Obedience_ruzel />
 <h2 id="faith-ruzel-associated-with-ruzel" data-hash-target>Associated with Ruzel</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1091,7 +1091,7 @@ const _rytara = {hasJL:true,title: "Rytara", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="LE" g="Female" d="Evil,Knowledge,Law,Scalykind" s="Fear,Memory,Thought,Venom" w="Whip" />
 <FaithInfo pan="asura" aoc="Fearful memories, serpents, vision" />
 <h2 id="faith-rytara-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_rytara deity="Rytara" />
+<Obedience_rytara />
 <h2 id="faith-rytara-description" data-hash-target>Description</h2>
 <p>Rytara appears as a four-headed snake, with three eyes on each face. Through her third eyes, she can view the most frightening memory of those she meets - so that she may cause those fears to be relived.</p>
 </>};
@@ -1102,7 +1102,7 @@ const _sabnach = {hasJL:true,title: "Sabnach", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="LE" g="Male" d="Artifice,Evil,Law,Strength" s="Construct,Devil (Evil),Devil (Law),Ferocity,Toil" w="Heavy crossbow" />
 <FaithInfo pan="dukes" aoc="Construction, parasites, toil" symbol="Slave building a tower" animal="Leech" color="Gray, red" />
 <h2 id="faith-sabnach-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_sabnach deity="Sabnach" />
+<Obedience_sabnach />
 <h2 id="faith-sabnach-associated-with-sabnach" data-hash-target>Associated with Sabnach</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1119,7 +1119,7 @@ const _saloc = {hasJL:true,title: "Saloc", jsx: <><div className="jumpList" id="
 <Tabular format="faithdata" a="N" g="None" d="Knowledge,Liberation,Repose,Strength" w="Guisarme" />
 <FaithInfo pan="psychopomp" aoc="Agency, bronze, and education" symbol="Equilateral triangle set inside a circle" />
 <h2 id="faith-saloc-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_saloc deity="Saloc" />
+<Obedience_saloc />
 <h2 id="faith-saloc-associated-with-saloc" data-hash-target>Associated with Saloc</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1141,7 +1141,7 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="NG" g="Female" d="Fire,Glory,Good,Healing,Sun" s="Agathion,Day,Heroism,Light,Medicine&#42;,Redemption,Restoration,Resurrection,Revelation,Thirst›&#42;" i="Banishment,Chivalry,Clandestine,Final Rest,Heresy,Illumination,Order,Restoration,Revelation,Sedition,Truth,Valor" w="Scimitar" />
 <FaithInfo pan="core" otherPan={["halfling","sandpoint"]} aoc="Healing, honesty, redemption, the sun" realm="Everlight, Nirvana" ally={["Cayden Cailean","Desna","Iomedae","Shelyn"]} rel="Desna (lover), Shelyn (lover)" enemy={["Asmodeus","Lamashtu","Rovagug","Urgathoa"]} minions={<><Link to="/family/angel">angels</Link>, <Link to="/monster/peri">peris</Link>, <Link to="/monster/phoenix">phoenixes</Link></>} herald={<><Link to="/monster/sunlord_thalachos">Sunlord Thalachos</Link> (shining angelic being)</>} temple="cathedrals, churches, infirmaries, standing stones" days="Burning Blades (festival of dancing and fire, June 10), Candlemark (individual celebration of when one first joined the faith, winter solstice), Sunwrought Festival (acts of kindness, dancing, gift giving, and kites; summer solstice)" symbol="Angelic ankh" animal="Dove" color="Blue, gold" cow="Absalom, Katapesh, Osirion, Qadira, Taldor, Thuvia" nat="Keleshite" />
 <h2 id="faith-sarenrae-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_sarenrae deity="Sarenrae" />
+<Obedience_sarenrae />
 <h2 id="faith-sarenrae-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of the Dawnflower are fierce warriors, like their goddess. They provide hope to the weak and support to the righteous. Their tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
@@ -1325,7 +1325,7 @@ const _scarmiglione = {hasJL:true,title: "Scarmiglione", jsx: <><div className="
 <Tabular format="faithdata" a="LE" g="Male" d="Charm,Evil,Law,Water" s="Deception,Devil (Evil),Devil (Law),Lust,Venom" w="Hand crossbow" />
 <FaithInfo pan="malebranche" aoc="Deceit, poison, temptation" symbol="Poisoned hand crossbow" animal="Cobra" color="White, yellow" />
 <h2 id="faith-scarmiglione-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_scarmiglione deity="Scarmiglione" />
+<Obedience_scarmiglione />
 <h2 id="faith-scarmiglione-associated-with-scarmiglione" data-hash-target>Associated with Scarmiglione</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1364,7 +1364,7 @@ const _seramaydiel = {hasJL:true,title: "Seramaydiel", jsx: <><div className="ju
 <Tabular format="faithdata" a="NG" g="Female" d="Air,Charm,Good,Nobility" s="Agathion,Friendship,Leadership,Wind" w="Blowgun" />
 <FaithInfo pan="empyreal" aoc="Communication, inspiration, music" symbol="Gold-and-silver harp" animal="Katydid" color="Gold, silver" />
 <h2 id="faith-seramaydiel-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_seramaydiel deity="Seramaydiel" />
+<Obedience_seramaydiel />
 <h2 id="faith-seramaydiel-associated-with-seramaydiel" data-hash-target>Associated with Seramaydiel</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1413,7 +1413,7 @@ const _shamira = {hasJL:true,title: "Shamira", jsx: <><div className="jumpList" 
 <Tabular format="faithdata" a="CE" g="Female" d="Chaos,Charm,Evil,Nobility" s="Demon (Chaos),Demon (Evil),Leadership,Love,Lust" w="Longbow" />
 <FaithInfo pan="nDemon" aoc="Lost dreams, seduction of the pure" symbol="Upside-down ankh" animal="Cardinal" color="Red, orange" />
 <h2 id="faith-shamira-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_shamira deity="Shamira" />
+<Obedience_shamira />
 <h2 id="faith-shamira-description" data-hash-target>Description</h2>
 <p>Shamira specializes in the seduction of pure souls, and she often travels to the Material Plane in the guise of a priestess of a good faith to invade the dreams and secret lusts of mortals. She has a strange obsession with <Link to="/faith/sarenrae">Sarenrae</Link> and her faith in particular; whispers that Shamira may be that goddess's wayward daughter are not tolerated among Sarenrae's devout.</p>
 </>};
@@ -1424,7 +1424,7 @@ const _shawnari = {hasJL:true,title: "Shawnari", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="CE" g="Female" d="Darkness,Evil,Knowledge,Void" s="Fear,Isolation,Loss,Memory,Sahkil" w="Sap" />
 <FaithInfo pan="sahkil" aoc="Isolation, loneliness, lost time" />
 <h2 id="faith-shawnari-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_shawnari deity="Shawnari" />
+<Obedience_shawnari />
 <h2 id="faith-shawnari-description" data-hash-target>Description</h2>
 <p>Most of the other tormentors barely notice invisible Shawnari, the One Out of Place, even as she works against them in subtle ways. She holds dominion over the anxiety of isolation and feelings of being alone.</p>
 </>};
@@ -1435,7 +1435,7 @@ const _shax = {hasJL:true,title: "Shax", jsx: <><div className="jumpList" id="fa
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Destruction,Evil,Nobility" s="Demon (Chaos),Demon (Evil),Leadership,Martyr,Rage" w="Dagger" />
 <FaithInfo pan="demon" aoc="Envy, lies, murder" symbol="White bloody feather" animal="Stork" color="Red, white" />
 <h2 id="faith-shax-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_shax deity="Shax" />
+<Obedience_shax />
 <h2 id="faith-shax-associated-with-shax" data-hash-target>Associated with Shax</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1469,7 +1469,7 @@ const _shei = {hasJL:true,title: "Shei", jsx: <><div className="jumpList" id="fa
 <Tabular format="faithdata" a="NG" g="Female" d="Community,Good,Healing,Liberation" s="Agathion,Education (Community),Family,Freedom,Resurrection,Self-Realization (Liberation)›&#42;" w="Sickle" />
 <FaithInfo pan="empyreal" aoc="Age, life, self-actualization" symbol="Vine-wrapped sickle" animal="Dragonfly" color="Green, silver" />
 <h2 id="faith-shei-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_shei deity="Shei" />
+<Obedience_shei />
 <h2 id="faith-shei-associated-with-shei" data-hash-target>Associated with Shei</h2>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
@@ -1507,7 +1507,7 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 <Tabular format="faithdata" a="NG" g="Female" d="Air,Charm,Good,Luck,Protection" s="Agathion,Captivation&#42;,Cloud,Defense,Fate,Love,Purity" i="Clandestine,Fervor,Heresy,Recovery,Restoration,Revelation,Sedition,Seduction" w="Glaive" />
 <FaithInfo pan="core" otherPan={["tian","gnome","halfling","sandpoint","taldan"]} aoc="Art, beauty, love, music" realm="Blossomheart, Nirvana" ally={["Abadar","Calistria","Cayden Cailean","Desna","Erastil","Sarenrae"]} rel="Desna (lover), Sarenrae (lover), Zon-Kuthon (brother)" enemy={["Asmodeus","Rovagug","Urgathoa","Zon-Kuthon"]} minions={<><Link to="/family/agathion">agathions</Link>, <Link to="/family/azata">azatas</Link>, fey</>} herald={<><Link to="/monster/spirit_of_adoration">Spirit of Adoration</Link> (armored winged woman)</>} temple="art galleries, cathedrals, gardens, museums, opera houses, theaters" days="Crystalhue (day of artistic creation and romantic proposals, Winter solstice)" symbol="Multicolored songbird" animal="Songbird" color="All" cow="Absalom, Galt, Sargava, Taldor" nat="Taldan" />
 <h2 id="faith-shelyn-obedience-feats" data-hash-target>Obedience Feats</h2>
-<Obedience_shelyn deity="Shelyn" />
+<Obedience_shelyn />
 <h2 id="faith-shelyn-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Shelyn are peaceable promoters of art and beauty. They see the ugliness in evil, even when cloaked in the form of beauty, and their mission is to defend those who devote their lives to the creation of beauty, bring it forth themselves, and prevent the weak and foolish from being seduced by false promises. Their tenets include the following adages.</p>
 <div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">

@@ -1060,7 +1060,6 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 		switch (datatype) {
 			case "main":
 				info.title = t;
-				temporaryFlags.currentItemName = t;
 				groupFlags.list = true;
 				if (compileFrom && !copyof && !redirect) {
 					temporaryFlags.mainCompilation = true;
@@ -1072,7 +1071,6 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 			case "compileable":
 				if(!redirect) {
 					info.title = n;
-					temporaryFlags.currentItemName = n;
 					info.topLink = topLink;
 					info.addenda = addenda;
 					info.tree = tree;
@@ -1089,7 +1087,6 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 				break;
 			case "race":
 				info.title = n;
-				temporaryFlags.currentItemName = n;
 				info.topLink = topLink;
 				if(!copyof && !redirect) {
 					if(d) {
@@ -1115,7 +1112,6 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 				// passes through
 			default:
 				info.title = n;
-				temporaryFlags.currentItemName = n;
 				info.topLink = topLink;
 				if(!copyof && !redirect) {
 					if(d) {

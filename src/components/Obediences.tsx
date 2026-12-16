@@ -2,7 +2,7 @@ import { IonAccordion, IonAccordionGroup, IonIcon, IonItem, IonLabel } from '@io
 import { informationCircleOutline } from 'ionicons/icons';
 import { ReactNode, useContext } from 'react';
 import { IconType } from './getIcon';
-import { IdContext } from './contexts';
+import { IdContext, TitleContext } from './contexts';
 import convertLinks, { convertTextToLink } from './convertLinks';
 import Link from './Link';
 import Ability from './Ability';
@@ -49,7 +49,6 @@ interface Info {
 type Types = "oni_daimyo" | "infernal_duke" | "sahkil_tormentor" | "kyton_demagogue" | "rakshasa_immortal" | "qlippoth_lord" | "asura_rana" | "daemon_harbinger" | "nascent_demon_lord" | "malebranche";
 
 interface ObedienceProps {
-	deity: string
 	source: string
 	type?: Types
 	sourcePage: string | number
@@ -211,11 +210,11 @@ const Type = ({type}: {type: Types}) => {
 
 export const Obediences = (props: ObedienceProps) => {
 	const {
-		deity, basicObedience, basicBenefit,
-		source, sourcePage, benefitIcons, type,
-		fey, celestial, deific, monitor, fiendish,
-		demonic, info
+		basicObedience, basicBenefit, source, sourcePage,
+		benefitIcons, type, fey, celestial, deific, monitor,
+		fiendish, demonic, info
 	} = props;
+	const deity = useContext(TitleContext);
 	return (<>
 		<p>A number of feats exist that offer benefits to worshippers of a deity. These vary from faith to faith.</p>
 		<div className="constrained">
