@@ -1,3 +1,4 @@
+/* eslint-disable no-cond-assign */
 // Below needs to be copied to tests/checkForEncodedLink.js (minus Typescript) when changed
 interface Options {
 	basic?: boolean
@@ -12,7 +13,7 @@ interface EncodedLinkOutput {
 	property: string
 	original: string
 }
-export const checkForEncodedLink = (input: string, options: Options = {}): false | EncodedLinkOutput => {
+const checkForEncodedLink = (input: string, options: Options = {}): false | EncodedLinkOutput => {
 	const { basic, bare } = options;
 	let m = input.match(
 		bare ? /^([-a-z_]+)[/](.+)($)/
@@ -151,8 +152,73 @@ const convertLinks = (input: string[] | string): string => {
 
 export const convertTextToLink = (input: string) => {
 	// Converts "Bob's link-text/stuff" to "bobs_link_text_stuff"
-	// * Use checkForEncodedLink for proper formatting of «»<> stuff
+	// * Use convertSpecialTextToLink for proper formatting of «»<> stuff
 	return input.toLowerCase().replace(/[-_ /]/g, "_").replace(/[^0-9_a-z]/g, "");
+};
+
+export const convertSpecialTextToLink = (input: string) => {
+	let m: null | RegExpMatchArray;
+	let matched = input;
+	let linkpre = "", linkpost = "";
+	// pre_>link
+	if(m = matched.match(/(^[^>]*?)>(.*$)/)) {
+		linkpre = m[1];
+		matched = m[2];
+	}
+	// post<_link
+	if(m = matched.match(/(^.*)<([^<]*$)/)) {
+		matched = m[1];
+		linkpost = m[2];
+	}
+	// pre»text
+	if(m = matched.match(/(^[^«]*?)»(.*$)/)) {
+		matched = m[2];
+	}
+	// post«text
+	if(m = matched.match(/(^.*?)«([^»]*$)/)) {
+		matched = m[1];
+	}
+	// enclosed «extra»<link_and> text
+	let temp = matched;
+	let linkmatched = "";
+	matched = "";
+	while(m = temp.match(/^(.*?)(?:«(.*?)»|<(.*?)>)(.*)$/)) {
+		const [, pre, , extraLink, post] = m;
+		linkmatched += pre + (extraLink || "");
+		temp = post;
+	}
+	return convertTextToLink(linkpre + linkmatched + temp + linkpost);
+};
+
+export const getCleanText = (input: string) => {
+	let m: null | RegExpMatchArray;
+	let matched = input;
+	// pre_>link
+	if(m = matched.match(/(^[^<]*?)>(.*$)/)) {
+		matched = m[2];
+	}
+	// post<_link
+	if(m = matched.match(/(^.*)<([^>]*$)/)) {
+		matched = m[1];
+	}
+	// pre»text
+	if(m = matched.match(/(^[^«]*?)»(.*$)/)) {
+		matched = m[1] + m[2];
+	}
+	// post«text
+	if(m = matched.match(/(^.*?)«([^»]*$)/)) {
+		matched = m[1] + m[2];
+	}
+	// enclosed «extra»<link_and> text
+	let temp = matched;
+	let textmatched = "";
+	matched = "";
+	while(m = temp.match(/^(.*?)(?:«(.*?)»|<(.*?)>)(.*)$/)) {
+		const [, pre, bracketed, , post] = m;
+		textmatched += pre + (bracketed || "");
+		temp = post;
+	}
+	return textmatched + temp;
 };
 
 export default convertLinks;

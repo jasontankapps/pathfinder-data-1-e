@@ -3,7 +3,10 @@ import { convertTextToLink } from '../tests/checkForEncodedLink.js';
 
 export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo}) => {
 	const {
-		al, hd, wealth, parent, skp, skillNote
+		al, hd, wealth, parent, skp, skillNote,
+		bab, feats, featText, skills, deity, deityText,
+		armorprof, weaponprof, weaponprofText,
+		languages, spells, race, special
 	} = attrs;
 	const parse = (text) => marked2.parseInline(convertEncodedInfo(text));
 	//
@@ -13,6 +16,22 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 		`${maybeClear}<ClassBlock`
 	];
 	//
+	// PRESTIGE CLASS REQUIREMENTS
+	//
+	bab && output.push(`bab={${bab}}`);
+	feats && output.push(`feats="${feats}"`);
+	featText && output.push(`featText={<>${parse(featText)}</>}`);
+	skills && output.push(`skills="${skills}"`);
+	deity && output.push(`deity="${deity}"`);
+	deityText && output.push(`deityText={<>${parse(deityText)}</>}`);
+	armorprof && output.push(`armorprof="${armorprof}"`);
+	weaponprof && output.push(`weaponprof="${weaponprof}"`);
+	weaponprofText && output.push(`weaponprofText={<>${parse(weaponprofText)}</>}`);
+	languages && output.push(`languages={<>${parse(languages)}</>}`);
+	spells && output.push(`spells={<>${parse(spells)}</>}`);
+	race && output.push(`race={<>${parse(race)}</>}`);
+	special && output.push(`special={<>${parse(special)}</>}`);
+	//
 	// ALIGNMENT and CLASS SKILLS
 	//
 	[
@@ -20,7 +39,7 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 		"acro", "app", "bluff", "climb", "craft", "diplo", "dis", "dd", "ea", "fly",
 		"ha", "heal", "intm", "ka", "kd", "ke", "kg", "kh", "kl", "kna", "kno", "kp",
 		"kr", "ling", "per", "perf", "prof", "ride", "sm", "soh", "spc", "stl", "sur",
-		"swim", "umd",
+		"swim", "umd", "perfOratory", "profSailor", "perfDance", "perfAll"
 	].forEach(prop => {
 		attrs[prop] && output.push(prop);
 	});
@@ -28,7 +47,7 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 	//
 	// HIT DIE
 	//
-	output.push(`hd={${hd}}`);
+	hd && output.push(`hd={${hd}}`);
 	//
 	// PARENT(S)
 	//
@@ -36,11 +55,11 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 	//
 	// WEALTH
 	//
-	output.push(`wealth={${wealth}}`);
+	wealth && output.push(`wealth={${wealth}}`);
 	//
 	// SKILL POINTS
 	//
-	output.push(`skp={${skp}}`);
+	skp && output.push(`skp={${skp}}`);
 	if(skillNote) {
 		output.push(`skillNote={<>${parse(skillNote)}</>}`);
 	}

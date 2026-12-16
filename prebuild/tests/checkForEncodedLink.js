@@ -167,12 +167,12 @@ export const convertSpecialTextToLink = (input) => {
 	let m, matched = input;
 	let linkpre = "", linkpost = "";
 	// pre_>link
-	if(m = matched.match(/(^[^<]*?)>(.*$)/)) {
+	if(m = matched.match(/(^[^>]*?)>(.*$)/)) {
 		linkpre = m[1];
 		matched = m[2];
 	}
 	// post<_link
-	if(m = matched.match(/(^.*)<([^>]*$)/)) {
+	if(m = matched.match(/(^.*)<([^<]*$)/)) {
 		matched = m[1];
 		linkpost = m[2];
 	}
@@ -193,11 +193,11 @@ export const convertSpecialTextToLink = (input) => {
 		linkmatched += pre + (extraLink || "");
 		temp = post;
 	}
-	linkmatched += temp;
-	return convertTextToLink(linkpre + linkmatched + linkpost);
+	return convertTextToLink(linkpre + linkmatched + temp + linkpost);
 };
 
 export const getCleanText = (input) => {
+	// Specifically turns something like "base_>splice-ready«-to-go" to "splice-ready-to-go"
 	let m, matched = input;
 	// pre_>link
 	if(m = matched.match(/(^[^<]*?)>(.*$)/)) {

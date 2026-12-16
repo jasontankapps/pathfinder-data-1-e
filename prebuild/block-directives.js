@@ -588,7 +588,11 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 					"dis", "dd", "ea", "fly", "ha", "heal", "intm",
 					"ka", "kd", "ke", "kg", "kh", "kl", "kna", "kno", "kp", "kr",
 					"ling", "per", "perf", "prof", "ride", "sm", "soh",
-					"spc", "stl", "sur", "swim", "umd", "skillNote"
+					"spc", "stl", "sur", "swim", "umd", "skillNote",
+					"perfOratory", "profSailor", "perfDance", "perfAll",
+					"bab", "feats", "featText", "skills", "languages",
+					"spells", "deity", "deityText", "armorprof",
+					"weaponprof", "weaponprofText", "race", "special"
 				], [], logError);
 				const marked2 = makeNewMarkedInstance();
 				flags.classBlock = true;

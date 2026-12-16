@@ -1,5 +1,5 @@
 import { FC, ReactNode, Fragment as F, useContext } from 'react';
-import { convertTextToLink } from './convertLinks';
+import { convertTextToLink, getCleanText } from './convertLinks';
 import { IdContext } from './contexts';
 import Link from './Link';
 
@@ -8,7 +8,8 @@ type Skills =
 	"dis" | "dd" | "ea" | "fly" | "ha" | "heal" | "intm" |
 	"ka" | "kd" | "ke" | "kg" | "kh" | "kl" | "kna" | "kno" | "kp" | "kr" |
 	"ling" | "per" | "perf" | "prof" | "ride" | "sm" | "soh" |
-	"spc" | "stl" | "sur" | "swim" | "umd";
+	"spc" | "stl" | "sur" | "swim" | "umd" |
+	"perfOratory" | "profSailor" | "perfDance" | "perfAll";
 
 type SkillProps = {[key in Skills]?: boolean};
 
@@ -30,11 +31,25 @@ const AlignmentTable: FC<AlignmentProps> = ({any, lg, ln, le, ng, n, ne, cg, cn,
 interface OtherClassProps {
 	al?: ReactNode
 	noAlignmentTable?: boolean
-	hd: number
+	hd?: number
 	wealth?: number
 	parent?: ReactNode
-	skp: number
+	skp?: number
 	skillNote?: ReactNode
+
+	bab?: number
+	feats?: string
+	featText?: ReactNode
+	skills?: string
+	languages?: ReactNode
+	spells?: ReactNode
+	deity?: string
+	deityText?: ReactNode
+	armorprof?: string
+	weaponprof?: string
+	weaponprofText?: ReactNode
+	race?: ReactNode
+	special?: ReactNode
 }
 
 type ClassProps = AlignmentProps & SkillProps & OtherClassProps;
@@ -48,7 +63,11 @@ const ClassBlock: FC<ClassProps> = (props) => {
 		dis, dd, ea, fly, ha, heal, intm,
 		ka, kd, ke, kg, kh, kl, kna, kno, kp, kr,
 		ling, per, perf, prof, ride, sm, soh,
-		spc, stl, sur, swim, umd, skillNote
+		spc, stl, sur, swim, umd, skillNote,
+		perfOratory, profSailor, perfDance, perfAll,
+		feats, featText, skills, languages, spells,
+		special, bab, deity, deityText,
+		armorprof, weaponprof, weaponprofText, race
 	} = props;
 	const id = useContext(IdContext);
 	//
@@ -61,6 +80,9 @@ const ClassBlock: FC<ClassProps> = (props) => {
 		["Handle Animal", ha],
 		["Intimidate", intm],
 		["Perform (any)", perf],
+		["Perform« (dance)", perfDance],
+		["Perform« (oratory)", perfOratory],
+		["Perform« (all)", perfAll],
 		["Use Magic Device", umd]
 	].filter(x => x[1]).map(x => x[0]) as string[];
 	const dex = [
@@ -96,18 +118,21 @@ const ClassBlock: FC<ClassProps> = (props) => {
 		["Heal", heal],
 		["Perception", per],
 		["Profession (any)", prof],
+		["Profession« (sailor)", profSailor],
 		["Sense Motive", sm],
 		["Survival", sur]
 	].filter(x => x[1]).map(x => x[0]) as string[];
 	const allClassSkills = [
 		["(STR)", str], ["(DEX)", dex], ["(INT)", int], ["(WIS)", wis], ["(CHA)", cha]
 	].filter(x => x[1].length > 0) as [string, string[]][];
-
 	const [stat, firstSkills] = allClassSkills.shift()!;
+	const hasMod = !!( feats || featText || skills || languages || spells || special || bab || deity|| deityText || armorprof || weaponprof || weaponprofText || race );
 	return (
 		<table className="class"><tbody>
 			<tr>
-				<th scope="row" className="nw">Alignment</th>
+				<th scope="row" className={"nw" + (hasMod ? " hl" : "")}>{
+					hasMod ? "Required " : ""
+				}Alignment</th>
 				<td colSpan={2} className="ne">
 					<div className="colFlex">
 						<span>{al || "Any"}</span>
@@ -115,6 +140,62 @@ const ClassBlock: FC<ClassProps> = (props) => {
 					</div>
 				</td>
 			</tr>
+			{bab ? <tr>
+				<th scope="row" className="hl">Required Base Attack Bonus</th>
+				<td>+{bab}</td>
+			</tr> : ""}
+			{race ? <tr>
+				<th scope="row" className="hl">Required Race</th>
+				<td>{race}</td>
+			</tr> : ""}
+			{armorprof ? <tr>
+				<th scope="row" className="hl">Required Armor Proficiency</th>
+				<td>{armorprof}</td>
+			</tr> : ""}
+			{(weaponprofText || weaponprof) ? <tr>
+				<th scope="row" className="hl">Required Weapon Proficiency</th>
+				<td>{
+					weaponprofText
+					|| <Link to={"/eq-weapon/" + convertTextToLink(weaponprof!)}>{weaponprof}</Link>
+				}</td>
+			</tr> : ""}
+			{(feats || featText) ? <tr>
+				<th scope="row" className="hl">Required Feats</th>
+				<td>{featText || feats!.split(",").map((f, i) => {
+					const [feat, ex] = f.split("|");
+					const extra = ex ? (" " + ex) : "";
+					return (
+						<F key={`${id}-feats-${feat}-${extra}-${i}`}>{
+							i ? ", " : ""
+						}<Link to={"/feat/" + convertTextToLink(feat)}>{getCleanText(feat)}</Link>{extra}</F>
+					);
+				})}</td>
+			</tr> : ""}
+			{skills ? <tr>
+				<th scope="row" className="hl">Required Skills</th>
+				<td>{skills}</td>
+			</tr> : ""}
+			{spells ? <tr>
+				<th scope="row" className="hl">Required Spellcasting Ability</th>
+				<td>{spells}</td>
+			</tr> : ""}
+			{deity ? <tr>
+				<th scope="row" className="hl">Must Worship</th>
+				<td><Link to={"/faith/" + convertTextToLink(deity)}>{deity}</Link></td>
+			</tr> : (
+				deityText ? <tr>
+					<th scope="row" className="hl">Religious Requirements</th>
+					<td>{deityText}</td>
+				</tr> : ""
+			)}
+			{languages ? <tr>
+				<th scope="row" className="hl">Required Languages</th>
+				<td>{languages}</td>
+			</tr> : ""}
+			{special ? <tr>
+				<th scope="row" className="hl">Other Requirements</th>
+				<td>{special}</td>
+			</tr> : ""}
 			{hd ? <tr>
 				<th scope="row">Hit Die</th>
 				<td colSpan={2}>d{hd}</td>
@@ -140,7 +221,7 @@ const ClassBlock: FC<ClassProps> = (props) => {
 				<td>{firstSkills.map((skill, i) => (
 					<F key={`${id}-skillrow-x-${stat}-${i}`}>{
 						i ? ", " : ""
-					}<Link to={"/skill/" + convertTextToLink(skill)}>{skill}</Link></F>
+					}<Link to={"/skill/" + convertTextToLink(skill)}>{getCleanText(skill)}</Link></F>
 				))}</td>
 				<td>{stat}</td>
 			</tr>
@@ -151,7 +232,7 @@ const ClassBlock: FC<ClassProps> = (props) => {
 						<td>{skills.map((skill, i) => (
 							<F key={`${id}-skillrow-${j}-${stat}-${i}`}>{
 								i ? ", " : ""
-							}<Link to={"/skill/" + convertTextToLink(skill)}>{skill}</Link></F>
+							}<Link to={"/skill/" + convertTextToLink(skill)}>{getCleanText(skill)}</Link></F>
 						))}</td>
 						<td className={(skillNote || j !== allClassSkills.length - 1) ? undefined : "se"}>{stat}</td>
 					</tr>
