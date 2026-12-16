@@ -553,7 +553,7 @@ const _kobold_kobold_chieftain = {title: "Kobold Chieftain", jsx: <><p><em>This 
 <div className="reduce">
 <Info source={[["Monster Codex",135]]} xp="4,800" text={<>Kobold <Link to="/class/fighter">fighter</Link> 5/<Link to="/class/rogue">rogue</Link> 3/assassin 1</>} le small humanoid subs={["reptilian"]} init={4} dv={60} pcp={14} />
 <Defense ac={[26,15,22]} mod="+7 armor, +4 Dex, +1 natural, +3 shield, +1 size" hp={[72,"5d10+4d8+23",9]} fort="+6" ref="+9" will="+2 (+1 vs. fear)" def={[["bravery 1","bravery +1"]]} trapS="+1" eva weak={[<Link to="/umr/light_sensitivity">light sensitivity</Link>]} />
-<Offense sp={30} melee="+1 rapier +15/+10 (1d4+2/18-20)" specAtt={[["death attack DC 12","death attack (DC 12),"],["weapon training light blades 1","weapon training (light blades +1)"]]} sneak="+3d6" />
+<Offense sp={30} melee="+1 rapier +15/+10 (1d4+2/18-20)" specAtt={[["death attack DC 12","death attack (DC 12)"],["weapon training light blades 1","weapon training (light blades +1)"]]} sneak="+3d6" />
 <Stats atts={[11,18,12,13,10,8]} bab={7} cmb={6} cmd={20} feats={["Combat Expertise","Diehard","Endurance","Greater Feint","Improved Feint","Toughness","Vital Strike","Weapon Finesse",["Weapon Focus"," (rapier)"]]} skills={{"bluff":{"b":11},"craft":{"of":"trapmaking","b":3},"sm":{"b":6},"soh":{"b":7},"stl":{"b":17},"umd":{"b":5}}} lang={["C","DF","D","Dw","U"]} sq={<>armor training 1, crafty, <Link to="/ability/poison_use">poison use</Link>, rogue talents (<Link to="/talent/finesse_rogue">finesse rogue</Link>), <Link to="/ability/trapfinding">trapfinding</Link> +1</>} gear={[["+1","Abp"],["+1","Ahws"],["+1","Wr"],["WIbomc2"],"1,223 gp"]} />
 <Ecology env="temperate underground or deep forest" />
 </div>

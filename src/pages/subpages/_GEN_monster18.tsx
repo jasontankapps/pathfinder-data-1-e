@@ -124,7 +124,7 @@ const _nukkefeen = {title: "Nukkefeen", jsx: <><p><em>This eerie creature resemb
 <div className="reduce">
 <Info source={[["Gallows of Madness",63]]} xp="400" n medium fey init={2} blindsight={60} pcp={7} />
 <Defense ac={[12,12,10]} mod="+2 Dex" hp={[14,"4d6"]} fort="+1" ref="+6" will="+4" dr="2/cold iron" weak={["blind"]} />
-<Offense sp={30} melee="dagger +5 (1d4+2/19-20)" ranged="dagger +5 (1d4+2/19-20)" specAtt={[["improvised weaponry","improvised weaponry,"],["steal eyesight","steal eyesight"]]} sneak="+1d6" />
+<Offense sp={30} melee="dagger +5 (1d4+2/19-20)" ranged="dagger +5 (1d4+2/19-20)" specAtt={[["improvised weaponry","improvised weaponry"],["steal eyesight","steal eyesight"]]} sneak="+1d6" />
 <Stats atts={[14,15,11,10,10,7]} bab={2} cmb={4} cmd={16} feats={[["Skill Focus"," (Stealth)"],["Weapon Focus"," (dagger)"]]} skills={{"bluff":{"b":5},"dd":{"b":6},"dis":{"b":5},"soh":{"b":9},"stl":{"b":12}}} lang={["C","S"]} />
 <Ecology env="any" org="solitary, pair, or family (3-4)" treasure={{"S":false}} />
 </div>

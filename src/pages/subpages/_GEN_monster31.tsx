@@ -818,7 +818,7 @@ const _fleshwarp_halsora = {title: "Halsora (Fleshwarp)", jsx: <><p><em>This sma
 <div className="reduce">
 <Info source={[["Bestiary 4",104]]} xp="3,200" ce small aberration init={2} dv={60} pcp={19} />
 <Defense ac={[19,13,17]} mod="+2 Dex, +6 natural, +1 size" hp={[75,"10d8+30"]} fort="+6" ref="+5" will="+9" dr="5/bludgeoning or slashing" immune="acid, disease" />
-<Offense sp={30} melee="2 claws +13 (1d8+4 plus spores)" specAtt={[["acidic tears","acidic tears,"],["spores","spores"]]} sneak="+2d6" />
+<Offense sp={30} melee="2 claws +13 (1d8+4 plus spores)" specAtt={[["acidic tears","acidic tears"],["spores","spores"]]} sneak="+2d6" />
 <Stats atts={[19,14,17,6,11,8]} bab={7} cmb={10} cmd={22} feats={["Iron Will","Power Attack",["Skill Focus"," (Perception)"],"Skill Focus (Stealth)",["Weapon Focus"," (claw)"]]} skills={{"per":{"b":19},"stl":{"b":25}}} lang={["UX",["Vegepygmy (can't speak)"]]} />
 <Ecology env="any underground" org="solitary or gang (2-6)" treasure={{"X":false}} />
 </div>

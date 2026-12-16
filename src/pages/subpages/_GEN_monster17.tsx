@@ -486,7 +486,7 @@ const _morlock = {title: "Morlock", jsx: <><p><em>Skin pale as a slug's belly, e
 <div className="reduce">
 <Info source={[["Pathfinder RPG Bestiary",209],["Into the Darklands",54]]} xp="600" ce medium monstrousHumanoid init={8} dv={120} scent pcp={2} />
 <Defense ac={[15,14,11]} mod="+4 Dex, +1 natural" hp={[22,"3d10+6"]} fort="+3" ref="+9" will="+5" immune="disease, poison" weak={[<Link to="/umr/light_blindness">light blindness</Link>]} />
-<Offense sp={40} cl={30} melee="club +5 (1d6+2), bite +0 (1d4+1)" specAtt={[["leap attack","leap attack,"],["swarming","swarming"]]} sneak="+1d6" />
+<Offense sp={40} cl={30} melee="club +5 (1d6+2), bite +0 (1d4+1)" specAtt={[["leap attack","leap attack"],["swarming","swarming"]]} sneak="+1d6" />
 <Stats atts={[14,19,15,5,14,6]} bab={3} cmb={5} cmd={19} feats={["Improved Initiative","Lightning Reflexes"]} skills={{"acro":{"b":13},"climb":{"b":22},"stl":{"b":8,"x":"+12 in caverns"}}} racial="+4 Stealth in caverns, +8 Acrobatics, +16 Climb" lang={["U"]} sq="expert climber" />
 <Ecology env="any underground" org="solitary, pair, band (3-6), or tribe (7-18)" treasure={{"S":false}} />
 </div>

@@ -968,7 +968,7 @@ const _dossenus = {title: "Dossenus", jsx: <><p><em>This small creature looks li
 <div className="reduce">
 <Info source={[["Bestiary 4",63]]} xp="400" n small aberration init={0} dv={60} pcp={5} />
 <Defense ac={[12,11,12]} mod="+1 natural, +1 size" hp={[13,"2d8+4"]} fort="+2" ref="+0" will="+3; +4 vs. poison" weak={["hydrophobia",<Link to="/umr/light_blindness">light blindness</Link>]} />
-<Offense sp={30} br={30} cl={30} melee="bite +4 (1d6+3/19-20)" specAtt={[["devastating maw","devastating maw,"],["swarming","swarming"]]} sneak="+1d6" />
+<Offense sp={30} br={30} cl={30} melee="bite +4 (1d6+3/19-20)" specAtt={[["devastating maw","devastating maw"],["swarming","swarming"]]} sneak="+1d6" />
 <Stats atts={[12,11,14,3,10,5]} bab={1} cmb={1} cmd={11} cmdP="15 vs. trip" feats={[["Improved Critical",<><sup>B</sup> (bite)</>],["Weapon Focus"," (bite)"],["Weapon Specialization",<><sup>B</sup> (bite)</>]]} skills={{"climb":{"b":17},"per":{"b":5}}} racial="+8 Climb" lang={["Ak"]} />
 <p className="spells indented"><sup><strong>B</strong></sup> Bonus feat.</p>
 <Ecology env="any underground (except water)" org="solitary, clutch (2-9), or infestation (10-20)" treasure={{"I":false}} />

@@ -1022,7 +1022,7 @@ const _gargoyle_kapoacinth_hunter = {title: "Kapoacinth Hunter (Gargoyle)", jsx:
 <Header full><span>Kapoacinth Hunter</span><span>CR 7</span></Header>
 <div className="reduce">
 <Info source={[["Pathfinder #48: Shadows of Gallowspire",84]]} xp="3,200" text={<>Gargoyle <Link to="/class/fighter">fighter</Link> 2</>} ce medium monstrousHumanoid subs={["aquatic","earth"]} init={8} dv={60} pcp={-1} />
-<Defense ac={[18,14,14]} mod="+4 Dex, +4 natural" hp={[66,"5d10+2d10+28",7]} fort="+8" ref="+10" will="+3; +1 vs. fear," def={[["bravery 1","bravery +1"]]} dr="10/magic" />
+<Defense ac={[18,14,14]} mod="+4 Dex, +4 natural" hp={[66,"5d10+2d10+28",7]} fort="+8" ref="+10" will="+3; +1 vs. fear" def={[["bravery 1","bravery +1"]]} dr="10/magic" />
 <Offense sp={40} sw={60} melee="spear +12/+7 (1d8+4/&times;3), bite +11 (1d4+4), gore +11 (1d4+4) or bite +11 (1d4+4), 2 claws +11 (1d6+4), gore +11 (1d4+4)" ranged="1 spear +12/+7 (1d8+4/&times;3)" />
 <Stats atts={[19,18,18,6,9,9]} bab={7} cmb={11} cmd={25} feats={["Improved Initiative","Lightning Reflexes","Point-Blank Shot",["Skill Focus"," (Swim)"],["Weapon Focus"," (spear)"]]} skills={{"stl":{"b":14},"swim":{"b":17}}} racial="+2 Stealth (+6 in stony environs)" lang={["C","T"]} sq={<Link to="/umr/freeze">freeze</Link>} />
 </div>
