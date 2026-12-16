@@ -4413,7 +4413,7 @@ const _worg = {title: "Worg", jsx: <><h2 id="companion-worg-worg">Worg</h2>
 <Row><Cell>Attack</Cell><Cell>bite (1d8 plus <Link to="/umr/trip">trip</Link>)</Cell></Row>
 <Row><Cell>Ability Scores</Cell><Cell>Str +2, Con +2</Cell></Row></Block>
 <h3 id="companion-worg-mastery-7th-level"><Link to="/feat/monstrous_mount_mastery">Mastery</Link> (7th Level)</h3>
-<p>Once per day as a standard action, the worg can make a fearful howl. This functions as the <em>fear cone (30 ft.)</em> version of the <Link to="/umr/fear">fear</Link> universal monster rule.</p>
+<p>Once per day as a <strong className="hl">standard action</strong>, the worg can make a fearful howl. This functions as the <em>fear cone (30 ft.)</em> version of the <Link to="/umr/fear">fear</Link> universal monster rule.</p>
 </>};
 const _yak = {title: "Yak", jsx: <><h2 id="companion-yak-yak">Yak</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_wilderness">Ultimate Wilderness pg. 182</Link></p>

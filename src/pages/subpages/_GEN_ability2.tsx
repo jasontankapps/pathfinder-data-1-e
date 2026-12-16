@@ -1441,7 +1441,7 @@ const _hellknight_orders = {title: "Hellknight Orders", topLink: ["Hellknight","
 </>};
 const _hexes = {title: "Hexes", topLink: ["Witch","class/witch"], jsx: <div className="compilation"><h2 id="ability-hexes-witch-hexes">Witch Hexes</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_players_guide">Advanced Player's Guide</Link><br/>Witches learn a number of magic tricks, called hexes, that grant them powers or weaken foes. At 1st level, a witch gains one hex of her choice. She gains an additional hex at 2nd level and for every 2 levels attained after 2nd level. A witch cannot select an individual hex more than once.</p>
-<p>Unless otherwise noted, using a hex is a standard action that does not provoke an attack of opportunity. The save to resist a hex is equal to 10 + 1/2 the witch's level + the witch's Intelligence modifier.</p>
+<p>Unless otherwise noted, using a hex is a <strong className="hl">standard action</strong> that does not provoke an attack of opportunity. The save to resist a hex is equal to 10 + 1/2 the witch's level + the witch's Intelligence modifier.</p>
 <hr/>
 <Ability id="hexameliorating-ameliorating-su-fn1" icon={["aid","protect"]}>
 <Pair single id="hexameliorating-ameliorating-su-fn1" flavor="The witch can touch a creature to suppress or protect it from negative conditions."><Link to="/hex/ameliorating">⮞</Link> Ameliorating (Su) <sup><InnerLink showBacklink="backlink-ability-hexes-fake-fn-1" id="ability-hexes-fake-fn-1" data-hash-target to="ability-hexes-fake-fn-1-target">1</InnerLink></sup></Pair>

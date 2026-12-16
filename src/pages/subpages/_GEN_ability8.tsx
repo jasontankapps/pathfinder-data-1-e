@@ -603,7 +603,7 @@ const _exploits = {title: "Arcanist Exploits", topLink: ["Arcanist","class/arcan
 </tr>
 <tr>
 <td className="ion-activatable"><Link to="/exploit/spell_disruption">Spell Disruption (Su)<IonRippleEffect /></Link></td>
-<td>Ttemporarily disrupt a spell.</td>
+<td>Temporarily disrupt a spell.</td>
 </tr>
 <tr>
 <td className="ion-activatable"><Link to="/exploit/spell_resistance">Spell Resistance (Su)<IonRippleEffect /></Link></td>

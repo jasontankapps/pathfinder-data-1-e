@@ -786,7 +786,7 @@ const _tress_tincture = {title: "Tress tincture", topLink: ["Alchemical Weapons"
 <Tabular format="weap1" a="50" b="x" k="alch" />
 <p>This tincture is used to counteract hair loss and guarantee luxurious locks, but alchemists have developed a concentrated form for use in combat.</p>
 <p><Icons id="eq-weapon-tress_tincture-zap-lower-icons" wrapper="prefixIcon" list={["zap","lower"]} /> You can throw <em>tress tincture</em> as a ranged touch attack with a range increment of 10 feet. On a hit, the target's hair grows long and thick, partly blocking the target's vision. The affected creature treats all other creatures as if they had <Link to="/rule/concealment">concealment</Link>.</p>
-<p>As a swift action, the affected creature can brush or toss its hair aside, negating this concealment for 1 round. As a full-round action that provokes an attack of opportunity, the affected creature can hack off enough hair to end the concealment effect; this requires a light or one-handed slashing weapon.</p>
+<p>As a <strong className="hl">swift action</strong>, the affected creature can brush or toss its hair aside, negating this concealment for 1 round. As a <strong className="hl">full-round action</strong> that provokes an attack of opportunity, the affected creature can hack off enough hair to end the concealment effect; this requires a light or one-handed slashing weapon.</p>
 <p>Creatures incapable of growing hair are unaffected by <em>tress tincture.</em></p>
 <Tabular format="craftalch" a="25" />
 </>};

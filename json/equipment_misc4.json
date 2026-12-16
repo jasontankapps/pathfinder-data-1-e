@@ -183,7 +183,7 @@
 			"",
 			"Darklands explorers who frequently run afoul of ‹monster/troglodyte«s›, pockets of natural gas, and toxic fumes from magma flows use this dense flask to ease their breathing.",
 			"",
-			"@I-def You can open the flask as a standard action or throw it as a ‹rule/splash weapon›. When opened or broken, the flask releases a burst of cleansing, breathable air in a 10-foot-radius ‹misc/burst›, providing a +4 alchemical bonus on saving throws against gases, inhaled poisons, or other breathable hazards. The cloud of fresh air lasts for 1d4 rounds.",
+			"@I-def You can open the flask as a @SA or throw it as a ‹rule/splash weapon›. When opened or broken, the flask releases a burst of cleansing, breathable air in a 10-foot-radius ‹misc/burst›, providing a +4 alchemical bonus on saving throws against gases, inhaled poisons, or other breathable hazards. The cloud of fresh air lasts for 1d4 rounds.",
 			"",
 			"@I-lower If you hit a creature that has the ‹umr/stench› ability with a thrown flask of *deep breath,* the DC of its *stench* is reduced by 4 for the duration of the cloud."
 		]
@@ -1826,7 +1826,7 @@
 			"",
 			"A *nature climbing harness* is a series of buckles, straps, and trusses that can be worn over clothing or light armor.",
 			"",
-			"@I-power-def-down As a @SA, you can secure yourself in place on a vertical surface so that both your hands are free. You can remain in this position without needing to attempt additional ‹skill/Climb› checks, and you don't lose your Dexterity bonus to your AC as long as you remain anchored. As long as you are anchored in this way, you cannot move, but you gain a +5 circumstance bonus on Climb checks to avoid falling whenever you take damage. You can release yourself to start moving again as a move action."
+			"@I-power-def-down As a @SA, you can secure yourself in place on a vertical surface so that both your hands are free. You can remain in this position without needing to attempt additional ‹skill/Climb› checks, and you don't lose your Dexterity bonus to your AC as long as you remain anchored. As long as you are anchored in this way, you cannot move, but you gain a +5 circumstance bonus on Climb checks to avoid falling whenever you take damage. You can release yourself to start moving again as a @MA."
 		]
 	},
 	"nautical_chart": {

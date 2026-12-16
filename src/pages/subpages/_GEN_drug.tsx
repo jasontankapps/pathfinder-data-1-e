@@ -285,11 +285,11 @@ const _numerian_fluids = {hasJL:true,title: "Numerian Fluids", jsx: <><div class
 </tr>
 <tr>
 <td>3</td>
-<td><strong>Phasing:</strong> The drinker gains the ability to become <Link to="/umr/incorporeal">incorporeal</Link> for 1d4 rounds as a swift action, but takes 1 point of Con damage when he does so. Phasing can be extended as a free action by taking 1 additional point of Con damage. Coming out of phase inside a solid object is instantly fatal. Phasing cannot be used by creatures that are immune to Con damage.</td>
+<td><strong>Phasing:</strong> The drinker gains the ability to become <Link to="/umr/incorporeal">incorporeal</Link> for 1d4 rounds as a <strong className="hl">swift action</strong>, but takes 1 point of Con damage when he does so. Phasing can be extended as a <strong className="hl">free action</strong> by taking 1 additional point of Con damage. Coming out of phase inside a solid object is instantly fatal. Phasing cannot be used by creatures that are immune to Con damage.</td>
 </tr>
 <tr>
 <td>4</td>
-<td><strong>Three-Dimensional Touch:</strong> The drinker gains <Link to="/umr/blindsense">blindsense</Link> with a range of 60 feet. Focusing on this sense as a move action improves it to <Link to="/umr/blindsight">blindsight</Link> with a range of 60 feet until the start of the drinker's next turn.</td>
+<td><strong>Three-Dimensional Touch:</strong> The drinker gains <Link to="/umr/blindsense">blindsense</Link> with a range of 60 feet. Focusing on this sense as a <strong className="hl">move action</strong> improves it to <Link to="/umr/blindsight">blindsight</Link> with a range of 60 feet until the start of the drinker's next turn.</td>
 </tr>
 <tr>
 <td>5</td>
@@ -301,7 +301,7 @@ const _numerian_fluids = {hasJL:true,title: "Numerian Fluids", jsx: <><div class
 </tr>
 <tr>
 <td>7</td>
-<td><strong>Fluid Generation:</strong> The drinker's body naturally creates its own approximation of Numerian fluids, which he can, as a standard action once a day, redirect into his system to gain the effects of drinking 1 dose of Numerian fluids. Treat the addiction, effects, and side effects of this dose as normal, save that it cannot provide an additional exceptional effect (reroll results of 100).</td>
+<td><strong>Fluid Generation:</strong> The drinker's body naturally creates its own approximation of Numerian fluids, which he can, as a <strong className="hl">standard action</strong> once a day, redirect into his system to gain the effects of drinking 1 dose of Numerian fluids. Treat the addiction, effects, and side effects of this dose as normal, save that it cannot provide an additional exceptional effect (reroll results of 100).</td>
 </tr>
 <tr>
 <td>8</td>
@@ -338,7 +338,7 @@ const _old_mage = {title: "Old-Mage", jsx: <><h2 id="drug-old_mage-old-mage">Old
 </>};
 const _adyton = {title: "Adyton", jsx: <><h2 id="drug-adyton-adyton">Adyton</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 183</Link></p>
-<DrugInfo start addict="severe" dc={20} gp={2000} type="contact" eff1={<>An affected creature that succeeds at an additional DC 20 Will saving throw has its consciousness transported into the <Link to="/rule/mindscapes">mindscape</Link> called the Adyton, where it can linger for as long as it likes and return as a full-round action whenever it so pleases. Those that fail this secondary saving throw sleep fitfully for 2d4 hours and wake remembering snippets of surreal dreams.</>} dmg={["1d4 Str"]} />
+<DrugInfo start addict="severe" dc={20} gp={2000} type="contact" eff1={<>An affected creature that succeeds at an additional DC 20 Will saving throw has its consciousness transported into the <Link to="/rule/mindscapes">mindscape</Link> called the Adyton, where it can linger for as long as it likes and return as a <strong className="hl">full-round action</strong> whenever it so pleases. Those that fail this secondary saving throw sleep fitfully for 2d4 hours and wake remembering snippets of surreal dreams.</>} dmg={["1d4 Str"]} />
 <p>The drug adyton is central to <Link to="/faith/mahathallah">Mahathallah's</Link> worship and the spreading of her mysteries. It can be purchased only from worshipers of Mahathallah, and typically only by servants of the goddess.</p>
 </>};
 const _felwil = {title: "Felwil", jsx: <><h2 id="drug-felwil-felwil">Felwil</h2>

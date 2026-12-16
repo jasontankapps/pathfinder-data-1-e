@@ -779,7 +779,7 @@ const _hag = {title: "Hag", jsx: <><h2 id="blrgbloodline-hag-hag-bloodline">Hag 
 <Pair single id="curse-conduit-su">Curse Conduit (Su)</Pair>
 <Pair title="Gained">At 20th Level</Pair>
 <Pair title="Ability"><p>You gain immunity to negative energy damage and all spells with the curse descriptor.</p>
-<p>Whenever you confirm a critical hit with a melee weapon, you can immediately target your opponent with a <em>bestow curse</em> spell or spell-like ability as a free action.</p>
+<p>Whenever you confirm a critical hit with a melee weapon, you can immediately target your opponent with a <em>bestow curse</em> spell or spell-like ability as a <strong className="hl">free action</strong>.</p>
 </Pair>
 </Ability>
 </>};
@@ -1404,7 +1404,7 @@ const _vestige = {title: "Vestige", jsx: <><h2 id="blrgbloodline-vestige-vestige
 <Ability id="ancient-tactics-su" icon={["boost"]}>
 <Pair single id="ancient-tactics-su">Ancient Tactics (Su)</Pair>
 <Pair title="Gained">At 4th Level</Pair>
-<Pair title="Passive Ability">While you are <em>bloodraging,</em> whenever you or an ally within 30 feet of you would gain a bonus on attack rolls or to AC due to battlefield position (such as <Link to="/rule/flanking">flanking</Link> or <Link to="/rule/cover">cover</Link>), that bonus is increased by 1. Allies must be able to see and hear you to gain this bonus. You can expend a spell slot as an immediate action to further increase this bonus by 1 per level of the spell slot expended until the beginning of your next turn.</Pair>
+<Pair title="Passive Ability">While you are <em>bloodraging,</em> whenever you or an ally within 30 feet of you would gain a bonus on attack rolls or to AC due to battlefield position (such as <Link to="/rule/flanking">flanking</Link> or <Link to="/rule/cover">cover</Link>), that bonus is increased by 1. Allies must be able to see and hear you to gain this bonus. You can expend a spell slot as an <strong className="hl">immediate action</strong> to further increase this bonus by 1 per level of the spell slot expended until the beginning of your next turn.</Pair>
 </Ability>
 <Ability id="legacy-style-su" icon={["power"]}>
 <Pair single id="legacy-style-su">Legacy Style (Su)</Pair>
@@ -1419,13 +1419,13 @@ const _vestige = {title: "Vestige", jsx: <><h2 id="blrgbloodline-vestige-vestige
 <Ability id="legacy-conduit-su" icon={["boost"]}>
 <Pair single id="legacy-conduit-su">Legacy Conduit (Su)</Pair>
 <Pair title="Gained">At 16th Level</Pair>
-<Pair title="Ability">When using the <em>legacy style</em> bloodline power, you can expend a spell slot as a swift action to share the benefits of the selected style feat with all allies within 30 feet. The benefits last for 1 round per level of the spell slot expended. Allies must still enter the style's stance as a swift action.</Pair>
+<Pair title="Ability">When using the <em>legacy style</em> bloodline power, you can expend a spell slot as a <strong className="hl">swift action</strong> to share the benefits of the selected style feat with all allies within 30 feet. The benefits last for 1 round per level of the spell slot expended. Allies must still enter the style's stance as a swift action.</Pair>
 </Ability>
 <Ability id="call-to-arms-su" icon={["magic"]}>
 <Pair single id="call-to-arms-su">Call to Arms (Su)</Pair>
 <Pair title="Gained">At 20th Level</Pair>
 <Pair title="Usage">Once per day.</Pair>
-<Pair title="Standard Action">You can summon a ghostly army from a fallen civilization once per day. This functions as <Link to="/spell/spiritual_ally">spiritual ally</Link> with a caster level equal to your level, except that it summons a number of allies equal to your Constitution modifier, and the allies use your Strength modifier for attack rolls. You can direct all of these allies with a single swift action. Each ally can attack a different target or the same target, as you direct. The allies remain until the spell's duration ends or your <em>bloodrage</em> ends, whichever comes first.</Pair>
+<Pair title="Standard Action">You can summon a ghostly army from a fallen civilization once per day. This functions as <Link to="/spell/spiritual_ally">spiritual ally</Link> with a caster level equal to your level, except that it summons a number of allies equal to your Constitution modifier, and the allies use your Strength modifier for attack rolls. You can direct all of these allies with a single <strong className="hl">swift action</strong>. Each ally can attack a different target or the same target, as you direct. The allies remain until the spell's duration ends or your <em>bloodrage</em> ends, whichever comes first.</Pair>
 </Ability>
 </>};
 export default {not_found:_not_found,aberrant:_aberrant,abyssal:_abyssal,aquatic:_aquatic,arcane:_arcane,black_blood:_black_blood,celestial:_celestial,destined:_destined,draconic:_draconic,elemental:_elemental,fey:_fey,hag:_hag,infernal:_infernal,kyton:_kyton,martyred:_martyred,medusa:_medusa,naga:_naga,phoenix:_phoenix,salamander:_salamander,shadow:_shadow,shapechanger:_shapechanger,sphinx:_sphinx,undead:_undead,verdant:_verdant,vestige:_vestige}

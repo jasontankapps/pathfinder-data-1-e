@@ -579,7 +579,7 @@
 			"‹SOURCE Alchemy Manual/18›  ",
 			"::tabular{format=misc a=1000 b=15 d=bm}",
 			"",
-			"A premium hookah is similar to a standard ‹eq-misc/hookah›, except it sports enough hoses for up to eight adjacent creatures to use, and the bowl has three separate compartments, each of which can store a different type of inhalable drug, alchemical powder, or alchemical liquid. Each compartment can hold up to 3 doses of an inhalable substance (so a premium hookah can hold up to 9 doses total). Consuming these contents is still a @MA. You can reload a single compartment as a move action, or you can reload all three compartments as a @RA."
+			"A premium hookah is similar to a standard ‹eq-misc/hookah›, except it sports enough hoses for up to eight adjacent creatures to use, and the bowl has three separate compartments, each of which can store a different type of inhalable drug, alchemical powder, or alchemical liquid. Each compartment can hold up to 3 doses of an inhalable substance (so a premium hookah can hold up to 9 doses total). Consuming these contents is still a @MA. You can reload a single compartment as a @MA, or you can reload all three compartments as a @RA."
 		]
 	},
 	"pressure_pill": {
@@ -4906,7 +4906,7 @@
 			"‹SOURCE Alchemy Manual/30;Ultimate Equipment/103;PRPG Core Rulebook/158›  ",
 			"::tabular{format=misc a=1 b=x d=atool}",
 			"",
-			"The alchemical substance on the end of this small, wooden stick ignites when struck against a rough surface (a @MA). Creating a flame with a tindertwig is much faster than creating a flame with tinder and a ‹eq-misc/flint and steel› or magnifying glass. Lighting a torch with a tindertwig is a @SA rather than a full-round action, and lighting any other fire with one is at least a standard action. A tindertwig burns for 1d2 rounds and sheds light as a ‹eq-misc/candle›. Tindertwigs are waterproof, but must be dried before you can strike them.",
+			"The alchemical substance on the end of this small, wooden stick ignites when struck against a rough surface (a @MA). Creating a flame with a tindertwig is much faster than creating a flame with tinder and a ‹eq-misc/flint and steel› or magnifying glass. Lighting a torch with a tindertwig is a @SA rather than a full-round action, and lighting any other fire with one is at least a @SA. A tindertwig burns for 1d2 rounds and sheds light as a ‹eq-misc/candle›. Tindertwigs are waterproof, but must be dried before you can strike them.",
 			"",
 			"::tabular{format=spontalch a=\"brim2/phos1\" b=ceration c=25 d=\"10 minutes\" f=crucible g=tool}"
 		]
@@ -5141,7 +5141,7 @@
 			"## Trapped item",
 			"‹SOURCE Kobolds of Golarion/28›  ",
 			"",
-			"Kobold artisans are constantly looking for new ways to increase the effectiveness of their traps, all while decreasing their setup time. To fit these two needs, kobold inventors have created a series of small and easy-to-use trapped items. These replica items have traps built into them, and can be armed in a standard action. They're self-contained, single-use, and as easily transportable as the items they mimic.",
+			"Kobold artisans are constantly looking for new ways to increase the effectiveness of their traps, all while decreasing their setup time. To fit these two needs, kobold inventors have created a series of small and easy-to-use trapped items. These replica items have traps built into them, and can be armed in a @SA. They're self-contained, single-use, and as easily transportable as the items they mimic.",
 			"",
 			"::h3[Trapped Disguise Kit]{jl}",
 			"",

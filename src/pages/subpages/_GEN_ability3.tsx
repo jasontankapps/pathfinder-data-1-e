@@ -2304,7 +2304,7 @@ const _social_talents = {title: "Social Talents", topLink: ["Vigilante","class/v
 </ol></section></div>};
 const _stance_rage_powers = {title: "Stance Rage Powers (Unchained Barbarian)", topLink: ["Unchained Barbarian","class/unchained_barbarian"], jsx: <div className="compilation"><h2 id="ability-stance_rage_powers-stance-rage-powers">Stance Rage Powers</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_unchained">Pathfinder Unchained</Link></p>
-<p><strong>Stance rage powers</strong> are available to unchained barbarians. Activating a stance rage power is a move action. A barbarian can't have more than one stance rage power active at a time. If she activates a stance rage power while another one is active, the current stance immediately ends. The stance can be intentionally ended at the beginning of the barbarian's turn as a free action; otherwise, it lasts until the rage ends.</p>
+<p><strong>Stance rage powers</strong> are available to unchained barbarians. Activating a stance rage power is a <strong className="hl">move action</strong>. A barbarian can't have more than one stance rage power active at a time. If she activates a stance rage power while another one is active, the current stance immediately ends. The stance can be intentionally ended at the beginning of the barbarian's turn as a <strong className="hl">free action</strong>; otherwise, it lasts until the rage ends.</p>
 <p>An unchained barbarian can also choose from other <Link to="/ability/rage_powers">rage powers</Link>.</p>
 <hr/>
 <Ability id="ragepoweraccuratestance-accurate-stance-ex" icon={["boost"]}>
