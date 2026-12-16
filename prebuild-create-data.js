@@ -1218,6 +1218,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	groupFlags.kinetic && imports.push(`import Kinetic from '../../components/Kinetic';`);
 	groupFlags.icons && imports.push(`import Icons from '../../components/Icons';`);
 	groupFlags.bonus && imports.push(`import Bonus from '../../components/Bonus';`);
+	groupFlags.classBlock && imports.push(`import ClassBlock from '../../components/ClassBlock';`);
 	(groupFlags.obedienceImports || []).forEach(
 		prop => imports.push(`import Obedience_${prop} from '../../components/obediences/${prop}';`)
 	);

@@ -591,7 +591,7 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 					"spc", "stl", "sur", "swim", "umd", "skillNote"
 				], [], logError);
 				const marked2 = makeNewMarkedInstance();
-				flags.link = true;
+				flags.classBlock = true;
 				return makeClassBlock({maybeClear, attrs, marked2, convertEncodedInfo});
 			} else if (n === "prof") {
 				churn(n, attrs, [

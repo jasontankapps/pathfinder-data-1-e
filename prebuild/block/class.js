@@ -1,129 +1,61 @@
 import isALink from '../get-all-links.js';
 import { convertTextToLink } from '../tests/checkForEncodedLink.js';
 
-const constructAlignmentTable = ({any, lg, ln, le, ng, n, ne, cg, cn, ce}) => {
-	const lit = (al) => any || al ? " data-lit" : "";
-	return `<table className="basic alignment"><tbody>`
-		+ `<tr><td${lit(lg)}>LG</td><td${lit(ln)}>LN</td><td${lit(le)}>LE</td></tr>`
-		+ `<tr><td${lit(ng)}>NG</td><td${lit(n)}>N</td><td${lit(ne)}>NE</td></tr>`
-		+ `<tr><td${lit(cg)}>CG</td><td${lit(cn)}>CN</td><td${lit(ce)}>CE</td></tr>`
-		+ "</tbody></table>";
-};
-
 export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo}) => {
 	const {
-		al, any, noAlignmentTable,
-		lg, ln, le, ng, n, ne, cg, cn, ce,
-		hd, wealth, parent, skp,
-		acro, app, bluff, climb, craft, diplo,
-		dis, dd, ea, fly, ha, heal, intm,
-		ka, kd, ke, kg, kh, kl, kna, kno, kp, kr,
-		ling, per, perf, prof, ride, sm, soh,
-		spc, stl, sur, swim, umd, skillNote
+		al, hd, wealth, parent, skp, skillNote
 	} = attrs;
+	const parse = (text) => marked2.parseInline(convertEncodedInfo(text));
 	//
 	// START CODE
 	//
 	const output = [
-		`${maybeClear}<table className=\"class\"><tbody>`
+		`${maybeClear}<ClassBlock`
 	];
 	//
-	// ALIGNMENT
+	// ALIGNMENT and CLASS SKILLS
 	//
-	output.push(`<tr><th scope="row" className="nw">Alignment</th><td colSpan={2} className="ne"><div className="colFlex">${
-		(al || any) ? `<span>${al || "Any"}</span>` : ""
-	}${
-		noAlignmentTable ? "" : constructAlignmentTable({any, lg, ln, le, ng, n, ne, cg, cn, ce})
-	}</div></td></tr>`);
+	[
+		"noAlignmentTable", "any", "lg", "ln", "le", "ng", "n", "ne", "cg", "cn", "ce",
+		"acro", "app", "bluff", "climb", "craft", "diplo", "dis", "dd", "ea", "fly",
+		"ha", "heal", "intm", "ka", "kd", "ke", "kg", "kh", "kl", "kna", "kno", "kp",
+		"kr", "ling", "per", "perf", "prof", "ride", "sm", "soh", "spc", "stl", "sur",
+		"swim", "umd",
+	].forEach(prop => {
+		attrs[prop] && output.push(prop);
+	});
+	al && output.push(`al={<>${parse(al)}</>}`);
 	//
 	// HIT DIE
 	//
-	output.push(`<tr><th scope="row">Hit Die</th><td colSpan={2}>d${hd}</td></tr>`);
+	output.push(`hd={${hd}}`);
 	//
 	// PARENT(S)
 	//
-	parent && output.push(`<tr><th scope="row">Parent Class(es)</th><td colSpan={2}>${marked2.parseInline(convertEncodedInfo(parent))}</td></tr>`);
+	parent && output.push(`parent={<>${parse(parent)}</>}`);
 	//
 	// WEALTH
 	//
-	const av = Math.floor(Number(wealth) * 10 * 7 / 2);
-	output.push(`<tr><th scope="row">Starting Wealth</th><td colSpan={2}>${wealth}d6 &times; 10 gp (average ${av} gp)</td></tr>`);
+	output.push(`wealth={${wealth}}`);
 	//
 	// SKILL POINTS
 	//
-	output.push(`<tr><th scope="row">Skill Points per Level</th><td colSpan={2}>${skp} + Int modifier</td></tr>`);
-	//
-	// CLASS SKILLS
-	//
-	const cha = [
-		["Bluff", bluff],
-		["Diplomacy", diplo],
-		["Disguise", dis],
-		["Handle Animal", ha],
-		["Intimidate", intm],
-		["Perform (any)", perf],
-		["Use Magic Device", umd]
-	].filter(x => x[1]);
-	const dex = [
-		["Acrobatics", acro],
-		["Disable Device", dd],
-		["Escape Artist", ea],
-		["Fly", fly],
-		["Ride", ride],
-		["Sleight of Hand", soh],
-		["Stealth", stl]
-	].filter(x => x[1]);
-	const int = [
-		["Appraise", app],
-		["Craft (any)", craft],
-		["Knowledge (arcana)", ka],
-		["Knowledge (dungeoneering)", kd],
-		["Knowledge (engineering)", ke],
-		["Knowledge (geography)", kg],
-		["Knowledge (history)", kh],
-		["Knowledge (local)", kl],
-		["Knowledge (nature)", kna],
-		["Knowledge (nobility)", kno],
-		["Knowledge (planes)", kp],
-		["Knowledge (religion)", kr],
-		["Linguistics", ling],
-		["Spellcraft", spc]
-	].filter(x => x[1]);
-	const str = [
-		["Climb", climb],
-		["Swim", swim]
-	].filter(x => x[1]);
-	const wis = [
-		["Heal", heal],
-		["Perception", per],
-		["Profession (any)", prof],
-		["Sense Motive", sm],
-		["Survival", sur]
-	].filter(x => x[1]);
-	const all = [["(STR)", str], ["(DEX)", dex], ["(INT)", int], ["(WIS)", wis], ["(CHA)", cha]].filter(x => x[1].length > 0);
-
-	output.push(`<tr><th scope="row" rowSpan={${all.length + (skillNote ? 1 : 0)}} className="sw">Class Skills</th>`);
-	let found = false;
-	while(all.length > 0) {
-		const [stat, skills] = all.shift();
-		output.push(`${found ? "<tr>" : ""}<td>${
-			skills
-				.map(x => x[0])
-				.map(x => `<Link to="/skill/${convertTextToLink(x)}">${x}</Link>`)
-				.join(", ")
-		}</td><td className="c${(skillNote || all.length > 0) ? "" : " se"}">${stat}</td></tr>`);
-		found = true;
-	}
+	output.push(`skp={${skp}}`);
 	if(skillNote) {
-		output.push(`<tr><td colSpan={2} className="se">${marked2.parseInline(convertEncodedInfo(skillNote))}</td></tr>`);
+		output.push(`skillNote={<>${parse(skillNote)}</>}`);
 	}
-	//
-	// END CODE BLOCK
-	//
 	output.push(
-		`</tbody></table>`
+		`/>`
 	);
-	return output.join("") + "\n";
+	let potential = output.join(" ");
+	let final = "";
+	let m;
+	while(m = potential.match(/(^.*?)=\{(?:<>|")([^<>"]+)(?:<[/]>|")\}(.*$)/)) {
+		const [,pre,text,post] = m;
+		final = final + `${pre}="${text}"`;
+		potential = post;
+	}
+	return final + potential + "\n";
 }
 
 export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncodedInfo, logError}) => {
@@ -230,4 +162,15 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 		}</td></tr>`)
 	}
 	return output.join("") + `</tbody></table>\n`;
+
+
+	let potential = output.join("");
+	let final = "";
+	let m;
+	while(m = potential.match(/(^.*?)=\{(?:<>|")([^<>"]+)(?:<[/]>|")\}(.*$)/)) {
+		const [,pre,text,post] = m;
+		final = final + `${pre}="${text}"`;
+		potential = post;
+	}
+	return final + potential + "\n";
 };
