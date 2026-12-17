@@ -1327,7 +1327,7 @@ const _standard_bearer = {title: "Standard Bearer", jsx: <><h2 id="arc-cavalier-
 </Ability>
 <Ability id="fleet-standard-ex" extraClasses="subAbility" icon={["boost","def"]}>
 <Pair single id="fleet-standard-ex">Fleet Standard (Ex)</Pair>
-<Pair title="Passive Ability">An ally who benefits from this standard increases their land speed by 5 feet<sup><InnerLink showBacklink="backlink-arc-cavalier-standard_bearer-fake-fn-1.1" id="arc-cavalier-standard_bearer-fake-fn-1.1" data-hash-target to="arc-cavalier-standard_bearer-fake-fn-1-target">1</InnerLink></sup> and gains a +1 dodge bonus to AC during any round in which they moved at least 10 feet. This increase to land speed is an enhancement bonus.</Pair>
+<Pair title="Passive Ability">An ally who benefits from this standard increases their land speed by 5 feet<sup><InnerLink showBacklink="backlink-arc-cavalier-standard_bearer-fake-fn-1" id="arc-cavalier-standard_bearer-fake-fn-1" data-hash-target to="arc-cavalier-standard_bearer-fake-fn-1-target">1</InnerLink></sup> and gains a +1 dodge bonus to AC during any round in which they moved at least 10 feet. This increase to land speed is an enhancement bonus.</Pair>
 <Pair title="At 5th Level">The bonus to speed becomes +10 feet.</Pair>
 <Pair title="At 10th Level">The bonus to speed increases to +15 feet.</Pair>
 <Pair title="At 15th Level">The bonus to speed becomes +20 feet.</Pair>
