@@ -6,7 +6,7 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 		al, hd, wealth, parent, skp, skillNote,
 		bab, feats, featText, skills, deity, deityText,
 		armorprof, weaponprof, weaponprofText,
-		languages, spells, race, special
+		languages, spells, race, special, prereqs
 	} = attrs;
 	const parse = (text) => marked2.parseInline(convertEncodedInfo(text));
 	//
@@ -18,6 +18,7 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 	//
 	// PRESTIGE CLASS REQUIREMENTS
 	//
+	prereqs && output.push(`prereqs`);
 	bab && output.push(`bab={${bab}}`);
 	feats && output.push(`feats="${feats}"`);
 	featText && output.push(`featText={<>${parse(featText)}</>}`);
@@ -35,7 +36,7 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 	// ALIGNMENT and CLASS SKILLS
 	//
 	[
-		"noAlignmentTable", "any", "lg", "ln", "le", "ng", "n", "ne", "cg", "cn", "ce",
+		"noAlign", "noAlignmentTable", "any", "lg", "ln", "le", "ng", "n", "ne", "cg", "cn", "ce",
 		"acro", "app", "bluff", "climb", "craft", "diplo", "dis", "dd", "ea", "fly",
 		"ha", "heal", "intm", "ka", "kd", "ke", "kg", "kh", "kl", "kna", "kno", "kp",
 		"kr", "ling", "per", "perf", "prof", "ride", "sm", "soh", "spc", "stl", "sur",

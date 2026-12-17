@@ -581,7 +581,7 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 				});
 			} else if (n === "class") {
 				churn(n, attrs, [
-					"clear", "al", "any", "noAlignmentTable",
+					"clear", "al", "any", "noAlignmentTable", "noAlign",
 					"lg", "ln", "le", "ng", "n", "ne", "cg", "cn", "ce",
 					"hd", "parent", "wealth", "skp",
 					"acro", "app", "bluff", "climb", "craft", "diplo",
@@ -592,7 +592,8 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 					"perfOratory", "profSailor", "perfDance", "perfAll",
 					"bab", "feats", "featText", "skills", "languages",
 					"spells", "deity", "deityText", "armorprof",
-					"weaponprof", "weaponprofText", "race", "special"
+					"weaponprof", "weaponprofText", "race", "special",
+					"prereqs"
 				], [], logError);
 				const marked2 = makeNewMarkedInstance();
 				flags.classBlock = true;
