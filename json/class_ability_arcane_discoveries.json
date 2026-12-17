@@ -183,7 +183,6 @@
 	},
 	"true_name": {
 		"name": "True Name",
-		"nameSuffix": "(Sp)",
 		"compilationSources": [ [ "Ultimate Magic", 87 ] ],
 		"description": [
 			":::ab{prereq=\"11th-level wizard\" title=\"&L&True Name (Sp)&FN&\" action=Ability icon=magic special=\"You may select this discovery multiple times. Each time you select this discovery, it applies to a different, specific outsider. If you select this discovery at 15th level or higher, the creature may have up to 18 Hit Dice and the call acts as ‹spell/greater planar binding› instead of *planar binding.*\"}",

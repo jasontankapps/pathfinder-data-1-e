@@ -119,7 +119,7 @@
 					"$comment": "Basic Compileable Item",
 					"properties": {
 						"name": { "type": "string" },
-						"nameSuffix": { "type": "string" },
+						"subtitle": { "type": "string" },
 						"tags": { "type": "string" },
 						"category": { "type": "string" },
 						"compilationSources": {
