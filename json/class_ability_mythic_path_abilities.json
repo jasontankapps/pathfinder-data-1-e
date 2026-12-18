@@ -75,9 +75,9 @@
 		"name": "Eldritch Breach",
 		"subtitle": "Mythic; 1st-Tier Archmage",
 		"category": "Tier 1 Archmage",
-		"compilationSources": [ [ "Mythic Adventures", 34 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
 		"description": [
-			"::ab[Eldritch Breach (Su)]{icon=roll flavor=\"You are adept at breaching magical defenses and resistance to your magic.\" ability=\"When attempting a caster level check to dispel an effect, overcome spell resistance, or otherwise determine whether or not your magic affects a target (such as with knock or neutralize poison), roll twice and take the higher result.\"}"
+			"::ab[Eldritch Breach (Su)]{icon=roll flavor=\"You are adept at breaching magical defenses and overcoming resistance to your magic.\" ability=\"When attempting a caster level check to dispel an effect, overcome spell resistance, or otherwise determine whether your magic affects a target (such as with ‹spell/knock› or ‹spell/neutralize poison›), roll twice and take the higher result.\"}"
 		]
 	},
 	"elemental_bond": {
@@ -111,7 +111,7 @@
 		"name": "Enhance Magic Items",
 		"subtitle": "Mythic; 1st-Tier Archmage",
 		"category": "Tier 1 Archmage",
-		"compilationSources": [ [ "Mythic Adventures", 45 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
 		"description": [
 			"::ab[Enhance Magic Items (Ex)]{icon=boost-power flavor=\"Your mythic presence enhances the power of certain magic items.\" passive=\"Add ‹misc/half› your tier to the caster level of potions, scrolls, staves, and wands you use.\" ability=\"When using a staff or wand, you may activate the item by expending one use of mythic power instead of one of the item's charges.\" order=pa}"
 		]
@@ -138,9 +138,9 @@
 		"name": "Flexible Counterspell",
 		"subtitle": "Mythic; 1st-Tier Archmage",
 		"category": "Tier 1 Archmage",
-		"compilationSources": [ [ "Mythic Adventures", 34 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
 		"description": [
-			"::ab[Flexible Counterspell (Su)]{icon=def flavor=\"Your mythic power enhances your ability to counter spells.\" immediate=\"You can expend one use of mythic power to attempt to counter a spell. Upon using this ability, you must identify the spell with a ‹skill/Spellcraft› check (DC 15 + the spell's level). If you correctly identify the spell, you can expend a spell or spell slot of a level equal to or higher than the spell being cast to counter the spell.\"}"
+			"::ab[Flexible Counterspell (Su)]{icon=def flavor=\"Your mythic power enhances your ability to counter others' spells.\" immediate=\"You can expend one use of mythic power to attempt to counter a spell. This ability otherwise works like readying an action to ‹rule/counter« a »spell<s›, except instead of using the exact spell or ‹spell/dispel magic›, you can instead expend a spell or spell slot of a level equal to or higher than the target spell.\"}"
 		]
 	},
 	"flexible_school": {
@@ -535,7 +535,7 @@
 		"name": "Armor Master",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Adventures", 27 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 20 ] ],
 		"description": [
 			"::ab[Armor Master (Ex)]{icon=boost passive=\"You don't take an armor check penalty or incur an arcane spell failure chance when wearing light armor or using a shield (including a tower shield). In addition, the maximum Dexterity bonus of light armor doesn't apply to you.\" special=\"You can select this ability up to three times. The second time, it also applies to medium armor. The third time, it also applies to heavy armor.\"}"
 		]
@@ -562,9 +562,9 @@
 		"name": "Burst Through",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Adventures", 27 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 21 ] ],
 		"description": [
-			"::ab[Burst Through (Ex)]{icon=melee-def ability=\"Whenever you ‹rule/charge›, you can move through squares containing allies and opponents almost as if they were not obstructing your charge. You can move through squares containing allies freely, but you must succeed at an ‹rule/overrun› combat maneuver check for each opponent that obstructs your path to the target of your charge. If the result of the check exceeds the opponent's CMD, you may move through the opponent's square and continue toward the target without provoking an attack of opportunity from that opponent. If you fail any of these combat maneuver checks, your movement ends in the square before that opponent, but you may resolve the charge attack against the foe that stopped you.\"}"
+			"::ab[Burst Through (Ex)]{icon=melee-def ability=\"When you ‹rule/charge›, you can move through allies and opponents almost as if they were not there to obstruct your path. You can move through squares containing allies freely, but you must succeed at an ‹rule/overrun› combat maneuver check for each opponent that obstructs your path to the target of your charge. If the result of the check exceeds the opponent's CMD, you may move through the opponent's square and continue toward the target without provoking an attack of opportunity from that opponent. If you fail any of these combat maneuver checks, your movement ends in the square before that opponent, but you may resolve the charge attack against the foe that stopped you.\"}"
 		]
 	},
 	"clean_blade": {
@@ -616,7 +616,7 @@
 		"name": "Ever Ready",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Adventures", 28 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
 		"description": [
 			"::ab[Ever Ready (Ex)]{icon=boost jjjjj=\"Whenever you make an attack of opportunity, you gain a bonus on the attack and damage rolls equal to your mythic tier.~~~You can make attacks of opportunity while flat-footed, even if you don't have the ‹feat/Combat Reflexes› feat.~~~You gain a number of extra attacks of opportunity per round equal to ‹misc/one-third› of your tier.\"}"
 		]
@@ -643,7 +643,7 @@
 		"name": "Imprinting Hand",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Adventures", 28 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
 		"description": [
 			"::ab[Imprinting Hand (Su)]{icon=power flavor=\"By touching a foe, you can gain knowledge about it, including its weaknesses.\" ability=\"To use this ability, you must first successfully hit a foe with an unarmed strike, natural weapon, or melee touch attack to make contact, then use this ability as a @FA. As long as the target remains within 1 mile of you, you always know the direction and approximate distance to it. If the foe has any weaknesses or vulnerabilities (including a ‹rule/mythic flaw<s›), you immediately know this information.\" special=\"You can maintain this connection with only one creature at a time; if you use this ability on another creature, your connection with the previous creature is lost.\"}"
 		]
@@ -661,9 +661,9 @@
 		"name": "Lesson Learned",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Adventures", 28 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
 		"description": [
-			"::ab[Lesson Learned (Ex)]{icon=def flavor=\"You adapt quickly to the perils presented in battle.\" passive=\"Whenever you fail a saving throw against a supernatural or spell-like ability, you gain a +5 bonus on all further saving throws against that ability, including subsequent saves against an ongoing effect, or against the same effect produced by a different source or creature. This bonus lasts for a number of minutes equal to your tier.~~~For example, if you fail a save against a demon's ‹spell/fireball› spell-like ability, you gain this bonus against a *fireball* spell-like ability from any creature; if you fail a save against a ‹monster/blue dragon«'s› electricity breath weapon, you gain this bonus against all blue dragon electricity breath weapons, but not against a ‹monster/black dragon«'s› acid breath weapon or a ‹monster/gorgon«'s› petrification breath weapon.\" special=\"If you fail another saving throw against the same ability, the duration of lesson learned resets but the bonus doesn't stack with itself.\"}"
+			"::ab[Lesson Learned (Ex)]{icon=def passive=\"Whenever you fail a saving throw against a supernatural or spell-like ability, you gain a +5 bonus on all further saving throws against that ability, including subsequent saves against an ongoing effect, or against the same effect produced by a different source or creature. This bonus lasts for a number of minutes equal to your tier.~~~For example, if you fail a save against a demon's ‹spell/fireball› spell-like ability, you gain this bonus against a *fireball* spell-like ability from any creature; if you fail a save against a ‹monster/blue dragon«'s› electricity breath weapon, you gain this bonus against all blue dragon electricity breath weapons, but not against a ‹monster/black dragon«'s› acid breath weapon or a ‹monster/gorgon«'s› petrification breath weapon.\" special=\"If you fail another saving throw against the same ability, the duration of *lesson learned* resets but the bonus doesn't stack with itself.\"}"
 		]
 	},
 	"limitless_range": {
@@ -697,7 +697,7 @@
 		"name": "Mule's Strength",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Origins", 24 ] ],
+		"compilationSources": [ [ "Mythic Origins", 22 ] ],
 		"description": [
 			"::ab[Mule's Strength (Ex)]{icon=boost passive=\"You treat your Strength score as 5 higher when determining your ‹rule/carrying capacity›. This bonus applies to encumbrance, the maximum weight you can lift over your head, dragging and pushing, and so on.\" special=\"You can take this path ability multiple times. Each time you do, you treat your Strength score as an additional 5 points higher when determining your carrying capacity.\"}"
 		]
@@ -769,9 +769,9 @@
 		"name": "Sniper's Riposte",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Origins", 31 ] ],
+		"compilationSources": [ [ "Mythic Origins", 22 ] ],
 		"description": [
-			"::ab[Sniper's Riposte (Ex)]{icon=def-boost order=pw flavor=\"You're an expert at defending yourself while aiming a ranged weapon.\" passive=\"You don't provoke attacks of opportunity from making ranged attacks.\" swift=\"You can expend one use of mythic power to negate the Stealth check penalty for sniping for 1 round.\"}"
+			"::ab[Sniper's Riposte (Ex)]{icon=def-boost order=pw flavor=\"You're an expert at defending yourself while aiming a ranged weapon.\" passive=\"You don't provoke attacks of opportunity from making ranged attacks.\" swift=\"You can expend one use of mythic power to negate the ‹skill/Stealth› check penalty for sniping for 1 round.\"}"
 		]
 	},
 	"sunder_storm": {
@@ -805,9 +805,9 @@
 		"name": "Titan's Bane",
 		"subtitle": "Mythic; 1st-Tier Champion",
 		"category": "Tier 1 Champion",
-		"compilationSources": [ [ "Mythic Adventures", 47 ] ],
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
 		"description": [
-			"::ab[Titan's Bane (Ex)]{icon=def-power ability=\"You can move through the space of any creature two or more size categories larger than you without provoking attacks of opportunity, and you can share such a creature's space. When sharing a larger opponent's space, you gain ‹rule/cover› against all melee and ranged attacks it makes, and it is considered flat-footed for the purposes of any melee or ranged attacks you make against it.\"}"
+			"::ab[Titan's Bane (Ex)]{icon=def-power ability=\"You can move through the space of any creature two or more size categories larger than you without provoking attacks of opportunity, and you can share such a creature's space. When sharing a larger opponent's space, you gain ‹rule/cover› against all melee and ranged attacks made by the creature, and it is considered flat-footed for the purposes of any melee or ranged attacks you make against it.\"}"
 		]
 	},
 	"uncanny_grapple": {
@@ -826,6 +826,215 @@
 		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
 		"description": [
 			"::ab[Wall Smasher (Ex)]{icon=melee ability=\"Whenever you succeed at a *ki throw* or a ‹rule/bull rush› or ‹rule/reposition› combat maneuver, you can smash your opponent against a wall (or suitable large obstacle) within the range you could move the target into as a result of the maneuver, dealing unarmed strike damage to your opponent and the wall. If you expend one use of mythic power when you use this ability, this damage ignores the hardness of the wall. If the damage destroys the wall, you move the opponent into the space beyond the wall and it immediately falls ‹rule/prone›.\"}"
+		]
+	},
+	"destroyer": {
+		"name": "Destroyer",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Destroyer (Ex)]{icon=boost prereq=\"3rd tier or higher\" ability=\"Whenever you attack an object, including a held or worn item, you ignore any ‹rule/hardness› the object might possess. This includes spell effects such as ‹spell/wall of force›, but not objects that are also creatures, such as ‹monster/animated object«s›.\"}"
+		]
+	},
+	"disabling_strike": {
+		"name": "Disabling Strike",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Origins", 22 ] ],
+		"description": [
+			"::ab[Disabling Strike (Ex)]{icon=lower prereq=\"3rd tier or higher\" flavor=\"With your mighty strikes, you can brutally batter the limbs of your foes.\" free=\"Whenever you score a successful critical hit against an adjacent creature, you can expend one use of mythic power to potentially disable one of that creature's limbs. Mythic creatures receive a Fortitude save to negate this effect (DC = 10 + your Strength modifier + your tier), while non-mythic creatures do not.~~~An affected creature takes 1d4 points of ‹rule/Constitution damage› and one of its limbs (your choice) is mangled. If you choose to disable an arm, the creature drops anything held in that arm, cannot hold items in that arm, and makes natural attacks with that arm at a -4 penalty. If you choose to disable a leg, the target's base movement speed is halved.~~~These penalties are removed when the Constitution damage taken from this ability is healed. Foes that are immune to critical hits are immune to this ability, as are those with unusual anatomies (subject to GM discretion).\"}"
+		]
+	},
+	"elemental_fury": {
+		"name": "Elemental Fury",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Elemental Fury (Su)]{icon=def-melee-ranged prereq=\"3rd tier or higher\" flavor=\"You can cause your body to erupt with elemental power.\" move=\"You can expend one use of mythic power and pick one of the following energy types: acid, cold, electricity, or fire. For a number of rounds equal to your tier, you are immune to this energy type and all of your melee and ranged attacks deal an extra 1d6 points of damage of this energy type. On a critical hit, this extra energy damage increases to 3d6.\"}"
+		]
+	},
+	"fleet_warrior": {
+		"name": "Fleet Warrior",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Fleet Warrior (Ex)]{icon=power-melee prereq=\"3rd tier or higher\" ability=\"When making a full attack, you can move up to your speed either before or after your attacks. This movement provokes attacks of opportunity as normal.\"}"
+		]
+	},
+	"groundshaker": {
+		"name": "Groundshaker",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Origins", 22 ] ],
+		"description": [
+			"::ab[Groundshaker (Su)]{icon=aura-lower prereq=\"3rd tier or higher\" standard=\"You can expend one use of mythic power to stomp or punch the ground with mighty force, forcing creatures within 5 feet per tier to attempt a Reflex save (DC = 10 + your tier + your Strength modifier). Non-mythic creatures that fail their saves fall ‹rule/prone› and are ‹misc/staggered› for 1 round. Non-mythic creatures that succeed at their saves and mythic creatures that fail are staggered for 1 round. Mythic creatures that succeed at their saves are unaffected. You are not affected by this ability, and you may designate a number of creatures up to your tier to also not be affected.\"}"
+		]
+	},
+	"incredible_parry_champion": {
+		"name": "Incredible Parry",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Incredible Parry (Ex)]{head icon=power prereq=\"3rd tier or higher\" ability=\"You gain the ‹pclass/duelist«'s› *parry* ability, and may expend one use of mythic power to add your tier to the parry roll. If you already have the duelist's *parry* ability, you can use *incredible parry* and *duelist's parry* in the same round, electing to not make two attacks and instead parrying up to two attacks.\"}",
+			"",
+			"::ab[Parry (Ex)]{next icon=def flavor=\"Text from the prestige class ability\" ability=\"Whenever the duelist takes a full attack action with a light or one-handed piercing weapon, she can elect not to take one of her attacks. At any time before her next turn, she can attempt to parry an attack against her or an adjacent ally as an @IA. To parry the attack, the duelist makes an attack roll, using the same bonuses as the attack she chose to forego during her previous action. If her attack roll is greater than the roll of the attacking creature, the attack automatically misses.~~~For each size category that the attacking creature is larger than the duelist, the duelist takes a -4 penalty on her attack roll. The duelist also takes a -4 penalty when attempting to parry an attack made against an adjacent ally.~~~The duelist must declare the use of this ability after the attack is announced, but before the roll is made.\"}"
+		]
+	},
+	"maneuver_expert": {
+		"name": "Maneuver Expert",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[Maneuver Expert (Ex)]{icon=def-boost order=pf prereq=\"3rd tier or higher\" passive=\"You do not provoke any attacks of opportunity when you attempt a combat maneuver check.\" free=\"You can expend one use of your mythic power whenever you attempt a combat maneuver check to gain the benefits of the Improved and Greater feats tied to that maneuver. You must decide to use this ability before making the roll.\"}"
+		]
+	},
+	"master_grappler": {
+		"name": "Master Grappler",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Origins", 23 ] ],
+		"description": [
+			"::ab[Master Grappler (Ex)]{icon=boost prereq=\"3rd tier or higher; ‹mythic/uncanny grapple› champion path ability\" flavor=\"You are a legendary wrestler, and few can withstand your mighty throws, holds, and blows.\" ability=\"While using the *uncanny grapple* path ability, if you throw a creature into a solid object, that object takes the same amount of damage as the creature; if this is enough to break the object, the creature continues to move through it.~~~If you throw the creature into another creature, resolve the attack as a ‹rule/bull rush› by you, except the thrown creature moves with the bull rush and does not incur any attacks of opportunity for moving through threatened squares.~~~If you crush the creature, you can choose to deal either 1d6 points of lethal damage per tier or 1d8 points of nonlethal damage per tier, and you can limit the damage you deal to the amount required to render the target unconscious.~~~If you swing the creature as a weapon, add your tier to the amount of damage you deal to both creatures; if you score a critical hit, the target of the swing attack also takes damage from a melee natural attack from the creature you are swinging (if it has one; choose randomly if it has more than one).\"}"
+		]
+	},
+	"maximized_critical": {
+		"name": "Maximized Critical",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[Maximized Critical (Ex)]{icon=boost prereq=\"3rd tier or higher\" ability=\"Whenever you score a critical hit, the weapon's damage result is always the maximum possible amount you could roll. This doesn't affect other dice added to the damage, such as from sneak attack or the ‹magic-enh/flaming› weapon special ability. For example, if you score a critical hit with a longsword (1d8/&times&2), treat the sword's damage dice as if you had rolled 8 both times, then add any other damage bonuses that you would normally apply to a critical hit.\"}"
+		]
+	},
+	"mighty_hurler_champion": {
+		"name": "Mighty Hurler",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Origins", 23 ] ],
+		"description": [
+			"::ab[Mighty Hurler (Ex)]{icon=power prereq=\"3rd tier or higher\" ability=\"You gain the ‹umr/rock throwing› and ‹umr/rock catching› universal monster abilities. The range increment of your rock throwing ability is 10 feet per tier. You can use these abilities with any solid, mostly inflexible object, not just rocks. The maximum size of an object you can throw is two size categories smaller than you.\" special=\"You can take this ability three times. Each additional time you select it, the range increment increases by an additional 10 feet per tier and the maximum size of an object you can throw increases by one size category.\"}"
+		]
+	},
+	"penetrating_damage": {
+		"name": "Penetrating Damage",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[Penetrating Damage (Su)]{icon=lower prereq=\"3rd tier or higher\" ability=\"Whenever you deal damage to a creature with damage reduction, you can overcome one of the following types of damage reduction: chaotic, cold iron, evil, good, lawful, magic, or silver. You can change this type with each attack.\" special=\"This ability only aids in overcoming one type of damage reduction; if the creature's damage reduction requires a combination of different types of damage, you must be able to overcome the other types using other means.\"}"
+		]
+	},
+	"precision": {
+		"name": "Precision",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[Precision (Ex)]{icon=boost prereq=\"3rd tier or higher\" flavor=\"Your deadly attacks are far more likely to hit their target than those of others.\" ability=\"Whenever you make a full attack, your attack bonus on the additional attacks you gain by having a high base attack bonus is 5 higher. This ability can't give any of these attacks a higher attack bonus than your base attack bonus.~~~For example, a 12th-level fighter normally has a base attack bonus of +12/+7/+2; with this ability, his base attack bonus is +12/+12/+7.~~~This ability doesn't reduce the penalties from two-weapon fighting or other situational penalties on attack rolls (such as ‹feat/Combat Expertise›, ‹feat/Power Attack›, fighting defensively, or harmful conditions).\" special=\"You can select this ability more than once. Each time you select it, the attack bonus on additional attacks increases by another 5.\"}"
+		]
+	},
+	"titans_rage": {
+		"name": "Titan's Rage",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[Titan's Rage (Su)]{icon=magic prereq=\"3rd tier or higher\" ability=\"You can cause yourself to grow in size, becoming a terrifying sight to behold.\" ability=\"As a @SA (or a @FA if you have the *rage* class feature), you can expend one use of mythic power to increase your size to one size category larger. This grants you a +4 size bonus to Strength and Constitution, imposes a -2 penalty to Dexterity, grants you a +2 natural armor bonus, increases your natural reach by 5 feet, and increases your weapon damage based on the new size of your weapons.\" special=\"This size increase lasts a number of rounds equal to your tier, and doesn't stack with any other spell or ability that alters your size.\"}"
+		]
+	},
+	"to_the_death_champion": {
+		"name": "To the Death",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[To the Death (Ex)]{icon=def prereq=\"3rd tier or higher\" flavor=\"You can shrug off wounds that others would find devastating.\" passive=\"When below 0 hit points, you don't fall unconscious, but are instead ‹misc/staggered›. You lose 1 hit point at the end of each turn when you take a standard action while staggered in this way.\"}"
+		]
+	},
+	"unorthodox_infusion": {
+		"name": "Unorthodox Infusion",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Heroes of Golarion", 30 ] ],
+		"description": [
+			"::ab[Unorthodox Infusion (Su)]{icon=power prereq=\"3rd tier or higher\" flavor=\"You learn to master an infusion beyond those that normally apply to the elements in which you specialize.\" ability=\"You learn a new infusion of your choice, regardless of that infusion's associated blasts. You can apply the chosen infusion to any blasts you are capable of using, even if they are not one of that infusion's associated blasts.\"}"
+		]
+	},
+	"unstoppable_shot": {
+		"name": "Unstoppable Shot",
+		"subtitle": "Mythic; 3rd-Tier Champion",
+		"category": "Tier 3 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 24 ] ],
+		"description": [
+			"::ab[Unstoppable Shot (Ex)]{icon=line prereq=\"3rd tier or higher\" flavor=\"You can use a ranged or thrown weapon to make a single powerful shot that shoots through all creatures in a line.\" standard=\"Make a single ranged attack roll and resolve the attack against all targets in a straight line up to the maximum range of your weapon, stopping at any barrier the attack couldn't penetrate. Roll damage once and apply that damage to each creature hit by the attack.\" special=\"Before making the attack roll, you can expend one use of mythic power to bend the path of the attack up to two times as it strikes targets or objects. Each deflection can alter the line of the attack up to 90 degrees, allowing you to shoot around corners or cover.\"}"
+		]
+	},
+	"critical_master": {
+		"name": "Critical Master",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 25 ] ],
+		"description": [
+			"::ab[Critical Master (Ex)]{icon=boost prereq=\"6th tier or higher\" ability=\"Whenever you roll a critical threat against a non-mythic creature, you automatically confirm the critical hit and deal the maximum amount of damage to that creature.\" special=\"This ability can be selected twice. The second time it is selected, it also applies to mythic creatures.\"}"
+		]
+	},
+	"fistful_of_daggers": {
+		"name": "Fistful of Daggers",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 25 ] ],
+		"description": [
+			"::ab[Fistful of Daggers (Ex)]{icon=cone prereq=\"6th tier or higher\" ability=\"When you could make a full attack with thrown weapons, you can instead make a single attack roll at your highest attack bonus and apply the result to any number of creatures in a 30-foot cone. Roll damage once and deal it to all creatures hit by the attack. This attack can't deal ‹misc/precision damage›.~~~You must throw one weapon at each target. Use the bonuses to attack and damage from the least powerful weapon thrown (for example, if you have one +2 dagger and 20 masterwork daggers, the attacks are treated as masterwork daggers).~~~Apply any effects of ‹rule/concealment› for individual targets as normal. If the attack roll is a critical threat, choose one target you hit and attempt to confirm the critical against that target.\"}"
+		]
+	},
+	"kinetic_font": {
+		"name": "Kinetic Font",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Heroes of Golarion", 30 ] ],
+		"description": [
+			"::ab[Kinetic Font (Su)]{icon=boost prereq=\"6th tier or higher\" swift=\"You can expend one use of mythic power to open up a wellspring of kinetic energy within yourself. Each round, beginning on the round in which you use this ability, you can reduce the total amount of burn you would take for a single blast or utility wild talent by 1, to a minimum of 0. This effect lasts a number of rounds equal to half your mythic tier.\"}"
+		]
+	},
+	"perfect_strike": {
+		"name": "Perfect Strike",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 25 ] ],
+		"description": [
+			"::ab[Perfect Strike (Ex)]{icon=boost prereq=\"6th tier or higher\" standard=\"You can expend one use of mythic power to deliver a *perfect strike.* A *perfect strike* attack is made using your full base attack bonus. If the attack hits, it deals double the normal amount of damage, and this damage bypasses all damage reduction and hardness. If the *perfect strike* is a critical hit, increase the critical multiplier for the attack by 1 (so a &times&2 weapon deals &times&3 damage). Damage that isn't multiplied on a critical hit isn't multiplied on a *perfect strike.*\" special=\"*Perfect strike* can be used in conjunction with any *champion's strike* if you expend uses of mythic power for each ability separately.\"}"
+		]
+	},
+	"seven_league_leap": {
+		"name": "Seven-League Leap",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Mythic Origins", 23 ] ],
+		"description": [
+			"::ab[Seven-League Leap (Ex)]{icon=boost-power prereq=\"6th tier or higher\" flavor=\"Your leap is so mighty that you defy gravity.\" passive=\"Add your tier to ‹skill/Acrobatics› checks made to jump. The distance you can jump in a round is not limited by your movement speed.\" ability=\"If you are carrying no more than a light load, you can expend one use of mythic power to make a powerful jump that lets you sail through the air. In order to use this ability, you must be able to run in a straight line for 1 minute. Any obstacles or impediments that prevent you from completing this sprint uninterrupted prevent you from being able to use this ability, though the expenditure of mythic power is not wasted.~~~At the end of your 1-minute sprint, you attempt an Acrobatics check and leap a distance up to half the check's result in miles, rounded down to the nearest mile (for example, an Acrobatics check result of 29 would allow you to jump 14 miles). This trip takes 1 round per mile, and you reach a maximum height at the apex of your arc equal to half the distance traveled. You do not take falling damage from using this ability.~~~You must have a clear arc of travel to complete this jump; if you strike an obstacle mid-jump, you and the obstacle each take a number of points of damage equal to 1d8 &times& the number of miles you have left to travel. If this damage destroys the obstacle, you continue your jump; otherwise, your jump comes to an end and you fall, taking falling damage as appropriate.~~~You cannot aim this leap accurately, and always land 50 to 5,000 feet (5d%) from your intended destination.\"}"
+		]
+	},
+	"shatter_spells": {
+		"name": "Shatter Spells",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 25 ] ],
+		"description": [
+			"::ab[Shatter Spells (Su)]{icon=melee-touch prereq=\"6th tier or higher\" jjjjj=\"You can destroy a magical effect (whether it's on a creature or an independent effect such as a ‹spell/wall of fire›) by attacking it with an unarmed strike or natural weapon. You must succeed at a melee touch attack against the creature or effect and expend one use of mythic power. If this attack hits, the creature or effect is subject to targeted ‹spell/greater dispel magic›, using double your tier as your caster level.~~~If you dispel an effect, you suffer no harmful effects from touching it. If the effect is on a creature, the creature takes 1 point of damage per spell level of each effect dispelled.\"}"
+		]
+	},
+	"sweeping_strike": {
+		"name": "Sweeping Strike",
+		"subtitle": "Mythic; 6th-Tier Champion",
+		"category": "Tier 6 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 25 ] ],
+		"description": [
+			"::ab[Sweeping Strike (Su)]{icon=melee-aura prereq=\"6th tier or higher\" flavor=\"Even when you're swarmed, your foes are not safe from danger.\" ability=\"Whenever you could make a full attack, you may instead make a single attack at your highest attack bonus and apply the results to all opponents within your reach. Roll damage once and apply it to all opponents hit by the attack. This attack can't deal precision damage. If the attack roll is a critical threat, choose one target you hit and attempt to confirm the critical against that target.\"}"
 		]
 	}
 }
