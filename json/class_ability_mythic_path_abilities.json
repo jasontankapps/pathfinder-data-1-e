@@ -1,0 +1,831 @@
+{
+	"abundant_casting": {
+		"name": "Abundant Casting",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Abundant Casting (Ex)]{icon=boost ability=\"Whenever you cast a spell that specifically targets a limited number of targets (such as &quot&one creature/level&quot& or &quot&one or more creatures&quot&), add your tier to the number of targets the spell can affect. For example, a 5th-level wizard/1st-tier archmage can target up to six creatures when casting ‹spell/haste› (five from caster level 5th and one from 1st tier).\" ability2=\"Alternatively, you can expend one use of mythic power when casting a spell that affects only one target (such as &quot&one creature&quot&) to have the spell affect an additional target. If the spell requires you to succeed at a melee touch attack, you must ‹rule/hold the charge› in order to make a second touch attack.\" order=a2}"
+		]
+	},
+	"arcane_endurance": {
+		"name": "Arcane Endurance",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Arcane Endurance (Ex)]{icon=boost passive=\"Treat your caster level as 4 higher when determining the duration of spells you cast. This doesn't alter any other variable effects of the spell.\"}"
+		]
+	},
+	"bloodline_intensity": {
+		"name": "Bloodline Intensity",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Bloodline Intensity (Su)]{icon=power-magic flavor=\"Your mythic power intensifies your sorcerer bloodline.\" ability=\"Select an additional bloodline feat from your bloodline's list of feats. You must meet the prerequisites for that feat.\" ability2=\"You can also cast each of your bloodline spells once per day without them counting toward the number of spells you can cast per day.\" order=a2 prereq=\"Bloodline class feature\"}"
+		]
+	},
+	"competent_caster": {
+		"name": "Competent Caster",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Competent Caster (Ex)]{icon=def ability=\"You automatically succeed at ‹rule/concentration› checks to cast arcane spells.\" special=\"This ability doesn't apply to spells of the highest spell level you can cast.\"}"
+		]
+	},
+	"coupled_arcana": {
+		"name": "Coupled Arcana",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Coupled Arcana (Ex)]{icon=power free=\"Whenever you spend a standard action, move action, or swift action to activate an arcane school power, bardic performance, bloodline power, hex, or magus arcana, you can also activate an ability that uses mythic power.\" special=\"The mythic ability you activate must require the same action type as the other ability you activated or faster (a swift action is faster than a move action, and a move action is faster than a standard action).\"}"
+		]
+	},
+	"coupled_phenomena": {
+		"name": "Coupled Phenomena",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Heroes of Golarion", 29 ] ],
+		"description": [
+			"::ab[Coupled Phenomena (Su)]{icon=power free=\"Whenever you spend a standard action, move action, or swift action to implant a mesmerist trick (including masterful tricks), or use a discipline power, focus power, spirit power, touch treatment, or utility wild talent, you can also activate an ability that uses mythic power.\" special=\"The mythic ability you activate must require the same action type as the other ability you activated or a faster one (a swift action is faster than a move action, and a move action is faster than a standard action).\"}"
+		]
+	},
+	"crafting_mastery": {
+		"name": "Crafting Mastery",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Crafting Mastery (Ex)]{icon=power-roll-boost ability=\"You can craft any magic item as if you had the necessary item creation feats. If you actually have the item creation feat needed for a magic item you're crafting, whenever you attempt a skill check to create that item, roll twice and use the higher result, and you make twice as much progress on the item for any time spent.\" special=\"This ability does not reduce the item's cost or any other requirements.\"}"
+		]
+	},
+	"deep_understanding": {
+		"name": "Deep Understanding",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Deep Understanding (Ex)]{icon=power passive=\"You automatically identify any arcane spell cast within 60 feet of you if it's on your class's spell list and you're of a high enough level to cast it.\" order=pa ability=\"Whenever you attempt to identify a non-artifact magic item using ‹spell/detect magic›, you automatically learn its properties and command words in the first round of the spell (no ‹skill/Spellcraft› roll needed), but you can't automatically determine whether it's cursed.\"}"
+		]
+	},
+	"eldritch_breach_archmage": {
+		"name": "Eldritch Breach",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 34 ] ],
+		"description": [
+			"::ab[Eldritch Breach (Su)]{icon=roll flavor=\"You are adept at breaching magical defenses and resistance to your magic.\" ability=\"When attempting a caster level check to dispel an effect, overcome spell resistance, or otherwise determine whether or not your magic affects a target (such as with knock or neutralize poison), roll twice and take the higher result.\"}"
+		]
+	},
+	"elemental_bond": {
+		"name": "Elemental Bond",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Elemental Bond (Su)]{icon=boost-def flavor=\"You are connected to one of the elemental planes.\" choice=\"Select one elemental plane: air, earth, fire, or water.\" ability=\"Whenever you cast a spell with a descriptor matching your chosen plane, add your tier to your caster level for that spell.\" passive=\"You gain ‹umr/resistance› 10 against an energy type associated with your chosen plane - electricity for air, acid for earth, fire for fire, and cold for water.\" xAt_6th_tier=\"This resistance increases to 20.\" yAt_9th_tier=\"This resistance increases to 30.\" order=capxy}"
+		]
+	},
+	"enduring_armor": {
+		"name": "Enduring Armor",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 15 ] ],
+		"description": [
+			"::ab[Enduring Armor (Su)]{icon=def passive=\"You are protected by armor made of force. This armor grants you an armor bonus to AC equal to 3 + your tier.\" special=\"This ability is an abjuration effect with a spell level equal to your tier. If this armor is dispelled or otherwise ended, you can reactivate it as a @WA.\"}"
+		]
+	},
+	"energy_conversion": {
+		"name": "Energy Conversion",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
+		"description": [
+			"::ab[Energy Conversion (Su)]{icon=magic ability=\"Whenever you cast a spell with the acid, cold, electricity, or fire descriptor, you can expend one use of mythic power to switch the energy type to a different one of those energy types. If the spell normally has its original energy type as a descriptor, it loses that descriptor and gains the new type as a descriptor. All other effects of the spell remain unchanged.\"}"
+		]
+	},
+	"enhance_magic_items_archmage": {
+		"name": "Enhance Magic Items",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 45 ] ],
+		"description": [
+			"::ab[Enhance Magic Items (Ex)]{icon=boost-power flavor=\"Your mythic presence enhances the power of certain magic items.\" passive=\"Add ‹misc/half› your tier to the caster level of potions, scrolls, staves, and wands you use.\" ability=\"When using a staff or wand, you may activate the item by expending one use of mythic power instead of one of the item's charges.\" order=pa}"
+		]
+	},
+	"expanded_implement_knowledge": {
+		"name": "Expanded Implement Knowledge",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Heroes of Golarion", 29 ] ],
+		"description": [
+			"::ab[Expanded Implement Knowledge (Su)]{icon=learn-boost prereq=\"Access to implement schools\" choice=\"Choose a single implement school you have access to.\" ability=\"For each spell level that you can cast, you add one additional spell from your chosen school of magic to your list of spells known.\" ability2=\"Additionally, by expending one use of mythic power as a swift action, you can add 2 points of mental focus to a single implement associated with the chosen implement school. These points of mental focus are created from the expended mythic energy and do not come from your daily allotment of mental focus. You must be touching the implement in which the mental focus will be invested when you use this ability.\" order=a2}"
+		]
+	},
+	"flash_of_omniscience": {
+		"name": "Flash of Omniscience",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
+		"description": [
+			"::ab[Flash of Omniscience (Ex)]{icon=boost-magic flavor=\"Your ability to recall information is astounding.\" passive=\"When you take 10 on any Intelligence-based skill check, add your tier to the result.\" free=\"You can expend one use of mythic power to ask one question as if using ‹spell/divination›. The base chance for a correct answer is 70% + your highest arcane caster level + your tier (maximum 100%). The answer doesn't come from a divine agent, but from your own native understanding; therefore, the answer is never cryptic. If you don't get a correct answer, it's like failing a Knowledge check, and you can't use this ability on this question again.\" order=pf}"
+		]
+	},
+	"flexible_counterspell_archmage": {
+		"name": "Flexible Counterspell",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 34 ] ],
+		"description": [
+			"::ab[Flexible Counterspell (Su)]{icon=def flavor=\"Your mythic power enhances your ability to counter spells.\" immediate=\"You can expend one use of mythic power to attempt to counter a spell. Upon using this ability, you must identify the spell with a ‹skill/Spellcraft› check (DC 15 + the spell's level). If you correctly identify the spell, you can expend a spell or spell slot of a level equal to or higher than the spell being cast to counter the spell.\"}"
+		]
+	},
+	"flexible_school": {
+		"name": "Flexible School",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
+		"description": [
+			"::ab[Flexible School (Ex)]{icon=power prereq=\"Arcane School class feature\" ability=\"Select one wizard arcane school that is not your arcane school. You gain powers from that arcane school, treating your tier as your wizard level for the purposes of these powers. Once you have chosen the arcane school, it cannot be changed. You cannot select an arcane school that is one of your opposition schools.\" special=\"You can choose this ability up to three times, each time selecting another arcane school other than your own.\"}"
+		]
+	},
+	"greater_familiar_link": {
+		"name": "Greater Familiar Link",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
+		"description": [
+			"::ab[Greater Familiar Link (Su)]{icon=def prereq=\"Have a ‹ability/familiar›\" flavor=\"You have bound yourself so deeply to your familiar that your life forces are intertwined.\" passive=\"Anytime you or your familiar takes damage, you may split the damage evenly between you and your ‹sidekick/familiar› as if using ‹spell/shield other›. Using this ability doesn't require an action, but it works only if you're conscious and both you and your familiar are alive.\"}"
+		]
+	},
+	"harmonious_mage": {
+		"name": "Harmonious Mage",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
+		"description": [
+			"::ab[Harmonious Mage (Ex)]{icon=boost prereq=\"Arcane School class ability, not a universalist\" flavor=\"Your wizardly studies have moved beyond the concept of opposition schools.\" ability=\"Select two opposition schools. These are no longer opposition schools for you, preparing spells from one of these schools now only requires one spell slot of the appropriate level instead of two, and you no longer take the -4 Spellcraft penalty for crafting items from an opposition school.\"}"
+		]
+	},
+	"mythic_bloodline": {
+		"name": "Mythic Bloodline",
+
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 16 ] ],
+		"description": [
+			"::ab[Mythic Bloodline (Su)]{icon=boost prereq=\"Bloodline class feature\" passive=\"When determining the effects of your bloodline powers, you're considered 4 levels higher. This increases the effects of powers you have access to, but doesn't grant you powers at a lower level than normal.~~~If you have a sorcerer bloodline power that can be used multiple times per day, such as *metamagic adept,* you gain a number of extra uses of that power equal to half your tier (minimum 1).\"}"
+		]
+	},
+	"mythic_hexes": {
+		"name": "Mythic Hexes",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Mythic Hexes (Su)]{icon=lower prereq=\"Hex class feature\" flavor=\"Your hexes are more effective against non-mythic targets.\" passive=\"When you use a hex that requires a saving throw against a non-mythic target, that target is automatically affected for 1 round (which doesn't count toward the hex's duration) and can't attempt a saving throw to resist the hex. On your turn the next round, the creature attempts its saving throw as normal. If it succeeds at this saving throw, it breaks free of the hex; otherwise, it's affected as normal.\" special=\"You can select this ability twice. If you select it a second time, it also affects your *major hexes.*\"}"
+		]
+	},
+	"mythic_school": {
+		"name": "Mythic School",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Mythic School (Su)]{icon=boost prereq=\"*Arcane school* class feature\" passive=\"When determining the effects of your arcane school powers, you're considered 4 levels higher. This increases the effects of powers you have access to, but doesn't grant you powers at a lower level than normal.~~~If you have an arcane school power that can be used multiple times per day, such as *blinding ray,* you gain a number of extra uses of that power equal ‹misc/half› your tier (minimum 1).\"}"
+		]
+	},
+	"necromantic_mastery": {
+		"name": "Necromantic Mastery",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Realms", 7 ] ],
+		"description": [
+			"::ab[Necromantic Mastery (Su)]{icon=boost prereq=\"Gained mythic power via Cenotaph\" free=\"When casting a necromancy spell, you can expend one use of mythic power to increase its caster level by your tier (minimum 2).\"}"
+		]
+	},
+	"perfect_preparation": {
+		"name": "Perfect Preparation",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Perfect Preparation (Ex)]{icon=power flavor=\"You have discovered the secret to preparing spells without having to refer to outside sources.\" passive=\"You no longer need to prepare spells from a spellbook (if you're a magus or wizard) or a familiar (if you're a witch). You still must spend the normal amount of time preparing spells. You may keep or discard your spellbook or familiar.\"}"
+		]
+	},
+	"rapid_preparation": {
+		"name": "Rapid Preparation",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Rapid Preparation (Su)]{icon=boost order=aw ability=\"You can prepare a spell in an open spell slot in only 1 minute instead of the normal 15 minutes. You can prepare spells in all of your available spell slots in only 15 minutes instead of the normal 1 hour.\" swift=\"You can expend one use of mythic power to instantly prepare one spell in an open spell slot.\"}"
+		]
+	},
+	"reactive_ward": {
+		"name": "Reactive Ward",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Realms", 11 ] ],
+		"description": [
+			"::ab[Reactive Ward (Su)]{icon=def prereq=\"Gained mythic power via Mana Well\" immediate=\"You can expend one use of mythic power to ward against a spell that would require you to make a saving throw. You attempt a ‹skill/Spellcraft› check instead of your saving throw, with a natural 1 automatically failing and a natural 20 automatically succeeding as normal for saving throws. If you succeed at this check against a spell that has a reduced effect with a successful saving throw, it has no effect on you instead. You must choose to use this ability before rolling the saving throw, and you must be capable of using either verbal or somatic components to enact the ward.\"}"
+		]
+	},
+	"remixer": {
+		"name": "Remixer",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 20 ] ],
+		"description": [
+			"::ab[Remixer (Ex)]{icon=magic flavor=\"You can instantly remix any potion you touch to alter its effects.\" ability=\"You can expend one use of mythic power to change the spell or formula contained in a potion or extract to that of any spell or extract you have prepared of the same spell level. The resulting potion uses the caster level of the original potion. The new spell contained in the potion or elixir must be one that could normally serve as a potion.\" special=\"If the effect you are trying to use requires expensive material components, you must provide them at the time of the change. The DC of a Perception check to successfully identify the powers of the potion (normally equal to 15 + the potion's caster level) increases by an amount equal to your tier.\"}"
+		]
+	},
+	"resilient_arcana": {
+		"name": "Resilient Arcana",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Resilient Arcana (Su)]{icon=def flavor=\"Your spells and effects become more difficult to identify and dispel.\" passive=\"Add your tier to the DC of any checks to identify your spells, recognize them as they are being cast, or dispel them using ‹spell/dispel magic› or similar effects.\"}"
+		]
+	},
+	"sensory_link": {
+		"name": "Sensory Link",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Sensory Link (Su)]{icon=power prereq=\"Have a familiar\" order=sa standard=\"You can see and hear through your familiar's eyes and ears. While using this ability, you can't see or hear using your normal senses. You can speak through your familiar using any language you know, even if the familiar can't normally speak. You may end the link and restore your own senses as another standard action.\" ability=\"While linked, you can expend one use of mythic power to cast a spell and have it originate from your familiar instead of you.\"}"
+		]
+	},
+	"shapeshifting_mastery": {
+		"name": "Shapeshifting Mastery",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 20 ] ],
+		"description": [
+			"::ab[Shapeshifting Mastery (Ex)]{icon=boost flavor=\"Your ability to magically adopt other forms is unparalleled, and you can expertly translate your arcane might into brawn.\" passive=\"You add half your tier to the caster level of spells or extracts from the ‹spelldef/polymorph› subschool. While under the effects of a spell or extract of the polymorph subschool, you can use your caster level instead of your base attack bonus when making natural attacks that rely on your new form.\"}"
+		]
+	},
+	"shifting_mastery": {
+		"name": "Shifting Mastery",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Shifting Mastery (Su)]{icon=power ability=\"Whenever you cast or use an arcane polymorph spell, you can grant the target the ability to expend 1 minute of the spell's duration to assume another form allowed by the spell. Changing form in this way is a @SA. The target can assume another form as often as it likes for the duration of the spell. If you're the target, you can change forms as a @WA rather than a standard action.~~~If you expend one use of mythic power when you cast the spell, you can also grant the target the ability to assume the shape of one specific individual that the spell could duplicate (for example, the target could use polymorph to assume the form of a specific animal, humanoid, or elemental, but not a dragon because dragon forms aren't allowed by polymorph). This specific creature must be known to you, but it doesn't have to be known by the target. The target gains a +10 bonus on ‹skill/Disguise› checks to pass as that individual, but ‹skill/Bluff› checks or knowledge of the individual might be required to make the disguise truly convincing.\"}"
+		]
+	},
+	"spellbane_counterstrike": {
+		"name": "Spellbane Counterstrike",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Spellbane Counterstrike (Su)]{icon=melee flavor=\"With a quick sprint, you retaliate against the caster of a spell you countered.\" ability=\"When you successfully counter a spell, you can move up to your speed as part of the counterspell action, as long as you end your movement with the target of the counterspell within melee reach. Your movement from this ability doesn't count toward your total movement for the round. If the target's casting would have provoked an attack of opportunity, you can immediately take an attack of opportunity against the target.\"}"
+		]
+	},
+	"telekinetic_master": {
+		"name": "Telekinetic Master",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Telekinetic Master (Su)]{icon=magic-boost order=sp standard=\"You can use ‹spell/mage hand› or ‹spell/open/close› at will, and you can affect unattended magical objects with *mage hand.* The weight limit for these abilities increases by 5 pounds per tier.\" passive=\"Treat your caster level as 2 levels higher when casting ‹spell/levitate›, ‹spell/telekinesis›, and similar spells.\"}"
+		]
+	},
+	"throw_spell": {
+		"name": "Throw Spell",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 17 ] ],
+		"description": [
+			"::ab[Throw Spell (Su)]{icon=zap ability=\"When casting a melee touch spell, you can expend one use of mythic power to throw that spell as a ranged touch attack. The range of this thrown spell is 10 feet per tier. If the spell allows you to make multiple melee touch attacks, you may make any number of the attacks as melee touch attacks and throw the rest as you see fit.\"}"
+		]
+	},
+	"transformative_familiar": {
+		"name": "Transformative Familiar",
+		"subtitle": "Mythic; 1st-Tier Archmage",
+		"category": "Tier 1 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 20 ] ],
+		"description": [
+			"::ab[Transformative Familiar (Ex)]{icon=power prereq=\"Have a familiar\" ability=\"Your familiar is able to assume the shape of a single masterwork amulet, ring, staff, wand, or weapon. While it's in this form, treat the familiar as an ‹rule/intelligent magic item› with the familiar's mental ability scores but no magical abilities.~~~You can add magical enhancements, ‹rule/intelligent item powers›, and ‹rule/intelligent item senses› as if you possessed the appropriate crafting feat. (For example, if your familiar transforms into a staff, you could craft it into an intelligent staff of fire as if you possessed the ‹feat/Craft Staff› feat.) You must still pay for enhancements as normal.~~~As a @SA, the familiar can transform into and out of its item form and does so in such a way that you can have it immediately equipped when the transformation is complete.\" special=\"While in item form, your familiar retains its original hit points, but gains the ‹rule/hardness› of the item it transforms into. If your familiar takes enough points of damage in item form to become ‹misc/broken›, it automatically reverts to its familiar form and cannot change to item form again until it is healed to its maximum hit point total.\"}"
+		]
+	},
+	"arcane_metamastery": {
+		"name": "Arcane Metamastery",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Arcane Metamastery (Su)]{icon=boost swift=\"You can expend one use of mythic power and pick any one metamagic feat you know that increases the slot level of the spell by 0 or 1 levels. For the next 10 rounds, you can apply this metamagic feat to any arcane spell you cast without increasing the spell slot used or casting time. You can also use this ability on an arcane spell you cast from a scroll, staff, or wand. You can't have more than one use of this ability active at a time. If you use this ability again, any previous use immediately ends (though this doesn't affect spells already cast).\" special=\"You can select this ability more than once. Each time you select this ability, the maximum spell slot level increase of the metamagic feat you can choose goes up by 1, to a maximum of 4.\"}"
+		]
+	},
+	"arcane_potency": {
+		"name": "Arcane Potency",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Arcane Potency (Su)]{icon=learn ability=\"Choose one of your arcane spellcasting classes. You gain four bonus 1st-level arcane spell slots for that class (like the bonus spells gained from a high ability score). This ability doesn't change your number of spells known.\" special=\"You can select this ability more than once. If you choose the same arcane spellcasting class a second time, you gain four bonus 2nd-level spell slots; if you choose it again, you gain 3rd-level slots for choosing it a third time, and so on. This ability can't grant you bonus spells for a spell level that you don't have the ability to cast.\"}"
+		]
+	},
+	"bloodline_immunity": {
+		"name": "Bloodline Immunity",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Bloodline Immunity (Su)]{icon=def prereq=\"Bloodline class feature\" flavor=\"The intense power of your sorcerer blood makes you immune to the weapons you rely on.\" passive=\"You don't take damage or suffer harmful effects from spells on your bloodline spell list, even ones you aren't of a high enough level to cast.\" immediate=\"If you're targeted by any of these spells, you can expend one use of mythic power to turn the spell back upon the original caster as if using ‹spell/spell turning›.\" special=\"Beneficial effects of spells on your bloodline spell list affect you normally.\"}"
+		]
+	},
+	"component_freedom": {
+		"name": "Component Freedom",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Component Freedom (Ex)]{icon=boost ability=\"When you cast an arcane spell, you can ignore one component of the spell: focus, material, somatic, or verbal. You can ignore a focus or material component only if its total value is equal to or less than 100 gp &times& your tier.\" special=\"You can select this ability more than once; each time you take this ability, the number of components you may ignore for each spell you cast increases by 1.\"}"
+		]
+	},
+	"eldritch_flight": {
+		"name": "Eldritch Flight",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Eldritch Flight (Sp, Su)]{icon=boost-power passive=\"You gain a bonus on ‹skill/Fly› checks equal to your tier.\" standard=\"You can expend one use of mythic power to fly (as the ‹spell/fly› spell) for a number of minutes equal to your tier.\" xAt_6th_tier=\"You instead gain a supernatural fly speed of 60 feet (40 feet if you wear medium or heavy armor, or are carrying a medium or heavy load).\" order=sx}"
+		]
+	},
+	"infectious_spell": {
+		"name": "Infectious Spell",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 20 ] ],
+		"description": [
+			"::ab[Infectious Spell (Su)]{icon=boost flavor=\"You know no limits when it comes to the potency and ravaging effects of your spells.\" ability=\"Whenever you cast a spell that specifically targets a limited number of targets (such as &quot&one creature/level&quot& or &quot&one or more creatures&quot&) and has a duration longer than 1 round, you can expend one use of mythic power to make the spell *infectious.*~~~Each round on your turn, so long as at least one creature is still under the effect of the *infectious spell,* the spell targets one additional enemy per mythic tier you possess. The range of the spell is the same, but it originates from a creature currently affected by the spell (your choice).~~~A creature affected by an *infectious spell* suffers all of the effects of the original spell (and may attempt any saving throws as appropriate at the original save DC), but the duration does not reset (meaning the effect ends for all affected targets when the original duration of the spell expires).\" special=\"A creature can only be targeted by a given *infectious spell* once per casting. Once a round passes without any additional creatures affected by the spell, the spell stops being *infectious.* This ability can only affect spells whose level is equal to or less than double your tier.\"}"
+		]
+	},
+	"many_forms": {
+		"name": "Many Forms",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Many Forms (Su)]{icon=magic order=a2x ability=\"You can alter your appearance at will as if using ‹spell/alter self›.\" ability2=\"You can expend one use of mythic power to change shape as if using ‹spell/polymorph›, with a duration of 1 minute per tier. Your caster level for this ability is a number equal to 10 + your tier.\" xAt_6th_tier=\"The duration of the polymorph ability increases to 10 minutes per tier.\"}"
+		]
+	},
+	"mirror_dodge_archmage": {
+		"name": "Mirror Dodge",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Mirror Dodge (Su)]{icon=def immediate=\"When hit by a melee or ranged attack, you can expend one use of mythic power to replace yourself with an illusory duplicate and teleport to any open square within 30 feet of your current position. You take no damage from this attack, which instead destroys your illusory duplicate (similar to ‹spell/mirror image›). Using this ability requires a line of effect to the teleportation target square.\"}"
+		]
+	},
+	"mythic_amplification": {
+		"name": "Mythic Amplification",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Heroes of Golarion", 29 ] ],
+		"description": [
+			"::ab[Mythic Amplification (Su)]{icon=boost ability=\"Whenever you cast a psychic spell, you can expend one use of mythic power to apply a single phrenic amplification you know to the spell, without expending any points from your phrenic pool to do so. The phrenic amplification added in this way does not count against the normal limit of one phrenic amplification per spell.\"}"
+		]
+	},
+	"mythic_spellpower": {
+		"name": "Mythic Spellpower",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Mythic Spellpower (Sp)]{icon=magic ability=\"You have a pool of magical power you can draw upon for casting ‹rule/mythic spells›. Up to twice per day, you can use this power to cast a mythic spell without expending any uses of mythic power.\" special=\"You can select this ability up to three times; each time you do, you gain two additional uses of this ability per day.\"}"
+		]
+	},
+	"reverse_scrying": {
+		"name": "Reverse Scrying",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Reverse Scrying (Su)]{icon=magic standard=\"When you notice a scrying sensor created by a scrying magical effect, you can expend one use of mythic power to use that sensor to observe its creator. If the initial scrying effect allows the target a saving throw, the sensor's creator can attempt a saving throw with a DC equal to 10 plus double your tier to realize you are attempting to observe it and block this attempt.~~~If you act strangely once you notice the sensor, its creator might realize you're aware of it; at the GM's discretion, you may need to attempt a ‹skill/Bluff› check against the creator's Sense Motive.~~~If your reverse scrying goes unnoticed, you can expend an additional use of mythic power to control what the caster perceives, as if you had cast ‹spell/false vision› with a duration of concentration and a caster level equal to double your tier.\"}"
+		]
+	},
+	"speedy_summons": {
+		"name": "Speedy Summons",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Speedy Summons (Su)]{icon=boost ability=\"When you cast a ‹spell/summon monster› spell, the casting time is 1 standard action instead of 1 round. If you expend one use of mythic power, the casting time becomes 1 swift action.~~~If you're a ‹class/summoner›, as a full-round action you can expend one use of mythic power to summon your eidolon.\"}"
+		]
+	},
+	"spell_sieve": {
+		"name": "Spell Sieve",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Spell Sieve (Sp)]{icon=magic ability=\"If you successfully counterspell an arcane spell that is on your spell list and of a level you can cast, you can absorb the countered spell's power and use it for your own purposes. On your next turn, you can cast that spell as a spell-like ability using your arcane spellcaster level as the caster level.\"}"
+		]
+	},
+	"tangible_illusion": {
+		"name": "Tangible Illusion",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 18 ] ],
+		"description": [
+			"::ab[Tangible Illusion (Su)]{icon=magic flavor=\"You can temporarily transform an illusory object into a real one.\" fullround=\"You you can expend one use of mythic power to temporarily transform a single object created by an illusion spell that you cast into a physical, nonmagical version of that object. The object lasts for 10 minutes per tier, after which it reverts to being an illusion (or vanishes, if the duration of the original illusion has expired). During that time, the illusion gains all the physical properties of the depicted illusory object.\" special=\"You must touch the illusion to use this ability, and the object can be no larger than 5 cubic feet per tier. For example, if you create an illusory stone door, you transform it into an actual nonmagical stone door.\"}"
+		]
+	},
+	"teleportation_master": {
+		"name": "Teleportation Master",
+		"subtitle": "Mythic; 3rd-Tier Archmage",
+		"category": "Tier 3 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 21 ] ],
+		"description": [
+			"::ab[Teleportation Master (Su)]{icon=magic-power flavor=\"You have become an expert at teleportation magic.\" ability=\"You can expend one use of mythic power when casting any spell of the teleportation subschool to visualize your destination before you fully materialize there, gaining sensory information of the area as though via a ‹spell/clairaudience/clairvoyance› spell. After gaining this sensory information, you can choose to alter your teleportation destination by up to 100 feet in any direction. The new destination must be a legal location for the effect.\"}"
+		]
+	},
+	"channel_power": {
+		"name": "Channel Power",
+		"subtitle": "Mythic; 6th-Tier Archmage",
+		"category": "Tier 6 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 19 ] ],
+		"description": [
+			"::ab[Channel Power (Su)]{icon=boost flavor=\"You gain the ability to channel raw arcane power into a spell.\" ability=\"You can expend one use of mythic power when casting an arcane spell to increase its damage by 50%. If the spell has a duration greater than 1 round, the duration doubles. Any saves required by the spell take a -4 penalty, although for mythic creatures, this penalty is reduced to -2. This spell ignores any spell resistance the targets have, although targets immune to the spell or to magic still retain that protection.\"}"
+		]
+	},
+	"divine_knowledge": {
+		"name": "Divine Knowledge",
+		"subtitle": "Mythic; 6th-Tier Archmage",
+		"category": "Tier 6 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 19 ] ],
+		"description": [
+			"::ab[Divine Knowledge (Ex)]{icon=learn prereq=\"Must be a magus, witch, or wizard\" flavor=\"You can use arcane power to cast a small number of divine spells.\" ability=\"Choose three 1st-level spells from the cleric spell list or three 1st-level spells from the druid spell list. You can add those spells to your spellbook (if you're a magus or wizard) or familiar (if you're a witch) for free and can cast those spells as if they were arcane spells on your class list.\" special=\"You can select this ability up to three times. Each time you select it, you choose three more spells from the same class's spell list (cleric or druid), and the highest spell level you can select from increases by 1 (up to 2nd level the second time and up to 3rd level the third time).\"}"
+		]
+	},
+	"dominion_over_outsiders": {
+		"name": "Dominion over Outsiders",
+		"subtitle": "Mythic; 6th-Tier Archmage",
+		"category": "Tier 6 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 21 ] ],
+		"description": [
+			"::ab[Dominion over Outsiders (Ex)]{icon=boost flavor=\"You have a way with words when dealing with extraplanar forces called to the Material Plane to serve you.\" ability=\"When bargaining with outsiders called via a ‹spell/planar binding› or similar spell, you add a bonus equal to your tier on Charisma checks against the called creature and on caster level checks to prevent the creature from escaping your magic circle.~~~In addition, you can expend a number of uses of mythic power equal to half the Hit Dice of the outsider to attempt to bind the outsider to perform a task for up to a year and a day. The creature gains a +5 bonus on the opposed Charisma check to refuse this request. If the outsider agrees to carry out this request, it is bound to perform that task for up to a year and a day or until otherwise released (either by completing the task or by your will).~~~You cannot regain that use of mythic power until the outsider is released, effectively decreasing your total number of uses of mythic power per day by the number of uses spent to bind the outsider.\"}"
+		]
+	},
+	"eldritch_reciprocation": {
+		"name": "Eldritch Reciprocation",
+		"subtitle": "Mythic; 6th-Tier Archmage",
+		"category": "Tier 6 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 19 ] ],
+		"description": [
+			"::ab[Eldritch Reciprocation (Su)]{icon=down-boost flavor=\"You can choose to take extra damage from an arcane spell to replenish mythic power.\" immediate=\"When you are hit by or fail a saving throw against an arcane spell that deals hit point damage, you can choose to take damage as if that spell were affected by the ‹feat/Maximize Spell› feat. If the spell's damage can't be increased by the Maximize Spell feat or is already under the effect of the Maximize Spell feat, you instead take double damage from it. The spell's damage ignores your spell resistance, energy resistance, energy immunities, and other protections against damage.~~~If you take at least 25 points of damage from the spell, you regain one use of mythic power.\"}"
+		]
+	},
+	"sanctum": {
+		"name": "Sanctum",
+		"subtitle": "Mythic; 6th-Tier Archmage",
+		"category": "Tier 6 Archmage",
+		"compilationSources": [ [ "Mythic Adventures", 19 ] ],
+		"description": [
+			"::ab[Sanctum (Su)]{icon=magic flavor=\"You gain access to your own personal extradimensional sanctum.\" ability=\"By concentrating for 1 minute without interruption, you conjure the door to your own personal sanctum, similar to ‹spell/mage's magnificent mansion›, but with the following differences.~~~The sanctum takes up a space equal to six 20-foot cubes per tier, shapeable when you first create it as if it were a spell whose area or effect is ‹rule/aiming_a_spell>«shapeable›. The sanctum is permanent and persistent, so you can store objects within the sanctum and retrieve them on future visits. The sanctum includes one ‹spell/unseen servant› per tier.~~~When you conjure the sanctum's door, you decide which creatures can see and use it (to all other creatures it's invisible and impermeable). The door remains until you dismiss it - a @SA with unlimited range as long as you are on the same plane as the door. If you dismiss the door while you are outside the sanctum, all creatures other than your familiar are immediately shunted outside.\" special=\"Conjuring the door automatically dismisses any other active door. As a @RA, your familiar can enter or leave the sanctum from any square adjacent to you, without using the conjured door.\"}"
+		]
+	},
+	"star_walker": {
+		"name": "Star Walker",
+		"subtitle": "Mythic; 6th-Tier Archmage",
+		"category": "Tier 6 Archmage",
+		"compilationSources": [ [ "Mythic Origins", 21 ] ],
+		"description": [
+			"::ab[Star Walker (Su)]{icon=power-magic flavor=\"You can transform your power to enable you to travel great distances.\" standard=\"You can expend two uses of mythic power to surround yourself with a bubble of air enclosed by a thin iridescent layer of force. While this bubble offers no protection from attacks, you can propel yourself through the air at great speed.~~~As long as you concentrate, you gain a fly speed of 240 feet per round. If you cease concentrating, the bubble stops and then sinks 30 feet per round until it reaches the ground and collapses; you can expend one use of mythic power before the bubble collapses to regain control.~~~In the void of outer space, the bubble's speed is much faster. Although exact travel times vary, a trip within a single solar system takes 3d20 hours, while a trip beyond takes 3d20 days (or more, at the GM's discretion). Ceasing concentration while in the void of outer space has no effect on the bubble - it continues traveling in the previously stated direction at the same speed until an outside force slows it down.~~~The air in the sphere is constantly refreshed and kept at a constant temperature, protecting occupants from the void of space, but not necessarily the harsh climates of other planets or planes.\" special=\"By expending two additional uses of mythic power, you can increase the size of the bubble to a 10-foot-radius sphere and you can bring along up to 11 Medium creatures within the bubble. Other creatures can enter or exit the bubble freely.\"}"
+		]
+	},
+	"aerial_assault": {
+		"name": "Aerial Assault",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 20 ] ],
+		"description": [
+			"::ab[Aerial Assault (Su)]{icon=melee flavor=\"You can charge at creatures in the air, or leap across obstacles as part of a charge.\" When making a ‹rule/charge› attack, you can expend one use of mythic power to include a single ‹skill/Acrobatics› check made to jump, adding 10 feet per tier to the height or distance you jump. You take no falling damage from the height gained as part of this leap.~~~If your attack hits, you may deal an amount of additional damage equal to the falling damage appropriate for the height you reached.~~~Alternatively, you may replace your melee attack from this charge with a ‹rule/grapple› check. If you successfully grapple a creature, you bring it to the ground with you at the end of your jump, and it takes an appropriate amount of falling damage for the height it was at when you grappled it.\"}"
+		]
+	},
+	"always_a_chance": {
+		"name": "Always a Chance",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 20 ] ],
+		"description": [
+			"::ab[Always a Chance (Ex)]{icon=boost passive=\"You don't automatically miss when you roll a 1 on an attack roll.\"}"
+		]
+	},
+	"always_armed": {
+		"name": "Always Armed",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 20 ] ],
+		"description": [
+			"::ab[Always Armed (Ex)]{icon=boost ability=\"You don't take any penalties from using an ‹misc/improvised weapon›. In addition, whenever you confirm a critical hit with an improvised weapon, you can treat its critical multiplier as &times&3 instead of &times&2, but the weapon is destroyed.\"}"
+		]
+	},
+	"armor_master_guardian": {
+		"name": "Armor Master",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 27 ] ],
+		"description": [
+			"::ab[Armor Master (Ex)]{icon=boost passive=\"You don't take an armor check penalty or incur an arcane spell failure chance when wearing light armor or using a shield (including a tower shield). In addition, the maximum Dexterity bonus of light armor doesn't apply to you.\" special=\"You can select this ability up to three times. The second time, it also applies to medium armor. The third time, it also applies to heavy armor.\"}"
+		]
+	},
+	"backlash": {
+		"name": "Backlash",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 21 ] ],
+		"description": [
+			"::ab[Backlash (Ex)]{icon=melee flavor=\"You strike back at those who penetrate your defenses.\" ability=\"Whenever an adjacent enemy confirms a critical hit against you, that enemy also provokes an attack of opportunity from you. If you have used all of your attacks of opportunity for the round, you may expend one use of mythic power to make this attack of opportunity anyway.\"}"
+		]
+	},
+	"blowback": {
+		"name": "Blowback",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 21 ] ],
+		"description": [
+			"::ab[Blowback (Ex)]{icon=melee-ranged standard=\"You can expend one use of mythic power to make one melee or ranged attack at your full base attack bonus. If the attack hits, your foe is also knocked directly away from you a distance equal to 10 feet per tier. If the foe strikes a solid object before reaching this distance, it takes 1d6 points of bludgeoning damage for every 10 feet it couldn't travel. If it strikes another creature, both it and the creature it strikes take half this damage.\"}"
+		]
+	},
+	"burst_through_champion": {
+		"name": "Burst Through",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 27 ] ],
+		"description": [
+			"::ab[Burst Through (Ex)]{icon=melee-def ability=\"Whenever you ‹rule/charge›, you can move through squares containing allies and opponents almost as if they were not obstructing your charge. You can move through squares containing allies freely, but you must succeed at an ‹rule/overrun› combat maneuver check for each opponent that obstructs your path to the target of your charge. If the result of the check exceeds the opponent's CMD, you may move through the opponent's square and continue toward the target without provoking an attack of opportunity from that opponent. If you fail any of these combat maneuver checks, your movement ends in the square before that opponent, but you may resolve the charge attack against the foe that stopped you.\"}"
+		]
+	},
+	"clean_blade": {
+		"name": "Clean Blade",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 21 ] ],
+		"description": [
+			"::ab[Clean Blade (Ex)]{icon=zap-lower free=\"Whenever you score a critical hit, you can make a ranged touch attack to fling the blood and gore at another opponent within 30 feet. If the touch attack hits, the foe is ‹misc/sickened› for a number of rounds equal to your tier. If the touch attack is a critical hit, the foe is also ‹misc/blinded› for the same duration. A blinded foe can spend a full-round action to remove the gore and end the blindness.\" special=\"At the GM's discretion, creatures that are immune to disease, those that live in filth (such as ‹monster/otyugh«s›), or those that revel in bloodshed (such as ‹family/demon«s›) might be immune to the sickened effect of this ability.\"}"
+		]
+	},
+	"climbing_master": {
+		"name": "Climbing Master",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 21 ] ],
+		"description": [
+			"::ab[Climbing Master (Ex)]{icon=power-boost ability=\"You gain a climb speed equal to your base land speed and a +8 racial bonus on Climb checks. If you already have a climb speed, your base climb speed increases by 30 feet. In addition, you retain your Dexterity bonus to AC while climbing. You can climb perfectly flat or smooth surfaces, treating them as if they had a Climb DC of 40.\"}"
+		]
+	},
+	"crusader": {
+		"name": "Crusader",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 21 ] ],
+		"description": [
+			"::ab[Crusader (Ex)]{icon=power-boost flavor=\"Your prowess and ability draw countless followers to your banner.\" ability=\"You gain followers as if you had the ‹feat/Leadership› feat. In addition, you add your tier to your leadership score when determining the number of followers you gain.~~~Whenever you are within 100 feet of such followers, each follower can use the surge ability once per day without needing to expend mythic power. The followers use the same die type as your surge ability.\" special=\"If you have or gain the Leadership feat, you gain followers from both this ability and the Leadership feat (in effect doubling the number of followers gained).\"}"
+		]
+	},
+	"devastating_smash": {
+		"name": "Devastating Smash",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Devastating Smash (Su)]{icon=boost jjjjj=\"Whenever you attack a construct or object, treat its ‹rule/hardness› (or damage reduction in the case of constructs) as 10 less than normal. Add your tier to damage rolls against constructs and objects.~~~If you expend one use of mythic power as part of an attack against a construct or object, you treat its hardness (or damage reduction) as 0 and add double your tier to damage instead.\"}"
+		]
+	},
+	"endless_hatred": {
+		"name": "Endless Hatred",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Endless Hatred (Ex)]{icon=boost prereq=\"Favored enemy class feature\" free=\"You can expend one use of mythic power to increase all of your favored enemy bonuses by 2 for 1 minute. When you use this ability, for the rest of your turn any attacks you make against a favored enemy bypass all damage reduction.\"}"
+		]
+	},
+	"ever_ready_champion": {
+		"name": "Ever Ready",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 28 ] ],
+		"description": [
+			"::ab[Ever Ready (Ex)]{icon=boost jjjjj=\"Whenever you make an attack of opportunity, you gain a bonus on the attack and damage rolls equal to your mythic tier.~~~You can make attacks of opportunity while flat-footed, even if you don't have the ‹feat/Combat Reflexes› feat.~~~You gain a number of extra attacks of opportunity per round equal to ‹misc/one-third› of your tier.\"}"
+		]
+	},
+	"flash_of_rage": {
+		"name": "Flash of Rage",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Flash of Rage (Ex)]{icon=power free=\"Whenever you or an ally within 30 feet is struck by a critical hit, on your next turn you can enter a rage. This rage functions as the ‹class/barbarian› class feature, and lasts a number of rounds equal to your tier. You aren't fatigued after this rage.~~~If you have the rage class feature, these rounds don't count toward your daily uses of that ability, you can use abilities that require patience and concentration while in this rage (although you are still restricted when using your rage class feature normally), and these rounds of rage don't count toward the total number of rounds of rage used when determining how long you are fatigued.\" special=\"Rounds of rage granted by this ability don't stack, but the duration is reset if another critical hit occurs.\"}"
+		]
+	},
+	"impossible_speed": {
+		"name": "Impossible Speed",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Impossible Speed (Ex)]{icon=boost ability=\"Your base land speed increases by 30 feet. In addition, if you expend one use of mythic power, for 1 hour your base land speed increases by 10 feet per mythic tier.\"}"
+		]
+	},
+	"imprinting_hand_champion": {
+		"name": "Imprinting Hand",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 28 ] ],
+		"description": [
+			"::ab[Imprinting Hand (Su)]{icon=power flavor=\"By touching a foe, you can gain knowledge about it, including its weaknesses.\" ability=\"To use this ability, you must first successfully hit a foe with an unarmed strike, natural weapon, or melee touch attack to make contact, then use this ability as a @FA. As long as the target remains within 1 mile of you, you always know the direction and approximate distance to it. If the foe has any weaknesses or vulnerabilities (including a ‹rule/mythic flaw<s›), you immediately know this information.\" special=\"You can maintain this connection with only one creature at a time; if you use this ability on another creature, your connection with the previous creature is lost.\"}"
+		]
+	},
+	"juggernaut": {
+		"name": "Juggernaut",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Origins", 22 ] ],
+		"description": [
+			"::ab[Juggernaut (Ex)]{icon=melee flavor=\"Little can stand in your way when you charge forth into battle - even solid doors and walls don't stand a chance. While ‹rule/charging›, you may attempt a free Strength check to break through a single door or wall in your path. You can expend one use of mythic power while performing this charge to gain a +10 circumstance bonus on your Strength check to break the object.~~~If you destroy the object, you can continue your charge as though it were never there. If you fail to destroy the object, your movement ends in the square before that object.\" special=\"Note that destroying integral parts of a structure may trigger a collapse (treat as a cave-in) at the GM's discretion. This ability can be combined with other path abilities and effects that modify charge attacks, such as the ‹mythic/burst through› path ability.~~~You can select this ability up to three times. Each additional time you select it, you may break through one more wall or door during your charge, and the circumstance bonus on your Strength check increases by 10 (to a maximum of a +30 circumstance bonus).\"}"
+		]
+	},
+	"lesson_learned_champion": {
+		"name": "Lesson Learned",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 28 ] ],
+		"description": [
+			"::ab[Lesson Learned (Ex)]{icon=def flavor=\"You adapt quickly to the perils presented in battle.\" passive=\"Whenever you fail a saving throw against a supernatural or spell-like ability, you gain a +5 bonus on all further saving throws against that ability, including subsequent saves against an ongoing effect, or against the same effect produced by a different source or creature. This bonus lasts for a number of minutes equal to your tier.~~~For example, if you fail a save against a demon's ‹spell/fireball› spell-like ability, you gain this bonus against a *fireball* spell-like ability from any creature; if you fail a save against a ‹monster/blue dragon«'s› electricity breath weapon, you gain this bonus against all blue dragon electricity breath weapons, but not against a ‹monster/black dragon«'s› acid breath weapon or a ‹monster/gorgon«'s› petrification breath weapon.\" special=\"If you fail another saving throw against the same ability, the duration of lesson learned resets but the bonus doesn't stack with itself.\"}"
+		]
+	},
+	"limitless_range": {
+		"name": "Limitless Range",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Limitless Range (Ex)]{icon=ranged-boost passive=\"Multiply the range increment on all of your ranged and thrown weapons by 5 feet, and these weapons no longer have a maximum range increment for you. You can throw any melee weapon as if it had a range increment of 20 feet - this increment isn't multiplied by 5, but the weapon doesn't have a maximum range increment.\"}"
+		]
+	},
+	"meat_shield": {
+		"name": "Meat Shield",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Meat Shield (Ex)]{icon=def-lower flavor=\"You can use a creature you're grappling to protect you from harm.\" immediate=\"If you're grappling a creature and are attacked with a melee or ranged attack, you can attempt a grapple combat maneuver check against your grappled opponent. If you succeed, the incoming attack targets your grappled opponent instead of you. If you fail, the grappled opponent breaks free from the grapple and the incoming attack targets you as normal.\"}"
+		]
+	},
+	"mounted_maniac": {
+		"name": "Mounted Maniac",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Mounted Maniac (Ex)]{icon=lower-aura flavor=\"Your unstoppable momentum while mounted is terrifying.\" ability=\"Whenever you charge a creature while mounted, you can attempt an ‹skill/Intimidate› check to demoralize all enemies within 30 feet of your target, adding your tier to the result of the check. If you expend one use of mythic power, any creature demoralized by this ability is ‹misc/frightened› instead of ‹misc/shaken›. The duration of this condition is dependent upon your check, as noted in the Intimidate skill.\"}"
+		]
+	},
+	"mules_strength_champion": {
+		"name": "Mule's Strength",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Origins", 24 ] ],
+		"description": [
+			"::ab[Mule's Strength (Ex)]{icon=boost passive=\"You treat your Strength score as 5 higher when determining your ‹rule/carrying capacity›. This bonus applies to encumbrance, the maximum weight you can lift over your head, dragging and pushing, and so on.\" special=\"You can take this path ability multiple times. Each time you do, you treat your Strength score as an additional 5 points higher when determining your carrying capacity.\"}"
+		]
+	},
+	"myth_slayer": {
+		"name": "Myth Slayer",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Distant Shores", 12 ] ],
+		"description": [
+			"::ab[Myth Slayer (Ex)]{icon=boost prereq=\"At least 1st tier, gained mythic power from a cyclops myth-speaker\" ability=\"When you use the surge mythic ability against a creature whose mythic tier or rank is higher than yours, you add the difference between your tiers as a bonus to the surge result; if the surge applied to an attack roll, the attack also deals additional damage equal to your tier.~~~In addition, you can use the surge mythic ability twice per day without using one use of mythic power, but only when the roll modified is against a mythic creature.\"}"
+		]
+	},
+	"mythic_ki": {
+		"name": "Mythic Ki",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Mythic Ki (Su)]{icon=boost prereq=\"Ki pool class feature\" free=\"You can expend one use of mythic power to regain 2 points in your *ki pool* (up to your maximum). For the rest of your turn, your successful attacks with unarmed strikes or monk weapons bypass all damage reduction.\"}"
+		]
+	},
+	"mythic_rage": {
+		"name": "Mythic Rage",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Mythic Rage (Su)]{icon=boost prereq=\"Rage class feature\" free=\"You can expend one use of mythic power to regain 1/4 your maximum number of rage rounds (minimum 4 rounds). For the rest of your turn, your successful attacks while raging bypass all damage reduction.\"}"
+		]
+	},
+	"mythic_smite": {
+		"name": "Mythic Smite",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 22 ] ],
+		"description": [
+			"::ab[Mythic Smite (Su)]{icon=boost prereq=\"Smite evil class feature\" free=\"You can expend one use of mythic power to regain one use of your *smite evil* ability. For the rest of your turn, your successful attacks against evil creatures bypass all damage reduction.\"}"
+		]
+	},
+	"mythic_weapon_training": {
+		"name": "Mythic Weapon Training",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Mythic Weapon Training (Ex)]{icon=power-def order=ap ability=\"Select one group of weapons from the list of ‹ability/fighter »weapon groups›. You gain proficiency with all weapons in this group. If you possess a feat such as ‹feat/Weapon Focus› that requires you to choose a kind of weapon, you can instead apply the effects of that feat to all weapons from that weapon group.\" passive=\"When wielding a weapon from that group, add a number equal to your tier to your CMD against ‹rule/disarm› and ‹rule/sunder› attempts made against that weapon.\" special=\"You can select this ability more than once. Each time you select this ability, it applies to a different weapon group.\"}"
+		]
+	},
+	"overcharged_blast": {
+		"name": "Overcharged Blast",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Heroes of Golarion", 30 ] ],
+		"description": [
+			"::ab[Overcharged Blast (Su)]{icon=boost free=\"Whenever you use one of your kinetic blasts, you can expend one use of mythic power to apply one additional infusion to the blast, beyond the normal limit of one form infusion and one substance infusion per blast.~~~Additionally, whenever you use this ability, you reduce the total amount of burn you would accept from the blast by 2 (to a minimum of 0).\"}"
+		]
+	},
+	"punishing_blow": {
+		"name": "Punishing Blow",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Punishing Blow (Ex)]{icon=lower ability=\"Any opponent you hit with a melee or ranged attack loses the benefits of ‹umr/regeneration› and ‹umr/fast healing› for 1 round. In addition, if you score a critical hit against the target, it loses the benefit of its damage reduction for 1 round.\" special=\"A creature whose regeneration can't be suppressed or ignored (such as the tarrasque) is immune to this effect.\"}"
+		]
+	},
+	"snipers_riposte_champion": {
+		"name": "Sniper's Riposte",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Origins", 31 ] ],
+		"description": [
+			"::ab[Sniper's Riposte (Ex)]{icon=def-boost order=pw flavor=\"You're an expert at defending yourself while aiming a ranged weapon.\" passive=\"You don't provoke attacks of opportunity from making ranged attacks.\" swift=\"You can expend one use of mythic power to negate the Stealth check penalty for sniping for 1 round.\"}"
+		]
+	},
+	"sunder_storm": {
+		"name": "Sunder Storm",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Sunder Storm (Ex)]{icon=melee fullround=\"You can expend one use of mythic power to attempt a ‹rule/sunder› combat maneuver against each opponent within reach, selecting one item on each opponent to sunder. The damage from these sunder attempts ignores item ‹rule/hardness›.~~~If you destroy an item in this way, you drive the shattered pieces of the item into the flesh of its wearer or wielder, dealing 1d6 + a number of points equal to your tier of piercing damage. This damage bypasses all damage reduction.\"}"
+		]
+	},
+	"swimming_master": {
+		"name": "Swimming Master",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Swimming Master (Ex)]{icon=power-boost ability=\"You gain a swim speed equal to your base land speed and a +8 racial bonus on Swim checks. If you already have a swim speed, your base swim speed increases by 30 feet. You can ‹misc/hold your breath› for a number of minutes equal to 10 &times& your Constitution score, but afterward you must succeed at checks as normal to avoid drowning.~~~If you expend one use of mythic power, for 1 hour your base swim speed increases by 10 feet per mythic tier.\"}"
+		]
+	},
+	"tear_apart": {
+		"name": "Tear Apart",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Tear Apart (Ex)]{icon=lower flavor=\"You can attempt to rend the armor of your opponent, reducing its effectiveness.\" standard=\"You attempt a ‹rule/sunder› combat maneuver check against your foe. If the check is successful, reduce the target's armor bonus, natural armor bonus, or shield bonus (your choice) by ‹misc/half› your tier (minimum 1). If the creature has an enhancement bonus to the bonus you chose, reduce the normal bonus first, then apply any leftover reduction to the enhancement bonus. You can't reduce the bonus below 0.\" special=\"Armor and shields damaged in this way can be repaired as if they had the ‹misc/broken› condition. Natural armor regains the lost bonus at the rate of 1 point per day. ‹spell/Lesser restoration› restores 1d4 points of natural armor bonus, and ‹spell/restoration› restores all of it.\"}"
+		]
+	},
+	"titans_bane_champion": {
+		"name": "Titan's Bane",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 47 ] ],
+		"description": [
+			"::ab[Titan's Bane (Ex)]{icon=def-power ability=\"You can move through the space of any creature two or more size categories larger than you without provoking attacks of opportunity, and you can share such a creature's space. When sharing a larger opponent's space, you gain ‹rule/cover› against all melee and ranged attacks it makes, and it is considered flat-footed for the purposes of any melee or ranged attacks you make against it.\"}"
+		]
+	},
+	"uncanny_grapple": {
+		"name": "Uncanny Grapple",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Uncanny Grapple (Ex)]{icon=melee ability=\"Upon making a successful ‹rule/grapple› combat maneuver check against a creature you are grappling, you can perform one of the following actions: throw, crush, or swing.~~~For a throw, you can throw the target of your grapple up to 10 feet per tier; if the creature strikes a solid object before reaching this distance, it takes 1d6 points of damage per 10 feet of the remaining throwing distance and lands prone.~~~For a crush, you deal 1d6 points of nonlethal damage per tier.~~~For a swing, you can use the target as a weapon against another creature, treating the grappled creature as a two-handed weapon. If you succeed at a melee attack against an opponent adjacent to the target, both that opponent and the grappled creature take 1d8 points of bludgeoning damage from this attack + 1&frac12& &times& your Strength modifier.\"}"
+		]
+	},
+	"wall_smasher": {
+		"name": "Wall Smasher",
+		"subtitle": "Mythic; 1st-Tier Champion",
+		"category": "Tier 1 Champion",
+		"compilationSources": [ [ "Mythic Adventures", 23 ] ],
+		"description": [
+			"::ab[Wall Smasher (Ex)]{icon=melee ability=\"Whenever you succeed at a *ki throw* or a ‹rule/bull rush› or ‹rule/reposition› combat maneuver, you can smash your opponent against a wall (or suitable large obstacle) within the range you could move the target into as a result of the maneuver, dealing unarmed strike damage to your opponent and the wall. If you expend one use of mythic power when you use this ability, this damage ignores the hardness of the wall. If the damage destroys the wall, you move the opponent into the space beyond the wall and it immediately falls ‹rule/prone›.\"}"
+		]
+	}
+}

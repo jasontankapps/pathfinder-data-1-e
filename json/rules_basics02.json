@@ -2564,6 +2564,7 @@
 			"magic_item_creation"
 		]
 	},
+	"intelligent_magic_item": { "redirect": "intelligent_items" },
 	"designing_an_intelligent_item": {
 		"name": "Designing an Intelligent Item",
 		"subtitle": "Magic Items",
@@ -2767,6 +2768,7 @@
 			"items_against_characters"
 		]
 	},
+	"intelligent_item_senses": { "redirect": "senses_and_communication" },
 	"intelligent_item_powers": {
 		"name": "Intelligent Item Powers",
 		"subtitle": "Magic Items",
