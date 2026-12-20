@@ -745,7 +745,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>5 ft.</td>
 </tr>
 <tr>
-<td>10 ft.-15 ft.</td>
+<td>10-15 ft.</td>
 <td>10 ft.</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>15 ft.</td>
 </tr>
 <tr>
-<td>25 ft.-30 ft.ft.</td>
+<td>25-30 ft.</td>
 <td>20 ft.</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>25 ft.</td>
 </tr>
 <tr>
-<td>40 ft.-45 ft.</td>
+<td>40-45 ft.</td>
 <td>30 ft.</td>
 </tr>
 <tr>
@@ -769,7 +769,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>35 ft.</td>
 </tr>
 <tr>
-<td>55 ft.-60 ft.</td>
+<td>55-60 ft.</td>
 <td>40 ft.</td>
 </tr>
 <tr>
@@ -777,7 +777,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>45 ft.</td>
 </tr>
 <tr>
-<td>70 ft.-75 ft.</td>
+<td>70-75 ft.</td>
 <td>50 ft.</td>
 </tr>
 <tr>
@@ -785,7 +785,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>55 ft.</td>
 </tr>
 <tr>
-<td>85 ft.-90 ft.</td>
+<td>85-90 ft.</td>
 <td>60 ft.</td>
 </tr>
 <tr>
@@ -793,7 +793,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>65 ft.</td>
 </tr>
 <tr>
-<td>100 ft.-105 ft.</td>
+<td>100-105 ft.</td>
 <td>70 ft.</td>
 </tr>
 <tr>
@@ -801,7 +801,7 @@ const _carrying_capacity = {title: "Carrying Capacity and Encumbrance", parent_t
 <td>75 ft.</td>
 </tr>
 <tr>
-<td>115 ft.-120 ft.</td>
+<td>115-120 ft.</td>
 <td>80 ft.</td>
 </tr>
 </tbody></table></ScrollContainer>

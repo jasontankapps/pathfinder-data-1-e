@@ -8,9 +8,8 @@ const noteTags = (flags, input, stringify = false) => {
 	let m;
 	let test = input;
 	let found = false;
-	const output = [];
-	while(!found && (m = test.match(/^(.*?)<([^ <>/]+) ?[^<>]*>(.*)$/))) {
-		const [, pre, tag, post] = m;
+	while(!found && (m = test.match(/^.*?<([^ <>/]+) ?[^<>]*>(.*)$/))) {
+		const [, tag, post] = m;
 		found = true;
 		if(tag === "Link") {
 			flags.link = true;

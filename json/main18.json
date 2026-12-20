@@ -846,7 +846,7 @@
 		]
 	},
 	"equipment_food_and_drink": {
-		"title": "Food, Drink, and Lodging",
+		"title": "Food and Drink",
 		"description": [
 			"::main[Back to Equipment]{to=main/equipment rev}",
 			"",
@@ -961,7 +961,7 @@
 		]
 	},
 	"equipment_entertainment_services": {
-		"title": "Entertainment and Services",
+		"title": "Lodging, Entertainment and Services",
 		"description": [
 			"::main[Back to Equipment]{to=main/equipment rev}",
 			"",

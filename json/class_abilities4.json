@@ -144,7 +144,7 @@
 					[ [ "Pool Strike, Clinging", "pool_strike_clinging" ], { "sort": 9, "data": "9th" }, "Your *pool strike* hits again the next round." ],
 					[ [ "Pool Strike, Thunderous", "pool_strike_thunderous" ], { "sort": 6, "data": "6th" }, "Your *pool strike* causes thunder damage and can deafen." ],
 					[ [ "Prescient Attack", "prescient_attack" ], { "sort": 6, "data": "6th" }, "A creature you hit becomes easier to hit again." ],
-					[ [ "Prescient Defense", "prescient_defense" ], { "sort": 3, "data": "3rd" }, "Gain greater defense against a creature you hit." ],
+					[ [ "Prescient Defense", "prescient_defense" ], { "sort": 9, "data": "9th" }, "Gain greater defense against a creature you hit." ],
 					[ [ "Quickened Magic", "quickened_magic" ], { "sort": 15, "data": "15th" }, "Use ‹feat/Quicken Spell› for free once per day." ],
 					[ [ "Rakshasa's Fortune", "rakshasas_fortune" ], { "sort": 9, "data": "9th" }, "Gain a bonus (or penalty) from a Harrow card when you cast a polymorph spell on yourself." ],
 					[ [ "Ranger Trap", "ranger_trap" ], { "sort": 10, "data": "10th" }, "Learn a ‹ability/ranger trap<s›." ],
@@ -167,7 +167,8 @@
 					[ [ "Wand Mastery", "wand_mastery" ], { "sort": 3, "data": "3rd" }, "Use your intelligence modifier for the DCs of wands you use." ],
 					[ [ "Wand Wielder", "wand_wielder" ], { "sort": 3, "data": "3rd" }, "Use a wand or staff instead of casting a spell in *spell combat.*" ]
 				],
-				"initialColumn": 0
+				"initialColumn": 0,
+				"classes": "pOk"
 			}
 		],
 		"topLink": [ "Magus", "class/magus" ]

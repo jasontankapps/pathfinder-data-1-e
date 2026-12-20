@@ -180,7 +180,7 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 					output += `endem="${endem}" `;
 				}
 				if(bottom) {
-					output += `bottom="${bottom}" `;
+					output += `bottom="${bottom.replaceAll("&quot&", "&quot;")}" `;
 				}
 				return `${maybeClear}${output}info="${text}" />`;
 			} else if ((n.length === 2) && (("h2h3h4h5h6".indexOf(n) % 2) === 0)) {

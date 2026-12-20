@@ -68,7 +68,7 @@ const Treasure: FC<TreasureProps> = (props) => {
 	return <p><strong>Treasure</strong> <Link to={
 		"/rule/" + link
 	}>{text}</Link> ({found}{
-		final ? <>, {final}</> : ""
+		final ? (found.length ? <>, {final}</> : final) : ""
 	})</p>;
 };
 
