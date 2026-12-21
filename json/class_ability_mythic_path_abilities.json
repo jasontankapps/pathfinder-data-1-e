@@ -708,7 +708,7 @@
 		"category": "Tier 1 Champion",
 		"compilationSources": [ [ "Distant Shores", 12 ] ],
 		"description": [
-			"::ab[Myth Slayer (Ex)]{icon=boost prereq=\"At least 1st tier, gained mythic power from a cyclops myth-speaker\" ability=\"When you use the surge mythic ability against a creature whose mythic tier or rank is higher than yours, you add the difference between your tiers as a bonus to the surge result; if the surge applied to an attack roll, the attack also deals additional damage equal to your tier.~~~In addition, you can use the surge mythic ability twice per day without using one use of mythic power, but only when the roll modified is against a mythic creature.\"}"
+			"::ab[Myth Slayer (Ex)]{icon=boost prereq=\"At least 1st tier, gained mythic power from a ‹rule/cyclopean myth-speaker›\" ability=\"When you use the surge mythic ability against a creature whose mythic tier or rank is higher than yours, you add the difference between your tiers as a bonus to the surge result; if the surge applied to an attack roll, the attack also deals additional damage equal to your tier.~~~In addition, you can use the surge mythic ability twice per day without using one use of mythic power, but only when the roll modified is against a mythic creature.\"}"
 		]
 	},
 	"mythic_ki": {
