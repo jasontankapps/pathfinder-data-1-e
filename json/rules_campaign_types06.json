@@ -699,19 +699,19 @@
 			"",
 			"@HL[Starstone Cathedral:] Above the site where Aroden raised the Starstone and achieved godhood millennia ago stands the legendary Starstone Cathedral, a monolithic temple where the Starstone rests to this day. Those who brave the countless monsters, traps, and other unspeakable perils that make up the Test of the Starstone may hope to touch the artifact and ascend to divinity themselves.",
 			"",
-			"@HL[Starstone:] Sunderer of worlds and giver of godly might, the Starstone is arguably the most famous mythic relic on all of Golarion. Those who attempt the Test of the Starstone and survive come back forever changed and empowered.",
+			"@hll[rule/The Starstone:] Sunderer of worlds and giver of godly might, the Starstone is arguably the most famous mythic relic on all of Golarion. Those who attempt the Test of the Starstone and survive come back forever changed and empowered.",
 			"",
 			"@HL[Vaults of Orv:] In the deepest parts of the Darklands are the Vaults of Orv: massive chambers, each its own small world created by a long-vanished race known by some as the Vault Builders. Few from the surface have glimpsed these chambers, and even fewer have survived expeditions into the fell regions. Little is known of the Vaults, but most agree they hold forgotten secrets and relics of vast power.",
 			"",
-			"@HL[Cenotaph:] This enormous black monolith - once the stronghold of a runelord of ancient Thassilon - supposedly contains the key to ancient arcane powers just waiting for an ambitious and worthy necromancer to unlock them.",
+			"@hll[rule/The Cenotaph:] This enormous black monolith - once the stronghold of a runelord of ancient Thassilon - supposedly contains the key to ancient arcane powers just waiting for an ambitious and worthy necromancer to unlock them.",
 			"",
-			"@HL[Mordant Spire:] As old as the aboleths, the Mordant Spire is thought to have housed elven spies from Celwynvian tasked with keeping dangerous knowledge from Azlant. However, the actual origin story of this lone spire remains a mystery.",
+			"@hll[rule/The Mordant Spire:] As old as the aboleths, the Mordant Spire is thought to have housed elven spies from Celwynvian tasked with keeping dangerous knowledge from Azlant. However, the actual origin story of this lone spire remains a mystery.",
 			"",
-			"@HL[Star Towers:] It is said that during the gods' battle against Rovagug, the then-goodly Zon-Kuthon forged these massive spires. Their power healed a dying world, and to this day the Star Towers help keep the Rough Beast imprisoned and all of creation safe.",
+			"@hll[rule/Star Towers:] It is said that during the gods' battle against Rovagug, the then-goodly Zon-Kuthon forged these massive spires. Their power healed a dying world, and to this day the Star Towers help keep the Rough Beast imprisoned and all of creation safe.",
 			"",
-			"@HL[Doorway to the Red Star:] This ruined, three-part cathedral lies deep in the Mwangi Expanse and surrounds a mysterious ring of red stone - a legendary artifact that supposedly acts as a gateway between Golarion and a distant planet.",
+			"@hll[rule/Doorway to the Red Star:] This ruined, three-part cathedral lies deep in the Mwangi Expanse and surrounds a mysterious ring of red stone - a legendary artifact that supposedly acts as a gateway between Golarion and a distant planet.",
 			"",
-			"@HL[Mana Wells:] Beneath the Spellscar Desert lie wells of unbridled arcane power - the manifested aftermath of the war between Nex and Geb - whose turbulent eruptions plague the Mana Wastes with eldritch storms and geysers of ‹rule/primal magic›."
+			"@hll[rule/the_>Mana Wells:] Beneath the Spellscar Desert lie wells of unbridled arcane power - the manifested aftermath of the war between Nex and Geb - whose turbulent eruptions plague the Mana Wastes with eldritch storms and geysers of ‹rule/primal magic›."
 		],
 		"parent_topics": [
 			"gm_specific_campaigns",
@@ -928,7 +928,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"what_is_mythic",
@@ -967,7 +968,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"different_scales_of_mythic_campaigns": {
@@ -1001,7 +1003,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"mythic_story_structure": {
@@ -1048,7 +1051,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"contact": {
@@ -1318,7 +1322,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"eldritch_magic": {
@@ -1608,7 +1613,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"rewarding_mythic_characters": {
@@ -1688,7 +1694,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"sample_trials": {
@@ -1853,7 +1860,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"recurring_mythic_villains": {
@@ -1885,7 +1893,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"mythic_flaws": {
@@ -1933,7 +1942,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"ideas_for_mythic_adventures": {
@@ -1982,7 +1992,8 @@
 			"mythic_boons",
 			"recurring_mythic_villains",
 			"mythic_flaws",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		]
 	},
 	"eternal_gaze": {
@@ -2006,7 +2017,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2041,7 +2053,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2074,7 +2087,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2105,7 +2119,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2136,7 +2151,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2169,7 +2185,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2204,7 +2221,8 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures"
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2214,6 +2232,462 @@
 			"the_nascent_sphere",
 			"perilous_peaks",
 			"unexpected_travels"
+		]
+	},
+	"founts_of_mythic_power": {
+		"name": "Founts of Mythic Power",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/5›",
+			"",
+			"Throughout a character's career, she must overcome many obstacles before she can hope to gain mythic power. Those adventurers destined for greatness or who know how to steal mythic power from those greater than themselves, however, may find sites in the world that can grant them such powers. These metaphorical founts of mythic power might or might not inherently grant a character a mythic tier or precipitate a moment of ascension, but they unlock within mythic characters new, thematic path abilities whenever they can choose new character options.",
+			"",
+			"This section presents six such founts, spread throughout the Inner Sea region. A single fount could serve as the centerpiece of a mythic campaign, or a party of mythic characters could travel the world in search of more and more sources of power. The six founts are as the following.",
+			"",
+			">@HL[The Cenotaph:] The burial place of the Runelord of Gluttony, this mausoleum holds within it the secrets of mythic necromancy.",
+			">",
+			">@HL[Doorway to the Red Star:] Deep in the jungles of the Mwangi Expanse stands this enigmatic relic - a portal to the red planet of ‹rule/Akiton›.",
+			">",
+			">@HL[The Mana Wells:] These focal points of the wild magic of the Mana Wastes act as cisterns for the potent and unpredictable energy that suffuses the region.",
+			">",
+			">@HL[The Mordant Spire:] The isolationist elves of the Mordant Spire stand watch over the ruins of Azlant, ensuring none of the secrets destroyed at Earthfall make it into the hands of modern humans, all the while absorbing the power of a dead god in whose remains they live.",
+			">",
+			">@HL[Star Towers:] Manifested to pin together a tearing world, the Star Towers still resonate with unfathomable magic. Occupied by mighty wardens, the remaining towers keep ‹faith/Rovagug› from being released - just barely.",
+			">",
+			">@HL[The Starstone:] Perhaps the most famous source of mythic power in the Inner Sea region, the *Starstone* has brought about the ascension of four mortals to godhood. By reaching the stone and petitioning to the gods, mortals can gain the favor of the existing pantheon and claim a place among the gods as they advance along their mythic paths.",
+			"",
+			"::h3[Claiming Mythic Power]{jl}",
+			"",
+			"Each of these mythic sources presents a number of ways a character can draw upon the raw mythic energy inherent to the site, whether it's the blessing of a deity, unfettered magical energy or the influence of powerful intelligences from other planets. One or two methods of claiming mythic power are presented for each location, and GMs are encouraged to expand upon the flavor of the sources to create other paths to power that fit their specific campaigns.",
+			"",
+			"Bear in mind that claiming mythic power and overcoming a mythic trial aren't necessarily the same thing. ‹rule/Mythic trials›, as always, should meet the needs of the story the Game Master is telling, and the methods of claiming mythic power presented in the following sections should grant players a new mythic tier only if this makes sense in the campaign's narrative. It's entirely possible for the player characters to attain access to some of the unique mythic powers presented here along the way to completing a mythic trial, and only discover the new mythic resources available to them when they next gain a tier and can select a new path ability."
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game"
+		],
+		"subtopics": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
+		],
+		"siblings": [
+			"making_a_mythic_atmosphere",
+			"different_scales_of_mythic_campaigns",
+			"mythic_story_structure",
+			"mythic_themes",
+			"designing_encounters_ma",
+			"mythic_trials",
+			"mythic_boons",
+			"recurring_mythic_villains",
+			"mythic_flaws",
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power"
+		]
+	},
+	"the_cenotaph": {
+		"name": "Founts of Mythic Power",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/6›",
+			"",
+			"The Cenotaph is an immense column of unmarked black stone rising from a cliff near the border between Ustalav and the Hold of Belkzen. Its 50-foot-high doors have stood sealed since the time of ‹monster/the Whispering Tyrant›, who at the peak of his reign marched entire legions of his troops into its gates in case of future need. When he was defeated at the hands of the Shining Crusade, the gates swung shut and remain so to this day. The legions still lie in wait within.",
+			"",
+			"The Cenotaph attracted the Whispering Tyrant's attention when he was still the mortal wizard-king Tar-Baphon, for the ambitious warlord had heard of the ancient monolith and its connection to a mighty wizard lost to time. The Cenotaph's creator was none other than Zutha, the terrible Runelord of Gluttony, master of the Thassilonian realm of Gastash and the greatest necromancer to grace Golarion's surface until Tar-Baphon himself. When Zutha went into hibernation just prior to Earthfall, he buried himself deep in the earth beneath the Cenotaph, where he is believed to still slumber today. Whatever the runelord's fate, his power remains potent in the seamless stone above him.",
+			"",
+			"The entrance to the Cenotaph is a set of noqual doors at the end of a precarious bridge. The room within is tall and featureless, a massive hall stretching hundreds of feet from floor to ceiling, and containing no stairways that ascend its heights, no decorations, and no balconies or additional stories. Halfway up the tower's height is another set of noqual doors accessible only from the outside. These doors don't open into the Cenotaph, but rather directly to the Negative Energy Plane. The Cenotaph was constructed on this location and to its final height specifically to allow access to a naturally occurring extraplanar gateway, and this portal served both Zutha and the Whispering Tyrant well in their necromantic endeavors. The negative energy that escapes this portal is channeled into the very walls of the Cenotaph, and all creatures of the undead type or with negative energy affinity gain fast healing 5 while within the mausoleum and its underground dungeons (creatures that already have fast healing 5 or higher receive no additional benefit).",
+			"",
+			"The true scope of the site isn't immediately visible even to those who make it inside the Cenotaph. In the center of the central chamber, a shaft descends into the dungeon below. Beneath the Cenotaph Zutha's body lies, and his greatest sources of power can be found there, amid a sprawling complex of dungeon chambers reaching down into the bowels of the earth. The guardians and inhabitants of this complex, remnants of Zutha's servants from before Earthfall, are far older even than Tar-Baphon's armies.",
+			"",
+			"### Claiming Mythic Power",
+			"",
+			"The process of acquiring mythic power at the Cenotaph can be undertaken in many ways, but the two most common are to venture into the Negative Energy Plane via the mausoleum's upper doors, and to reach the site of Zutha's resting corpse in the depths of the dungeon below. How Tar-Baphon first ascended to mythic power remains unknown, but he did so within the doors of the Cenotaph, so most hypothesize it was via the second method or another that remains unknown to this day. Characters who claim mythic power at the Cenotaph can select from the following mythic path abilities when they gain new mythic tiers.",
+			"",
+			"- ‹mythic/Necromantic Mastery› (archmage)",
+			"- ‹mythic/Mind to Mindlessness› (hierophant)",
+			"- ‹mythic/Defy Death› (universal)"
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game",
+			"founts_of_mythic_power"
+		],
+		"siblings": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
+		]
+	},
+	"doorway_to_the_red_star": {
+		"name": "Doorway to the Red Star",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/8›",
+			"",
+			"Millennia ago, long before the rise of ‹monster/Old-Mage Jatembe› and the founding of the Magaambya, the inhabitants of the planet ‹rule/Akiton› set a powerful artifact within the deepest jungles of the Mwangi Expanse. The highly intelligent mystics known as the ‹monster/Contemplative«s› of Ashok magically transmuted raw stone from their red planet into a ring that would maintain a link to Akiton across cosmic distances. The resulting relic is both a beacon and a transmitter, allowing the Contemplatives to share the thoughts of those they encounter through it and, they hope, lead the people of Golarion toward a path of enlightenment. Unknown to most, the Doorway to the Red Star is also an interplanetary doorway—one long sealed but prone to open again at any time, either because of its own erratic fluctuations or because those who have spent time near the artifact develop enough of an affinity for its potent magic to open it. The portal only rarely transports physical material from planet to planet, but when active allows magic of all sorts to travel the great distance.",
+			"",
+			"The path of wisdom is not without risk, and many who seek to solve the mystery of the Doorway to the Red Star have found instead madness and despair, some forsaking their humanity entirely in pursuit of some mad misinterpretation of the half-heard whisperings of the Contemplatives. The most notorious were the nihilistic cultists known as the Throat-of-Nothingness and the sorcerer called the King of Biting Ants. The Throat-of-Nothingness sowed chaos throughout the region for nearly 200 years before bringing about their own demise when they adopted the belief that procreation was counterproductive. The King of Biting Ants, on the other hand, was defeated only with the intervention of Old-Mage Jatembe and his Ten Magic Warriors. After the great battle between the King and Jatembe destroyed much of the three cathedrals surrounding the Doorway to the Red Star, few came in search of the portal any longer, both out of fear that they could be tainted as the cultists were, and out of respect for the will of Jatembe, who would not claim the portal's power as his own.",
+			"",
+			"For their part, the Contemplatives gave up on regular contact with Golarion, deeming its natives unready for their message of enlightenment. In later years, the crackling static of their telepathic relays and the flickering teleportation transit device have only rarely flared to life, but the potential for its permanent reactivation still draws adventurers to the jungle ruin who seek to fathom the artifact's mysterious purpose.",
+			"",
+			"### Claiming Mythic Power",
+			"",
+			"Those who attain mythic power from this source do so by spending significant amounts of time in close proximity to the Doorway to the Red Star itself and becoming attuned to its mysterious, alien powers. Attunement requires varying amounts of time—a lifetime for some, less than a month for others. Repeated contact is key, but some become attuned to it unconsciously over decades. A mythic character who attunes herself to the artifact can select from the following mythic path abilities when she gains a new mythic tier.",
+			"",
+			"- ‹mythic/Akitonian Physiology› (universal)",
+			"- ‹mythic/Telepathic Mindlink› (universal)",
+			"- ‹mythic/Waters of Contemplation› (universal)"
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game",
+			"founts_of_mythic_power"
+		],
+		"siblings": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
+		]
+	},
+	"the_mana_wells": {
+		"name": "The Mana Wells",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/10›",
+			"",
+			"A thousand years of war between the immortal wizard-kings Geb and Nex left the border between their kingdoms a shattered ruin. Yet their battles did more than scar the land—they shattered magic itself. In what is now known as the Mana Wastes, magic may fail entirely, surge beyond the intentions of its wielder, or produce erratic and unintended effects. The western Mana Wastes remain dead to magic more than 4,000 years later, safe from the ravages of ‹rule/primal magic›. But in the Spellscar Desert of the eastern wastes, eldritch storms and eddies of primal magic scour the land. This uncontrolled magic warps the inhabitants of the desert, giving rise to wasteland mutants and other monstrosities.",
+			"",
+			"The mana wells lie in caverns beneath the Spellscar Desert. The ‹template/Mana Wastes mutant«s› know the locations of a few, and prostrate themselves before the wells' unbridled power as if worshiping gods. Some tribes even bring their young not yet warped by the wastes to the wells to have their true natures awakened. These mana wells can be located by studying the storms of the Mana Wastes. Though such repeat observations are hazardous in the extreme, searchers can identify the locations most prone to magical eruptions, which often signal that a mana well lies below. These eruptions blast energy through the rock above the mana well and into the surrounding tunnels, causing surges of primal magic below and raging magical storms in the lands above. Such eruptions release considerable magical energy, but usually cause no physical harm to the well, its cavern, or any occupants there. When brimming with magical potential, mana wells are coruscating pools of energy—auroras trapped beneath the ground. After erupting, a well fades to a barely perceptible glimmer, its potential exhausted until filled anew by the currents of the Mana Wastes.",
+			"",
+			"### Eldritch Surge",
+			"",
+			"Exposure to the unbound magic of the Spellscar Desert has unpredictable, often disastrous effects. When a creature immerses itself in a mana well or is caught in a well's eruption, consult the following table. Effects are permanent unless noted otherwise, and can be reversed only with magic at least as powerful as a ‹spell/miracle› or ‹spell/wish› spell. Unless noted otherwise, effects don't stack with themselves. For each successive exposure, add 10 to the result.",
+			"",
+			"| d% | Effect |",
+			"| --- | --- |",
+			"| 01-10 | You gain a +4 bonus on saves against mind-affecting effects, and a –4 penalty on concentration checks because of lack of focus. |",
+			"| 11-25 | You gain a +1 inherent bonus to a random ability score and a –1 penalty on checks (including skill checks) involving a different random ability score. You can receive this result multiple times. |",
+			"| 26-40 | You gain 1d4 uses of mythic power, even if this exceeds your normal limit. If you aren't mythic, you can expend one of these uses of mythic power to use the *surge* base mythic ability, with a surge die of 1d4. The extra uses of mythic power last until expended. |",
+			"| 41-45 | You gain SR equal to 5 plus your character level. Each time a spell successfully affects you, this SR increases by 2 for 1 hour, to a maximum of 11 plus your character level. You can't suppress this spell resistance. |",
+			"| 46-50 | Whenever you are in the area of an ongoing spell effect, your skin itches uncontrollably, giving you a –1 penalty on ability checks, attack rolls, saving throws, and skill checks. Spells affecting creatures rather than areas don't provoke itching, but emanations centered on creatures do. |",
+			"| 51-70 | No effect. |",
+			"| 71-75 | You grow thick scales or your existing scales thicken. Your natural armor increases by 3, and your speed decreases by 10 feet. |",
+			"| 76-79 | If you're a Small or Medium humanoid, you transform into a new creature; roll on the table in the ‹spell/reincarnate› spell entry. Otherwise, there is no effect. |",
+			"| 80-95 | You lose all prepared spells and unused spell slots. They can be recovered as normal. |",
+			"| 96-100 | You gain the Mana Wastes mutant template. Further exposure has no effect. |",
+			"",
+			"### Claiming Mythic Power",
+			"",
+			"Mana wells offer a straightforward means of claiming mythic power. The recipient merely steps into the pool and embraces its power, with all attendant risks. More cautious sorts can claim this power with less risk of being caught in an eldritch surge by studying the well's ebb and flow under the effects of ‹spell/detect magic› or similar effects for at least 1 day and succeeding at a DC 35 ‹skill/Knowledge (arcana)› check. Each extra day spent in study adds 5 to the check, to a maximum bonus of +20. A typical well has a 20% chance of erupting on any given day.",
+			"",
+			"- ‹mythic/Reactive Ward› (archmage)",
+			"- ‹mythic/Dampen Magic› (universal)",
+			"- ‹mythic/Spellscarred› (universal)"
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game",
+			"founts_of_mythic_power"
+		],
+		"siblings": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
+		]
+	},
+	"the_mordant_spire": {
+		"name": "The Mordant Spire",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/12›",
+			"",
+			"The aboleths weren't the only ancient race troubled by Azlant's supremacy. The elves of Celwynvian, in northwestern Avistan, sent some of their number to an island to the west of their stronghold, miles south of the Thassilonian realm of Edasseril. The island was said to be the ideal location from which to gaze upon the face of the moon, and the elves constructed a grand observatory there—a series of towers, libraries, and laboratories. Celwynvian sent astronomers to the spire, but its true purpose was to shelter elven spies and assassins tasked with keeping dangerous knowledge out of Azlanti hands. The entire complex functioned as an eldritch device for scrying and analyzing dweomers across the whole span of Azlant.",
+			"",
+			"Shortly before Earthfall, the elves placed wards to seal the observatory against intruders and fled Golarion through the *Sovyrian Stone* with the majority of their people. The wake of Azlant's violent descent into the ocean depths obliterated all traces of the original elven structures there, and when the elves returned, thousands of years later, they found their ancestral observatory missing from the island they once claimed. In its place stood a strange, twisted tower—a structure of wood and igneous rock that resembled a limbless tree. The elves named it the Mordant Spire.",
+			"",
+			"The tower's true origin was even stranger than most mortals' wildest theories. The Azlanti goddess of the moon and battle, ‹faith/Acavna›, was slain attempting to protect Golarion from the immense asteroid sent to destroy the planet. The dead god's corpse fell upon the elven observatory, perhaps drawn by its connection to the moon, and destroyed it. She was buried deep in the world's crust. The Mordant Spire rose from her grave, grown of her essence and drawn ever upward as her soul attempted to free itself and journey to the Boneyard for ‹faith/Pharasma«'s› judgment.",
+			"",
+			"Whether the elves of the Mordant Spire know of their home's true nature is a mystery; they're isolationist even by elven standards. The few who actually live within the spire are known as the Listeners, for the walls speak to them, and some believe that the dead god's whispers impart mythic power to the elven residents. The rest of the elves on the island dwell in thatched huts and wicker structures floating on the sea surrounding the spire. They anchor their homes to the island and rely on outsiders for nothing, subsisting through fishing and kelp farming.",
+			"",
+			"The Mordant Spire elves go masked, listen to unheard voices, and spend as much time beneath the water's surface as above it. They speak Azlanti in preference to Elven, to better understand the fallen empire whose secrets they protect. Though their forebears used their observatory to spy on Azlant, the elves of the Mordant Spire have turned their gaze to watch the mysterious aboleths beneath the waves and the ambitious humans of the Inner Sea region. They intend to keep the secrets of Azlant lost to humankind forever, for Golarion cannot endure a second Earthfall.",
+			"",
+			"### Claiming Mythic Power",
+			"",
+			"To claim power from the Mordant Spire, a creature must bond with the bodiless voice that permeates its walls. The voice can be truly heard only in the spire's upper reaches, where the monitors watch over the tower's scrying pools. Succumbing to the tower's domination while in its upper reaches automatically opens the victim's mind to the tower's voice. Otherwise, a bond can be established by studying the devices in the upper levels of the tower with ‹spell/analyze dweomer› or similarly powerful divination effects.",
+			"",
+			"- ‹mythic/Corner of the Eyes› (marshal)",
+			"- ‹mythic/Touched by the Depths› (universal)",
+			"- ‹mythic/Voice of the Spire› (universal)"
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game",
+			"founts_of_mythic_power"
+		],
+		"siblings": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
+		]
+	},
+	"star_towers": {
+		"name": "Star Towers",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/14›",
+			"",
+			"Before his torture in the darkness between the planes, ‹faith/Zon-Kuthon› was known as Dou-Bral, brother of ‹faith/Shelyn›. He stood beside the other gods in battle with ‹faith/Rovagug›. With the Rough Beast cast into the heart of Golarion and bound in the Dead Vault by ‹faith/Asmodeus›, it fell to Dou-Bral to seal the wound that the ‹faith/sarenrae>«Dawnflower's› blade had rent in Golarion's surface. Dou-Bral's matchless voice rose, singing back the lava that welled up from Golarion's mortal wound. As his song reached its crescendo, it called great star-shaped structures into being. Anchored deep in the Darklands, the Star Towers held Golarion's surface together and formed the final seal of Rovagug's prison.",
+			"",
+			"Though the Star Towers were conceived as stitches to close Golarion's wound, Dou-Bral wove intricate magics into each one, equipping them to channel devotional energy and manipulate it to cut Rovagug off from his followers outside the Dead Vault. Within each tower Dou-Bral placed a curate, often one of his clerics, held ageless as long as the vigil over the tower was kept. The curates are tasked with maintaining their respective towers and marshaling their resources against any stirring of the Rough Beast.",
+			"",
+			"Even after Dou-Bral's torture and transformation into Zon-Kuthon, the Midnight Lord has kept his watch on the surviving Star Towers to this day. Many have been lost to the endless march of time, swallowed up by Golarion's geological activity. Others stand unguarded, their curates lost. In each of these abandoned towers, a servant of Zon-Kuthon waits, prepared to offer the mantle of guardianship to a suitable mortal. With each tower lost, the chains isolating Rovagug's divine influence from his mortal followers weakens, and today the Rough Beast's cult is as strong as ever on Golarion.",
+			"",
+			"Scattered towers survive across the face of Golarion. In the Hold of Belkzen, one was incorporated into Kazavon's great fortress of Scarwall. In Nidal, Mother Ravel terrorizes any who trespass in her Tower of Slant Shadows. In the Vale of Shadows near the Five Kings Mountains, a Star Tower that once housed powerful relics blessed by both Dou-Bral and Shelyn has malfunctioned and pulled its surroundings into shadow. As structures brought into being by a god, the remaining Star Towers retain considerable power even beyond their binding of Rovagug.",
+			"",
+			"### Claiming Mythic Power",
+			"",
+			"Any creature that accepts the mantle of curate from Zon-Kuthon gains access to the powers of the Star Tower, and undergoes a moment of ascension if not already mythic. However, torture at the hands of Zon-Kuthon's minions robs the recipient of any trace of free will. A safer path to power involves descending the Star Tower into the Darklands below. Some towers provide magic to ease this passage, but others require descending a mile or more of winding stairs. Darklands creatures drawn by the resonant power of the edifices often dwell at the base of the Star Towers, especially ‹monster/gug«s›, ‹monster/drow›, and shadow-worshiping ‹family/dark folk›. A character who claims mythic power from a Star Tower can select from the following abilities when gaining a new mythic tier.",
+			"",
+			"- ‹mythic/World's Heart› (guardian)",
+			"- ‹mythic/Shadow's Embrace› (guardian)",
+			"- ‹mythic/Seal of the Star Tower› (universal)"
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game",
+			"founts_of_mythic_power"
+		],
+		"siblings": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
+		]
+	},
+	"the_starstone": {
+		"name": "The Starstone",
+		"sources": [ "Mythic Realms" ],
+		"description": [
+			"‹SOURCE Mythic Realms/16›",
+			"",
+			"Tiring of their manipulations of Azlant, the ‹monster/aboleth«s› sought to put and end to an age of experiments. Their magic reached far beyond the lands of Golarion, stretching into the depths of space to the very fringes of reality. There, in a place devoid of warmth and light, they found a body of star-born poison and metal, the drifting corpse of an unborn planet, a weapon for murdering worlds. Their power wrapped around this star-forged blade, and drew it to Golarion.",
+			"",
+			"The people of Azlant were not without their protectors, though. ‹faith/Acavna›, warrior goddess of Azlant and mistress of the moon, realized the aboleths' plot and acted. As the alien weapon drew near, she dragged the moon out of its orbit, into the projectile's deadly path. The dark star collided with her lunar shield and shattered. But it did not slow. The resulting rain of otherworldly blades riddled Acavna's manifestation, exacting wounds lethal even to a deity.",
+			"",
+			"‹faith/Amaznen›, Azlanti god of magic, distraught at his beloved's death, appeared before the rain of mountainous daggers still hurtling toward Golarion. Concentrating his essence, he sought out the ageless aboleth magic and spoke a word. With it, he faded from being, taking the aboleth magic with him.",
+			"",
+			"A storm from space rained down upon Golarion that day, but what fell were stones only, without direction or drive. Although Azlant was destroyed, the continents reshaped, and the world forced into an age of ash and darkness, life on Golarion survived, and the aboleths seethed.",
+			"",
+			"Centuries later, ‹faith/Aroden›, last of the Azlanti, was called to a young sea, where the heart of the lost aboleth weapon lay forgotten. He meant only to raise it from the water, but it burst from the depths as an entire island—a pillar crowned by a singular gem composed of starstuff, aboleth magic, god blood, and the scar tissue of Golarion itself. It was a thing of singular rarity in a multiverse of wonders, and beings across the planes took notice—of it, and the being that stood before it. Aroden was the first to use this Starstone to gain the attention of gods, and in return for setting a guard against its misuse, he was elevated among the divine. Ever since, the Starstone has remained a threshold upon which one might petition the divine, a test or trap for those whose ambitions exceed their mortal forms.",
+			"",
+			"### Claiming Mythic Power",
+			"",
+			"When you ascend to mythic power with the Starstone, you most likely gain tiers of the hierophant path and can entreat a deity for aid, swearing to further her goals in return for a measure of her power. The deity might immediately accept or reject you. If you're accepted, you can take the 1st-tier divine patron hierophant path ability below. If you're rejected, after 24 hours you can petition a different deity or chose a different ability (or even a different mythic path, if you wish).",
+			"",
+			"::ab[Divine Patron (Su)]{icon=boost ability=\"When you encounter a creature who serves your sworn deity, treat its ‹skill/attitude› as one step better. When you cast divine spells upon yourself or another creature who serves your deity, treat your caster level as 2 higher.\"}",
+			"",
+			"In addition, every deity grants a modified version of a 3rd-tier hierophant ability (see below). You must select this path ability in order to gain the additional benefits; it is not automatically granted. If you already have mythic power and the listed ability upon taking divine patron, the other ability immediately turns into its modified version. In addition, a deity grants access to an ability from another path that reflects its interests and power.",
+			"",
+			"::h3[Modified 3rd-Tier Hierophant Path Abilities]{jl}",
+			"",
+			"Hierophants with the *divine patron* path ability can take one of the following modified path abilities at 3rd tier or higher.",
+			"",
+			";;;accordion{title=\"Abadar\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Divine Metamastery›\"}",
+			"::row[Abadar's Modification]{info=\"@I-boost You can expend one additional use of mythic power to increase the maximum spell slot level increase of the metamagic feat by 1 (to a maximum of 5 if you've taken this ability multiple times). For example, if you have this ability once, you can expend two uses of mythic power to pick a metamagic feat that increases the slot level of a spell by 2.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Assured skill› (marshal)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Asmodeus\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Alignment Insight›\"}",
+			"::row[Asmodeus's Modification]{info=\"@I-boost You can recognize outsiders of an alignment within one step of your own, even when they're magically disguised or polymorphed.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Eldritch breach› (archmage)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Calistria\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Domain Immunity›\"}",
+			"::row[Calistria's Modification]{info=\"@I-magic Whenever you *turn* a spell, you can either reflect it back at the original caster or any other creature within 15 feet.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Treacherous critical› (trickster)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Cayden Cailean\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Domain Immunity›\"}",
+			"::row[Cayden Cailean's Modification]{info=\"@I-aid Whenever you are targeted by a spell you're immune to, you can expend one use of mythic power to either *turn* the spell or heal 1d6 hit points per level of the spell that targeted you.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Assured drinker› (trickster)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Desna\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Divine Potency›\"}",
+			"::row[Desna's Modification]{info=\"@I-magic Every time you prepare spells, roll 1d4. You gain one bonus spell slot of a level equal to the result of that roll (with a maximum of the highest spell level you can cast).~~~Once you've achieved 6th tier, you can select this ability a second time, allowing you to roll 2d4.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Impossible speed› (champion)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Erastil\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Blessed Companion›\"}",
+			"::row[Erastil's Modification]{info=\"@I-boost Your companion also can select ‹feat/Ability Focus›, ‹feat/Improved Natural Armor›, ‹feat/Improved Natural Attack›, or ‹feat/Multiattack› as a bonus feat.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Limitless range› (champion)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Gorum\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Hurling Vengeance›\"}",
+			"::row[Gorum's Modification]{info=\"@I-boost Any ‹eq-weapon/greatsword› you wield also gains the ‹magic-enh/keen› weapon special ability. If the weapon already has the keen weapon special ability, its critical multiplier instead increases to &times&3.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Blowback› (champion)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Gozreh\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Animal Friend›\"}",
+			"::row[Gozreh's Modification]{info=\"@I-boost You can also use this ability to influence creatures of the plant and vermin creature types.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Raise animal› (guardian)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Iomedae\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Enduring Blessing›\"}",
+			"::row[Iomedae's Modification]{info=\"@I-boost You can either extend the duration of the effect or immediately cast the same spell on a second adjacent creature.~~~If you take this ability a second time, you can use this ability to affect three creatures.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Crusader› (champion)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Irori\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Divine Metamastery›\"}",
+			"::row[Irori's Modification]{info=\"@I-boost You are treated as though you had taken this ability an additional time.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Adamantine mind› (guardian)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Lamashtu\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Blessed Companion›\"}",
+			"::row[Lamashtu's Modification]{info=\"@I-boost You can perform a ‹misc/coup de grace› action to kill your own *blessed companion* and regain 1d3 uses of mythic power. This ability also applies to your new companion when your class ability allows you to regain one.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Menacing presence› (marshal)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Nethys\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Arcane Knowledge›\"}",
+			"::row[Nethys's Modification]{info=\"@I-boost-down You can select this path ability at 3rd tier instead of 6th.~~~The spells you select can only be from the ‹main/spells_>sorcerer›/‹main/spells_>wizard› spell list.~~~You can only choose this ability once before 6th tier, after which you can choose it multiple times as normal.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Energy conversion› (archmage)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Norgorber\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Hurling Vengeance›\"}",
+			"::row[Norgorber's Modification]{info=\"@I-boost-magic You can use this ability to affect a ‹eq-weapon/dagger› or ‹eq-weapon/short sword›. When you damage a creature using a ranged attack, you can expend one use of mythic power to cast ‹spell/poison› upon the target as a spell-like ability.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Shadow stealth› (trickster)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Pharasma\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Domain Immunity›\"}",
+			"::row[Pharasma's Modification]{info=\"@I-magic You can select a third ‹ability/domain<s› (granted by any deity). You are immune to the harmful effects of this domain.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Flash of omniscience› (archmage)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Rovagug\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Hurling Vengeance›\"}",
+			"::row[Rovagug's Modification]{info=\"@I-boost Any ‹eq-weapon/greataxe› you wield also gains the ‹magic-enh/vicious› weapon special ability. If the weapon is already vicious, it deals an additional 1d6 points of damage to the target.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Flash of rage› (champion)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Sarenrae\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Life Current›\"}",
+			"::row[Sarenrae's Modification]{info=\"@I-boost You are treated as though you had taken this ability an additional time.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Sacrificial shield› (guardian)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Shelyn\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Enduring Blessing›\"}",
+			"::row[Shelyn's Modification]{info=\"@I-boost Select a single spell with a duration of 1 minute per level. You can use this ability to change that spell's duration to 24 hours.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Inspiring surge› (marshal)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Torag\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Hurling Vengeance›\"}",
+			"::row[Torag's Modification]{info=\"@I-melee-ranged Whenever you make a successful critical hit using a ‹eq-weapon/warhammer› (whether this is a ranged or melee attack), as an @IA you may make an additional attack against a different target within 10 feet of the creature you just critically hit.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Immovable› (guardian)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Urgathoa\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Abundant Healing›\"}",
+			"::row[Urgathoa's Modification]{info=\"@I-boost You can use this ability to affect spells that deal damage. After rolling damage when using a spell or class ability that uses negative energy to deal damage (such as an ‹spell/inflict moderate wounds› spell or an ‹class/antipaladin«'s› *touch of corruption*), you can deal a portion of that damage to other adjacent targets. You must deal at least 10 points of damage to a creature before selecting an additional creature to damage.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Control the mindless› (trickster)\"}",
+			":::",
+			";;;",
+			"",
+			";;;accordion{title=\"Zon-Kuthon\"}",
+			":::block{size=minimal}",
+			"::row[Path Ability]{info=\"‹mythic/Hand of Mercy›\"}",
+			"::row[Zon-Kuthon's Modification]{info=\"@I-lower You can expend one use of *channel energy* to bestow any condition this ability can remove.\"}",
+			"::row[Bonus Path Ability]{info=\"‹mythic/Painful gambit› (marshal)\"}",
+			":::",
+			";;;"
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game",
+			"founts_of_mythic_power"
+		],
+		"siblings": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone"
 		]
 	},
 	"mythic_magic_items": {

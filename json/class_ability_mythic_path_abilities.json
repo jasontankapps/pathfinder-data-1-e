@@ -204,7 +204,7 @@
 		"category": "Tier 1 Archmage",
 		"compilationSources": [ [ "Mythic Realms", 7 ] ],
 		"description": [
-			"::ab[Necromantic Mastery (Su)]{icon=boost prereq=\"Gained mythic power via Cenotaph\" free=\"When casting a necromancy spell, you can expend one use of mythic power to increase its caster level by your tier (minimum 2).\"}"
+			"::ab[Necromantic Mastery (Su)]{icon=boost prereq=\"Gained mythic power via ‹rule/The Cenotaph›\" free=\"When casting a necromancy spell, you can expend one use of mythic power to increase its caster level by your tier (minimum 2).\"}"
 		]
 	},
 	"perfect_preparation": {
@@ -231,7 +231,7 @@
 		"category": "Tier 1 Archmage",
 		"compilationSources": [ [ "Mythic Realms", 11 ] ],
 		"description": [
-			"::ab[Reactive Ward (Su)]{icon=def prereq=\"Gained mythic power via Mana Well\" immediate=\"You can expend one use of mythic power to ward against a spell that would require you to make a saving throw. You attempt a ‹skill/Spellcraft› check instead of your saving throw, with a natural 1 automatically failing and a natural 20 automatically succeeding as normal for saving throws. If you succeed at this check against a spell that has a reduced effect with a successful saving throw, it has no effect on you instead. You must choose to use this ability before rolling the saving throw, and you must be capable of using either verbal or somatic components to enact the ward.\"}"
+			"::ab[Reactive Ward (Su)]{icon=def prereq=\"Gained mythic power via ‹rule/The Mana Wells›\" immediate=\"You can expend one use of mythic power to ward against a spell that would require you to make a saving throw. You attempt a ‹skill/Spellcraft› check instead of your saving throw, with a natural 1 automatically failing and a natural 20 automatically succeeding as normal for saving throws. If you succeed at this check against a spell that has a reduced effect with a successful saving throw, it has no effect on you instead. You must choose to use this ability before rolling the saving throw, and you must be capable of using either verbal or somatic components to enact the ward.\"}"
 		]
 	},
 	"remixer": {
@@ -1331,7 +1331,7 @@
 		"category": "Tier 1 Guardian",
 		"compilationSources": [ [ "Mythic Realms", 15 ] ],
 		"description": [
-			"::ab[World's Heart (Su)]{icon=boost-aid order=pw prereq=\"Gained mythic power via Star Tower\" passive=\"While touching the ground, you gain a bonus on Strength checks and to your CMD equal to half your mythic tier (minimum +1).\" swift=\"You can expend one use of mythic power while touching the ground to remove the exhausted or fatigued condition and gain a bonus on attack and weapon damage rolls equal to half your mythic tier (minimum +1) for 1 round.\" special=\"For the purposes of this ability, you are considered to be touching the ground when you are outside or underground and on the ground, or when you are touching the floor in a stone or earthen building built on solid ground.\"}"
+			"::ab[World's Heart (Su)]{icon=boost-aid order=pw prereq=\"Gained mythic power via a ‹rule/Star Tower<s›\" passive=\"While touching the ground, you gain a bonus on Strength checks and to your CMD equal to half your mythic tier (minimum +1).\" swift=\"You can expend one use of mythic power while touching the ground to remove the exhausted or fatigued condition and gain a bonus on attack and weapon damage rolls equal to half your mythic tier (minimum +1) for 1 round.\" special=\"For the purposes of this ability, you are considered to be touching the ground when you are outside or underground and on the ground, or when you are touching the floor in a stone or earthen building built on solid ground.\"}"
 		]
 	},
 	"cage_enemy": {
@@ -1441,7 +1441,7 @@
 		"category": "Tier 3 Guardian",
 		"compilationSources": [ [ "Mythic Realms", 15 ] ],
 		"description": [
-			"::ab[Shadow's Embrace (Su)]{icon=magic order=if prereq=\"3rd tier or higher; gained mythic power via Star Tower\" immediate=\"You can expend one use of mythic power to become both corporeal and incorporeal for 1 round. During that round, you can instantly shift between corporeal and incorporeal as an immediate action. If you become corporeal while inside a solid object, you are expelled and take 5d6 points of damage.\" free=\"You can expend one additional use of mythic power each round to extend the effects of shadow's embrace by 1 round.\"}"
+			"::ab[Shadow's Embrace (Su)]{icon=magic order=if prereq=\"3rd tier or higher; gained mythic power via a ‹rule/Star Tower<s›\" immediate=\"You can expend one use of mythic power to become both corporeal and incorporeal for 1 round. During that round, you can instantly shift between corporeal and incorporeal as an immediate action. If you become corporeal while inside a solid object, you are expelled and take 5d6 points of damage.\" free=\"You can expend one additional use of mythic power each round to extend the effects of shadow's embrace by 1 round.\"}"
 		]
 	},
 	"shrug_it_off": {
@@ -1963,7 +1963,7 @@
 		"category": "Tier 3 Hierophant",
 		"compilationSources": [ [ "Mythic Realms", 7 ] ],
 		"description": [
-			"::ab[Mind to Mindlessness (Su)]{icon=magic` prereq=\"3rd tier or higher; gained mythic power via Cenotaph\" flavor=\"You possess the ability to wipe the mind of an intelligent undead, leaving the creature intact but mindless as a result.\" standard=\"You can expend one use of mythic power to target a single non-mythic intelligent undead creature within 60 feet with a blast of necromantic energy. Alternatively, you can expend an additional use of mythic power to target a mythic creature.~~~The target can attempt a Will save against the effect (DC = 10 + half your tier + either your Charisma or Wisdom modifier, whichever is higher). If the target fails, its Intelligence score drops to -, leaving the creature mindless for a number of rounds equal to your tier. A target that fails its save receives a new saving throw each round to overcome the effect.\"}"
+			"::ab[Mind to Mindlessness (Su)]{icon=magic` prereq=\"3rd tier or higher; gained mythic power via ‹rule/The Cenotaph›\" flavor=\"You possess the ability to wipe the mind of an intelligent undead, leaving the creature intact but mindless as a result.\" standard=\"You can expend one use of mythic power to target a single non-mythic intelligent undead creature within 60 feet with a blast of necromantic energy. Alternatively, you can expend an additional use of mythic power to target a mythic creature.~~~The target can attempt a Will save against the effect (DC = 10 + half your tier + either your Charisma or Wisdom modifier, whichever is higher). If the target fails, its Intelligence score drops to -, leaving the creature mindless for a number of rounds equal to your tier. A target that fails its save receives a new saving throw each round to overcome the effect.\"}"
 		]
 	},
 	"mythic_treatment": {
@@ -2431,7 +2431,7 @@
 		"category": "Tier 3 Marshal",
 		"compilationSources": [ [ "Mythic Realms", 13 ] ],
 		"description": [
-			"::ab[Corner of the Eyes (Su)]{icon=magic-down prereq=\"Gained mythic power via Mordant Spire\" flavor=\"By focusing, you sense and analyze magical auras through your peripheral vision.\" standard=\"You can expend one use of mythic power to gain the benefits of ‹spell/arcane sight›, except your eyes don't glow. You can maintain this ability for up to 1 minute per tier, but while using it you're ‹misc/staggered› from the focus required. The staggered condition can't be removed as long as you maintain the effect, but you can cease focusing as a @FA.\"}"
+			"::ab[Corner of the Eyes (Su)]{icon=magic-down prereq=\"Gained mythic power via ‹rule/The Mordant Spire›\" flavor=\"By focusing, you sense and analyze magical auras through your peripheral vision.\" standard=\"You can expend one use of mythic power to gain the benefits of ‹spell/arcane sight›, except your eyes don't glow. You can maintain this ability for up to 1 minute per tier, but while using it you're ‹misc/staggered› from the focus required. The staggered condition can't be removed as long as you maintain the effect, but you can cease focusing as a @FA.\"}"
 		]
 	},
 	"demagogue": {
