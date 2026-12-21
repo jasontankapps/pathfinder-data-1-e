@@ -7,8 +7,8 @@ const { rule: rules } = basic_data_by_link;
 function isGood(value) {
 	const msg = [ "\n...beginning test: [rules]\n" ];
 	let found = false;
-	if(!Object.entries(value).some(([prop, value]) => {
-		const test = value;
+	if(!Object.entries(value).some(([prop, val]) => {
+		const test = {...val};
 		if (prop === "not_found" || test.redirect) {
 			// Skip
 			return false;
@@ -33,7 +33,6 @@ function isGood(value) {
 		}
 		if (test.parent_topics) {
 			const parents = test.parent_topics;
-			const max = parents.length - 1;
 			if(!Array.isArray(parents)) {
 				msg.push(`Bad ${prop}.parent_topics`);
 				return true;
@@ -101,6 +100,16 @@ function isGood(value) {
 
 // isGood(rules);
 
-const rulesTest = (found) => isGood(found || rules);
+const rulesTest = (found) => {
+	if(found && Array.isArray(found)) {
+		const o = found.reduce((prev, curr) => {
+			return {...prev, ...curr};
+		}, {});
+		return isGood(o);
+	} else if (found) {
+		return isGood(found);
+	}
+	return isGood(rules);
+};
 
 export default rulesTest;

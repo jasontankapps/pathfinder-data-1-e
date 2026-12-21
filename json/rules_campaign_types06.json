@@ -861,7 +861,7 @@
 			"",
 			":::",
 			"",
-			"@HL[Learning Mythic Spells:] To learn a mythic spell, you must either select the mythic spellcasting ‹rule/universal path abilities« lists› or the ‹feat/Mythic Spell Lore› feat. In doing so, you unlock the secret of using your mythic power to amplify non-mythic spells you choose.",
+			"@HL[Learning Mythic Spells:] To learn a mythic spell, you must either select the mythic spellcasting ‹ability/universal path abilities« lists› or the ‹feat/Mythic Spell Lore› feat. In doing so, you unlock the secret of using your mythic power to amplify non-mythic spells you choose.",
 			"",
 			"@HL[Casting Mythic Spells:] If you know the mythic version of a spell, any time you cast the spell, you may expend one use of mythic power to convert the spell into its mythic version as you cast it. This doesn't change the level of the spell slot you use to cast the spell.",
 			"",
@@ -2295,7 +2295,7 @@
 		]
 	},
 	"the_cenotaph": {
-		"name": "Founts of Mythic Power",
+		"name": "The Cenotaph",
 		"sources": [ "Mythic Realms" ],
 		"description": [
 			"‹SOURCE Mythic Realms/6›",
@@ -2805,15 +2805,6 @@
 			"mythic_rules",
 			"running_a_mythic_game"
 		],
-		"subtopics": [
-			"the_cenotaph",
-			"doorway_to_the_red_star",
-			"the_mana_wells",
-			"the_mordant_spire",
-			"star_towers",
-			"the_starstone",
-			"cyclopean_myth_speaking"
-		],
 		"siblings": [
 			"making_a_mythic_atmosphere",
 			"different_scales_of_mythic_campaigns",
@@ -2909,7 +2900,7 @@
 			"",
 			"Legendary items are magic items that transcend mere magic and become tied to mythic destiny. Though all are powerful, some become even greater magical objects - minor and major artifacts.",
 			"",
-			"Paralleling the trajectory of a mythic character, a legendary item begins as a normal magic item that ascends to something greater. Typically this ascension occurs when a character first takes the [legendary item universal path ability](rule/universal_path_abilities) (1st tier), but this isn't always the case. Deities, the servants of deities, peculiar chance, magical experimentation, and destiny can serve as catalysts for legendary item ascension. Such items can be bestowed upon the worthy or found by the lucky.",
+			"Paralleling the trajectory of a mythic character, a legendary item begins as a normal magic item that ascends to something greater. Typically this ascension occurs when a character first takes the ‹mythic/legendary item› universal path ability (1st tier), but this isn't always the case. Deities, the servants of deities, peculiar chance, magical experimentation, and destiny can serve as catalysts for legendary item ascension. Such items can be bestowed upon the worthy or found by the lucky.",
 			"",
 			"Legendary items are always non-consumable magic items, and are typically magic weapons, magic armor, or magic items that take up an item slot (though there are a few legendary items that don't take up slots). Even vehicles and siege weapons can become legendary items."
 		],
@@ -3037,7 +3028,7 @@
 		"description": [
 			"‹SOURCE Mythic Adventures/171›",
 			"",
-			"When a mythic creature creates a legendary item (using the [legendary item universal path ability](rule/universal_path_abilities), 1st tier), the item can have up to three additional abilities, but no more than the number of tiers possessed by the creature bonded to it. This maximum increases to six if the bonded creature selects the legendary item universal path ability twice, and then to 10 if the bonded creature selects the ability three times (again, the maximum cannot exceed the bonded creature's number of tiers). These abilities are added at the rate of one per day. Once selected, these abilities cannot be changed.",
+			"When a mythic creature creates a legendary item (using the ‹mythic/legendary item› universal path ability, 1st tier), the item can have up to three additional abilities, but no more than the number of tiers possessed by the creature bonded to it. This maximum increases to six if the bonded creature selects the legendary item universal path ability twice, and then to 10 if the bonded creature selects the ability three times (again, the maximum cannot exceed the bonded creature's number of tiers). These abilities are added at the rate of one per day. Once selected, these abilities cannot be changed.",
 			"",
 			"If a mythic creature bonds to an existing legendary item, it can use a number of the item's existing abilities equal to its tier, but cannot add abilities unless it possesses the legendary item universal path ability (subject to the limitations of that ability).",
 			"",
@@ -3210,7 +3201,7 @@
 			"",
 			"A monster's mythic rank (MR) is a game statistic for monsters that's roughly equivalent to a mythic tier; monsters with only a little mythic power are 1st rank, and the greatest mythic monsters are 10th rank. Unlike PCs, monsters usually start with a specific mythic rank and that rank never changes. For example, a mythic troll is 2nd rank and is always going to be 2nd rank, unless the GM has a reason for its rank to increase - like if a tribe of trolls has an artifact that grants the trolls mythic power, and the longer it takes the PCs to deal with them, the more powerful the artifact makes these monsters.",
 			"",
-			"In terms of power, mythic ranks and mythic tiers are similar, but not exactly the same. For any ability, spell, magic item, or other rule that requires a mythic tier or interfaces with the tier rules, a monster's mythic rank counts as its tier. For example, a sword that gains additional abilities when wielded by a character of 3rd tier or higher gains those bonuses when wielded by a monster of 3rd rank or higher. A few mythic monsters have mythic tier abilities identical to those available to PCs; a monster's mythic rank counts as its tier for any effects dependent on tier. For example, a monster with the [parry spell](rule/guardian_3) guardian path ability uses its mythic rank to determine the level of spells it can parry with that ability.",
+			"In terms of power, mythic ranks and mythic tiers are similar, but not exactly the same. For any ability, spell, magic item, or other rule that requires a mythic tier or interfaces with the tier rules, a monster's mythic rank counts as its tier. For example, a sword that gains additional abilities when wielded by a character of 3rd tier or higher gains those bonuses when wielded by a monster of 3rd rank or higher. A few mythic monsters have mythic tier abilities identical to those available to PCs; a monster's mythic rank counts as its tier for any effects dependent on tier. For example, a monster with the ‹mythic/parry spell› guardian path ability uses its mythic rank to determine the level of spells it can parry with that ability.",
 			"",
 			"It is possible for a low-CR creature to have a high mythic rank, or for a high-CR creature to have a low mythic rank. For a typical monster that's acquired mythic power, its rank is equal to half its original CR. For example, a CR 4 owlbear that becomes a mythic creature should be 2nd rank. To determine a mythic monster's final CR, add half its mythic rank to its original CR. For example, a 2nd rank mythic owlbear's final CR is 5 (2 &times; 1/2 + 4). See ‹rule/Designing Encounters› for more details. All the monsters presented use this typical MR value.",
 			"",

@@ -10,7 +10,7 @@ const _bracers_of_the_immortal_hunt = {title: "Bracers of the Immortal Hunt", js
 <li>The wearer gains the <em>champion's strike (distant barrage)</em> champion feature.</li>
 <li>The wearer gains a +2 increase to Dexterity.</li>
 <li>The wearer gains the Mythic Rapid Shot feat, or <Link to="/feat/rapid_shot">Rapid Shot</Link> if he does not already have it and meets the prerequisites.</li>
-<li>The wearer gains the <em>endless hatred</em> and <em>limitless range</em> <Link to="/rule/champion_1">path abilities</Link>.</li>
+<li>The wearer gains the <Link to="/mythic/endless_hatred">endless hatred</Link> and <Link to="/mythic/limitless_range">limitless range</Link> champion path abilities.</li>
 </ul>
 <p><strong><Link to="/rule/special_purpose_items">Special Purpose:</Link></strong> The bracers have the special purpose of slaying mythic animals and magical beasts. Regardless of whether he has mythic tiers, if the wearer of the Bracers of the Immortal Hunt shares in the bracers' special purpose, he gains the following benefits.</p>
 <ul>

@@ -3,6 +3,10 @@ ion-accordion::part(expanded content) {
 	padding-inline: 0.5rem;
 }
 
+ion-accordion div[slot=content] {
+	--base-width: 100%;
+}
+
 ion-accordion-group ion-accordion ion-item[slot=header] ion-label {
 	text-align: start !important;
 	font-weight: bold;
