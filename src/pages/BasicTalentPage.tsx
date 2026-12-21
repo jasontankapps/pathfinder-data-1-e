@@ -15,7 +15,7 @@ interface BasicTalentProps {
 	tree?: string[]
 	things: Gen<string, string>
 	addenda?: string[]
-	addendaObj: GenStrict<string, ReactElement | string>
+	addendaObj?: GenStrict<string, ReactElement | string>
 }
 
 const BasicTalentPage: FC<PropsWithChildren<BasicTalentProps>> = (props) => {
@@ -36,7 +36,7 @@ const BasicTalentPage: FC<PropsWithChildren<BasicTalentProps>> = (props) => {
 
 	const getAddenda = () => {
 		const found: ReactElement[] = [];
-		if(addenda) {
+		if(addenda && addendaObj) {
 			addenda.forEach(bit => {
 				if(addendaObj[bit]) {
 					found.push(<aside key={`${id}-addenda:${bit}`}><p><em>{addendaObj[bit]}</em></p></aside>);

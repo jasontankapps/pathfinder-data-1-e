@@ -116,6 +116,7 @@ const MiscPage = lazy(() => import("./pages/MiscPage"));
 const MonsterFamilyPage = lazy(() => import("./pages/MonsterFamilyPage"));
 const MonsterTypingPage = lazy(() => import("./pages/MonsterTypingPage"));
 const MysteryPage = lazy(() => import("./pages/MysteryPage"));
+const MythicPage = lazy(() => import("./pages/MythicPage"));
 const OathPage = lazy(() => import("./pages/OathPage"));
 const OrderPage = lazy(() => import("./pages/OrderPage"));
 const OtherClassPage = lazy(() => import("./pages/OtherClassPage"));
@@ -724,6 +725,11 @@ const App: FC = () => {
 						<Route path="/performance/:id">
 							<Suspense fallback={<Loading text="Recording performances..." />}>
 								<TalentPageFour prefix="performance" />
+							</Suspense>
+						</Route>
+						<Route path="/mythic/:id">
+							<Suspense fallback={<Loading text="Recalling legends..." />}>
+								<MythicPage />
 							</Suspense>
 						</Route>
 						<Route path="/misc/:id">

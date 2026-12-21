@@ -305,7 +305,7 @@
 			"",
 			"@HL[Trickster:] Skill, training, and savvy make the trickster the master of the impossible - defying unbeatable obstacles and traps, tricking the wise, and hitting otherwise unattainable targets. The trickster's abilities allow him to change his appearance, manipulate others, and strike with deadly accuracy. Characters with high Dexterity and Charisma scores have a lot to gain from becoming tricksters. The path of the trickster is suitable for those who rely on subterfuge and cunning.",
 			"",
-			"No matter which path you follow, you always have access to Universal Path Abilities."
+			"No matter which path you follow, you always have access to ‹ability/Universal Path Abilities›."
 		],
 		"parent_topics": [
 			"gm_specific_campaigns",
@@ -319,8 +319,7 @@
 			"guardian",
 			"hierophant",
 			"marshal_2",
-			"trickster",
-			"universal_path_abilities"
+			"trickster"
 		],
 		"siblings": [
 			"creating_a_mythic_character",

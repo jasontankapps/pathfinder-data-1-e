@@ -170,6 +170,7 @@ import ability5 from '../json/class_abilities5.json' with {type: 'json'};
 import ability6 from '../json/class_abilities6.json' with {type: 'json'};
 import ability7 from '../json/class_abilities7.json' with {type: 'json'};
 import ability8 from '../json/class_abilities8.json' with {type: 'json'};
+import ability9 from '../json/class_abilities9.json' with {type: 'json'};
 import classes1 from '../json/classes.json' with {type: 'json'};
 import classes2 from '../json/classes2.json' with {type: 'json'};
 import classes3 from '../json/classes3.json' with {type: 'json'};
@@ -405,6 +406,7 @@ import trait2 from '../json/traits02.json' with {type: 'json'};
 import trait3 from '../json/traits03.json' with {type: 'json'};
 import trait4 from '../json/traits04.json' with {type: 'json'};
 import trait5 from '../json/traits05.json' with {type: 'json'};
+import mythic from '../json/mythic_path_abilities.json' with {type: 'json'};
 import misc from '../json/misc.json' with {type: 'json'};
 
 // The property names are descriptive and should only be used for error messages and the like.
@@ -932,6 +934,13 @@ const basic_data_groups = {
 		searchgroup: 1, // classes
 		link: "ability",
 		num: 8,
+		type: "Class Ability"
+	},
+	"class_abilities9": {
+		data: ability9,
+		searchgroup: 1, // classes
+		link: "ability",
+		num: 9,
 		type: "Class Ability"
 	},
 	"class_ability_arcane_schools": {
@@ -3384,6 +3393,14 @@ const basic_data_groups = {
 		link: "npcclass",
 		num: 0,
 		type: "NPC Class"
+	},
+	"mythic": {
+		data: mythic,
+		datatype: "compileable",
+		searchgroup: 12, // rule
+		link: "mythic",
+		num: 0,
+		type: "Mythic Path Ability"
 	},
 	"sources": {
 		data: sources,

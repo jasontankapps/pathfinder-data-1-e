@@ -13,6 +13,7 @@ const ClassAbilityGroup5Page = lazy(() => import("./ClassAbilityGroup5Page"));
 const ClassAbilityGroup6Page = lazy(() => import("./ClassAbilityGroup6Page"));
 const ClassAbilityGroup7Page = lazy(() => import("./ClassAbilityGroup7Page"));
 const ClassAbilityGroup8Page = lazy(() => import("./ClassAbilityGroup8Page"));
+const ClassAbilityGroup9Page = lazy(() => import("./ClassAbilityGroup9Page"));
 
 const pages = [
 	({id}: {id: ID}) => <ClassAbilityGroup1Page id={id} />,
@@ -23,6 +24,7 @@ const pages = [
 	({id}: {id: ID}) => <ClassAbilityGroup6Page id={id} />,
 	({id}: {id: ID}) => <ClassAbilityGroup7Page id={id} />,
 	({id}: {id: ID}) => <ClassAbilityGroup8Page id={id} />,
+	({id}: {id: ID}) => <ClassAbilityGroup9Page id={id} />,
 ]
 
 const ClassAbilityPage: React.FC = () => {

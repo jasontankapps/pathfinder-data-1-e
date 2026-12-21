@@ -1,0 +1,254 @@
+{
+	"archmage_path_abilities": {
+		"name": "Archmage Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Archmage Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Archmage"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Archmage Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Archmage"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Archmage Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Archmage"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Archmage", "rule/archmage" ]
+	},
+	"champion_path_abilities": {
+		"name": "Champion Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Champion Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Champion"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Champion Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Champion"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Champion Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Champion"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Champion", "rule/champion" ]
+	},
+	"guardian_path_abilities": {
+		"name": "Guardian Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Guardian Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Guardian"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Guardian Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Guardian"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Guardian Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Guardian"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Guardian", "rule/guardian" ]
+	},
+	"hierophant_path_abilities": {
+		"name": "Hierophant Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Hierophant Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Hierophant"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Hierophant Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Hierophant"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Hierophant Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Hierophant"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Hierophant", "rule/hierophant" ]
+	},
+	"marshal_path_abilities": {
+		"name": "Marshal Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Marshal Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Marshal"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Marshal Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Marshal"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Marshal Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Marshal"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Marshal", "rule/marshal_2" ]
+	},
+	"trickster_path_abilities": {
+		"name": "Trickster Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Trickster Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Trickster"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Trickster Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Trickster"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Trickster Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Trickster"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Trickster", "rule/trickster" ]
+	},
+	"universal_path_abilities": {
+		"name": "Universal Path Abilities",
+		"sources": [],
+		"compileFrom": {
+			"source": "mythic",
+			"targets": [
+				[
+					"!!!accordion{title=\"1st-Tier Universal Path Abilities\"}",
+					""
+				],
+				{
+					"limit": "Tier 1 Universal"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"3rd-Tier Universal Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 3 Universal"
+				},
+				[
+					"!!!",
+					"",
+					"!!!accordion{title=\"6th-Tier Universal Path Abilities\"}"
+				],
+				{
+					"limit": "Tier 6 Universal"
+				},
+				[
+					"!!!"
+				]
+			]
+		},
+		"topLink": [ "Mythic Paths", "rule/mythic_paths" ]
+	}
+}

@@ -165,7 +165,8 @@ const {
 	unchevolution,
 	eidolon,
 	patron,
-	rangertrap
+	rangertrap,
+	mythic
 } = basic_data_by_link;
 
 export const $All = [
@@ -238,7 +239,8 @@ export const $All = [
 	["deed", deed], ["swashdeed", swashdeed], ["hkdiscipline", hkdiscipline],
 	["kipower", kipower], ["stylestrike", stylestrike],
 	["evolution", evolution], ["unchevolution", unchevolution],
-	["eidolon", eidolon], ["patron", patron], ["rangertrap", rangertrap]
+	["eidolon", eidolon], ["patron", patron], ["rangertrap", rangertrap],
+	["mythic", mythic]
 ];
 
 export const $KnownProps = {};
