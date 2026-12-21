@@ -929,7 +929,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		],
 		"siblings": [
 			"what_is_mythic",
@@ -969,7 +970,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"different_scales_of_mythic_campaigns": {
@@ -1004,7 +1006,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"mythic_story_structure": {
@@ -1052,7 +1055,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"contact": {
@@ -1323,7 +1327,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"eldritch_magic": {
@@ -1614,7 +1619,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"rewarding_mythic_characters": {
@@ -1695,7 +1701,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"sample_trials": {
@@ -1861,7 +1868,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"recurring_mythic_villains": {
@@ -1894,7 +1902,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"mythic_flaws": {
@@ -1943,7 +1952,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"ideas_for_mythic_adventures": {
@@ -1993,7 +2003,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"eternal_gaze": {
@@ -2017,8 +2028,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2053,8 +2063,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2087,8 +2096,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2119,8 +2127,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2151,8 +2158,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2185,8 +2191,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2221,8 +2226,7 @@
 			"gm_specific_campaigns",
 			"mythic_rules",
 			"running_a_mythic_game",
-			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"ideas_for_mythic_adventures"
 		],
 		"siblings": [
 			"eternal_gaze",
@@ -2273,7 +2277,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		],
 		"siblings": [
 			"making_a_mythic_atmosphere",
@@ -2286,7 +2291,8 @@
 			"recurring_mythic_villains",
 			"mythic_flaws",
 			"ideas_for_mythic_adventures",
-			"founts_of_mythic_power"
+			"founts_of_mythic_power",
+			"heraldic_trials"
 		]
 	},
 	"the_cenotaph": {
@@ -2323,7 +2329,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"doorway_to_the_red_star": {
@@ -2358,7 +2365,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"the_mana_wells": {
@@ -2408,7 +2416,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"the_mordant_spire": {
@@ -2447,7 +2456,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"star_towers": {
@@ -2484,7 +2494,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"the_starstone": {
@@ -2687,7 +2698,8 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"cyclopean_myth_speaking": {
@@ -2718,10 +2730,106 @@
 			"the_mana_wells",
 			"the_mordant_spire",
 			"star_towers",
-			"the_starstone"
+			"the_starstone",
+			"cyclopean_myth_speaking"
 		]
 	},
 	"cyclopean_myth_speaker": { "redirect": "cyclopean_myth_speaking" },
+	"heraldic_trials": {
+		"name": "Heraldic Trials",
+		"sources": [ "Mythic Origins" ],
+		"description": [
+			"‹SOURCE Mythic Origins/16›",
+			"",
+			"Stories have always been told of those mortals bold enough to gain the attention of the gods and become the mightiest of heroes and adversaries. But even among those legendary figures who have earned a deity's favor, tales of becoming one's herald are rare indeed - only the worthiest and most devout mortals may be considered to become a living, breathing aspect of a member of the divine.",
+			"",
+			"Unlike a deity's true heralds - ancient and powerful extraplanar beings who live only to serve - a mortal herald has the free will and basic nature necessary to inspire others to act, for good or for ill, with that deity's will in mind.",
+			"",
+			"### Becoming a Mortal Herald",
+			"",
+			"If a character somehow manages to gain a deity's attention and proves her worth to said deity, that deity may visit the character - appearing in person or in her dreams, teleporting her to its domain, and so on. The deity may then make her an offer to become a mortal herald. For a non-mythic character, this is a moment of ascension; for one already mythic, this could be at the end of a trial that grants another tier. In either case, the mortal herald is always a mythic being with the same alignment as the deity (though not all mortal creatures that serve a god as holy messengers are mythic beings).",
+			"",
+			"This offer is not made lightly or with subterfuge. Deities watch carefully before choosing a mortal herald, for investing such power also means creating a new liability if the mortal is not up to the challenges ahead.",
+			"",
+			"The benefits of being a mortal herald vary from deity to deity, and are always personal: a gift of a powerful relic, recognition from worshipers that you are a direct conduit to the deity, access to that deity's ‹rule/godling« path ability<s_of_golarion›, and so on. However, there are drawbacks to being a mortal herald as well: the god's ever-watchful eye is on you, as you hold a portion of its presence; foes of that deity also recognize you as a direct conduit; and your soul is undeniably your deity's in the afterlife.",
+			"",
+			"A character who completes one of the example trials detailed below or who completes another appropriately mythic task for a deity (GM's discretion) may take the ‹mythic/Mortal Herald› universal path ability at 1st tier or higher.",
+			"",
+			"### Trials",
+			"",
+			"The trials capable of garnering a deity's attention are both harrowing and personal to that deity. Accomplishing such a trial usually puts a character in the good graces of that deity while also earning him the enmity of those who oppose that god or goddess. Not every trial necessarily results in the subject becoming a mortal herald, as the deities of Golarion show gratitude in a number of cryptic and mysterious ways (if only to encourage a mortal to continue such actions).",
+			"",
+			"Mythic characters who complete one of the following example trials or another task appropriate to their deity (at the GM's discretion) may gain access to the mortal herald universal path ability above.",
+			"",
+			">@hll[faith/Abadar:] The Master of the First Vault honors those who shepherd a wholly new concept that promises to heighten and spread civilization.",
+			">",
+			">@hll[faith/Asmodeus:] Those who forge a covenant binding an entire metropolis to the infernal may gain the Prince of Darkness's attention.",
+			">",
+			">@hll[faith/Calistria:] Causing an incorruptible being (such as an ‹family/inevitable›) to experience ecstasy for the first time, and then withholding it, arouses the Savored Sting's curiosity.",
+			">",
+			">@hll[faith/Cayden Cailean:] The Lucky Drunk looks for no specific act, but for heroes who complete a trial that ends with an entire kingdom celebrating freedom with joyous revelry.",
+			">",
+			">@hll[faith/Desna:] Legend has it that those who cause the very stars to sing their names find the Song of the Spheres joining in.",
+			">",
+			">@hll[faith/Erastil:] Old Deadeye may reward one who hunts down and slays a mythic being that has corrupted the animals and land alike.",
+			">",
+			">@hll[faith/Gorum:] It is said that Our Lord in Iron would prize one who can seek out a bloody battle between vast armies, join it, and leave no one alive on any side.",
+			">",
+			">@hll[faith/Gozreh:] Sages of the Wind and the Waves claim the path is as simple as truly becoming one with the wind and waves - and nothing else.",
+			">",
+			">@hll[faith/Iomedae:] The Inheritor's highest priests believe it would take acts of valor equal to those recorded in her holy text to become the herald of a god who was herself a herald.",
+			">",
+			">@hll[faith/Irori:] Only by achieving a perfect self rivaling that of Irori's before his own ascension can one gain the attention of the Master of Masters.",
+			">",
+			">@hll[faith/Lamashtu:] The Mother of Monsters smiles upon those who would use their own bodies to bring wholly new beasts into the world.",
+			">",
+			">@hll[faith/Nethys:] The All-Seeing Eye's intentions and desires are nigh unfathomable, but he has been known to smile on those who create magic rivaling that of the gods.",
+			">",
+			">@hll[faith/Norgorber:] Perhaps the only way to become a mortal herald of the Reaper of Reputation is to perform unspeakable acts that shake nations with none knowing of the mortal's involvement.",
+			">",
+			">@hll[faith/Pharasma:] Sending a powerful immortal's soul to its final rest may garner the favor of the Lady of Graves.",
+			">",
+			">@hll[faith/Rovagug:] The trial capable of gaining the Rough Beast's attention would no doubt cost one her own mind at the end, and require sundering a piece of reality itself.",
+			">",
+			">@hll[faith/Sarenrae:] The Dawnflower's admiration may be earned by redeeming a soul that all believed to be lost - such as that of a ‹monster/vampire lord› or ‹class/antipaladin› tyrant.",
+			">",
+			">@hll[faith/Shelyn:] Shelyn would honor one who could perform a single song that made an entire army lay down its arms and walk away.",
+			">",
+			">@hll[faith/Torag:] Protecting an entire country isn't enough to earn the Father of Creation's esteem, for he already expects that - teaching an entire nation to protect itself, on the other hand, might just do.",
+			">",
+			">@hll[faith/Urgathoa:] Making Urgathoa's herald, the ‹monster/Mother's Maw›, feel something other than pure hunger - even for just a moment - would no doubt cause the Pallid Princess to take notice.",
+			">",
+			">@hll[faith/Zon-Kuthon:] One who causes the last members of a dying race to experience sweet and painful rapture might earn the respect of the Midnight Lord."
+		],
+		"parent_topics": [
+			"gm_specific_campaigns",
+			"mythic_rules",
+			"running_a_mythic_game"
+		],
+		"subtopics": [
+			"the_cenotaph",
+			"doorway_to_the_red_star",
+			"the_mana_wells",
+			"the_mordant_spire",
+			"star_towers",
+			"the_starstone",
+			"cyclopean_myth_speaking"
+		],
+		"siblings": [
+			"making_a_mythic_atmosphere",
+			"different_scales_of_mythic_campaigns",
+			"mythic_story_structure",
+			"mythic_themes",
+			"designing_encounters_ma",
+			"mythic_trials",
+			"mythic_boons",
+			"recurring_mythic_villains",
+			"mythic_flaws",
+			"ideas_for_mythic_adventures",
+			"founts_of_mythic_power",
+			"heraldic_trials"
+		]
+	},
 	"mythic_magic_items": {
 		"name": "Mythic Magic Items",
 		"sources": [ "Mythic Adventures" ],
