@@ -448,7 +448,6 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 				// ::row should only be called inside :::block, so no need to modify flags
 				const {classes, title, info, link, singleBreaks, block, br = "~~~"} = attrs;
 				const marked2 = makeNewMarkedInstance();
-				const linebreak = singleBreaks ? "  \n" : "  \n  \n";
 				const joiner = block ? (text) => {
 					// splitBreaks
 					return marked2.parse(
@@ -456,6 +455,7 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 					);
 				} : (text) => {
 					// normal
+					const linebreak = singleBreaks ? "  \n" : "  \n  \n";
 					return marked2.parseInline(
 						convertEncodedInfo(text).replaceAll(br, linebreak)
 					);
