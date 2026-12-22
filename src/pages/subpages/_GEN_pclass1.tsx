@@ -1,6 +1,7 @@
 import Link from '../../components/Link';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
+import Message from '../../components/Message';
 import ClassBlock from '../../components/ClassBlock';
 const _not_found = {title: "Unknown", jsx: <><h2 id="pclass-not_found-error">Error</h2>
 <p>Unable to find the requested prestige class.</p>
@@ -73,8 +74,8 @@ const _agent_of_the_grave = {title: "Agent of the Grave", jsx: <><h2 id="pclass-
 </tr>
 </tbody></table></ScrollContainer>
 <p>All of the following are class features of the agent of the grave prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> Agents of the grave gain no proficiency with any weapons or armor.</p>
-<p><strong>Spells per Day/Spells Known:</strong> When a new agent of the grave level is gained, the character gains new spells as if he had also gained a level in a spellcasting class he belonged to before adding the prestige class. He does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if he is a spontaneous spellcaster), and an increased effective level of spellcasting. If the character has more than one spellcasting class before becoming an agent of the grave, he must decide which class he adds the new level to for the purpose of determining spells per day.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">Agents of the grave gain no proficiency with any weapons or armor.</td></tr></tbody></table>
+<Message spellcastboost att={{"when":true,"c":"agent of the grave","he":true}} />
 <p><strong>Inspired Necromancy (Ex):</strong> When determining the maximum number of Hit Dice of undead he can control with spells like <Link to="/spell/animate_dead">animate dead</Link>, a character counts his agent of the grave levels twice. This ability does not factor into how many undead he can create with a single casting of a spell. Thus, a cleric 7/agent of the grave 3 would be able to control 52 Hit Dice worth of undead with animate dead.</p>
 <p><strong>Lich's Touch (Su):</strong> At 1st level, the agent of the grave becomes a conduit for negative energy and the chill powers of death, allowing him to make a melee touch attack dealing 1d6 points of damage from negative energy per level of the agent of the grave class he attains. This ability allows him to heal undead minions, and himself upon attaining the negative energy affinity ability at 4th level. He can use this ability a number of times per day equal to 3 + his Charisma bonus.</p>
 <p><strong>Unholy Fortitude (Su):</strong> At 1st level, the agent of the grave can tap into his conviction and bolster his health. Starting with the hit points he rolls for gaining his first agent of the grave level and every time he gains a level in any class thereafter, the character may choose to add either his Constitution bonus or his Charisma bonus to the number of new hit points he gains for that level.</p>

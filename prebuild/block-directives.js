@@ -340,7 +340,19 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 			} else if (n.startsWith("msg-")) {
 				flags.message = true;
 				const which = n.slice(4);
-				return `<Message ${which} />\n`;
+				const {clear, ...etc} = attrs;
+				const obj = {};
+				let flag = false;
+				Object.keys(etc).forEach(prop => {
+					flag = true;
+					if(etc[prop] === prop) {
+						obj[prop] = true;
+					} else {
+						obj[prop] = etc[prop];
+					}
+				});
+				const att = flag ? ` att={${JSON.stringify(obj)}}` : "";
+				return `<Message ${which}${att} />\n`;
 			} else if (n === "minfo") {
 				churn(n, attrs, [
 					"clear", "source", "xp", "al", "lg", "ln", "le", "ng", "n", "ne", "cg", "cn", "ce",

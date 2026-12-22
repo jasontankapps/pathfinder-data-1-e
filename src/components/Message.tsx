@@ -2,8 +2,12 @@ import { FC } from 'react';
 import Link from './Link';
 import Tabular from './Tabular';
 import Icons from './Icons';
+import Ability from './Ability';
+import Pair from './AbPair';
+import { Gen } from '../types';
 
 interface MessageProps {
+	att?: Gen<string, any>
 	spelldeitynote?: boolean
 	altCapstoneDesc?: boolean
 	archetypeDesc?: boolean
@@ -13,13 +17,15 @@ interface MessageProps {
 	heavyShield?: boolean
 	tearaway?: boolean
 	radium?: boolean
+	spellcastboost?: boolean | string
+	spellcastboostArcane?: boolean | string
 }
 
 const Message: FC<MessageProps> = (props) => {
 	const {
 		spelldeitynote, altCapstoneDesc, archetypeDesc,
 		lesserOrders, lamellar, lightShield, heavyShield,
-		tearaway, radium
+		tearaway, radium, spellcastboost, att = {}
 	} = props;
 	if(spelldeitynote) {
 		return <aside>Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity always treat the spell as common, and need not research it in order to prepare or learn it. This spell is available to members of other faiths, though some temples or religious organizations may proscribe the use of specific spells. -- <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 228</Link></aside>;
@@ -59,6 +65,20 @@ const Message: FC<MessageProps> = (props) => {
 			<p>Barsoomian firearms are stocked with rare local woods. Metal components consist of an alloy of aluminum and steel that exceeds the strength of Earth metals (giving Barsoomian firearms a <Link to="/rule/breaking_things">hardness</Link> of 12). Radium weapons fire special cartridges that must be manufactured under artificial light, as exposure to sunlight results in an explosion. When the cartridges strike their target they shatter, exposing the radium powder within. The moment sunlight strikes this substance it explodes with considerable violence, making the weapons versatile for either direct fire or suppressive fire. Radium weapons follow the general rules for advanced firearms.</p>
 			<p><Icons id="eq-weapon-radium_pistol-splash-icons" wrapper="prefixIcon" list={["splash"]} /> All radium weapons use radium cartridges for ammunition. As a result. in addition to targeting specific creatures or objects, the wielder may fire a radium weapon at an unoccupied square similar to <Link to="/rule/throw_splash_weapon">throwing a splash weapon</Link>. All creatures within 15 feet of the targeted square take 2d6 points of bludgeoning, piercing, and slashing damage (Reflex DC 15 half). Radium cartridge damage does not change based on the size of the weapon used to fire them. Radium cartridges cannot be fired effectively in this way outside the rays of the sun, such as underground or at night. Radium cartridges cost 3 gp per cartridge.</p>
 		</>);
+	} else if (spellcastboost) {
+		const { arcane, divine, psychic, c, he, when } = att;
+		const who = he ? "he" : "she";
+		const Who = he ? "He" : "She";
+		return (
+			<Ability id="spells-per-day-spells-known" icon={["learn","magic"]}>
+				<Pair single>Spells per Day/Spells Known</Pair>
+				<Pair title="Ability">{when ? "W" : "At the indicated levels, w"}hen a new {c} level is gained, the character gains new spells per day as if {who} had also gained a level in {
+					arcane ? "an arcane" : (divine ? "a divine" : (psychic ? "a psychic" : "a"))
+				} spellcasting class {who} belonged to before taking the prestige class. {Who} does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if {who} is a spontaneous spellcaster), and an increased effective level of spellcasting. If the character had more than one{
+					arcane ? " arcane" : (divine? " divine" : (psychic ? " psychic" : ""))
+				} spellcasting class before becoming {c ? (c.match(/^[aeiouAEIOU]/) ? "an" : "a") : ""} {c}, {who} must decide to which class {who} adds the new level for the purposes of determining spells per day.</Pair>
+			</Ability>
+		);
 	}
 	return (
 		<p>MISSING MESSAGE</p>
