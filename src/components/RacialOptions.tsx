@@ -234,7 +234,7 @@ const $alternates: Alternates[] = [
 		"title": "Vampiric Empathy",
 		"sources": [[0,97]],
 		"content": (
-			<p>Though dhampirs often relate poorly to humanoids, some share an affinity with baser creatures. These dhampirs gain the ability to communicate with bats, rats, and wolves as if under the effects of a <Link to="/spell/speak_with_animals">speak with animals</Link> spell (caster level equal to 1/2 the dhampir's Hit Dice). In addition, they gain a +2 racial bonus on Diplomacy checks when dealing with these animals. Whenever these dhampirs initiate an exchange, animals begin with a starting attitude of indifferent. This is a supernatural ability.</p>
+			<p>Though dhampirs often relate poorly to humanoids, some share an affinity with baser creatures. These dhampirs gain the ability to communicate with bats, rats, and wolves as if under the effects of a <Link to="/spell/speak_with_animals">speak with animals</Link> spell (caster level equal to &frac12; the dhampir's Hit Dice). In addition, they gain a +2 racial bonus on Diplomacy checks when dealing with these animals. Whenever these dhampirs initiate an exchange, animals begin with a starting attitude of indifferent. This is a supernatural ability.</p>
 		)
 	},
 	{ //
@@ -294,7 +294,7 @@ const $alternates: Alternates[] = [
 			<Block titled>
 			<Row><Cell className="has-icon"><Link to="/rule/poison"><IonIcon aria-label="Poison" icon="/icons/poison-bottle.svg" /></Link><span>Mawbane Poison</span></Cell></Row>
 			<Row><Cell>Type</Cell><Cell>Ingested</Cell></Row>
-			<Row><Cell>Save DC</Cell><Cell>Fort 10 + 1/2 the character's HD + their Con modifier</Cell></Row>
+			<Row><Cell>Save DC</Cell><Cell>Fort 10 + &frac12; the character's HD + their Con modifier</Cell></Row>
 			<Row><Cell>Onset</Cell><Cell>immediate</Cell></Row>
 			<Row><Cell>Frequency</Cell><Cell>1/round for 4 rounds</Cell></Row>
 			<Row><Cell>Effect</Cell><Cell>1d2 <Link to="/rule/con_damage">Con damage</Link></Cell></Row>
@@ -397,7 +397,7 @@ const $alternates: Alternates[] = [
 		"title": "Magical Taskmaster",
 		"sources": [[21,215]],
 		"content": (
-			<p>Some duergar demonstrate magic of a more insidious kind than the rest of their kin, a difference that is often taken to be a sign of Droskar's blessing. They can use <Link to="/spell/charm_person">charm person</Link> once per day as a spell-like ability. The save DC is equal to 10 + 1/2 duergar's Hit Dice + duergar's Wisdom modifier.</p>
+			<p>Some duergar demonstrate magic of a more insidious kind than the rest of their kin, a difference that is often taken to be a sign of Droskar's blessing. They can use <Link to="/spell/charm_person">charm person</Link> once per day as a spell-like ability. The save DC is equal to 10 + &frac12; duergar's Hit Dice + duergar's Wisdom modifier.</p>
 		)
 	},
 	{ //
@@ -1485,7 +1485,7 @@ const $alternates: Alternates[] = [
 		"title": "Halfling Jinx",
 		"sources": [[34,27]],
 		"content": (<>
-			<p>You lose the halfling luck racial trait (and its +1 racial bonus on saving throws) and instead gain the ability to curse another creature with bad luck at will as a standard action. This curse has a range of 30 feet, and you must be able to see the target and have line of effect to it. The target gets a Will saving throw to resist this jinx (DC = 10 + 1/2 your level + your Charisma modifier). If your target makes this saving throw, it is immune to your jinx ability for 24 hours. A jinxed creature takes a -1 penalty on all saving throws. This jinx lasts for 24 hours or until you attempt to use your jinx again. A jinx is a supernatural ability, is not mind-affecting, does not allow spell resistance, and can affect any kind of creature not immune to luck effects. A halfling can select the <Link to="/feat/Ability_Focus">Ability Focus</Link> monster feat to increase the DC of his jinx.</p>
+			<p>You lose the halfling luck racial trait (and its +1 racial bonus on saving throws) and instead gain the ability to curse another creature with bad luck at will as a standard action. This curse has a range of 30 feet, and you must be able to see the target and have line of effect to it. The target gets a Will saving throw to resist this jinx (DC = 10 + &frac12; your level + your Charisma modifier). If your target makes this saving throw, it is immune to your jinx ability for 24 hours. A jinxed creature takes a -1 penalty on all saving throws. This jinx lasts for 24 hours or until you attempt to use your jinx again. A jinx is a supernatural ability, is not mind-affecting, does not allow spell resistance, and can affect any kind of creature not immune to luck effects. A halfling can select the <Link to="/feat/Ability_Focus">Ability Focus</Link> monster feat to increase the DC of his jinx.</p>
 			<p>Many feats require the Halfling Jinx trait. A halfling jinx wizard can select these feats using his class bonus feats as long as he meets all the prerequisites. Many of these feats add to the effect of a halfling's jinx; unless otherwise stated, the feat's effect is in addition to the basic jinx's penalty on saving throws. For example, a halfling with the <Link to="/feat/Alchemical_Obstruction">Alchemical Obstruction</Link> feat creates jinxes that penalize saving throws and interfere with alchemical items.</p>
 			<ul>
 				<li><Link to="/feat/Arcane_Jinxer">Arcane Jinxer</Link></li>
@@ -2486,7 +2486,7 @@ const $alternates: Alternates[] = [
 		"title": "Unnerving Gaze",
 		"sources": [[23,24]],
 		"content": (
-			<p>Some fetchlings gain an upsetting gaze attack that they can activate three times per day as a standard action, affecting all creatures within a 30-foot cone that can see. All creatures that meet the fetchling's unnerving gaze are shaken for 1 round (DC = 10 + 1/2 the fetchling's character level + her Charisma modifier; Will negates). When the fetchling reaches 9th level, her gaze instead causes creatures to be staggered. When the fetchling reaches 13th level, her gaze instead causes creatures to be stunned. Unnerving gaze is a mind-affecting fear effect.</p>
+			<p>Some fetchlings gain an upsetting gaze attack that they can activate three times per day as a standard action, affecting all creatures within a 30-foot cone that can see. All creatures that meet the fetchling's unnerving gaze are shaken for 1 round (DC = 10 + &frac12; the fetchling's character level + her Charisma modifier; Will negates). When the fetchling reaches 9th level, her gaze instead causes creatures to be staggered. When the fetchling reaches 13th level, her gaze instead causes creatures to be stunned. Unnerving gaze is a mind-affecting fear effect.</p>
 		)
 	},
 	{ //
@@ -2871,7 +2871,7 @@ const $alternates: Alternates[] = [
 		"title": "Vivacious",
 		"sources": [[21,211]],
 		"content": (
-			<p>Some gnomes retain a trace of the vitality of the First World. These gnomes recover 50% more hit points (minimum 1) whenever they recover hit points from rest. Whenever they are healed of hit point damage by a spell, they heal an additional amount equal to 1/2 the spell's caster level (minimum 0). The extra healing does not apply to spells that grant <Link to="/umr/fast_healing">fast healing</Link> or similar effects.</p>
+			<p>Some gnomes retain a trace of the vitality of the First World. These gnomes recover 50% more hit points (minimum 1) whenever they recover hit points from rest. Whenever they are healed of hit point damage by a spell, they heal an additional amount equal to &frac12; the spell's caster level (minimum 0). The extra healing does not apply to spells that grant <Link to="/umr/fast_healing">fast healing</Link> or similar effects.</p>
 		)
 	},
 	{ //
@@ -3064,7 +3064,7 @@ const $alternates: Alternates[] = [
 			<Block titled>
 			<Row><Cell className="has-icon"><Link to="/rules/poison"><IonIcon aria-label="Poison" icon="/icons/poison-bottle.svg" /></Link><span>Grippli Poison</span></Cell></Row>
 			<Row><Cell>Type</Cell><Cell>Skin or weapon-contact or injury</Cell></Row>
-			<Row><Cell>Save DC</Cell><Cell>Fort 10 + 1/2 the grippli's HD + their Con modifier</Cell></Row>
+			<Row><Cell>Save DC</Cell><Cell>Fort 10 + &frac12; the grippli's HD + their Con modifier</Cell></Row>
 			<Row><Cell>Onset</Cell><Cell>immediate</Cell></Row>
 			<Row><Cell>Frequency</Cell><Cell>1/round for 6 rounds</Cell></Row>
 			<Row><Cell>Effect</Cell><Cell>1d2 <Link to="/rule/dex_damage">Dex damage</Link></Cell></Row>
@@ -3837,7 +3837,7 @@ const $alternates: Alternates[] = [
 		"title": "Acid Breath",
 		"sources": [[0,174]],
 		"content": (
-			<p>Undines whose outsider heritage can be traced to a water mephit can wield acid as a weapon. Such an undine has a breath weapon that is a 5-foot cone of acidic water usable once per day. The breath deals 1d8 points of acid damage per two character levels (maximum 5d8). A Reflex saving throw (DC 10 + 1/2 the undine's level + the undine's Constitution modifier) halves the damage.</p>
+			<p>Undines whose outsider heritage can be traced to a water mephit can wield acid as a weapon. Such an undine has a breath weapon that is a 5-foot cone of acidic water usable once per day. The breath deals 1d8 points of acid damage per two character levels (maximum 5d8). A Reflex saving throw (DC 10 + &frac12; the undine's level + the undine's Constitution modifier) halves the damage.</p>
 		)
 	},
 	{ //
@@ -3851,14 +3851,14 @@ const $alternates: Alternates[] = [
 		"title": "Nereid Fascination",
 		"sources": [[0,175]],
 		"content": (
-			<p>Some undines can trace their ancestry to nereids as well as to outsiders. Once per day as a standard action, such an undine can create a 20-foot-radius aura that causes humanoids within the aura's range to become fascinated with her for a number of rounds equal to 1/2 the undine's character level (minimum 1). Targets may resist with a Will save (DC 10 + 1/2 the undine's level + the undine's Charisma modifier). This is a supernatural ability.</p>
+			<p>Some undines can trace their ancestry to nereids as well as to outsiders. Once per day as a standard action, such an undine can create a 20-foot-radius aura that causes humanoids within the aura's range to become fascinated with her for a number of rounds equal to &frac12; the undine's character level (minimum 1). Targets may resist with a Will save (DC 10 + &frac12; the undine's level + the undine's Charisma modifier). This is a supernatural ability.</p>
 		)
 	},
 	{ //
 		"title": "Ooze Breath",
 		"sources": [[0,175]],
 		"content": (
-			<p>Some undines' outsider heritage can be traced to ooze mephits. These undines have a breath weapon that is a 5-foot cone of slime usable once per day. The slime deals 1d4 points of acid damage per two character levels (maximum 5d4) and sickens creatures in the area for 3 rounds. A successful Reflex saving throw (DC 10 + 1/2 the undine's level + the undine's Constitution modifier) halves the damage and negates the sickened effect.</p>
+			<p>Some undines' outsider heritage can be traced to ooze mephits. These undines have a breath weapon that is a 5-foot cone of slime usable once per day. The slime deals 1d4 points of acid damage per two character levels (maximum 5d4) and sickens creatures in the area for 3 rounds. A successful Reflex saving throw (DC 10 + &frac12; the undine's level + the undine's Constitution modifier) halves the damage and negates the sickened effect.</p>
 		)
 	},
 	{ //
@@ -3967,7 +3967,7 @@ const $alternates: Alternates[] = [
 			<Block titled>
 			<Row><Cell className="has-icon"><Link to="/rules/poison"><IonIcon aria-label="Poison" icon="/icons/poison-bottle.svg" /></Link><span>Vine Leshy Toxin</span></Cell></Row>
 			<Row><Cell>Type</Cell><Cell>Unarmed strike-injury</Cell></Row>
-			<Row><Cell>Save DC</Cell><Cell>Fort 10 + 1/2 the vine leshy's HD + the vine leshy's Con modifier</Cell></Row>
+			<Row><Cell>Save DC</Cell><Cell>Fort 10 + &frac12; the vine leshy's HD + the vine leshy's Con modifier</Cell></Row>
 			<Row><Cell>Onset</Cell><Cell>immediate</Cell></Row>
 			<Row><Cell>Frequency</Cell><Cell>1/round for 6 rounds</Cell></Row>
 			<Row><Cell>Effect</Cell><Cell><Link to="/misc/sickened">sickened</Link> for 1 round</Cell></Row>
