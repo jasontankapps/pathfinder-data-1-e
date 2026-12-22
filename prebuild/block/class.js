@@ -1,5 +1,5 @@
 import isALink from '../get-all-links.js';
-import { convertTextToLink } from '../tests/checkForEncodedLink.js';
+import { convertSpecialTextToLink } from '../tests/checkForEncodedLink.js';
 
 export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo}) => {
 	const {
@@ -109,7 +109,7 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 		} else if(wp.slice(0,1) === "!") {
 			return marked2.parseInline(convertEncodedInfo(wp.slice(1)));
 		}
-		const link = convertTextToLink(wp);
+		const link = convertSpecialTextToLink(wp);
 		if(!isALink("eq-weapon", link)) {
 			logError(`::prof Unable to find weapon "${wp}" [${link}]`);
 			return wp;
@@ -117,64 +117,68 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 		flags.link = true;
 		return `<Link to="/eq-weapon/${link}">${wp}</Link>`;
 	}).filter(x => x);
-	output.push(
-		`<tr><th scope="row" rowSpan={${
-			wL.length + Math.ceil(w.length / 2) + (wExtra ? 1 : 0)
-		}}>Weapons</th>`
-	);
-	let pastFirstLine = false;
-	while(wL.length > 0) {
-		//
-		output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${wL.shift()}</td></tr>`);
-		pastFirstLine = true;
-	}
-	while(w.length > 0) {
-		const one = w.shift();
-		const two = w.shift();
-		if(two) {
-			// Both present
-			output.push(`${pastFirstLine ? "<tr>" : ""}<td>${one}</td><td>${two}</td></tr>`);
-		} else {
-			// Only one present
-			output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${one}</td></tr>`);
+	if((wL.length + w.length > 0) || wExtra) {
+		output.push(
+			`<tr><th scope="row" rowSpan={${
+				wL.length + Math.ceil(w.length / 2) + (wExtra ? 1 : 0)
+			}}>Weapons</th>`
+		);
+		let pastFirstLine = false;
+		while(wL.length > 0) {
+			//
+			output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${wL.shift()}</td></tr>`);
+			pastFirstLine = true;
 		}
-		pastFirstLine = true;
-	}
-	if(wExtra) {
-		output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${marked2.parseInline(convertEncodedInfo(wExtra))}</td></tr>`);
-		pastFirstLine = true;
+		while(w.length > 0) {
+			const one = w.shift();
+			const two = w.shift();
+			if(two) {
+				// Both present
+				output.push(`${pastFirstLine ? "<tr>" : ""}<td>${one}</td><td>${two}</td></tr>`);
+			} else {
+				// Only one present
+				output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${one}</td></tr>`);
+			}
+			pastFirstLine = true;
+		}
+		if(wExtra) {
+			output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${marked2.parseInline(convertEncodedInfo(wExtra))}</td></tr>`);
+			pastFirstLine = true;
+		}
 	}
 	const armors = [];
 	light && armors.push("Light");
 	medium && armors.push("Medium");
 	heavy && armors.push("Heavy");
-	const armorString = armors.length === 0 ? "No" : (
-		armors.length === 1 ? armors[0] + " armor" : (
-			armors.length === 2 ? armors.join(" and ") + " armors" : (
-				`${armors[0]}, ${armors[1]}, and ${armors[2]} armors`
+	if(armors.length > 0 || shields || tower) {
+		const armorString = armors.length === 0 ? "No" : (
+			armors.length === 1 ? armors[0] + " armor" : (
+				armors.length === 2 ? armors.join(" and ") + " armors" : (
+					`${armors[0]}, ${armors[1]}, and ${armors[2]} armors`
+				)
 			)
-		)
-	);
-	output.push(`<tr><th>Armor?</th><td colSpan={2}>${armorString}</td></tr>`);
-	output.push(`<tr><th${
-		extra || aExtra ? "" : ` className="sw"`
-	}>Shields?</th><td colSpan={2}${
-		extra || aExtra ? "" : ` className="se"`
-	}>${
-		shields === "shields" ? (
-			tower ? "Yes, including tower shields" : "Yes, except tower shields"
-		) : (
-			shields ? marked2.parseInline(convertEncodedInfo(shields)) : "No"
-		)
-	}</td></tr>`);
-	if(aExtra) {
+		);
+		output.push(`<tr><th>Armor?</th><td colSpan={2}>${armorString}</td></tr>`);
 		output.push(`<tr><th${
-			extra ? "" : ` className="sw"`
-		}>Armor</th><td colSpan={2}${
-			extra ? "" : ` className="se"`
+			extra || aExtra ? "" : ` className="sw"`
+		}>Shields?</th><td colSpan={2}${
+			extra || aExtra ? "" : ` className="se"`
 		}>${
-			marked2.parseInline(convertEncodedInfo(aExtra))
+			shields === "shields" ? (
+				tower ? "Yes, including tower shields" : "Yes, except tower shields"
+			) : (
+				shields ? marked2.parseInline(convertEncodedInfo(shields)) : "No"
+			)
 		}</td></tr>`);
+		if(aExtra) {
+			output.push(`<tr><th${
+				extra ? "" : ` className="sw"`
+			}>Armor</th><td colSpan={2}${
+				extra ? "" : ` className="se"`
+			}>${
+				marked2.parseInline(convertEncodedInfo(aExtra))
+			}</td></tr>`);
+		}
 	}
 	if(extra) {
 		output.push(`<tr><td colSpan={3} className="sw se">${

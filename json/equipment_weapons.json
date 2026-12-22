@@ -2581,6 +2581,16 @@
 		],
 		"topLink": [ "Light Weapons", "main/equipment_weapons_light" ]
 	},
+	"mace": {
+		"name": "Mace",
+		"disambiguation": true,
+		"description": [
+			"There are two types of mace.",
+			"",
+			"- ‹eq-weapon/Light mace›",
+			"- ‹eq-weapon/Heavy mace›"
+		]
+	},
 	"light_mace": {
 		"name": "Light mace",
 		"sources": [

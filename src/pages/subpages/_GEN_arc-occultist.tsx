@@ -365,7 +365,7 @@ const _geomancer = {title: "Geomancer", jsx: <><h2 id="arc-occultist-geomancer-g
 <Pair title="Special">By expending an extra point of generic mental focus, he can increase the hardness of the wall to 10 and give it an extra 5 hit points per inch of thickness.</Pair>
 </Ability>
 <section data-footnotes><h3 id="arc-occultist-geomancer-label">Footnotes</h3><ol>
-<li id="arc-occultist-geomancer-fake-fn-1-target"><p>The original source material lists both abilities as being 5th-level. It does not list how long the bonuses last, either. No errata has been printed. <InnerLink aria-label="Back to reference 1" id="backlink-arc-occultist-geomancer-fake-fn-1" data-hash-target to="arc-occultist-geomancer-fake-fn-1">↩</InnerLink></p></li>
+<li id="arc-occultist-geomancer-fake-fn-1-target"><p>The original source material lists both abilities as being 5th-level. It does not list how long the bonuses last, either. No errata has been printed, though the <a href="https://paizo.com/pathfinderSociety/clarifications" data-outgoing>Pathfinder Society Campaign Clarifications document</a> specified a duration of 1 hour. <InnerLink aria-label="Back to reference 1" id="backlink-arc-occultist-geomancer-fake-fn-1" data-hash-target to="arc-occultist-geomancer-fake-fn-1">↩</InnerLink></p></li>
 </ol></section></>};
 const _haunt_collector = {title: "Haunt Collector", jsx: <><h2 id="arc-occultist-haunt_collector-haunt-collector">Haunt Collector</h2>
 <p><strong>Sources</strong> <Link to="/source/horror_adventures">Horror Adventures pg. 62</Link><br/>Haunt collectors use items haunted by their former owners to create ghostly presences imbued with psychic power.</p>

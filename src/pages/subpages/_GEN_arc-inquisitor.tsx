@@ -840,7 +840,7 @@ const _sacred_huntsmaster = {title: "Sacred Huntsmaster", jsx: <><h2 id="arc-inq
 <Pair hl title="Replaces">Third judgment</Pair>
 <Pair title="Gained">At 16th Level</Pair>
 <Pair title="Ability">A sacred huntsmaster gains <Link to="/spell/raise_animal_companion">raise animal companion</Link> as a spell-like ability (not restricted to her own animal companion). Using this ability gives the sacred huntsmaster a <Link to="/rule/negative_level">negative level</Link> that cannot be overcome in any way (including by <Link to="/spell/restoration">restoration</Link>), but automatically ends after 24 hours.</Pair>
-<Pair title="At 16th Level">This functions as <Link to="/spell/resurrection">resurrection</Link> instead of <Link to="/spell/raise_dead">raise dead</Link>, but otherwise operates as normal.</Pair>
+<Pair title="Special">This functions as <Link to="/spell/resurrection">resurrection</Link> instead of <Link to="/spell/raise_dead">raise dead</Link>, but otherwise operates as normal.</Pair>
 </Ability>
 <Ability id="second-animal-focus-ex" icon={["boost"]}>
 <Pair single id="second-animal-focus-ex">Second Animal Focus (Ex)</Pair>
