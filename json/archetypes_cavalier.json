@@ -614,7 +614,7 @@
 			"",
 			"::ab[Heraldic Banner (Ex)]{l=5 icon=power ability=\"A knight of Arnisant uses his shield as a *banner,* though its benefits apply only to allies within 30 feet.\" alter=Banner}",
 			"",
-			"::ab[Soul Shield (Su)]{l=9 icon=def passive=\"When carrying a shield, a knight of Arnisant adds a bonus equal to his shield bonus to AC on all saving throws against curse spells and effects, up to a maximum of half his cavalier level. He does not include any enhancement bonus from a magic shield in this calculation.\" replace=\"Greater tactician\"}",
+			"::ab[Soul Shield (Su)]{l=9 icon=def passive=\"When carrying a shield, a knight of Arnisant adds a bonus equal to his shield bonus to AC on all saving throws against ‹spelldef/curse› spells and effects, up to a maximum of half his cavalier level. He does not include any enhancement bonus from a magic shield in this calculation.\" replace=\"Greater tactician\"}",
 			"",
 			"::ab[Defensive Challenge (Ex)]{l=12 icon=lower passive=\"Whenever a knight of Arnisant declares a *challenge,* his target must pay particular attention to him. As long as the target is within the threatened area of the cavalier, it takes a -2 penalty on attack rolls against anyone other than the knight of Arnisant.\" replace=\"Demanding challenge\"}",
 			"",

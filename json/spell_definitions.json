@@ -431,7 +431,9 @@
 			"",
 			"‹SOURCE Ultimate Magic/137›",
 			"",
-			"Curses are often permanent effects, and usually cannot be dispelled, but can be removed with a ‹spell/break enchantment›, ‹spell/limited wish›, ‹spell/miracle›, ‹spell/remove curse›, or ‹spell/wish›."
+			"Curses are often permanent effects, and usually cannot be dispelled, but can be removed with a ‹spell/break enchantment›, ‹spell/limited wish›, ‹spell/miracle›, ‹spell/remove curse›, or ‹spell/wish›.",
+			"",
+			"Curse spells are gathered [here](main/spells_curse)."
 		]
 	},
 	"darkness": {
@@ -464,7 +466,14 @@
 			"",
 			"‹SOURCE Ultimate Magic/137›",
 			"",
-			"Disease effects give the target a ‹rule/disease<s›, which may be an invading organism such as a bacteria or virus, an abnormal internal condition (such as a cancer or mental disorder), or a recurring magical effect that acts like one of the former. Creatures with resistance or immunity to disease apply that resistance to their saving throw and the effects of disease spells."
+			"Disease effects give the target a ‹rule/disease<s›, which may be an invading organism such as a bacteria or virus, an abnormal internal condition (such as a cancer or mental disorder), or a recurring magical effect that acts like one of the former. Creatures with resistance or immunity to disease apply that resistance to their saving throw and the effects of disease spells.",
+			"",
+			"### Disease Spells",
+			"",
+			"There are only two published spells with this descriptor:",
+			"",
+			"- ‹spell/Sickening Strikes›",
+			"- ‹spell/Touch of Slime›"
 		]
 	},
 	"draconic": {
@@ -475,7 +484,16 @@
 			"",
 			"‹SOURCE Legacy of Dragons/28›",
 			"",
-			"Spells with the draconic descriptor were created by ‹family/dragon«s› in ages long past, and still resonate within the blood of true dragons to this day. Creatures of the ‹type/dragon« type› with 5 or more racial hit dice can select a draconic spell as a spell known regardless of the class spell list it's on. Each time such a creature gains an additional racial hit die, it can select a draconic spell in place of an existing spell known of the same or higher spell level."
+			"Spells with the draconic descriptor were created by ‹family/dragon«s› in ages long past, and still resonate within the blood of true dragons to this day. Creatures of the ‹type/dragon« type› with 5 or more racial hit dice can select a draconic spell as a spell known regardless of the class spell list it's on. Each time such a creature gains an additional racial hit die, it can select a draconic spell in place of an existing spell known of the same or higher spell level.",
+			"",
+			"### Draconic Spells",
+			"",
+			"There are only four published spells with this descriptor:",
+			"",
+			"- ‹spell/Draconic Ally›",
+			"- ‹spell/Draconic Malice›",
+			"- ‹spell/Scales of Deflection›",
+			"- ‹spell/Tail Strike›"
 		]
 	},
 	"earth": {
@@ -508,7 +526,19 @@
 			"",
 			"‹SOURCE Ultimate Magic/137›",
 			"",
-			"Spells with this descriptor create emotions or manipulate the target's existing emotions. Most emotion spells are ‹spelldef/enchantment«s›, except for ‹spelldef/fear› spells, which are usually ‹spelldef/necromancy›."
+			"Spells with this descriptor create emotions or manipulate the target's existing emotions. Most emotion spells are ‹spelldef/enchantment«s›, except for ‹spelldef/fear› spells, which are usually ‹spelldef/necromancy›.",
+			"",
+			"### Emotion Spells",
+			"",
+			"There are only seven published spells with this descriptor:",
+			"",
+			"- ‹spell/Aura of Greater Courage›",
+			"- ‹spell/Blessing of Courage and Life›",
+			"- ‹spell/Delay Pain›",
+			"- ‹spell/Foster Hatred›",
+			"- ‹spell/Joyful Rapture›",
+			"- ‹spell/Utter Contempt›",
+			"- ‹spell/Weapon of Awe›"
 		]
 	},
 	"evil": {
@@ -552,7 +582,9 @@
 			"",
 			"‹SOURCE Ultimate Magic/138›",
 			"",
-			"Spells with the force descriptor create or manipulate magical force. Force spells affect incorporeal creatures normally (as if they were corporeal creatures)."
+			"Spells with the force descriptor create or manipulate magical force. Force spells affect incorporeal creatures normally (as if they were corporeal creatures).",
+			"",
+			"Force spells are gathered [here](main/spells_force)."
 		]
 	},
 	"good": {
@@ -608,7 +640,20 @@
 			"",
 			"‹SOURCE Divine Anthology/12›",
 			"",
-			"Meditative spells are not cast like other spells - they are cast during the period of the day when a spellcaster prepares her spells. A meditative spell must already be prepared at the time when you start your 1-hour spell preparation ritual, and at the end of that time, the meditative spell of your choosing is cast, leaving you with that one spell slot used for the remainder of the day. You can have only one meditative spell in effect on you at any one time. All meditative spells have a range of personal and a target of you, and they can't be brewed into potions or part of similar one-use items like elixirs. A meditative spell can be placed on a scroll or in a wand, but the act of casting the spell must always be incorporated into the user's spell-preparation time; it also takes 1 hour for a character who succeeds at an appropriate Use Magic Device check to operate such an item. Though some of these spells are on the cleric spell list, they can't be part of an oracle's list of spells known. Spontaneous casters such as oracles or sorcerers cannot benefit from the effects of a meditative spell, nor can characters who use such magic without preparation via Use Magic Device and a magic item, since part of the process of casting and maintaining the effects of a meditative spell involves tying the act of weaving the magic into the very process of meditation and study that a prepared spellcaster (such as a cleric or wizard) undergoes at the start of every day."
+			"Meditative spells are not cast like other spells - they are cast during the period of the day when a spellcaster prepares her spells. A meditative spell must already be prepared at the time when you start your 1-hour spell preparation ritual, and at the end of that time, the meditative spell of your choosing is cast, leaving you with that one spell slot used for the remainder of the day. You can have only one meditative spell in effect on you at any one time.",
+			"",
+			"All meditative spells have a range of personal and a target of you, and they can't be brewed into potions or part of similar one-use items like elixirs. A meditative spell can be placed on a scroll or in a wand, but the act of casting the spell must always be incorporated into the user's spell-preparation time; it also takes 1 hour for a character who succeeds at an appropriate Use Magic Device check to operate such an item.",
+			"",
+			"Though some of these spells are on the cleric spell list, they can't be part of an oracle's list of spells known. Spontaneous casters such as oracles or sorcerers cannot benefit from the effects of a meditative spell, nor can characters who use such magic without preparation via Use Magic Device and a magic item, since part of the process of casting and maintaining the effects of a meditative spell involves tying the act of weaving the magic into the very process of meditation and study that a prepared spellcaster (such as a cleric or wizard) undergoes at the start of every day.",
+			"",
+			"### Meditative Spells",
+			"",
+			"There are only four published spells with this descriptor:",
+			"",
+			"- ‹spell/Firewalker's Meditation›",
+			"- ‹spell/Rite of Bodily Purity›",
+			"- ‹spell/Rite of Centered Mind›",
+			"- ‹spell/Visualization of the Body›"
 		]
 	},
 	"mind_affecting": {
@@ -631,7 +676,17 @@
 			"",
 			"‹SOURCE Ultimate Magic/138›",
 			"",
-			"Pain effects cause unpleasant sensations without any permanent physical damage (though a sensitive target may suffer mental repercussions from lengthy exposure to pain). Creatures that are immune to effects that require a Fortitude save (such as constructs and undead) are immune to pain effects."
+			"Pain effects cause unpleasant sensations without any permanent physical damage (though a sensitive target may suffer mental repercussions from lengthy exposure to pain). Creatures that are immune to effects that require a Fortitude save (such as constructs and undead) are immune to pain effects.",
+			"",
+			"### Draconic Spells",
+			"",
+			"There are only five published spells with this descriptor:",
+			"",
+			"- ‹spell/Awaken the Devoured›",
+			"- ‹spell/Persuasive Goad›",
+			"- ‹spell/Repel Vermin›",
+			"- ‹spell/Rigor Mortis›",
+			"- ‹spell/Sadomasochism›"
 		]
 	},
 	"poison": {
@@ -642,7 +697,9 @@
 			"",
 			"‹SOURCE Ultimate Magic/138›",
 			"",
-			"Poison effects use ‹main/equipment_>poison<s›, venom, ‹rule/drugs›, or similar toxic substances to disrupt and damage living creatures through chemical reactions. Technically, acids and poisons are both chemical reactions, but for the purpose of the Pathfinder Roleplaying Game, they are categorized as different effects, with acids dealing hit point damage and poisons causing ability damage, ability drain, bleeding, confusion, convulsions, nausea, paralysis, reduced healing, suffocation, unconsciousness, or death. Creatures with resistance to poison (such as dwarves) apply that resistance to their saving throws and the effects of poison spells. Creatures with immunity are immune to poisonous aspects of poison spells, but not necessarily all effects of the spell (for example, a spell that creates a pit full of liquid poison could still trap or drown a poison-immune creature)."
+			"Poison effects use ‹main/equipment_>poison<s›, venom, ‹rule/drugs›, or similar toxic substances to disrupt and damage living creatures through chemical reactions. Technically, acids and poisons are both chemical reactions, but for the purpose of the Pathfinder Roleplaying Game, they are categorized as different effects, with acids dealing hit point damage and poisons causing ability damage, ability drain, bleeding, confusion, convulsions, nausea, paralysis, reduced healing, suffocation, unconsciousness, or death. Creatures with resistance to poison (such as dwarves) apply that resistance to their saving throws and the effects of poison spells. Creatures with immunity are immune to poisonous aspects of poison spells, but not necessarily all effects of the spell (for example, a spell that creates a pit full of liquid poison could still trap or drown a poison-immune creature).",
+			"",
+			"Poison spells are gathered [here](main/spells_poison)."
 		]
 	},
 	"ruse": {
@@ -653,7 +710,13 @@
 			"",
 			"‹SOURCE Ultimate Intrigue/192›",
 			"",
-			"Spells with the ruse descriptor are easily mistaken for other spells and are intended to confuse even onlookers trained in Spellcraft or Knowledge (arcana). Attempts to identify a ruse spell by its effects, its aura, its components, or other attributes with a skill check treat the spell as though it were a different spell, as indicated in the spell's description. The one attempting the check can correctly identify the spell only by exceeding the DC by 10. The false spell is typically a level lower than the ruse spell, so skill checks use the DC for the lower-level spell. Even ‹spell/detect magic› and most similar spells don't prevent the caster from being fooled by a ruse spell. ‹spell/Analyze dweomer›, ‹spell/greater arcane sight›, and similar spells of the same or higher spell level that automatically identify spells reveal a ruse spell for what it is. Ruse spells that mimic harmless spells still list harmless on their saving throw or spell resistance lines; a creature that knows or suspects the true nature of the spell typically chooses to attempt the save."
+			"Spells with the ruse descriptor are easily mistaken for other spells and are intended to confuse even onlookers trained in Spellcraft or Knowledge (arcana). Attempts to identify a ruse spell by its effects, its aura, its components, or other attributes with a skill check treat the spell as though it were a different spell, as indicated in the spell's description. The one attempting the check can correctly identify the spell only by exceeding the DC by 10. The false spell is typically a level lower than the ruse spell, so skill checks use the DC for the lower-level spell. Even ‹spell/detect magic› and most similar spells don't prevent the caster from being fooled by a ruse spell. ‹spell/Analyze dweomer›, ‹spell/greater arcane sight›, and similar spells of the same or higher spell level that automatically identify spells reveal a ruse spell for what it is. Ruse spells that mimic harmless spells still list harmless on their saving throw or spell resistance lines; a creature that knows or suspects the true nature of the spell typically chooses to attempt the save.",
+			"",
+			"### Ruse Spells",
+			"",
+			"Only one ruse spell has been published:",
+			"",
+			"- ‹spell/Treacherous Teleport›"
 		]
 	},
 	"shadow_descriptor": {

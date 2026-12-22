@@ -1340,7 +1340,7 @@ const _soul_sentinel = {title: "Soul Sentinel", jsx: <><h2 id="arc-paladin-soul_
 <Pair single id="sacred-soul-su">Sacred Soul (Su)</Pair>
 <Pair hl title="Replaces">Aura of justice</Pair>
 <Pair title="Gained">At 11th Level</Pair>
-<Pair title="Passive Ability">A sacred soul is immune to hexes and curse spells or abilities. Each ally within 10 feet of her gains a +4 morale bonus on saving throws against hexes or curses.</Pair>
+<Pair title="Passive Ability">A sacred soul is immune to hexes and <Link to="/spelldef/curse">curse</Link> spells or abilities. Each ally within 10 feet of her gains a +4 morale bonus on saving throws against hexes or curses.</Pair>
 <Pair title="Special">This ability functions only while the paladin is conscious, not if she is unconscious or dead.</Pair>
 </Ability>
 <Ability id="greater-reprieve-su" icon={["aid"]}>

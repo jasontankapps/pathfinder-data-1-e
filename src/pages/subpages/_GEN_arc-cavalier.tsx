@@ -922,7 +922,7 @@ const _knight_of_arnisant = {title: "Knight of Arnisant", jsx: <><h2 id="arc-cav
 <Pair single id="soul-shield-su">Soul Shield (Su)</Pair>
 <Pair hl title="Replaces">Greater tactician</Pair>
 <Pair title="Gained">At 9th Level</Pair>
-<Pair title="Passive Ability">When carrying a shield, a knight of Arnisant adds a bonus equal to his shield bonus to AC on all saving throws against curse spells and effects, up to a maximum of half his cavalier level. He does not include any enhancement bonus from a magic shield in this calculation.</Pair>
+<Pair title="Passive Ability">When carrying a shield, a knight of Arnisant adds a bonus equal to his shield bonus to AC on all saving throws against <Link to="/spelldef/curse">curse</Link> spells and effects, up to a maximum of half his cavalier level. He does not include any enhancement bonus from a magic shield in this calculation.</Pair>
 </Ability>
 <Ability id="defensive-challenge-ex" icon={["lower"]}>
 <Pair single id="defensive-challenge-ex">Defensive Challenge (Ex)</Pair>

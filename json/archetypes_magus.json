@@ -350,7 +350,7 @@
 			"",
 			"::ab[Accursed Strike (Sp)]{next icon=magic ability=\"A hexcrafter magus who can cast ‹spell/bestow curse›, ‹spell/major curse›, or any spell with the ‹spelldef/curse› descriptor can deliver these prepared spells using the *spellstrike* ability, even if the spells are not touch attack spells.\"}",
 			"",
-			"::ab[Spells]{icon=learn info=\"A hexcrafter magus adds the following spells to his magus spell list: *bestow curse, major curse,* and all other spells of 6th level or lower that have the curse descriptor.\"}",
+			"::ab[Spells]{icon=learn info=\"A hexcrafter magus adds the following spells to his magus spell list: ‹spell/bestow curse›, ‹spell/major curse›, and all other spells of 6th level or lower that have the ‹spelldef/curse› descriptor.\"}",
 			"",
 			"**Magus Arcana:** The following magus arcana complement the hexcrafter archetype: ‹arcana/arcane accuracy›, ‹arcana/broad study›, ‹arcana/familiar›, and ‹arcana/quickened magic›."
 		]

@@ -597,7 +597,7 @@ const _hexcrafter = {title: "Hexcrafter", jsx: <><h2 id="arc-magus-hexcrafter-he
 </Ability>
 <Ability id="spells" icon={["learn"]}>
 <Pair single id="spells">Spells</Pair>
-<Pair title="Info">A hexcrafter magus adds the following spells to his magus spell list: <em>bestow curse, major curse,</em> and all other spells of 6th level or lower that have the curse descriptor.</Pair>
+<Pair title="Info">A hexcrafter magus adds the following spells to his magus spell list: <Link to="/spell/bestow_curse">bestow curse</Link>, <Link to="/spell/major_curse">major curse</Link>, and all other spells of 6th level or lower that have the <Link to="/spelldef/curse">curse</Link> descriptor.</Pair>
 </Ability>
 <p><strong>Magus Arcana:</strong> The following magus arcana complement the hexcrafter archetype: <Link to="/arcana/arcane_accuracy">arcane accuracy</Link>, <Link to="/arcana/broad_study">broad study</Link>, <Link to="/arcana/familiar">familiar</Link>, and <Link to="/arcana/quickened_magic">quickened magic</Link>.</p>
 </>};

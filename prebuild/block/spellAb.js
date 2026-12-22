@@ -18,7 +18,7 @@ import writtenNumber from "written-number";
 	limitedFull? = "selection of spells is limited"
 	cureInflict? = gains cure/inflict spells automatically
 	summonNature? = gains summon nature's ally spells automatically
-	trade? "StartLevel~LevelsBetween"
+	trade53? trade42? "StartLevel~LevelsBetween"
 		= at StartLevel and every LevelsBetween levels afterward,
 			you can trade out a spell
 		tradeLimit? = the traded spell cannot be your highest level

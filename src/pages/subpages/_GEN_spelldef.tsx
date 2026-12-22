@@ -227,6 +227,7 @@ const _cold = {title: "Cold", jsx: <><h2 id="spelldef-cold-cold-spell-discriptor
 const _curse = {title: "Curse", jsx: <><h2 id="spelldef-curse-curse-spell-discriptor">Curse (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 137</Link></p>
 <p>Curses are often permanent effects, and usually cannot be dispelled, but can be removed with a <Link to="/spell/break_enchantment">break enchantment</Link>, <Link to="/spell/limited_wish">limited wish</Link>, <Link to="/spell/miracle">miracle</Link>, <Link to="/spell/remove_curse">remove curse</Link>, or <Link to="/spell/wish">wish</Link>.</p>
+<p>Curse spells are gathered <Link to="/main/spells_curse">here</Link>.</p>
 </>};
 const _darkness = {title: "Darkness", jsx: <><h2 id="spelldef-darkness-darkness-spell-discriptor">Darkness (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 137</Link></p>
@@ -239,10 +240,24 @@ const _death = {title: "Death", jsx: <><h2 id="spelldef-death-death-spell-discri
 const _disease = {title: "Disease", jsx: <><h2 id="spelldef-disease-disease-spell-discriptor">Disease (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 137</Link></p>
 <p>Disease effects give the target a <Link to="/rule/diseases">disease</Link>, which may be an invading organism such as a bacteria or virus, an abnormal internal condition (such as a cancer or mental disorder), or a recurring magical effect that acts like one of the former. Creatures with resistance or immunity to disease apply that resistance to their saving throw and the effects of disease spells.</p>
+<h3 id="spelldef-disease-disease-spells">Disease Spells</h3>
+<p>There are only two published spells with this descriptor:</p>
+<ul>
+<li><Link to="/spell/sickening_strikes">Sickening Strikes</Link></li>
+<li><Link to="/spell/touch_of_slime">Touch of Slime</Link></li>
+</ul>
 </>};
 const _draconic = {title: "Draconic", jsx: <><h2 id="spelldef-draconic-draconic-spell-discriptor">Draconic (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/legacy_of_dragons">Legacy of Dragons pg. 28</Link></p>
 <p>Spells with the draconic descriptor were created by <Link to="/family/dragon">dragons</Link> in ages long past, and still resonate within the blood of true dragons to this day. Creatures of the <Link to="/type/dragon">dragon type</Link> with 5 or more racial hit dice can select a draconic spell as a spell known regardless of the class spell list it's on. Each time such a creature gains an additional racial hit die, it can select a draconic spell in place of an existing spell known of the same or higher spell level.</p>
+<h3 id="spelldef-draconic-draconic-spells">Draconic Spells</h3>
+<p>There are only four published spells with this descriptor:</p>
+<ul>
+<li><Link to="/spell/draconic_ally">Draconic Ally</Link></li>
+<li><Link to="/spell/draconic_malice">Draconic Malice</Link></li>
+<li><Link to="/spell/scales_of_deflection">Scales of Deflection</Link></li>
+<li><Link to="/spell/tail_strike">Tail Strike</Link></li>
+</ul>
 </>};
 const _earth = {title: "Earth", jsx: <><h2 id="spelldef-earth-earth-spell-discriptor">Earth (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 137</Link></p>
@@ -255,6 +270,17 @@ const _electricity = {title: "Electricity", jsx: <><h2 id="spelldef-electricity-
 const _emotion = {title: "Emotion", jsx: <><h2 id="spelldef-emotion-emotion-spell-discriptor">Emotion (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 137</Link></p>
 <p>Spells with this descriptor create emotions or manipulate the target's existing emotions. Most emotion spells are <Link to="/spelldef/enchantment">enchantments</Link>, except for <Link to="/spelldef/fear">fear</Link> spells, which are usually <Link to="/spelldef/necromancy">necromancy</Link>.</p>
+<h3 id="spelldef-emotion-emotion-spells">Emotion Spells</h3>
+<p>There are only seven published spells with this descriptor:</p>
+<ul>
+<li><Link to="/spell/aura_of_greater_courage">Aura of Greater Courage</Link></li>
+<li><Link to="/spell/blessing_of_courage_and_life">Blessing of Courage and Life</Link></li>
+<li><Link to="/spell/delay_pain">Delay Pain</Link></li>
+<li><Link to="/spell/foster_hatred">Foster Hatred</Link></li>
+<li><Link to="/spell/joyful_rapture">Joyful Rapture</Link></li>
+<li><Link to="/spell/utter_contempt">Utter Contempt</Link></li>
+<li><Link to="/spell/weapon_of_awe">Weapon of Awe</Link></li>
+</ul>
 </>};
 const _evil = {title: "Evil", jsx: <><h2 id="spelldef-evil-evil-spell-discriptor">Evil (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 137</Link></p>
@@ -271,6 +297,7 @@ const _fire = {title: "Fire", jsx: <><h2 id="spelldef-fire-fire-spell-discriptor
 const _force = {title: "Force", jsx: <><h2 id="spelldef-force-force-spell-discriptor">Force (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 138</Link></p>
 <p>Spells with the force descriptor create or manipulate magical force. Force spells affect incorporeal creatures normally (as if they were corporeal creatures).</p>
+<p>Force spells are gathered <Link to="/main/spells_force">here</Link>.</p>
 </>};
 const _good = {title: "Good", jsx: <><h2 id="spelldef-good-good-spell-discriptor">Good (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 138</Link></p>
@@ -290,7 +317,17 @@ const _light = {title: "Light", jsx: <><h2 id="spelldef-light-light-spell-discri
 </>};
 const _meditative = {title: "Meditative", jsx: <><h2 id="spelldef-meditative-meditative-spell-discriptor">Meditative (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 12</Link></p>
-<p>Meditative spells are not cast like other spells - they are cast during the period of the day when a spellcaster prepares her spells. A meditative spell must already be prepared at the time when you start your 1-hour spell preparation ritual, and at the end of that time, the meditative spell of your choosing is cast, leaving you with that one spell slot used for the remainder of the day. You can have only one meditative spell in effect on you at any one time. All meditative spells have a range of personal and a target of you, and they can't be brewed into potions or part of similar one-use items like elixirs. A meditative spell can be placed on a scroll or in a wand, but the act of casting the spell must always be incorporated into the user's spell-preparation time; it also takes 1 hour for a character who succeeds at an appropriate Use Magic Device check to operate such an item. Though some of these spells are on the cleric spell list, they can't be part of an oracle's list of spells known. Spontaneous casters such as oracles or sorcerers cannot benefit from the effects of a meditative spell, nor can characters who use such magic without preparation via Use Magic Device and a magic item, since part of the process of casting and maintaining the effects of a meditative spell involves tying the act of weaving the magic into the very process of meditation and study that a prepared spellcaster (such as a cleric or wizard) undergoes at the start of every day.</p>
+<p>Meditative spells are not cast like other spells - they are cast during the period of the day when a spellcaster prepares her spells. A meditative spell must already be prepared at the time when you start your 1-hour spell preparation ritual, and at the end of that time, the meditative spell of your choosing is cast, leaving you with that one spell slot used for the remainder of the day. You can have only one meditative spell in effect on you at any one time.</p>
+<p>All meditative spells have a range of personal and a target of you, and they can't be brewed into potions or part of similar one-use items like elixirs. A meditative spell can be placed on a scroll or in a wand, but the act of casting the spell must always be incorporated into the user's spell-preparation time; it also takes 1 hour for a character who succeeds at an appropriate Use Magic Device check to operate such an item.</p>
+<p>Though some of these spells are on the cleric spell list, they can't be part of an oracle's list of spells known. Spontaneous casters such as oracles or sorcerers cannot benefit from the effects of a meditative spell, nor can characters who use such magic without preparation via Use Magic Device and a magic item, since part of the process of casting and maintaining the effects of a meditative spell involves tying the act of weaving the magic into the very process of meditation and study that a prepared spellcaster (such as a cleric or wizard) undergoes at the start of every day.</p>
+<h3 id="spelldef-meditative-meditative-spells">Meditative Spells</h3>
+<p>There are only four published spells with this descriptor:</p>
+<ul>
+<li><Link to="/spell/firewalkers_meditation">Firewalker's Meditation</Link></li>
+<li><Link to="/spell/rite_of_bodily_purity">Rite of Bodily Purity</Link></li>
+<li><Link to="/spell/rite_of_centered_mind">Rite of Centered Mind</Link></li>
+<li><Link to="/spell/visualization_of_the_body">Visualization of the Body</Link></li>
+</ul>
 </>};
 const _mind_affecting = {title: "Mind-Affecting", jsx: <><h2 id="spelldef-mind_affecting-mind-affecting-spell-discriptor">Mind-Affecting (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 138</Link></p>
@@ -299,14 +336,29 @@ const _mind_affecting = {title: "Mind-Affecting", jsx: <><h2 id="spelldef-mind_a
 const _pain = {title: "Pain", jsx: <><h2 id="spelldef-pain-pain-spell-discriptor">Pain (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 138</Link></p>
 <p>Pain effects cause unpleasant sensations without any permanent physical damage (though a sensitive target may suffer mental repercussions from lengthy exposure to pain). Creatures that are immune to effects that require a Fortitude save (such as constructs and undead) are immune to pain effects.</p>
+<h3 id="spelldef-pain-draconic-spells">Draconic Spells</h3>
+<p>There are only five published spells with this descriptor:</p>
+<ul>
+<li><Link to="/spell/awaken_the_devoured">Awaken the Devoured</Link></li>
+<li><Link to="/spell/persuasive_goad">Persuasive Goad</Link></li>
+<li><Link to="/spell/repel_vermin">Repel Vermin</Link></li>
+<li><Link to="/spell/rigor_mortis">Rigor Mortis</Link></li>
+<li><Link to="/spell/sadomasochism">Sadomasochism</Link></li>
+</ul>
 </>};
 const _poison = {title: "Poison", jsx: <><h2 id="spelldef-poison-poison-spell-discriptor">Poison (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 138</Link></p>
 <p>Poison effects use <Link to="/main/equipment_poisons">poison</Link>, venom, <Link to="/rule/drugs">drugs</Link>, or similar toxic substances to disrupt and damage living creatures through chemical reactions. Technically, acids and poisons are both chemical reactions, but for the purpose of the Pathfinder Roleplaying Game, they are categorized as different effects, with acids dealing hit point damage and poisons causing ability damage, ability drain, bleeding, confusion, convulsions, nausea, paralysis, reduced healing, suffocation, unconsciousness, or death. Creatures with resistance to poison (such as dwarves) apply that resistance to their saving throws and the effects of poison spells. Creatures with immunity are immune to poisonous aspects of poison spells, but not necessarily all effects of the spell (for example, a spell that creates a pit full of liquid poison could still trap or drown a poison-immune creature).</p>
+<p>Poison spells are gathered <Link to="/main/spells_poison">here</Link>.</p>
 </>};
 const _ruse = {title: "Ruse", jsx: <><h2 id="spelldef-ruse-ruse-spell-discriptor">Ruse (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_intrigue">Ultimate Intrigue pg. 192</Link></p>
 <p>Spells with the ruse descriptor are easily mistaken for other spells and are intended to confuse even onlookers trained in Spellcraft or Knowledge (arcana). Attempts to identify a ruse spell by its effects, its aura, its components, or other attributes with a skill check treat the spell as though it were a different spell, as indicated in the spell's description. The one attempting the check can correctly identify the spell only by exceeding the DC by 10. The false spell is typically a level lower than the ruse spell, so skill checks use the DC for the lower-level spell. Even <Link to="/spell/detect_magic">detect magic</Link> and most similar spells don't prevent the caster from being fooled by a ruse spell. <Link to="/spell/analyze_dweomer">Analyze dweomer</Link>, <Link to="/spell/greater_arcane_sight">greater arcane sight</Link>, and similar spells of the same or higher spell level that automatically identify spells reveal a ruse spell for what it is. Ruse spells that mimic harmless spells still list harmless on their saving throw or spell resistance lines; a creature that knows or suspects the true nature of the spell typically chooses to attempt the save.</p>
+<h3 id="spelldef-ruse-ruse-spells">Ruse Spells</h3>
+<p>Only one ruse spell has been published:</p>
+<ul>
+<li><Link to="/spell/treacherous_teleport">Treacherous Teleport</Link></li>
+</ul>
 </>};
 const _shadow_descriptor = {title: "Shadow (descriptor)", jsx: <><h2 id="spelldef-shadow_descriptor-shadow-spell-discriptor">Shadow (spell discriptor)</h2>
 <p><strong>Sources</strong> <Link to="/source/ultimate_magic">Ultimate Magic pg. 138</Link></p>
