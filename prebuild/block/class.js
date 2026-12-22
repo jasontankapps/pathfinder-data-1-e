@@ -89,6 +89,10 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 	//
 	// START CODE
 	//
+	const armors = [];
+	light && armors.push("Light");
+	medium && armors.push("Medium");
+	heavy && armors.push("Heavy");
 	const output = [
 		`${maybeClear}<table className="class p">`,
 		`<thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead>`,
@@ -121,7 +125,9 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 		output.push(
 			`<tr><th scope="row" rowSpan={${
 				wL.length + Math.ceil(w.length / 2) + (wExtra ? 1 : 0)
-			}}>Weapons</th>`
+			}}${
+				armors.length > 0 || shields || tower ? "" : ` className="sw"`
+			}>Weapons</th>`
 		);
 		let pastFirstLine = false;
 		while(wL.length > 0) {
@@ -137,19 +143,19 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 				output.push(`${pastFirstLine ? "<tr>" : ""}<td>${one}</td><td>${two}</td></tr>`);
 			} else {
 				// Only one present
-				output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${one}</td></tr>`);
+				output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2} ${
+					wExtra || (armors.length > 0) || shields || tower ? "" : ` className="sw"`
+				}>${one}</td></tr>`);
 			}
 			pastFirstLine = true;
 		}
 		if(wExtra) {
-			output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}>${marked2.parseInline(convertEncodedInfo(wExtra))}</td></tr>`);
+			output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}${
+				armors.length > 0 || shields || tower ? "" : ` className="se"`
+			}>${marked2.parseInline(convertEncodedInfo(wExtra))}</td></tr>`);
 			pastFirstLine = true;
 		}
 	}
-	const armors = [];
-	light && armors.push("Light");
-	medium && armors.push("Medium");
-	heavy && armors.push("Heavy");
 	if(armors.length > 0 || shields || tower) {
 		const armorString = armors.length === 0 ? "No" : (
 			armors.length === 1 ? armors[0] + " armor" : (
