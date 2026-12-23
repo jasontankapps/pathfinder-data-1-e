@@ -2170,7 +2170,7 @@ const _paladin = {hasJL:true,title: "Paladin", jsx: <><div className="jumpList" 
 <Pair title="Swift Action">You can heal yourself instead of another creature, as above.</Pair>
 <Pair title="Ability">Alternatively, as a melee touch attack, you can use this healing power to deal damage to undead creatures, dealing 1d6 points of damage for every two paladin levels you possess. This doesn't provoke an attack of opportunity. Undead do not receive a saving throw against this damage.</Pair>
 </Ability>
-<Ability id="aura-of-courage-su" icon={["def","aura"]}>
+<Ability id="aura-of-courage-su" icon={["def","aura","protect"]}>
 <Pair single id="aura-of-courage-su">Aura of Courage (Su)</Pair>
 <Pair title="Gained">At 3rd Level</Pair>
 <Pair title="Passive Ability">You are immune to fear (magical or otherwise). Each ally <Link to="/misc/emanation">within 10 feet of you</Link> gains a +4 morale bonus on saving throws against fear effects. This ability functions only while you are conscious, not if you're unconscious or dead.</Pair>

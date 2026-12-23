@@ -1,4 +1,6 @@
 import Link from '../../components/Link';
+import Pair from '../../components/AbPair';
+import Ability from '../../components/Ability';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
 import Message from '../../components/Message';
@@ -76,15 +78,59 @@ const _agent_of_the_grave = {title: "Agent of the Grave", jsx: <><h2 id="pclass-
 <p>All of the following are class features of the agent of the grave prestige class.</p>
 <table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">Agents of the grave gain no proficiency with any weapons or armor.</td></tr></tbody></table>
 <Message spellcastboost att={{"when":true,"c":"agent of the grave","he":true}} />
-<p><strong>Inspired Necromancy (Ex):</strong> When determining the maximum number of Hit Dice of undead he can control with spells like <Link to="/spell/animate_dead">animate dead</Link>, a character counts his agent of the grave levels twice. This ability does not factor into how many undead he can create with a single casting of a spell. Thus, a cleric 7/agent of the grave 3 would be able to control 52 Hit Dice worth of undead with animate dead.</p>
-<p><strong>Lich's Touch (Su):</strong> At 1st level, the agent of the grave becomes a conduit for negative energy and the chill powers of death, allowing him to make a melee touch attack dealing 1d6 points of damage from negative energy per level of the agent of the grave class he attains. This ability allows him to heal undead minions, and himself upon attaining the negative energy affinity ability at 4th level. He can use this ability a number of times per day equal to 3 + his Charisma bonus.</p>
-<p><strong>Unholy Fortitude (Su):</strong> At 1st level, the agent of the grave can tap into his conviction and bolster his health. Starting with the hit points he rolls for gaining his first agent of the grave level and every time he gains a level in any class thereafter, the character may choose to add either his Constitution bonus or his Charisma bonus to the number of new hit points he gains for that level.</p>
-<p><strong>Undead Manipulator (Ex):</strong> At 2nd level, the agent of the grave gains great insight into the minds and necromantic forces controlling undead creatures. An agent of the grave's spells and spell-like abilities with mind-affecting effects treat undead creatures as their original type. Thus, an agent of the grave can use <Link to="/spell/charm_person">charm person</Link> against a humanoid zombie or <Link to="/spell/confusion">confusion</Link> against a horde of skeletal champions.</p>
-<p><strong>Negative Energy Conduit (Ex):</strong> At 3rd level, an agent of the grave bolsters undead around him. As a standard action, an agent of the grave manifests an aura identical to the <Link to="/spell/desecrate">desecrate</Link> spell, except this foul aura has a duration of 10 minutes per level. An agent of the grave can use this ability once per day. In addition, any undead the agent of the grave creates is treated as having been created within the area of a desecrate spell.</p>
-<p><strong>Death's Shroud (Su):</strong> As an agent of the grave gains power within the organization, he often must infiltrate other groups to gain further knowledge. At 4th level, he learns how to cloak his true intentions, gaining the ability to use <Link to="/spell/nondetection">nondetection</Link> or <Link to="/spell/undetectable_alignment">undetectable alignment</Link> once per day. The caster level for this ability is equal to the agent of the grave's highest caster level.</p>
-<p><strong>Negative Energy Affinity (Ex):</strong> At 4th level, the agent of the grave, while still technically alive, reacts to positive and negative energy as if he were undead: positive energy harms him, while negative energy heals him. If the agent of the grave is already undead, this ability grants no additional benefit.</p>
-<p><strong>Secrets of Death (Ex):</strong> At 5th level, an agent of the grave draws upon secrets held by the Whispering Way to gain insights into necromancy. At the time he gains this ability, the character may add a number of necromancy spells that are not normally a part of his class's spell list to his spell list. The number of spells that the character may add is equal to his Intelligence modifier. For example, an agent of the grave with levels of wizard might choose to add spells like <Link to="/spell/deathwatch">deathwatch</Link>, <Link to="/spell/inflict_critical_wounds">inflict critical wounds</Link>, and <Link to="/spell/slay_living">slay living</Link> to his spell list, while an agent of the grave with levels of cleric might choose to add spells such as <Link to="/spell/enervation">enervation</Link>, <Link to="/spell/magic_jar">magic jar</Link>, and <Link to="/spell/vampiric_touch">vampiric touch</Link>. An agent of the grave may choose to add spells he cannot yet cast; this does not allow the agent of the grave to cast spells of a higher level than he normally could, but rather merely grants him access to those spells when he reaches the level required to cast them.</p>
-<p><strong>Undeath Initiate (Ex):</strong> At 5th level, an agent of the grave has prepared his body and mind for the transition into undeath. He gains a +5 bonus on any ability check, skill check, or saving throw related to the process of transforming into an undead creature. This bonus can be used on any check related to becoming a creature like a lich (the process of which is largely left up to the GM's discretion). Additionally, if slain by an undead creature with the create spawn ability, the agent of death retains his Intelligence (regardless of the type of undead he is transformed into) and free will (he is never under the control of the creature that killed him). Unless otherwise noted by the undead creature's create spawn ability, the newly created undead agent of the grave loses all of his class levels. This makes transformation into a <Link to="/template/lich">lich</Link> and <Link to="/template/vampire">vampire</Link> among the most appealing options for an agent of the grave seeking undeath.</p>
+<Ability id="inspired-necromancy-ex" icon={["boost"]}>
+<Pair single id="inspired-necromancy-ex">Inspired Necromancy (Ex)</Pair>
+<Pair title="Ability">When determining the maximum number of Hit Dice of undead he can control with spells like <em>animate dead,</em> a character counts his agent of the grave levels twice. This ability does not factor into how many undead he can create with a single casting of a spell. Thus, a cleric 7/agent of the grave 3 would be able to control 52 Hit Dice worth of undead with <em>animate dead.</em></Pair>
+</Ability>
+<Ability id="lichs-touch-su" icon={["touch"]}>
+<Pair single id="lichs-touch-su">Lich's Touch (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Usage">3 + Charisma modifier times/day</Pair>
+<Pair title="Ability">The agent of the grave becomes a conduit for negative energy and the chill powers of death, allowing him to make a melee touch attack dealing 1d6 points of damage from negative energy per level of the agent of the grave class he attains.</Pair>
+<Pair title="Special">This ability allows him to heal undead minions, and himself upon attaining the <Link to="/umr/negative_energy_affinity">negative energy affinity</Link> ability at 4th level.</Pair>
+</Ability>
+<Ability id="unholy-fortitude-su" icon={["boost"]}>
+<Pair single id="unholy-fortitude-su" flavor="The agent of the grave can tap into his conviction and bolster his health.">Unholy Fortitude (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Ability">Starting with the hit points he rolls for gaining his first agent of the grave level and every time he gains a level in any class thereafter, the character may choose to add either his Constitution bonus or his Charisma bonus to the number of new hit points he gains for that level.</Pair>
+</Ability>
+<Ability id="undead-manipulator-ex" icon={["boost"]}>
+<Pair single id="undead-manipulator-ex" flavor="The agent of the grave gains great insight into the minds and necromantic forces controlling undead creatures.">Undead Manipulator (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">An agent of the grave's spells and spell-like abilities with mind-affecting effects treat undead creatures as their original type. Thus, an agent of the grave can use <Link to="/spell/charm_person">charm person</Link> against a humanoid zombie or <Link to="/spell/confusion">confusion</Link> against a horde of skeletal champions.</Pair>
+</Ability>
+<Ability id="negative-energy-conduit-ex" icon={["magic","aura","boost"]}>
+<Pair single id="negative-energy-conduit-ex" flavor="An agent of the grave bolsters undead around him.">Negative Energy Conduit (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Usage">Once per day</Pair>
+<Pair title="Standard Action">An agent of the grave manifests an aura identical to the <Link to="/spell/desecrate">desecrate</Link> spell, except this foul aura has a duration of 10 minutes per level.</Pair>
+<Pair title="Special">In addition, any undead the agent of the grave creates is treated as having been created within the area of a <em>desecrate</em> spell.</Pair>
+</Ability>
+<Ability id="deaths-shroud-su" icon={["magic"]}>
+<Pair single id="deaths-shroud-su" flavor="As an agent of the grave gains power within the organization, he often must infiltrate other groups to gain further knowledge.">Death's Shroud (Su)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Ability">He learns how to cloak his true intentions, gaining the ability to use <Link to="/spell/nondetection">nondetection</Link> or <Link to="/spell/undetectable_alignment">undetectable alignment</Link> once per day. The caster level for this ability is equal to the agent of the grave's highest caster level.</Pair>
+</Ability>
+<Ability id="negative-energy-affinity-ex" icon={["power"]}>
+<Pair single id="negative-energy-affinity-ex">Negative Energy Affinity (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">The agent of the grave, while still technically alive, reacts to positive and negative energy as if he were undead: positive energy harms him, while negative energy heals him.</Pair>
+<Pair title="Special">If the agent of the grave is already undead, this ability grants no additional benefit.</Pair>
+</Ability>
+<Ability id="secrets-of-death-ex" icon={["learn"]}>
+<Pair single id="secrets-of-death-ex" flavor="An agent of the grave draws upon secrets held by the Whispering Way to gain insights into necromancy.">Secrets of Death (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability"><p>At the time he gains this ability, the character may add a number of necromancy spells that are not normally a part of his class's spell list to his spell list. The number of spells that the character may add is equal to his Intelligence modifier.</p>
+<p>For example, an agent of the grave with levels of wizard might choose to add spells like <Link to="/spell/deathwatch">deathwatch</Link>, <Link to="/spell/inflict_critical_wounds">inflict critical wounds</Link>, and <Link to="/spell/slay_living">slay living</Link> to his spell list, while an agent of the grave with levels of cleric might choose to add spells such as <Link to="/spell/enervation">enervation</Link>, <Link to="/spell/magic_jar">magic jar</Link>, and <Link to="/spell/vampiric_touch">vampiric touch</Link>.</p>
+</Pair>
+<Pair title="Special">An agent of the grave may choose to add spells he cannot yet cast; this does not allow the agent of the grave to cast spells of a higher level than he normally could, but rather merely grants him access to those spells when he reaches the level required to cast them.</Pair>
+</Ability>
+<Ability id="undeath-initiate-ex" icon={["boost","def"]}>
+<Pair single id="undeath-initiate-ex" flavor="An agent of the grave has prepared his body and mind for the transition into undeath.">Undeath Initiate (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Passive Ability">He gains a +5 bonus on any ability check, skill check, or saving throw related to the process of transforming into an undead creature. This bonus can be used on any check related to becoming a creature like a <Link to="/template/lich">lich</Link> (the process of which is largely left up to the GM's discretion).</Pair>
+<Pair title="Special">Additionally, if slain by an undead creature with the <em>create spawn</em> ability, the agent of death retains his Intelligence (regardless of the type of undead he is transformed into) and free will (he is never under the control of the creature that killed him). Unless otherwise noted by the undead creature's <em>create spawn</em> ability, the newly created undead agent of the grave loses all of his class levels. This makes transformation into a <Link to="/template/lich">lich</Link> and <Link to="/template/vampire">vampire</Link> among the most appealing options for an agent of the grave seeking undeath.</Pair>
+</Ability>
 </>};
 const _aldori_swordlord = {title: "Aldori Swordlord", jsx: <><h2 id="pclass-aldori_swordlord-aldori-swordlord">Aldori Swordlord</h2>
 <p><strong>Sources</strong> <Link to="/source/adventurers_guide">Adventurer's Guide pg. 20</Link>, <Link to="/source/paths_of_prestige">Paths of Prestige pg. 4</Link></p>
@@ -185,18 +231,63 @@ const _aldori_swordlord = {title: "Aldori Swordlord", jsx: <><h2 id="pclass-aldo
 <td>Confounding duelist</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the Aldori swordlord prestige class. Unless stated otherwise, the following benefits apply only when a swordlord is wielding an Aldori dueling sword and carrying nothing in his other hand.</p>
-<p><strong>Deft Strike (Ex):</strong> An Aldori swordlord can add his Dexterity bonus (if any) to damage rolls made with an Aldori dueling sword instead of his Strength bonus. This bonus on damage rolls applies whether the swordlord is wielding an Aldori dueling sword one-handed or two-handed. An Aldori swordlord cannot use this ability if he is wielding a shield or using an off-hand weapon (including armor spikes, unarmed strikes, or natural weapons).</p>
-<p><strong>Quick Draw:</strong> An Aldori swordlord gains <Link to="/feat/quick_draw">Quick Draw</Link> as a bonus feat. If the character already has this feat, he instead gains <Link to="/feat/aldori_dueling_mastery">Aldori Dueling Mastery</Link>. If he already has both feats, he instead gains a <Link to="/main/combat_feat">combat feat</Link> of his choice as a bonus feat. The Aldori swordlord must meet all prerequisites of the selected combat feat.</p>
-<p><strong>Display Weapon Prowess (Ex):</strong> At 2nd level, an Aldori swordlord adds a bonus equal to half his class level on Intimidate checks while using Dazzling Display with an Aldori dueling sword. He also gains an additional +1 bonus on these Intimidate checks for each of the following feats he has with the Aldori dueling sword: <Link to="/feat/greater_weapon_focus">Greater Weapon Focus</Link>, <Link to="/feat/greater_weapon_specialization">Greater Weapon Specialization</Link>, <Link to="/feat/improved_critical">Improved Critical</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link>, or <Link to="/feat/weapon_specialization">Weapon Specialization</Link>. The bonuses stack with each other (the total bonus is considered a competence bonus).</p>
-<p>When involved in a duel, an Aldori swordlord's mastery of elaborate strikes and stances grants him a bonus equal to half his class level on <Link to="/rule/performance_combat">performance combat checks</Link>. These tricks can also be of great help in countering an enemy during a duel, granting him a bonus equal to half his class level on rolls to attempt a <Link to="/rule/dueling_parry">dueling parry</Link> or to use <Link to="/rule/dueling_resolve">dueling resolve</Link>.</p>
-<p><strong>Defensive Parry (Ex):</strong> At 3rd level, an Aldori swordlord gains a +1 dodge bonus to his AC when making a full attack with an Aldori dueling sword. This AC bonus increases to +2 at 7th level. If an Aldori duelist is also a fighter with the <Link to="/arc-fighter/aldori_defender">Aldori defender</Link> fighter archetype, levels in this class stack with his fighter levels when determining the AC bonus from this ability.</p>
-<p><strong>Adaptive Tactics (Ex):</strong> At 4th level, an Aldori swordlord learns to adapt his fighting style to counter his enemy's strengths. An Aldori swordlord reduces the attack roll penalty for fighting defensively or using <Link to="/feat/combat_expertise">Combat Expertise</Link> by 1 at 4th level and by 2 at 8th level. In addition, after an Aldori swordlord uses his Aldori dueling sword to attack a creature he attacked during the previous round, as a swift action he can attempt a Sense Motive check (DC = 10 + the opponent's base attack bonus). If successful, the swordlord gains a +2 circumstance bonus either on attack rolls or to his AC against that creature until the beginning of his next turn.</p>
-<p><strong>Shatter Confidence (Ex):</strong> At 5th level, an Aldori swordlord can attempt an Intimidate check to demoralize his target as a swift action after he confirms a critical hit or succeeds at a disarm, reposition, or sunder combat maneuver with an Aldori dueling sword. If his target is already shaken, the swordlord can attempt an Intimidate check to demoralize the target as a swift action after any successful melee attack or combat maneuver. If he succeeds at this check, any morale bonuses the target has are suppressed for a number of rounds equal to the Aldori swordlord's class level. Suppressed effects are not dispelled, and they resume after this time elapses if their duration has not expired. Suppressed morale bonuses include those gained from a barbarian's rage ability; however, this ability doesn't end rage, nor does it suppress other effects of rage or rage powers that do not provide morale bonuses (thus, it doesn't cause a barbarian to become fatigued unless the barbarian chooses to end the rage during the suppressed duration, in which case fatigue from rage affects the barbarian normally).</p>
-<p><strong>Saving Slash (Ex):</strong> At 6th level, when wielding an Aldori dueling sword, an Aldori swordlord can use an immediate action to try deflecting a melee critical hit targeting him, reducing its damage to that of a normal hit, with a 25% chance of success. This does not stack with the <Link to="/magic-enh/fortification">fortification</Link> special ability of magical armor or similar effects.</p>
-<p><strong>Dexterous Duelist (Ex):</strong> At 7th level, an Aldori swordlord with at least one free hand is not denied his Dexterity bonus when attempting Acrobatics or Climb checks, nor does he provoke attacks of opportunity when standing up from prone.</p>
-<p><strong>Greater Saving Slash:</strong> At 9th level, an Aldori swordlord's saving slash has a 50% chance of reducing a melee critical hit to a normal hit. In addition, he can attempt a saving slash against ranged critical hits, including those from rays and other ranged touch effects, with a 25% chance of success.</p>
-<p><strong>Confounding Duelist (Ex):</strong> At 10th level, an Aldori swordlord who successfully uses shatter confidence also suppresses the target's competence and insight bonuses.</p>
+<p><strong className="hl">Note:</strong> Unless stated otherwise, the following benefits apply only when a swordlord is wielding an Aldori dueling sword and carrying nothing in his other hand.</p>
+<Ability id="deft-strike-ex" icon={["boost"]}>
+<Pair single id="deft-strike-ex">Deft Strike (Ex)</Pair>
+<Pair title="Ability">An Aldori swordlord can add his Dexterity bonus (if any) to damage rolls made with an Aldori dueling sword instead of his Strength bonus. This bonus on damage rolls applies whether the swordlord is wielding an Aldori dueling sword one-handed or two-handed.</Pair>
+<Pair title="Special">An Aldori swordlord cannot use this ability if he is wielding a shield or using an off-hand weapon (including armor spikes, unarmed strikes, or natural weapons).</Pair>
+</Ability>
+<Ability id="quick-draw" icon={["power"]}>
+<Pair single id="quick-draw">Quick Draw</Pair>
+<Pair title="Ability">An Aldori swordlord gains <Link to="/feat/quick_draw">Quick Draw</Link> as a bonus feat. If the character already has this feat, he instead gains <Link to="/feat/aldori_dueling_mastery">Aldori Dueling Mastery</Link>. If he already has both feats, he instead gains a <Link to="/main/combat_feat">combat feat</Link> of his choice as a bonus feat. The Aldori swordlord must meet all prerequisites of the selected combat feat.</Pair>
+</Ability>
+<Ability id="display-weapon-prowess-ex" icon={["boost"]}>
+<Pair single id="display-weapon-prowess-ex">Display Weapon Prowess (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">An Aldori swordlord adds a bonus equal to <Link to="/misc/half">half</Link> his class level on <Link to="/skill/intimidate">Intimidate</Link> checks while using Dazzling Display with an Aldori dueling sword. He also gains an additional +1 bonus on these Intimidate checks for each of the following feats he has with the Aldori dueling sword: <Link to="/feat/greater_weapon_focus">Greater Weapon Focus</Link>, <Link to="/feat/greater_weapon_specialization">Greater Weapon Specialization</Link>, <Link to="/feat/improved_critical">Improved Critical</Link>, <Link to="/feat/weapon_focus">Weapon Focus</Link>, or <Link to="/feat/weapon_specialization">Weapon Specialization</Link>. The bonuses stack with each other (the total bonus is considered a competence bonus).</Pair>
+<Pair title="Passive Ability">When involved in a duel, an Aldori swordlord's mastery of elaborate strikes and stances grants him a bonus equal to half his class level on <Link to="/rule/performance_combat">performance combat checks</Link>. These tricks can also be of great help in countering an enemy during a duel, granting him a bonus equal to half his class level on rolls to attempt a <Link to="/rule/dueling_parry">dueling parry</Link> or to use <Link to="/rule/dueling_resolve">dueling resolve</Link>.</Pair>
+</Ability>
+<Ability id="defensive-parry-ex" icon={["def"]}>
+<Pair single id="defensive-parry-ex">Defensive Parry (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Passive Ability">An Aldori swordlord gains a +1 dodge bonus to his AC when making a full attack with an Aldori dueling sword.</Pair>
+<Pair title="Special">This AC bonus increases to +2 at 7th level. If an Aldori duelist is also a fighter with the <Link to="/arc-fighter/aldori_defender">Aldori defender</Link> fighter archetype, levels in this class stack with his fighter levels when determining the AC bonus from this ability.</Pair>
+</Ability>
+<Ability id="adaptive-tactics-ex" icon={["boost","def"]}>
+<Pair single id="adaptive-tactics-ex" flavor="An Aldori swordlord learns to adapt his fighting style to counter his enemy's strengths.">Adaptive Tactics (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">An Aldori swordlord reduces the attack roll penalty for <Link to="/misc/fighting_defensively">fighting defensively</Link> or using <Link to="/feat/combat_expertise">Combat Expertise</Link> by an amount equal to <Link to="/misc/one_fourth">one-fourth</Link> of his Aldori swordlord level.</Pair>
+<Pair title="Swift Action">In addition, after he uses his Aldori dueling sword to attack a creature he attacked during the previous round, he can attempt a <Link to="/skill/sense_motive">Sense Motive</Link> check (DC = 10 + the opponent's base attack bonus). If successful, the swordlord gains a +2 circumstance bonus either on attack rolls or to his AC against that creature until the beginning of his next turn.</Pair>
+</Ability>
+<Ability id="shatter-confidence-ex" icon={["melee","lower"]}>
+<Pair single id="shatter-confidence-ex">Shatter Confidence (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability"><p>An Aldori swordlord can attempt an Intimidate check as a <strong className="hl">swift action</strong> to demoralize his target after he confirms a critical hit or succeeds at a <Link to="/rule/disarm">disarm</Link>, <Link to="/rule/reposition">reposition</Link>, or <Link to="/rule/sunder">sunder</Link> combat maneuver with an Aldori dueling sword.</p>
+<p>If his target is already shaken, the swordlord can attempt an Intimidate check to demoralize the target as a <strong className="hl">swift action</strong> after any successful melee attack or combat maneuver. If he succeeds at this check, any morale bonuses the target has are suppressed for a number of rounds equal to the Aldori swordlord's class level.</p>
+<p>Suppressed effects are not dispelled, and they resume after this time elapses if their duration has not expired. Suppressed morale bonuses include those gained from a barbarian's <em>rage</em> ability; however, this ability doesn't end <em>rage,</em> nor does it suppress other effects of <em>rage</em> or rage powers that do not provide morale bonuses (thus, it doesn't cause a barbarian to become fatigued unless the barbarian chooses to end the rage during the suppressed duration, in which case fatigue from rage affects the barbarian normally).</p>
+</Pair>
+</Ability>
+<Ability id="saving-slash-ex" icon={["def"]}>
+<Pair single id="saving-slash-ex">Saving Slash (Ex)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Immediate Action">When wielding an Aldori dueling sword, an Aldori swordlord can try deflecting a melee critical hit targeting him, reducing its damage to that of a normal hit, with a 25% chance of success. This does not stack with the <Link to="/magic-enh/fortification">fortification</Link> special ability of magical armor or similar effects.</Pair>
+</Ability>
+<Ability id="dexterous-duelist-ex" icon={["boost"]}>
+<Pair single id="dexterous-duelist-ex">Dexterous Duelist (Ex)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Passive Ability">An Aldori swordlord with at least one free hand is not denied his Dexterity bonus when attempting <Link to="/skill/acrobatics">Acrobatics</Link> or <Link to="/skill/climb">Climb</Link> checks, nor does he provoke attacks of opportunity when standing up from <Link to="/rule/prone">prone</Link>.</Pair>
+</Ability>
+<Ability id="greater-saving-slash" icon={["boost","def"]}>
+<Pair single id="greater-saving-slash">Greater Saving Slash</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Passive Ability">An Aldori swordlord's <em>saving slash</em> has a 50% chance of reducing a melee critical hit to a normal hit.</Pair>
+<Pair title="Immediate Action">In addition, he can attempt a <em>saving slash</em> against ranged critical hits, including those from rays and other ranged touch effects, with a 25% chance of success.</Pair>
+</Ability>
+<Ability id="confounding-duelist-ex" icon={["boost","lower"]}>
+<Pair single id="confounding-duelist-ex">Confounding Duelist (Ex)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">An Aldori swordlord who successfully uses <em>shatter confidence</em> also suppresses the target's competence and insight bonuses.</Pair>
+</Ability>
 </>};
 const _arcane_archer = {title: "Arcane Archer", jsx: <><h2 id="pclass-arcane_archer-arcane-archer">Arcane Archer</h2>
 <p><strong>Sources</strong> <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 374</Link></p>
@@ -310,37 +401,71 @@ const _arcane_archer = {title: "Arcane Archer", jsx: <><h2 id="pclass-arcane_arc
 <td>+1 level of existing class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>All of the following are class features of the arcane archer prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> An arcane archer is proficient with all simple and martial weapons, light armor, medium armor, and shields.</p>
-<p><strong>Spells per Day:</strong> At the indicated levels, an arcane archer gains new spells per day as if he had also gained a level in an arcane spellcasting class he belonged to before adding the prestige class. He does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if he is a spontaneous spellcaster), and an increased effective level of spellcasting. If a character had more than one arcane spellcasting class before becoming an arcane archer, he must decide to which class he adds the new level for purposes of determining spells per day.</p>
-<p><strong>Enhance Arrows (Su):</strong> At 1st level, every nonmagical arrow an arcane archer nocks and lets fly becomes magical, gaining a +1 enhancement bonus. Unlike magic weapons created by normal means, the archer need not spend gold pieces to accomplish this task. However, an archer's magic arrows only function for him.</p>
-<p>In addition, the arcane archer's arrows gain a number of additional qualities as he gains additional levels. The elemental, elemental burst, and aligned qualities can be changed once per day, when the arcane archer prepares spells or, in the case of spontaneous spellcasters, after 8 hours of rest.</p>
-<p>At 3rd level, every nonmagical arrow fired by an arcane archer gains one of the following elemental themed weapon qualities: <Link to="/magic-enh/flaming">flaming</Link>, <Link to="/magic-enh/frost">frost</Link>, or <Link to="/magic-enh/shock">shock</Link>.</p>
-<p>At 5th level, every nonmagical arrow fired by an arcane archer gains the <Link to="/magic-enh/distance">distance</Link> weapon quality.</p>
-<p>At 7th level, every nonmagical arrow fired by an arcane archer gains one of the following elemental burst weapon qualities: <Link to="/magic-enh/flaming_burst">flaming burst</Link>, <Link to="/magic-enh/icy_burst">icy burst</Link>, or <Link to="/magic-enh/shocking_burst">shocking burst</Link>. This ability replaces the ability gained at 3rd level.</p>
-<p>At 9th level, every nonmagical arrow fired by an arcane archer gains one of the following aligned weapon qualities: <Link to="/magic-enh/anarchic">anarchic</Link>, <Link to="/magic-enh/axiomatic">axiomatic</Link>, <Link to="/magic-enh/holy">holy</Link>, or <Link to="/magic-enh/unholy">unholy</Link>. The arcane archer cannot choose an ability that is the opposite of his alignment (for example, a lawful good arcane archer could not choose anarchic or unholy as his weapon quality).</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><th scope="row" rowSpan={2}>Weapons</th><td colSpan={2}>All <Link to="/main/equipment_weapons_simple">simple weapons</Link></td></tr><tr><td colSpan={2}>All <Link to="/main/equipment_weapons_martial">martial weapons</Link></td></tr><tr><th>Armor?</th><td colSpan={2}>Light and Medium armors</td></tr><tr><th className="sw">Shields?</th><td colSpan={2} className="se">All</td></tr></tbody></table>
+<Message spellcastboost att={{"arcane":true,"c":"arcane archer","he":true}} />
+<Ability id="enhance-arrows-su" icon={["ranged","boost"]}>
+<Pair single id="enhance-arrows-su">Enhance Arrows (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Passive Ability">Every nonmagical arrow an arcane archer nocks and lets fly becomes magical, gaining a +1 enhancement bonus. Unlike magic weapons created by normal means, the archer need not spend gold pieces to accomplish this task. However, an archer's magic arrows only function for him.</Pair>
+<Pair title="At 3rd Level">Every nonmagical arrow fired by an arcane archer gains one of the following elemental themed weapon qualities: <Link to="/magic-enh/flaming">flaming</Link>, <Link to="/magic-enh/frost">frost</Link>, or <Link to="/magic-enh/shock">shock</Link>.</Pair>
+<Pair title="At 5th Level">Every nonmagical arrow fired by an arcane archer gains the <Link to="/magic-enh/distance">distance</Link> weapon quality.</Pair>
+<Pair title="At 7th Level">Every nonmagical arrow fired by an arcane archer gains one of the following elemental burst weapon qualities: <Link to="/magic-enh/flaming_burst">flaming burst</Link>, <Link to="/magic-enh/icy_burst">icy burst</Link>, or <Link to="/magic-enh/shocking_burst">shocking burst</Link>. This ability replaces the ability gained at 3rd level.</Pair>
+<Pair title="At 9th Level">Every nonmagical arrow fired by an arcane archer gains one of the following aligned weapon qualities: <Link to="/magic-enh/anarchic">anarchic</Link>, <Link to="/magic-enh/axiomatic">axiomatic</Link>, <Link to="/magic-enh/holy">holy</Link>, or <Link to="/magic-enh/unholy">unholy</Link>. The arcane archer cannot choose an ability that is the opposite of his alignment (for example, a lawful good arcane archer could not choose <em>anarchic</em> or <em>unholy</em> as his weapon quality).</Pair>
+<Pair title="Special"><p>The elemental, elemental burst, and aligned qualities can be changed once per day, when the arcane archer prepares spells or, in the case of spontaneous spellcasters, after 8 hours of rest.</p>
 <p>The bonuses granted by a magic bow apply as normal to arrows that have been enhanced with this ability. Only the larger enhancement bonus applies. Duplicate abilities do not stack.</p>
-<p><strong>Imbue Arrow (Sp):</strong> At 2nd level, an arcane archer gains the ability to place an area spell upon an arrow. When the arrow is fired, the spell's area is centered where the arrow lands, even if the spell could normally be centered only on the caster. This ability allows the archer to use the bow's range rather than the spell's range. A spell cast in this way uses its standard casting time and the arcane archer can fire the arrow as part of the casting. The arrow must be fired during the round that the casting is completed or the spell is wasted. If the arrow misses, the spell is wasted.</p>
-<p><strong>Seeker Arrow (Sp):</strong> At 4th level, an arcane archer can launch an arrow at a target known to him within range, and the arrow travels to the target, even around corners. Only an unavoidable obstacle or the limit of the arrow's range prevents the arrow's flight. This ability negates cover and concealment modifiers, but otherwise the attack is rolled normally. Using this ability is a standard action (and shooting the arrow is part of the action). An arcane archer can use this ability once per day at 4th level, and one additional time per day for every two levels beyond 4th, to a maximum of four times per day at 10th level.</p>
-<p><strong>Phase Arrow (Sp):</strong> At 6th level, an arcane archer can launch an arrow once per day at a target known to him within range, and the arrow travels to the target in a straight path, passing through any nonmagical barrier or wall in its way. (Any magical barrier stops the arrow.) This ability negates cover, concealment, armor, and shield modifiers, but otherwise the attack is rolled normally. Using this ability is a standard action (and shooting the arrow is part of the action). An arcane archer can use this ability once per day at 6th level, and one additional time per day for every two levels beyond 6th, to a maximum of three times per day at 10th level.</p>
-<p><strong>Hail of Arrows (Sp):</strong> In lieu of his regular attacks, once per day an arcane archer of 8th level or higher can fire an arrow at each and every target within range, to a maximum of one target for every arcane archer level she has earned. Each attack uses the archer's primary attack bonus, and each enemy may only be targeted by a single arrow.</p>
-<p><strong>Arrow of Death (Sp):</strong> At 10th level, an arcane archer can create a special type of slaying arrow that forces the target, if damaged by the arrow's attack, to make a Fortitude save or be slain immediately. The DC of this save is equal to 20 + the arcane archer's Charisma modifier. It takes 1 day to make a slaying arrow, and the arrow only functions for the arcane archer who created it. The slaying arrow lasts no longer than 1 year, and the archer can only have one such arrow in existence at a time.</p>
+</Pair>
+</Ability>
+<Ability id="imbue-arrow-sp" icon={["magic","ranged"]}>
+<Pair single id="imbue-arrow-sp">Imbue Arrow (Sp)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">An arcane archer gains the ability to place an area spell upon an arrow. When the arrow is fired, the spell's area is centered where the arrow lands, even if the spell could normally be centered only on the caster. This ability allows the archer to use the bow's range rather than the spell's range.</Pair>
+<Pair title="Special">A spell cast in this way uses its standard casting time and the arcane archer can fire the arrow as part of the casting. The arrow must be fired during the round that the casting is completed or the spell is wasted. If the arrow misses, the spell is wasted.</Pair>
+</Ability>
+<Ability id="seeker-arrow-sp" icon={["ranged"]}>
+<Pair single id="seeker-arrow-sp">Seeker Arrow (Sp)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Standard Action">Once per day, an arcane archer can launch an arrow at a target known to him within range, and the arrow travels to the target, even around corners. Only an unavoidable obstacle or the limit of the arrow's range prevents the arrow's flight. This ability negates <Link to="/rule/cover">cover and concealment</Link> modifiers, but otherwise the attack is rolled normally.</Pair>
+<Pair title="At 6th Level">He can use this ability twice a day.</Pair>
+<Pair title="At 8th Level">He can do this three times a day.</Pair>
+<Pair title="At 10th Level">He can use this ability four times per day.</Pair>
+</Ability>
+<Ability id="phase-arrow-sp" icon={["ranged"]}>
+<Pair single id="phase-arrow-sp">Phase Arrow (Sp)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Standard Action">An arcane archer can launch an arrow once per day at a target known to him within range, and the arrow travels to the target in a straight path, passing through any nonmagical barrier or wall in its way. (Any magical barrier stops the arrow.) This ability negates cover, concealment, armor, and shield modifiers, but otherwise the attack is rolled normally.</Pair>
+<Pair title="At 8th Level">He can use <em>phase arrow</em> twice a day.</Pair>
+<Pair title="At 10th Level">He can do this three times a day.</Pair>
+</Ability>
+<Ability id="hail-of-arrows-sp" icon={["ranged"]}>
+<Pair single id="hail-of-arrows-sp">Hail of Arrows (Sp)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Ability">In lieu of his regular attacks, once per day an arcane archer can fire an arrow at each and every target within range, to a maximum of one target for every arcane archer level he has earned. Each attack uses the archer's primary attack bonus, and each enemy may only be targeted by a single arrow.</Pair>
+</Ability>
+<Ability id="arrow-of-death-sp" icon={["magic","ranged","lower"]}>
+<Pair single id="arrow-of-death-sp">Arrow of Death (Sp)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">An arcane archer can create a special type of <em>slaying arrow</em> that forces the target, if damaged by the arrow's attack, to make a Fortitude save or be slain immediately. The DC of this save is equal to 20 + the arcane archer's Charisma modifier.</Pair>
+<Pair title="Special">It takes 1 day to make a <em>slaying arrow,</em> and the arrow only functions for the arcane archer who created it. The <em>slaying arrow</em> lasts no longer than 1 year, and the archer can only have one such arrow in existence at a time.</Pair>
+</Ability>
 </>};
 const _deadeye_devotee_arcane_archer = {title: "Deadeye Devotee (Arcane Archer)", jsx: <><h2 id="pclass-deadeye_devotee_arcane_archer-deadeye-devotee-arcane-archer">Deadeye Devotee (Arcane Archer)</h2>
 <p><strong>Sources</strong> <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 374</Link></p>
 <p>Dedicated followers of Erastil become closer to their god by mastering archery and caring for each other. They can tap into the power of the Elk Father, who guides and empowers their arrows.</p>
 <p><strong>This is an archetype of the <Link to="/pclass/arcane_archer">Arcane Archer</Link>.</strong> It shares the same abilities and progression of that class, with the following changes:</p>
 <ClassBlock prereqs bab={6} feats="Point-Blank Shot,Precise Shot,Weapon Focus|(longbow)" deity="Erastil" spells="Ability to cast 1st-level arcane spells" lg ln ng al="Lawful good, lawful neutral, or neutral good" />
-<p><strong>Spells per Day:</strong> At the indicated levels, a Deadeye devotee gains new spells per day as if he had also gained a level in a divine spellcasting class he belonged to before adding the prestige class. He does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if he is a spontaneous spellcaster), and an increased effective level of spellcasting. If a character had more than one divine spellcasting class before becoming a Deadeye devotee, he must decide to which class he adds the new level for purposes of determining spells per day.</p>
-<p>This alters Spells per Day.</p>
-<p><strong>Energy Arrow (Su):</strong> At 4th level, when casting either a <Link to="/spell/cure_light_wounds">cure</Link> or <Link to="/spell/inflict_light_wounds">inflict</Link> spell, a deadeye devotee can create an arrow composed of positive or negative energy. This ability allows the devotee to use the bow's range rather than the spell's range to make a ranged touch attack. The physical damage that would be dealt from a mundane arrow is converted into additional damage to the inflict spell or into additional healing for a cure spell. A spell cast in this way is a standard action and the deadeye devotee can fire the arrow as part of the casting. If the arrow misses, the spell is wasted.</p>
-<p>This replaces seeker arrow.</p>
+<Message spellcastboost att={{"divine":true,"c":"arcane archer","he":true}} />
+<Ability id="energy-arrow-su" icon={["magic","zap"]}>
+<Pair single id="energy-arrow-su">Energy Arrow (Su)</Pair>
+<Pair hl title="Replaces">Seeker Arrow</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Ability">When casting either a <Link to="/spell/cure_light_wounds">cure</Link> or <Link to="/spell/inflict_light_wounds">inflict</Link> spell, a deadeye devotee can create an arrow composed of positive or negative energy. This ability allows the devotee to use the bow's range rather than the spell's range to make a ranged touch attack. The physical damage that would be dealt from a mundane arrow is converted into additional damage to the <em>inflict</em> spell or into additional healing for a <em>cure</em> spell. A spell cast in this way is a <strong className="hl">standard action</strong> and the deadeye devotee can fire the arrow as part of the casting. If the arrow misses, the spell is wasted.</Pair>
+</Ability>
 </>};
 const _arcane_trickster = {title: "Arcane Trickster", jsx: <><h2 id="pclass-arcane_trickster-arcane-trickster">Arcane Trickster</h2>
 <p><strong>Sources</strong> <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 376</Link></p>
 <p>Few can match the guile and craftiness of arcane tricksters. These prodigious thieves blend the subtlest aspects of the arcane with the natural cunning of the bandit and the scoundrel, using spells to enhance their natural thieving abilities. Arcane tricksters can pick locks, disarm traps, and lift purses from a safe distance using their magical legerdemain, and as often as not seek humiliation as a goal to triumph over their foes than more violent solutions.</p>
 <p>The path to becoming an arcane trickster is a natural progression for rogues who have supplemented their talents for theft with the study of the arcane. Multiclass rogue/sorcerers and rogue/bards are the most common arcane tricksters, although other combinations are possible. Arcane tricksters are most often found in large, cosmopolitan cities where their talents for magical larceny can be most effectively put to use, prowling the streets and stealing from the unwary.</p>
-<p><strong>Role:</strong> With their mastery of magic, arcane tricksters can make for even more subtle or confounding opponents than standard rogues. Ranged legerdemain enhances their skill as thieves, and their ability to make sneak attacks without flanking or as part of a spell can make arcane tricksters formidable damage-dealers.</p>
+<p><strong>Role:</strong> With their mastery of magic, arcane tricksters can make for even more subtle or confounding opponents than standard rogues. <em>Ranged legerdemain</em> enhances their skill as thieves, and their ability to make sneak attacks without flanking or as part of a spell can make arcane tricksters formidable damage-dealers.</p>
 <p><strong>Alignment:</strong> All arcane tricksters have a penchant for mischief and thievery, and are therefore never lawful. Although they sometimes acquire their magical abilities through the studious path of wizardry, their magical aptitude more often stems from a sorcerous bloodline. As such, many arcane tricksters are of a chaotic alignment.</p>
 <ClassBlock prereqs skills="Disable Device 4 ranks, Escape Artist 4 ranks, Knowledge (arcana) 4 ranks" spells={<>Ability to cast <Link to="/spell/mage_hand">mage hand</Link> and at least one arcane spell of 2nd level or higher</>} special="Sneak attack +2d6" ng n ne cg cn ce al="Any nonlawful" />
 <ClassBlock noAlign acro app bluff climb diplo dis dd ea ka kd ke kg kh kl kna kno kp kr per sm soh spc stl swim hd={6} skp={4} />
@@ -448,33 +573,69 @@ const _arcane_trickster = {title: "Arcane Trickster", jsx: <><h2 id="pclass-arca
 <td>+1 level of existing class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>All of the following are class features of the arcane trickster prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> Arcane tricksters gain no proficiency with any weapon or armor.</p>
-<p><strong>Spells per Day:</strong> When a new arcane trickster level is gained, the character gains new spells per day as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class. She does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if she is a spontaneous spellcaster), and an increased effective level of spellcasting. If a character had more than one spellcasting class before becoming an arcane trickster, she must decide to which class she adds the new level for purposes of determining spells per day.</p>
-<p><strong>Ranged Legerdemain (Su):</strong> An arcane trickster can use Disable Device and Sleight of Hand at a range of 30 feet. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 10 on this check. Any object to be manipulated must weigh 5 pounds or less. She can only use this ability if she has at least 1 rank in the skill being used.</p>
-<p><strong>Sneak Attack:</strong> This is exactly like the rogue ability of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an arcane trickster gets a sneak attack bonus from another source, the bonuses on damage stack.</p>
-<p><strong>Impromptu Sneak Attack (Ex):</strong> Beginning at 3rd level, once per day an arcane trickster can declare one melee or ranged attack she makes to be a sneak attack (the target can be no more than 30 feet distant if the impromptu sneak attack is a ranged attack). The target of an impromptu sneak attack loses any Dexterity bonus to AC, but only against that attack. The power can be used against any target, but creatures that are not subject to critical hits take no extra damage (though they still lose any Dexterity bonus to AC against the attack).</p>
-<p>At 7th level, an arcane trickster can use this ability twice per day.</p>
-<p><strong>Tricky Spells (Su):</strong> Starting at 5th level, an arcane trickster can cast her spells without their somatic or verbal components, as if using the <Link to="/feat/still_spell">Still Spell</Link> and <Link to="/feat/silent_spell">Silent Spell</Link> feats. Spells cast using this ability do not increase in spell level or casting time. She can use this ability 3 times per day at 5th level and one additional time per every two levels thereafter, to a maximum of 5 times per day at 9th level. The arcane trickster decides to use this ability at the time of casting.</p>
-<p><strong>Invisible Thief (Su):</strong> At 9th level, an arcane trickster can become invisible, as if under the effects of <Link to="/spell/greater_invisibility">greater invisibility</Link>, as a free action. She can remain invisible for a number of rounds per day equal to her arcane trickster level. Her caster level for this effect is equal to her caster level. These rounds need not be consecutive.</p>
-<p><strong>Surprise Spells:</strong> At 10th level, an arcane trickster can add her sneak attack damage to any spell that deals damage, if the targets are flat-footed. This additional damage only applies to spells that deal hit point damage, and the additional damage is of the same type as the spell. If the spell allows a saving throw to negate or halve the damage, it also negates or halves the sneak attack damage.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">Arcane tricksters gain no proficiency with any weapon or armor.</td></tr></tbody></table>
+<Message spellcastboost att={{"when":true,"c":"arcane trickster"}} />
+<Ability id="ranged-legerdemain-su" icon={["power"]}>
+<Pair single id="ranged-legerdemain-su">Ranged Legerdemain (Su)</Pair>
+<Pair title="Ability">An arcane trickster can use <Link to="/skill/disable_device">Disable Device</Link> and <Link to="/skill/sleight_of_hand">Sleight of Hand</Link> at a range of 30 feet. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 10 on this check. Any object to be manipulated must weigh 5 pounds or less.</Pair>
+<Pair title="Special">She can only use this ability if she has at least 1 rank in the skill being used.</Pair>
+</Ability>
+<Ability id="sneak-attack" icon={["power"]}>
+<Pair single id="sneak-attack">Sneak Attack</Pair>
+<Pair title="Ability">This is exactly like the <Link to="/ability/sneak_attack">rogue ability</Link> of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an arcane trickster gets a sneak attack bonus from another source, the bonuses on damage stack.</Pair>
+</Ability>
+<Ability id="impromptu-sneak-attack-ex" icon={["melee","ranged","boost"]}>
+<Pair single id="impromptu-sneak-attack-ex">Impromptu Sneak Attack (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">Once per day an arcane trickster can declare one melee or ranged attack she makes to be a sneak attack (the target can be no more than 30 feet distant if the <em>impromptu sneak attack</em> is a ranged attack). The target of an <em>impromptu sneak attack</em> loses any Dexterity bonus to AC, but only against that attack.</Pair>
+<Pair title="At 7th Level">She can use this ability twice a day.</Pair>
+<Pair title="Special">The power can be used against any target, but creatures that are not subject to critical hits take no extra damage (though they still lose any Dexterity bonus to AC against the attack).</Pair>
+</Ability>
+<Ability id="tricky-spells-su" icon={["boost"]}>
+<Pair single id="tricky-spells-su">Tricky Spells (Su)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">Three times per day, an arcane trickster can cast her spells without their somatic or verbal components, as if using the <Link to="/feat/still_spell">Still Spell</Link> and <Link to="/feat/silent_spell">Silent Spell</Link> feats. Spells cast using this ability do not increase in spell level or casting time.</Pair>
+<Pair title="At 7th Level">She can do this four times a day.</Pair>
+<Pair title="At 9th Level">She can do this five times per day.</Pair>
+<Pair title="Special">The arcane trickster decides to use this ability at the time of casting.</Pair>
+</Ability>
+<Ability id="invisible-thief-su" icon={["def"]}>
+<Pair single id="invisible-thief-su">Invisible Thief (Su)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Usage">1 round/day per trickster level; these rounds need not be consecutive</Pair>
+<Pair title="Free Action">An arcane trickster can become invisible, as if under the effects of <Link to="/spell/greater_invisibility">greater invisibility</Link>. Her caster level for this effect is equal to her total caster level.</Pair>
+</Ability>
+<Ability id="surprise-spells" icon={["boost"]}>
+<Pair single id="surprise-spells">Surprise Spells</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">An arcane trickster can add her sneak attack damage to any spell that deals damage, if the targets are <Link to="/rule/flat_footed">flat-footed</Link>. This additional damage only applies to spells that deal hit point damage, and the additional damage is of the same type as the spell. If the spell allows a saving throw to negate or halve the damage, it also negates or halves the sneak attack damage.</Pair>
+</Ability>
 </>};
 const _thought_thief_arcane_trickster = {title: "Thought Thief (Arcane Trickster)", jsx: <><h2 id="pclass-thought_thief_arcane_trickster-thought-thief-arcane-trickster">Thought Thief (Arcane Trickster)</h2>
 <p><strong>Sources</strong> <Link to="/source/paizo_blog___hodgepodge_from_the_grand_lodge">Paizo Blog - Hodgepodge from the Grand Lodge</Link></p>
 <p>A thought thief will happily rip ideas from their victim's head and their gold from their purse.</p>
 <p><strong>This is an archetype of the <Link to="/pclass/arcane_trickster">Arcane Trickster</Link>.</strong> It shares the same abilities and progression of that class, with the following changes:</p>
 <ClassBlock prereqs skills="Disable Device 4 ranks, Escape Artist 4 ranks, Knowledge (arcana) 4 ranks" spells={<>Ability to cast <Link to="/spell/mage_hand">mage hand</Link> and at least one psychic spell of 2nd level or higher</>} special="Sneak attack +2d6" ng n ne cg cn ce al="Any nonlawful" />
-<p>This alters requirements.</p>
-<p><strong>Mental Assault (Su):</strong> At 3rd level, once per day as a standard action, a thought thief can pinpoint a target's trauma and exploit weakness with a deluge of psychic power. This is a melee touch attack that deals damage equal to her sneak attack damage and grants the thought thief control of the target as <Link to="/spell/dominate_person">dominate person</Link> for a number of rounds equal to her thought thief level. A successful Will save (DC = 10 + the thought thief's level + her Charisma modifier) negates the dominate effect. A thought thief can only use this ability against a target that is susceptible to her sneak attack, such as a target she is flanking. This attack has no effect on creatures without an intelligence score. At 7th level, a thought thief can use this ability twice per day.</p>
-<p>This replaces impromptu sneak attack.</p>
-<p><strong>Unseen Compulsion:</strong> At 5th level a thought thief can hide the effects of any spell she casts with the mind-affecting and compulsion spell descriptors. Creatures that observe her casting such a spell can attempt a Sense Motive check to notice the spell (DC = 15 + the thought thief's ranks in Bluff + the thought thief's Charisma modifier). Creatures that fail their check are unaware of any effects of the thought thief's spell.</p>
-<p>This replaces tricky spells.</p>
+<Ability id="mental-assault-su" icon={["touch"]}>
+<Pair single id="mental-assault-su">Mental Assault (Su)</Pair>
+<Pair hl title="Replaces">Impromptu Sneak Attack</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Standard Action">Once per day, a thought thief can pinpoint a target's trauma and exploit weakness with a deluge of psychic power. This is a melee touch attack that deals damage equal to her sneak attack damage and grants the thought thief control of the target as <Link to="/spell/dominate_person">dominate person</Link> for a number of rounds equal to her thought thief level. A successful Will save (DC = 10 + the thought thief's level + her Charisma modifier) negates the dominate effect.</Pair>
+<Pair title="At 7th Level">A thought thief can use this ability twice per day.</Pair>
+<Pair title="Special">A thought thief can only use this ability against a target that is susceptible to her sneak attack, such as a target she is <Link to="/rule/flanking">flanking</Link>. This attack has no effect on creatures without an intelligence score.</Pair>
+</Ability>
+<Ability id="unseen-compulsion" icon={["def"]}>
+<Pair single id="unseen-compulsion">Unseen Compulsion</Pair>
+<Pair hl title="Replaces">Tricky Spells</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">A thought thief can hide the effects of any spell she casts with the mind-affecting and compulsion spell descriptors. Creatures that observe her casting such a spell can attempt a <Link to="/skill/sense_motive">Sense Motive</Link> check to notice the spell (DC = 15 + the thought thief's ranks in Bluff + the thought thief's Charisma modifier). Creatures that fail their check are unaware of any effects of the thought thief's spell.</Pair>
+</Ability>
 </>};
 const _arclord_of_nex = {title: "Arclord of Nex", jsx: <><h2 id="pclass-arclord_of_nex-arclord-of-nex">Arclord of Nex</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_prestige">Paths of Prestige pg. 6</Link></p>
 <p>The Arclords of Nex trace their lineage to the personal retinue of the archmage Nex, and though the demiurge has been missing for over four millennia, the Arclords still seek to enact his will. Whenever possible, they follow in the literal footsteps of Nex by looking to the wizard-king's diary entries, workbooks, and scrolls (with such resources often being of questionable legitimacy). Seizing political power in the years immediately after his disappearance, the Arclords reinitiated hostilities with rival Geb while instituting laws and social policies derived from hoarded scraps of Nex's personal correspondence and journals. This behavior led to their ouster and exile from Nex.</p>
 <p>In the centuries since, most Arclords have pursued less radical methods of carrying out Nex's will. Arclords pioneered and refined the practical application of magical constructs, conjurations, and education, founding the legendary Arcanamirium in Absalom. In Quantium, the Arclords' ancient exile is long since forgotten. The Arclords' goal is as subtle as it is simple - to make themselves and their magic (and, in a broader sense, all magic) an indispensable and irreplaceable foundation of communities and societies across the face of Golarion. In this way, they have achieved positions of influence and leadership that eluded them when they tried to seize power directly, and their voice is loud and persuasive in courts throughout the Inner Sea.</p>
-<ClassBlock prereqs feats="Craft Construct,Craft Wondrous Item,Eye of the Arclord" skills="Diplomacy 5 ranks, Knowledge (arcana) 5 ranks, Knowledge (engineering) 5 ranks, Spellcraft 5 ranks" spells={<>You must be able to cast <Link to="/spell/arcane_sight">arcane sight</Link>, and have at least two spells from every school of magic scribed in your spellbook</>} special={<><em>Arcane school</em> class feature; you must have the ability to use <em>hand of the apprentice</em> or a different arcane school power that you can use a number of times per day equal to 3 + your Intelligence modifier</>} noAlign />
+<ClassBlock prereqs feats="Craft Construct,Craft Wondrous Item,Eye of the Arclord" skills="Diplomacy 5 ranks, Knowledge (arcana) 5 ranks, Knowledge (engineering) 5 ranks, Spellcraft 5 ranks" spells={<>You must be able to cast <Link to="/spell/arcane_sight">arcane sight</Link>, and have at least two spells from every school of magic scribed in your spellbook</>} special={<><em>Arcane school</em> class feature; the ability to use <em>hand of the apprentice</em> or a different arcane school power that you can use a number of times per day equal to 3 + your Intelligence modifier</>} noAlign />
 <ClassBlock noAlign diplo ling sm umd hd={6} skp={2} />
 <h3 id="pclass-arclord_of_nex-class-features">Class Features</h3>
 <ScrollContainer id="pclass-arclord_of_nex--table-0"><table>
@@ -580,20 +741,69 @@ const _arclord_of_nex = {title: "Arclord of Nex", jsx: <><h2 id="pclass-arclord_
 <td>+1 level of arcane spellcasting class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the Arclord of Nex prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> An Arclord of Nex gains no additional weapon or armor proficiencies.</p>
-<p><strong>Mystic Pedagogue (Ex):</strong> An Arclord of Nex adds a bonus equal to 1/2 his class level on Spellcraft checks to learn a wizard spell or craft a magical item.</p>
-<p><strong>Third Eye (Su):</strong> An Arclord of Nex can use his <Link to="/feat/eye_of_the_arclord">Eye of the Arclord</Link> feat one additional time per day, plus one additional time per day for every two levels beyond 1st (three times per day at 3rd level, and so on). In addition, while the eye is open, the Arclord can use the aid another action to grant an adjacent wizard a +1 bonus to her caster level and a +2 circumstance bonus on <Link to="/rule/concentration">concentration</Link> checks for the next wizard spell she casts before the beginning of the Arclord's next turn.</p>
-<p><strong>Artificer's Touch (Sp):</strong> At 2nd level, an Arclord of Nex can expend one use of his <em>hand of the apprentice</em> to use the <Link to="/domain/artifice">Artifice</Link> domain's artificer's touch power, using his caster level as his cleric level.<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1" id="pclass-arclord_of_nex-fake-fn-1" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup></p>
-<p><strong>Scholiast (Sp):</strong> At 3rd level, an Arclord of Nex can access the wizard school powers of another school of magic. He chooses a single arcane school spell-like ability that has a number of uses per day equal to 3 + his Intelligence modifier. Henceforth, he may use that ability (with a wizard level equal to his caster level) by expending two uses of his <em>hand of the apprentice</em> ability. A specialist wizard needs to expend two uses of his equivalent ability if using scholiast for <em>hand of the apprentice,</em> but still has to expend one additional daily use (for a total of three) to use it for a power of a different school.<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1.2" id="pclass-arclord_of_nex-fake-fn-1.2" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup></p>
-<p>At 6th level and again at 9th level, an Arclord of Nex can choose an additional arcane school spell-like ability to use with this ability.</p>
-<p><strong>Arcane Architect (Ex):</strong> At 4th level, an Arclord of Nex can create constructs with the <Link to="/feat/craft_construct">Craft Construct</Link> feat in only half the time it would normally take. In addition, he can apply the <Link to="/feat/extend_spell">Extend Spell</Link> and/or <Link to="/feat/widen_spell">Widen Spell</Link> metamagic feats to conjuration (creation) spells he prepares, even if he doesn't possess those feats. If he does possess them, the level increase for applying Extend Spell to a conjuration (creation) spell is eliminated, and the level increase for applying Widen Spell to a conjuration (creation) spell is reduced to 2.</p>
-<p><strong>Improved Third Eye (Sp):</strong> At 5th level, an Arclord can activate his Eye of the Arclord feat as a move action. An Arclord of Nex can expend two uses of his <em>hand of the apprentice</em> ability to add the effect of <Link to="/spell/arcane_sight">arcane sight</Link> or <Link to="/spell/see_invisibility">see invisibility</Link> to the benefits of his Eye of the Arclord for 1 minute (or until the duration of the Eye ends, whichever is sooner). He can add both effects by expending four uses of this ability.<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1.3" id="pclass-arclord_of_nex-fake-fn-1.3" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup></p>
-<p><strong>Extradimensional Extension (Su):</strong> At 6th level, the duration of any spell cast by an Arclord of Nex that creates an extradimensional space (or demiplane) or moves creatures or objects through the Ethereal Plane is doubled as though affected by the Extend Spell feat, without altering the level of the spell. Applications of Extend Spell do not stack with this ability.</p>
-<p><strong>Call for Aid (Su):</strong> At 8th level, as a standard action, an Arclord of Nex can sacrifice a prepared spell of 2nd level or higher to call a creature bound to him, including an animal companion, eidolon, familiar, personally controlled construct or undead creature, creature telepathically linked to him (including by <Link to="/spell/telepathic_bond">telepathic bond</Link>, <Link to="/spell/dominate_person">dominate person</Link>, or <Link to="/spell/dominate_monster">dominate monster</Link>), or an outsider bound with a <Link to="/spell/planar_binding">planar binding</Link> spell. The named creature appears adjacent to the Arclord, or in the nearest open space if all adjacent squares are occupied. This ability functions like <Link to="/spell/greater_teleport">greater teleport</Link>, except the range limit is determined by the level of the sacrificed spell: short (2nd-3rd), medium (4th-5th), long (6th-7th), unlimited (same plane) (8th), or unlimited (any plane) (9th).</p>
-<p><strong>Greater Third Eye (Sp):</strong> At 10th level, an Arclord can activate his Eye of the Arclord as a swift action. In addition, he can expend four uses of his <em>hand of the apprentice</em> while opening his third eye to gain <Link to="/spell/greater_arcane_sight">greater arcane sight</Link> or <Link to="/spell/true_seeing">true seeing</Link> until the beginning of his next turn. He gains both effects if he expends eight uses of this ability.<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1.4" id="pclass-arclord_of_nex-fake-fn-1.4" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup></p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">An Arclord of Nex gains no additional weapon or armor proficiencies.</td></tr></tbody></table>
+<Ability id="mystic-pedagogue-ex" icon={["boost"]}>
+<Pair single id="mystic-pedagogue-ex">Mystic Pedagogue (Ex)</Pair>
+<Pair title="Passive Ability">An Arclord of Nex adds a bonus equal to <Link to="/misc/half">half</Link> his class level on <Link to="/skill/spellcraft">Spellcraft</Link> checks to learn a wizard spell or craft a magical item.</Pair>
+</Ability>
+<Ability id="third-eye-su" icon={["boost"]}>
+<Pair single id="third-eye-su">Third Eye (Su)</Pair>
+<Pair title="Ability">An Arclord of Nex can use his <Link to="/feat/eye_of_the_arclord">Eye of the Arclord</Link> feat one additional time per day.</Pair>
+<Pair title="Ability">While the eye is open, the Arclord can use the <Link to="/rule/aid_another_2">aid another</Link> action to grant an adjacent wizard a +1 bonus to her caster level and a +2 circumstance bonus on <Link to="/rule/concentration">concentration</Link> checks for the next wizard spell she casts before the beginning of the Arclord's next turn.</Pair>
+<Pair title="At 3rd Level">He can now use the Eye 2 additional times/day.</Pair>
+<Pair title="At 5th Level">He can now use the Eye 3 additional times/day.</Pair>
+<Pair title="At 7th Level">He can now use the Eye 4 additional times/day.</Pair>
+<Pair title="At 9th Level">He can now use the Eye 5 additional times/day.</Pair>
+</Ability>
+<Ability id="artificers-touch-sp" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="artificers-touch-sp">Artificer's Touch (Sp)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">An Arclord of Nex can expend one use of his <em>hand of the apprentice</em> ability<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1" id="pclass-arclord_of_nex-fake-fn-1" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup> to use the <Link to="/domain/artifice">Artifice</Link> domain's <em>artificer's touch</em> power, using his caster level as his cleric level.</Pair>
+</Ability>
+<Ability id="artificers-touch-sp" extraClasses="subAbility" icon={["touch"]}>
+<Pair single id="artificers-touch-sp" flavor="Text from the Artifice domain ability.">Artificer's Touch (Sp)</Pair>
+<Pair title="Usage">3 + Wis modifier times/day</Pair>
+<Pair title="Standard Action">You can cast <Link to="/spell/mending">mending</Link> at will, using your cleric level as the caster level to repair damaged objects. In addition, you can cause damage to objects and construct creatures by striking them with a melee touch attack. Objects and constructs take an amount of damage equal to 1d6 + <Link to="/misc/half">half</Link> of your cleric level. This attack bypasses an amount of damage reduction and hardness equal to your cleric level.</Pair>
+</Ability>
+<Ability id="scholiast-sp" icon={["power"]}>
+<Pair single id="scholiast-sp" flavor="An Arclord of Nex can access the wizard school powers of another school of magic.">Scholiast (Sp)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">The Arclord of Next chooses a single arcane school spell-like ability that has a number of uses per day equal to 3 + his Intelligence modifier. Henceforth, he may use that ability (with a wizard level equal to his caster level) by expending two uses of his <em>hand of the apprentice</em> ability.<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1.2" id="pclass-arclord_of_nex-fake-fn-1.2" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup></Pair>
+<Pair title="At 6th Level">He can choose an additional arcane school spell-like ability to use with this ability.</Pair>
+<Pair title="At 9th Level">He can choose an additional arcane school spell-like ability to use with this ability.</Pair>
+<Pair title="Special">A specialist wizard needs to expend two uses of his equivalent ability if using <em>scholiast</em> for <em>hand of the apprentice,</em> but still has to expend one additional daily use (for a total of three) to use it for a power of a different school.</Pair>
+</Ability>
+<Ability id="arcane-architect-ex" icon={["boost"]}>
+<Pair single id="arcane-architect-ex">Arcane Architect (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Ability">An Arclord of Nex can create constructs with the <Link to="/feat/craft_construct">Craft Construct</Link> feat in only half the time it would normally take.</Pair>
+<Pair title="Ability">He can apply the <Link to="/feat/extend_spell">Extend Spell</Link> and/or <Link to="/feat/widen_spell">Widen Spell</Link> metamagic feats to conjuration (creation) spells he prepares, even if he doesn't possess those feats. If he does possess them, the level increase for applying Extend Spell to a conjuration (creation) spell is eliminated, and the level increase for applying Widen Spell to a conjuration (creation) spell is reduced to 2.</Pair>
+</Ability>
+<Ability id="improved-third-eye-sp" icon={["boost","magic"]}>
+<Pair single id="improved-third-eye-sp">Improved Third Eye (Sp)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">An Arclord can activate his Eye of the Arclord feat as a <strong className="hl">move action</strong>.</Pair>
+<Pair title="Ability">An Arclord of Nex can expend two uses of his <em>hand of the apprentice</em> ability<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1.3" id="pclass-arclord_of_nex-fake-fn-1.3" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup> to add the effect of <Link to="/spell/arcane_sight">arcane sight</Link> or <Link to="/spell/see_invisibility">see invisibility</Link> to the benefits of his Eye of the Arclord for 1 minute (or until the duration of the Eye ends, whichever is sooner). He can add both effects by expending four uses of this ability.</Pair>
+</Ability>
+<Ability id="extradimensional-extension-su" icon={["boost"]}>
+<Pair single id="extradimensional-extension-su">Extradimensional Extension (Su)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Passive Ability">The duration of any spell cast by an Arclord of Nex that creates an extradimensional space (or demiplane) or moves creatures or objects through the Ethereal Plane is doubled as though affected by the Extend Spell feat, without altering the level of the spell. Applications of Extend Spell do not stack with this ability.</Pair>
+</Ability>
+<Ability id="call-for-aid-su" icon={["magic"]}>
+<Pair single id="call-for-aid-su">Call for Aid (Su)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Standard Action">An Arclord of Nex can sacrifice a prepared spell of 2nd level or higher to call a creature bound to him, including an animal companion, eidolon, familiar, personally controlled construct or undead creature, creature telepathically linked to him (including by <Link to="/spell/telepathic_bond">telepathic bond</Link>, <Link to="/spell/dominate_person">dominate person</Link>, or <Link to="/spell/dominate_monster">dominate monster</Link>), or an outsider bound with a <Link to="/spell/planar_binding">planar binding</Link> spell. The named creature appears adjacent to the Arclord, or in the nearest open space if all adjacent squares are occupied.</Pair>
+<Pair title="Special">This ability functions like <Link to="/spell/greater_teleport">greater teleport</Link>, except the range limit is determined by the level of the sacrificed spell: short (2nd-3rd), medium (4th-5th), long (6th-7th), unlimited (same plane) (8th), or unlimited (any plane) (9th).</Pair>
+</Ability>
+<Ability id="greater-third-eye-sp" icon={["boost","magic"]}>
+<Pair single id="greater-third-eye-sp">Greater Third Eye (Sp)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">An Arclord can activate his Eye of the Arclord as a <strong className="hl">swift action</strong>.</Pair>
+<Pair title="Ability">He can expend four uses of his <em>hand of the apprentice</em> ability<sup><InnerLink showBacklink="backlink-pclass-arclord_of_nex-fake-fn-1.4" id="pclass-arclord_of_nex-fake-fn-1.4" data-hash-target to="pclass-arclord_of_nex-fake-fn-1-target">1</InnerLink></sup> while opening his third eye to gain <Link to="/spell/greater_arcane_sight">greater arcane sight</Link> or <Link to="/spell/true_seeing">true seeing</Link> until the beginning of his next turn. He gains both effects if he expends eight uses of this ability.</Pair>
+</Ability>
 <section data-footnotes><h3 id="pclass-arclord_of_nex-label">Footnotes</h3><ol>
-<li id="pclass-arclord_of_nex-fake-fn-1-target"><p>For Arclord of Nex abilities that require you to expend a number of uses of hand of the apprentice, if you can't use <em>hand of the apprentice</em> you can substitute an equivalent arcane school power you can use a number of times per day equal to 3 + your Intelligence modifier. If you do, you must expend one additional use. <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1" data-hash-target to="pclass-arclord_of_nex-fake-fn-1">↩</InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1.2" data-hash-target to="pclass-arclord_of_nex-fake-fn-1.2">↩<sup>2</sup></InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1.3" data-hash-target to="pclass-arclord_of_nex-fake-fn-1.3">↩<sup>3</sup></InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1.4" data-hash-target to="pclass-arclord_of_nex-fake-fn-1.4">↩<sup>4</sup></InnerLink></p></li></ol></section></>};
+<li id="pclass-arclord_of_nex-fake-fn-1-target"><p>For Arclord of Nex abilities that require you to expend a number of uses of <em>hand of the apprentice,</em> if you can't use <em>hand of the apprentice</em> you can substitute an equivalent arcane school power you can use a number of times per day equal to 3 + your Intelligence modifier. If you do, you must expend one additional use. <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1" data-hash-target to="pclass-arclord_of_nex-fake-fn-1">↩</InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1.2" data-hash-target to="pclass-arclord_of_nex-fake-fn-1.2">↩<sup>2</sup></InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1.3" data-hash-target to="pclass-arclord_of_nex-fake-fn-1.3">↩<sup>3</sup></InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-pclass-arclord_of_nex-fake-fn-1.4" data-hash-target to="pclass-arclord_of_nex-fake-fn-1.4">↩<sup>4</sup></InnerLink></p></li></ol></section></>};
 const _argent_dramaturge = {title: "Argent Dramaturge", jsx: <><h2 id="pclass-argent_dramaturge-argent-dramaturge">Argent Dramaturge</h2>
 <p><strong>Sources</strong> <Link to="/source/adventurers_guide">Adventurer's Guide pg. 172</Link></p>
 <p>The city of Kintargo has a long and proud association with the arts, particularly the theater and the opera. The fascination with operatic performances is well established throughout the nation of Cheliax, yet in Kintargo the lack of direct meddling from the government or the church of Asmodeus (a luxury afforded by the city's relative distance from the Chelish heartland) allowed for performers in Kintargo to lace their works with anti-Thrune metaphors and themes of freedom and individuality that would have swiftly resulted in arrests or even executions had artists dared to perform them elsewhere in the nation.</p>
@@ -704,26 +914,75 @@ const _argent_dramaturge = {title: "Argent Dramaturge", jsx: <><h2 id="pclass-ar
 <td>+1 level of existing class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the argent dramaturge prestige class.</p>
-<p><strong>Argent Performance:</strong> An argent dramaturge can use Perform (sing) to create special magical effects that hinder outsiders (particularly those affected by silver, such as <Link to="/family/devil">devils</Link>) as per the bardic performance bard class feature. She can use this ability for 2 rounds per day for each argent dramaturge level she has, and can use rounds of bardic performance gained from bard levels to perform argent performances and vice-versa. Starting an argent performance is a move action, but it can be maintained each round as a free action.</p>
-<p>An argent performance cannot be disrupted, but ends immediately if the argent dramaturge is killed, paralyzed, stunned, knocked unconscious, or otherwise prevented from taking a free action to maintain it each round. An argent performance counts as a bardic performance when determining how many performances the argent dramaturge can have in effect at one time. An argent performance has audible components but not visual components. The save DC against an argent dramaturge's performance is equal to 10 + the argent dramaturge's level + her Charisma modifier.</p>
-<p>At 13th level, an argent dramaturge can start an argent performance as a swift action if she chooses.</p>
+<Ability id="argent-performance" extraClasses="hasSubs" icon={["magic","lower"]}>
+<Pair single id="argent-performance">Argent Performance</Pair>
+<Pair title="Ability"><p>An argent dramaturge can use <Link to="/skill/perform">Perform</Link> (sing) to create special magical effects that hinder outsiders (particularly those affected by silver, such as <Link to="/family/devil">devils</Link>) as per the <Link to="/ability/bardic_performance">bardic performance</Link> bard class feature. Starting an <em>argent performance</em> is a <strong className="hl">move action</strong>, but it can be maintained each round as a <strong className="hl">free action</strong>.</p>
+<p>An <em>argent performance</em> cannot be disrupted, but ends immediately if the argent dramaturge is killed, paralyzed, stunned, knocked unconscious, or otherwise prevented from taking a free action to maintain it each round. An <em>argent performance</em> counts as a bardic performance when determining how many performances the argent dramaturge can have in effect at one time. An <em>argent performance</em> has audible components but not visual components. The save DC against an argent dramaturge's performance is equal to 10 + the argent dramaturge's level + her Charisma modifier.</p>
+</Pair>
+<Pair title="At 13th Level">An argent dramaturge can start an <em>argent performance</em> as a <strong className="hl">swift action</strong> if she chooses.</Pair>
+<Pair title="Special"><p>She can use this ability for 2 rounds per day for each argent dramaturge level she has, and can use rounds of bardic performance gained from bard levels to perform <em>argent performances</em> and vice-versa.</p>
 <p>The performance abilities that an argent dramaturge gains are noted below.</p>
-<blockquote>
-<p><strong>Song of Silver (Su):</strong> The recovery of the lost lyrics and melody of the famed "Song of Silver" aided the Silver Ravens immeasurably in their fight against the Chelish tyrant Barzillai Thrune. While the true "Song of Silver" must be performed in the Kintargo Opera House by a skilled performer, argent dramaturges have learned to create a lesser version of the "Song of Silver" that can take effect when performed in any location. When the argent dramaturge uses her argent performance to create the "Song of Silver," all weapons (both natural and manufactured) within a 30-foot radius of the argent dramaturge are treated as if they were silver for the purpose of overcoming damage reduction, and a number of targets equal to the argent dramaturge's Charisma modifier (minimum 1 target) become immune to fear effects and gain a +4 sacred bonus on saving throws against charm and compulsion effects.</p>
-<p>At 5th level, once per day as an immediate action, an argent dramaturge can grant a single ally who is currently benefiting from the saving throw bonus from the "Song of Silver" the effects of a <Link to="/spell/breath_of_life">breath of life</Link> spell (CL = the argent dramaturge's character level). Granting this effect immediately ends the "Song of Silver" performance, and the argent dramaturge must wait 3 rounds before activating a new "Song of Silver" (but she can activate other argent or bardic performances in the meantime).</p>
-<p>At 5th level, the "Song of Silver" affects a 60-foot-radius area around the argent dramaturge.</p>
-<p><strong>Anchoring Aria (Su):</strong> At 3rd level, the argent dramaturge can use her knowledge of the magical melodies woven into the Song of Silver to block the dimensional travel of fiends. As long as she maintains the aria, any evil outsider that attempts to use spells or spell-like abilities of the teleportation subschool within a 30-foot radius of the argent dramaturge must succeed at a caster level check (DC = 11 + her character level) or else the spell or spell-like ability fails. An evil outsider that uses a teleportation effect to appear within this 30-foot-radius area or that is summoned into this area must succeed at a Will saving throw or it is staggered for 1 round. At 5th level, this argent performance affects a 60-foot-radius area around the argent dramaturge.</p>
-<p><strong>Righteous Chord (Sp):</strong> At 9th level, as a standard action that costs 2 rounds of argent or bardic performance, the argent dramaturge can affect a single evil outsider within 60 feet as per the spell <Link to="/spell/banishment">banishment</Link>, treating her character level as her caster level. As a free action, the argent dramaturge can attempt a Perform check with a DC equal to 10 + the HD of the targeted outsider. If successful, she is treated as having presented the targeted outsider with one object or substance the target fears or hates for the purpose of determining the effects of the banishment spell. Activating this argent performance does not end a currently active argent or bardic performance.</p>
-</blockquote>
-<p><strong>Dramaturgical Flourish (Su):</strong> At 2nd level and every 2 levels thereafter, an argent dramaturge's studies into the history and structure of stories grant her access to secret performances, allowing her to select an option from the list of dramaturgical flourishes below. Unless otherwise noted, an argent dramaturge cannot select a dramaturgical flourish more than once.</p>
-<blockquote>
-<p><strong>Heartening Song:</strong> An argent dramaturge's countersong functions against mind-affecting effects that rely on negative emotions (such as crushing despair, rage, or fear effects) as well as sonic and language-dependent effects. An argent dramaturge must have the countersong bardic performance to select this dramaturgical flourish.</p>
-<p><strong>Masterpiece:</strong> The argent dramaturge gains a <Link to="/ability/bardic_masterpieces">bardic masterpiece</Link> without needing to sacrifice a feat or spell known. She must still meet the prerequisites of the masterpiece. An argent dramaturge can take this flourish more than once, but must select a new bardic masterpiece each time she does so.</p>
-<p><strong>Reactive Performance:</strong> The argent dramaturge can activate her countersong or distraction bardic performance as an immediate action. When she does so, she must expend 2 rounds of bardic performance rather than 1. An argent dramaturge must have the countersong and distraction bardic performances to select this dramaturgical flourish.</p>
-<p><strong>Sudden Competence:</strong> An argent dramaturge can activate her inspire competence bardic performance as an immediate action by spending 2 rounds of bardic performance. She can even use this ability after an ally has failed a skill check. If the check would have been successful with the inspire competence bonus, the character attempting the check instead succeeds at that check. An argent dramaturge must have the inspire competence bardic performance to select this dramaturgical flourish.</p>
-<p><strong>Ultimate Courage:</strong> Allies who are affected by the argent dramaturge's inspire courage bardic performance gain double the normal morale bonuses on saving throws against fear and charm effects. An argent dramaturge must have the inspire courage bardic performance to select this dramaturgical flourish.</p>
-</blockquote>
+</Pair>
+</Ability>
+<Ability id="song-of-silver-su" extraClasses="subAbility" icon={["aura","boost","protect","magic"]}>
+<Pair single id="song-of-silver-su">Song of Silver (Su)</Pair>
+<Pair title="Info">The recovery of the lost lyrics and melody of the famed "Song of Silver" aided the Silver Ravens immeasurably in their fight against the Chelish tyrant Barzillai Thrune. While the true "Song of Silver" must be performed in the Kintargo Opera House by a skilled performer, argent dramaturges have learned to create a lesser version of the "Song of Silver" that can take effect when performed in any location.</Pair>
+<Pair title="Ability">When the argent dramaturge uses her <em>argent performance</em> to create the "Song of Silver," all weapons (both natural and manufactured) within a 30-foot radius of the argent dramaturge are treated as if they were silver for the purpose of overcoming damage reduction, and a number of targets equal to the argent dramaturge's Charisma modifier (minimum 1 target) become immune to fear effects and gain a +4 sacred bonus on saving throws against charm and compulsion effects.</Pair>
+<Pair title="At 5th Level"><p>Once per day as an <strong className="hl">immediate action</strong>, an argent dramaturge can grant a single ally who is currently benefiting from the saving throw bonus from the "Song of Silver" the effects of a <Link to="/spell/breath_of_life">breath of life</Link> spell (CL = the argent dramaturge's character level). Granting this effect immediately ends the "Song of Silver" performance, and the argent dramaturge must wait 3 rounds before activating a new "Song of Silver" (but she can activate other argent or bardic performances in the meantime).</p>
+<p>In addition, the "Song of Silver" now affects a 60-foot-radius area around the argent dramaturge.</p>
+</Pair>
+</Ability>
+<Ability id="anchoring-aria-su" extraClasses="subAbility" icon={["aura","lower"]}>
+<Pair single id="anchoring-aria-su">Anchoring Aria (Su)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability"><p>The argent dramaturge can use her knowledge of the magical melodies woven into the Song of Silver to block the dimensional travel of fiends. As long as she maintains the aria, any evil outsider that attempts to use spells or spell-like abilities of the teleportation subschool within a 30-foot radius of the argent dramaturge must succeed at a caster level check (DC = 11 + her character level) or else the spell or spell-like ability fails.</p>
+<p>An evil outsider that uses a teleportation effect to appear within this 30-foot-radius area or that is summoned into this area must succeed at a Will saving throw or it is <Link to="/misc/staggered">staggered</Link> for 1 round.</p>
+</Pair>
+<Pair title="At 5th Level">This <em>argent performance</em> affects a 60-foot-radius area around the argent dramaturge.</Pair>
+</Ability>
+<Ability id="righteous-chord-sp" extraClasses="subAbility" icon={["magic","lower"]}>
+<Pair single id="righteous-chord-sp">Righteous Chord (Sp)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Standard Action"><p>By spending 2 rounds of argent or bardic performance, the argent dramaturge can affect a single evil outsider within 60 feet as per the spell <Link to="/spell/banishment">banishment</Link>, treating her character level as her caster level.</p>
+<p>As a <strong className="hl">free action</strong>, the argent dramaturge can attempt a Perform check with a DC equal to 10 + the HD of the targeted outsider. If successful, she is treated as having presented the targeted outsider with one object or substance the target fears or hates for the purpose of determining the effects of the <em>banishment</em> spell.</p>
+</Pair>
+<Pair title="Special">Activating this <em>argent performance</em> does not end a currently active argent or bardic performance.</Pair>
+</Ability>
+<Ability id="dramaturgical-flourish-su" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="dramaturgical-flourish-su">Dramaturgical Flourish (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">An argent dramaturge's studies into the history and structure of stories grant her access to secret performances, allowing her to select an option from the list of <em>dramaturgical flourishes</em> below.</Pair>
+<Pair title="At 4th Level">She can select a 2nd <em>dramaturgical flourish.</em></Pair>
+<Pair title="At 6th Level">She can select her 3rd <em>dramaturgical flourish.</em></Pair>
+<Pair title="At 8th Level">She can select a 4th <em>dramaturgical flourish.</em></Pair>
+<Pair title="At 10th Level">She can select her 5th <em>dramaturgical flourish.</em></Pair>
+<Pair title="Special">Unless otherwise noted, an argent dramaturge cannot select a <em>dramaturgical flourish</em> more than once.</Pair>
+</Ability>
+<Ability id="heartening-song" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="heartening-song">Heartening Song</Pair>
+<Pair title="Prerequisites">The <Link to="/performance/countersong">countersong</Link> bardic performance</Pair>
+<Pair title="Ability">An argent dramaturge's <em>countersong</em> functions against mind-affecting effects that rely on negative emotions (such as <Link to="/spell/crushing_despair">crushing despair</Link>, <Link to="/spell/rage">rage</Link>, or fear effects) as well as sonic and language-dependent effects.</Pair>
+</Ability>
+<Ability id="masterpiece" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="masterpiece">Masterpiece</Pair>
+<Pair title="Ability">The argent dramaturge gains a <Link to="/ability/bardic_masterpieces">bardic masterpiece</Link> without needing to sacrifice a feat or spell known. She must still meet the prerequisites of the <em>masterpiece.</em></Pair>
+<Pair title="Special">An argent dramaturge can take this flourish more than once, but must select a new <em>bardic masterpiece</em> each time she does so.</Pair>
+</Ability>
+<Ability id="reactive-performance" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="reactive-performance">Reactive Performance</Pair>
+<Pair title="Prerequisites"><Link to="/performance/countersong">Countersong</Link> and <Link to="/performance/distraction">distraction</Link> bardic performances</Pair>
+<Pair title="Ability">The argent dramaturge can activate her <em>countersong</em> or <em>distraction</em> bardic performance as an <strong className="hl">immediate action</strong>. When she does so, she must expend 2 rounds of bardic performance rather than 1.</Pair>
+</Ability>
+<Ability id="sudden-competence" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="sudden-competence">Sudden Competence</Pair>
+<Pair title="Prerequisites"><Link to="/performance/inspire_competence">Inspire competence</Link> bardic performance</Pair>
+<Pair title="Immediate Action">An argent dramaturge can activate her <em>inspire competence</em> bardic performance by spending 2 rounds of bardic performance. She can even use this ability after an ally has failed a skill check. If the check would have been successful with the <em>inspire competence</em> bonus, the character attempting the check instead succeeds at that check.</Pair>
+</Ability>
+<Ability id="ultimate-courage" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="ultimate-courage">Ultimate Courage</Pair>
+<Pair title="Prerequisites"><Link to="/performance/inspire_courage">Inspire courage</Link> bardic performance</Pair>
+<Pair title="Ability">Allies who are affected by the argent dramaturge's <em>inspire courage</em> bardic performance gain double the normal morale bonuses on saving throws against fear and charm effects.</Pair>
+</Ability>
 </>};
 const _asavir = {title: "Asavir", jsx: <><h2 id="pclass-asavir-asavir">Asavir</h2>
 <p><strong>Sources</strong> <Link to="/source/adventurers_guide">Adventurer's Guide pg. 10</Link></p>
@@ -823,22 +1082,99 @@ const _asavir = {title: "Asavir", jsx: <><h2 id="pclass-asavir-asavir">Asavir</h
 <td>Janni's blessing, thunderous charge (20 ft.)</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the asavir prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> An asavir is proficient with simple weapons, martial weapons, and all forms of armor and shields (except tower shields).</p>
-<p><strong>Camaraderie (Ex):</strong> An asavir is skilled at forging those who battle by her side into a loyal and well-coordinated team and exhorting them to fight bravely. As long as the asavir can speak aloud, the bonus she grants to any allies within 30 feet when she takes the aid another action in combat increases by 1. At 5th level, the bonus instead increases by 2, and at 9th level, it instead increases by 3. These bonuses do not stack with other abilities that enhance the aid another action.</p>
-<p><strong>Equine Bond (Ex):</strong> An asavir gains a horse as a loyal steed. This mount functions as a druid's <Link to="/sidekick/animal_companion">animal companion</Link>, using the asavir's level + 2 as her effective druid level (for example, at 3rd level, the asavir's mount functions as a 5th-level druid's animal companion). The companion must be a <Link to="/companion/horse">horse</Link> or <Link to="/companion/pony">pony</Link>, though the GM might approve other equine animals as suitable mounts (especially in the case of unusually large or small asavirs). If the asavir has a horse companion from another class that grants a similar ability (such as cavalier, druid, or ranger), her asavir levels stack with levels from one of these other classes (her choice) for the purposes of determining her mount's statistics and abilities - she does not gain a second companion for having this ability from a different class. Her total effective druid level for determining her mount's statistics can never exceed her total character level. An asavir doesn't take an armor check penalty on Ride checks while riding her mount, and her mount is always considered combat trained and begins play with <Link to="/feat/light_armor_proficiency">Light Armor Proficiency</Link> as a bonus feat.</p>
-<p><strong>Shaitan's Blessing (Su):</strong> When an asavir reaches 2nd level, her mount receives the blessing of the shaitans. It receives a +2 racial bonus on saving throws against all mind-affecting and fear effects. When the asavir reaches 9th level, this bonus increases to +4.</p>
-<p><strong>Thunderous Charge (Su):</strong> At 2nd level, a number of times per day equal to her asavir level, an asavir and her mount can make a charge that causes the ground to shake. This is a full-round action and works as a normal charge, except the asavir's mount can move only up to its move speed (not double its move speed, as in a normal charge). Creatures within a 5-foot radius of the charge's ending point must succeed at a Reflex save (DC = 10 + the asavir's class level + the mount's Strength modifier) or fall prone. For every asavir level above 2nd the character has, she can exclude one creature from the effects of her thunderous charge (one creature at 3rd level, up to a maximum of eight creatures at 10th level). The asavir can resolve her attack at the end of her charge either before or after determining which creatures fall prone. At 6th level, the radius of thunderous charge increases to 10 feet, and at 10th level it increases to 20 feet.</p>
-<p><strong>Aura of Courage (Su):</strong> At 3rd level, an asavir gains an aura of courage like that of a 3rd-level <Link to="/class/paladin">paladin</Link>.</p>
-<p><strong>Flank Breaker (Ex):</strong> At 3rd level, if an asavir successfully damages a foe that is flanking an ally, she can attempt a special combat maneuver check against the target's CMD as a swift action. If she succeeds, that foe is unable to flank with any creature for 1 round.</p>
-<p><strong>Controlled Charge (Ex):</strong> At 4th level, an asavir learns to attack with greater accuracy from the back of a charging mount. She gains a +4 bonus on melee attacks on a charge while mounted (instead of the normal +2) and does not take a penalty to her AC after making a charge attack while mounted.</p>
-<p><strong>Djinni's Blessing (Su):</strong> When an asavir reaches 4th level, her mount receives the blessing of the djinn, making it swift and tireless. The mount's speed increases by 10 feet, it doesn't take movement penalties from wearing <Link to="/eq-armor/barding">barding</Link>, and it can carry a second rider without penalties. When the asavir reaches 8th level, her mount's speed increases by an additional 10 feet.</p>
-<p><strong>Marid's Blessing (Su):</strong> At 6th level, an asavir's mount receives the blessing of the marids, making it an agile partner with a flowing pace. Anyone riding the mount does not need to attempt <Link to="/rule/concentration">concentration</Link> checks normally required because of the mount's movement. The mount gains a +2 racial bonus on Reflex saves.</p>
-<p><strong>Trampling Gallop (Ex):</strong> At 6th level, an asavir's mount gains the <Link to="/umr/trample">trample</Link> universal monster ability, but only when commanded by the asavir as a full-round action. Damage dealt by the trample is equal to that of the horse's hoof attack plus 1-1/2 times its Strength modifier.</p>
-<p><strong>All Eyes on Me (Su):</strong> At 7th level, three times per day as a swift action, an asavir can call out a challenge. Each opponent within 30 feet must succeed at a Will save (DC = 10 + the asavir's character level + the asavir's Charisma bonus) or be distracted by the display until the beginning of the asavir's next turn. Any creature that fails is considered to be flat-footed and takes a -2 penalty to AC against attacks from the asavir's allies. This is a mind-affecting, visual effect.</p>
-<p><strong>Efreeti's Blessing (Su):</strong> When an asavir reaches 8th level, her mount receives the blessing of the efreet, gaining fire resistance 5. It also deals an additional 1d6 points of fire damage with its hoof attacks.</p>
-<p><strong>Inspiring Leader (Su):</strong> At 9th level, an asavir can call out encouragement to her allies as a move action, bolstering their courage. Allies within 60 feet of the asavir who can hear her receive a morale bonus equal to the asavir's Charisma bonus on attack and damage rolls with weapons for 1 round. An asavir can use this ability three times per day. This is a mind-affecting, language-dependent effect.</p>
-<p><strong>Janni's Blessing (Su):</strong> At 10th level, when an asavir rolls a d20 to resolve an attack, saving throw, or skill check, she can roll twice and choose the better result. The asavir can use this ability once per day for herself and once per day for her mount. Both the asavir and her mount gain a +1 luck bonus on all saving throws.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><th scope="row" rowSpan={2}>Weapons</th><td colSpan={2}>All <Link to="/main/equipment_weapons_simple">simple weapons</Link></td></tr><tr><td colSpan={2}>All <Link to="/main/equipment_weapons_martial">martial weapons</Link></td></tr><tr><th>Armor?</th><td colSpan={2}>Light, Medium, and Heavy armors</td></tr><tr><th className="sw">Shields?</th><td colSpan={2} className="se">Yes, except tower shields</td></tr></tbody></table>
+<Ability id="camaraderie-ex" icon={["boost"]}>
+<Pair single id="camaraderie-ex" flavor="An asavir is skilled at forging those who battle by her side into a loyal and well-coordinated team and exhorting them to fight bravely.">Camaraderie (Ex)</Pair>
+<Pair title="Ability">As long as the asavir can speak aloud, the bonus she grants to any allies within 30 feet when she takes the <Link to="/rule/aid_another_2">aid another</Link> action in combat increases by 1.</Pair>
+<Pair title="At 5th Level">The bonus instead increases by 2.</Pair>
+<Pair title="At 9th Level">It instead increases by 3.</Pair>
+<Pair title="Special">These bonuses do not stack with other abilities that enhance the aid another action.</Pair>
+</Ability>
+<Ability id="equine-bond-ex" icon={["power"]}>
+<Pair single id="equine-bond-ex">Equine Bond (Ex)</Pair>
+<Pair title="Ability"><p>An asavir gains a horse as a loyal steed. This mount functions as a druid's <Link to="/sidekick/animal_companion">animal companion</Link>, using the asavir's level + 2 as her effective druid level (for example, at 3rd level, the asavir's mount functions as a 5th-level druid's animal companion).</p>
+<p>The companion must be a <Link to="/companion/horse">horse</Link> or <Link to="/companion/pony">pony</Link>, though the GM might approve other equine animals as suitable mounts (especially in the case of unusually large or small asavirs).</p>
+</Pair>
+<Pair title="Special"><p>If the asavir has a horse companion from another class that grants a similar ability (such as cavalier, druid, or ranger), her asavir levels stack with levels from one of these other classes (her choice) for the purposes of determining her mount's statistics and abilities - she does not gain a second companion for having this ability from a different class. Her total effective druid level for determining her mount's statistics can never exceed her total character level.</p>
+<p>An asavir doesn't take an armor check penalty on <Link to="/skill/ride">Ride</Link> checks while riding her mount, and her mount is always considered <Link to="/rule/combat_trained">combat trained</Link> and begins play with <Link to="/feat/light_armor_proficiency">Light Armor Proficiency</Link> as a bonus feat.</p>
+</Pair>
+</Ability>
+<Ability id="shaitans-blessing-su" icon={["def"]}>
+<Pair single id="shaitans-blessing-su" flavor={<>Her mount receives the <em>blessing of the shaitans.</em></>}>Shaitan's Blessing (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Passive Ability">Her mount receives a +2 racial bonus on saving throws against all mind-affecting and fear effects.</Pair>
+<Pair title="At 9th Level">This bonus increases to +4.</Pair>
+</Ability>
+<Ability id="thunderous-charge-su" icon={["melee","aura"]}>
+<Pair single id="thunderous-charge-su">Thunderous Charge (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Usage">1 time/day per asavir level</Pair>
+<Pair title="Full-Round Action">An asavir and her mount can make a charge that causes the ground to shake. This works as a normal <Link to="/rule/charge">charge</Link>, except the asavir's mount can move only up to its move speed (not double its move speed, as in a normal charge). Creatures within a 5-foot radius of the charge's ending point must succeed at a Reflex save (DC = 10 + the asavir's class level + the mount's Strength modifier) or fall <Link to="/rule/prone">prone</Link>.</Pair>
+<Pair title="At 6th Level">The radius of <em>thunderous charge</em> increases to 10 feet.</Pair>
+<Pair title="At 10th Level">It increases to 20 feet.</Pair>
+<Pair title="Special"><p>For every asavir level above 2nd the character has, she can exclude one creature from the effects of her <em>thunderous charge</em> (one creature at 3rd level, up to a maximum of eight creatures at 10th level).</p>
+<p>The asavir can resolve her attack at the end of her charge either before or after determining which creatures fall prone.</p>
+</Pair>
+</Ability>
+<Ability id="aura-of-courage-su" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="aura-of-courage-su">Aura of Courage (Su)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">An asavir gains an <em>aura of courage</em> like that of a 3rd-level <Link to="/class/paladin">paladin</Link>.</Pair>
+</Ability>
+<Ability id="aura-of-courage-su" extraClasses="subAbility" icon={["def","aura","protect"]}>
+<Pair single id="aura-of-courage-su" flavor="Text from the paladin clas ability.">Aura of Courage (Su)</Pair>
+<Pair title="Passive Ability">You are immune to fear (magical or otherwise). Each ally <Link to="/misc/emanation">within 10 feet of you</Link> gains a +4 morale bonus on saving throws against fear effects. This ability functions only while you are conscious, not if you're unconscious or dead.</Pair>
+</Ability>
+<Ability id="flank-breaker-ex" icon={["lower"]}>
+<Pair single id="flank-breaker-ex">Flank Breaker (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Swift Action">If an asavir successfully damages a foe that is <Link to="/rule/flanking">flanking</Link> an ally, she can attempt a special combat maneuver check against the target's CMD . If she succeeds, that foe is unable to flank with any creature for 1 round.</Pair>
+</Ability>
+<Ability id="controlled-charge-ex" icon={["boost","def"]}>
+<Pair single id="controlled-charge-ex" flavor="An asavir learns to attack with greater accuracy from the back of a charging mount.">Controlled Charge (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">The aasavir gains a +4 bonus on melee attacks on a charge while mounted (instead of the normal +2) and does not take a penalty to her AC after making a charge attack while mounted.</Pair>
+</Ability>
+<Ability id="djinnis-blessing-su" icon={["boost"]}>
+<Pair single id="djinnis-blessing-su" flavor={<>Her mount receives the <em>blessing of the djinn,</em> making it swift and tireless.</>}>Djinni's Blessing (Su)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">The mount's speed increases by 10 feet, it doesn't take movement penalties from wearing <Link to="/eq-armor/barding">barding</Link>, and it can carry a second rider without penalties.</Pair>
+<Pair title="At 8th Level">Her mount's speed increases by an additional 10 feet.</Pair>
+</Ability>
+<Ability id="marids-blessing-su" icon={["boost","def"]}>
+<Pair single id="marids-blessing-su" flavor={<>An asavir's mount receives the <em>blessing of the marids,</em> making it an agile partner with a flowing pace.</>}>Marid's Blessing (Su)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Passive Ability">Anyone riding the mount does not need to attempt <Link to="/rule/concentration">concentration</Link> checks normally required because of the mount's movement. The mount gains a +2 racial bonus on Reflex saves.</Pair>
+</Ability>
+<Ability id="trampling-gallop-ex" icon={["power"]}>
+<Pair single id="trampling-gallop-ex">Trampling Gallop (Ex)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">An asavir's mount gains the <Link to="/umr/trample">trample</Link> universal monster ability, but only when commanded by the asavir as a <strong className="hl">full-round action</strong>. Damage dealt by the trample is equal to that of the horse's hoof attack plus 1&frac12; times its Strength modifier.</Pair>
+</Ability>
+<Ability id="all-eyes-on-me-su" icon={["aura","lower"]}>
+<Pair single id="all-eyes-on-me-su">All Eyes on Me (Su)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Swift Action">Three times per day, an asavir can call out a challenge. Each opponent within 30 feet must succeed at a Will save (DC = 10 + the asavir's character level + the asavir's Charisma bonus) or be distracted by the display until the beginning of the asavir's next turn. Any creature that fails is considered to be <Link to="/rule/flat_footed">flat-footed</Link> and takes a -2 penalty to AC against attacks from the asavir's allies.</Pair>
+<Pair title="Special">This is a mind-affecting, visual effect.</Pair>
+</Ability>
+<Ability id="efreetis-blessing-su" icon={["def","boost"]}>
+<Pair single id="efreetis-blessing-su" flavor={<>Her mount receives the <em>blessing of the efreet.</em></>}>Efreeti's Blessing (Su)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Passive Ability">The mount gains fire <Link to="/umr/resistance">resistance</Link> 5. It also deals an additional 1d6 points of fire damage with its hoof attacks.</Pair>
+</Ability>
+<Ability id="inspiring-leader-su" icon={["aura","boost"]}>
+<Pair single id="inspiring-leader-su">Inspiring Leader (Su)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Usage">Three times a day</Pair>
+<Pair title="Move-Equivalent Action">An asavir can call out encouragement to her allies, bolstering their courage. Allies within 60 feet of the asavir who can hear her receive a morale bonus equal to the asavir's Charisma bonus on attack and damage rolls with weapons for 1 round.</Pair>
+<Pair title="Special">This is a mind-affecting, language-dependent effect.</Pair>
+</Ability>
+<Ability id="jannis-blessing-su" icon={["roll","def"]}>
+<Pair single id="jannis-blessing-su">Janni's Blessing (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">When an asavir rolls a d20 to resolve an attack, saving throw, or skill check, she can roll twice and choose the better result. The asavir can use this ability once per day for herself and once per day for her mount.</Pair>
+<Pair title="Passive Ability">Both the asavir and her mount gain a +1 luck bonus on all saving throws.</Pair>
+</Ability>
 </>};
 const _ashavic_dancer = {title: "Ashavic Dancer", jsx: <><h2 id="pclass-ashavic_dancer-ashavic-dancer">Ashavic Dancer</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_the_righteous">Paths of the Righteous pg. 4</Link></p>
@@ -949,19 +1285,75 @@ const _ashavic_dancer = {title: "Ashavic Dancer", jsx: <><h2 id="pclass-ashavic_
 <td>+1 level of existing spellcasting class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are the class features of the Ashavic dancer prestige class.</p>
-<p><strong>Ashavic Performance (Su):</strong> An Ashavic dancer can use Perform (dance) to create magical effects, as per the bardic performance bard class feature, for a number of rounds per day equal to twice his Ashavic dancer level. He can also use rounds of bardic performance gained from bard levels to perform Ashavic performances, and vice versa. Starting an Ashavic performance is a move action, but it can be maintained each round as a free action. If the Ashavic dancer has bardic performance, he can also start bardic performances as a move action instead of a standard action even if he does not have sufficient bard levels to do so. The performance cannot be disrupted, but ends immediately if the dancer is killed, paralyzed, stunned, knocked unconscious, or otherwise prevented from taking a free action to maintain it each round. The performance counts as a bardic performance for the purpose of determining how many performances the dancer can have in effect at one time. The performance has visual components but not audible components. At 7th level, an Ashavic dancer can start an Ashavic performance or a bardic performance as a swift action. The save DC against an Ashavic dancer's performance is equal to 10 + the Ashavic dancer's class level + his Charisma modifier. The performance abilities that an Ashavic dancer gains are noted below.</p>
-<blockquote>
-<p><strong>Deathwaking Dance (Su):</strong> At 1st level, an Ashavic dancer can unravel undead and haunts. When he starts the performance and each round he maintains it, all haunts and undead creatures within 30 feet take positive energy damage equal to 1d6 + the Ashavic dancer's Charisma modifier. A successful Will save negates this damage.</p>
-<p><strong>Untethering Steps (Su):</strong> At 3rd level, an Ashavic dancer can use his performance to hinder one or more undead creatures within 30 feet to which the dancer has line of sight. For every 2 class levels the Ashavic dancer has attained beyond 3rd, he can target one additional creature. Each round he maintains the performance, the Ashavic dancer attempts a Perform (dance) skill check and compares the result to all of the targets' CMD scores. Any target whose CMD is equaled or exceeded by the result of the Perform (dance) check becomes sickened by the dancer's movements for 1 round. Any target with a CMD that is exceeded by 10 or more also becomes staggered for 1 round.</p>
-<p><strong>Soothing Performance (Su):</strong> At 6th level, an Ashavic dancer gains the soothing performance bardic performance.</p>
-<p><strong>Exorcist's Waltz (Su):</strong> At 7th level, an Ashavic dancer can use his Ashavic performance to attempt to end an ongoing compulsion or possession effect. Using this ability requires 4 rounds of consecutive performance, and the target must be able to see the dancer perform and be within 30 feet. If the target is possessed, the target gains a new saving throw to end the possession effect; otherwise, this functions as <Link to="/spell/break_enchantment">break enchantment</Link>, using the Ashavic dancer's caster level for the effect. Any possessing entity cast out in this manner cannot attempt to possess that target again for 24 hours.</p>
-<p><strong>True Spark's Guidance (Su):</strong> At 10th level, an Ashavic dancer can lure the dead back into their graves. He can target one undead creature within 60 feet each round he maintains this performance - the targeted undead can resist the effects with a successful Will save. If the creature first became undead within the affected area, or if an open grave under the effects of <Link to="/spell/hallow">hallow</Link> or <Link to="/spell/consecrate">consecrate</Link> is in the area, the undead takes a -4 penalty on this saving throw. On a successful saving throw, the target's speed is halved for 1 round (this includes all forms of movement such as fly or swim). If the undead fails its save, it immediately takes 10 points of damage per class level of the Ashavic dancer and is staggered for 1 round, and it takes a -4 penalty on future saving throws against this performance for 24 hours.</p>
-</blockquote>
-<p><strong>Ashavic Rites (Su):</strong> At 2nd level, an Ashavic dancer's mind-affecting Ashavic performances overcome an undead creature's immunity to mind-affecting effects, even if the undead is mindless. While maintaining any Ashavic or bardic performance, he can spend 1 additional round of the performance when he casts a mind-affecting spell to allow that spell to overcome an undead creature's immunity to mind-affecting effects as well.</p>
-<p><strong>Peerless Dancer (Ex):</strong> At 2nd level, an Ashavic dancer gains versatile performance, as per the <Link to="/class/bard">bard</Link> class feature. He must choose Perform (dance) as his Perform skill with this ability. If he had versatile performance in Perform (dance) before adding his first level in this prestige class, he gains <Link to="/feat/skill_focus">Skill Focus</Link> (Perform [dance]) as a bonus feat instead.</p>
-<p>At 6th level, an Ashavic dancer chooses one of the following skills and adds it to the list of skills that are associated with Perform (dance) for the purpose of versatile performance: Bluff, Diplomacy, Intimidate, or Sense Motive. He chooses a second skill at 8th level and a third skill at 10th level.</p>
-<p><strong>Ghostly Grace (Su):</strong> At 4th level, during an Ashavic dancer's Ashavic performance, all weapon attacks he makes are treated as if they had the <Link to="/magic-enh/ghost_touch">ghost touch</Link> weapon special ability, and his spells have their full effect against incorporeal creatures, as per the <Link to="/feat/ectoplasmic_spell">Ectoplasmic Spell</Link> feat. At 9th level, allies within 30 feet also receive these benefits during his Ashavic performance.</p>
+<Ability id="ashavic-performance-su" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="ashavic-performance-su">Ashavic Performance (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Ability"><p>An Ashavic dancer can use <Link to="/skill/perform">Perform</Link> (dance) to create magical effects, as per the <Link to="/ability/bardic_performance">bardic performance</Link> bard class feature, for a number of rounds per day equal to twice his Ashavic dancer level. He can also use rounds of bardic performance gained from bard levels to perform <em>Ashavic performances,</em> and vice versa.</p>
+<p>Starting an <em>Ashavic performance</em> is a <strong className="hl">move action</strong>, but it can be maintained each round as a <strong className="hl">free action</strong>. If the Ashavic dancer has <em>bardic performance,</em> he can also start bardic performances as a move action instead of a standard action even if he does not have sufficient bard levels to do so.</p>
+<p>The performance cannot be disrupted, but ends immediately if the dancer is killed, paralyzed, stunned, knocked unconscious, or otherwise prevented from taking a free action to maintain it each round. The performance counts as a bardic performance for the purpose of determining how many performances the dancer can have in effect at one time. The performance has visual components but not audible components.</p>
+</Pair>
+<Pair title="At 7th Level">An Ashavic dancer can start an <em>Ashavic performance</em> or a bardic performance as a <strong className="hl">swift action</strong>.</Pair>
+<Pair title="Special"><p>The save DC against an Ashavic dancer's performance is equal to 10 + the Ashavic dancer's class level + his Charisma modifier.</p>
+<p>The performance abilities that an Ashavic dancer gains are noted below.</p>
+</Pair>
+</Ability>
+<Ability id="deathwaking-dance-su" extraClasses="subAbility" icon={["aura","lower"]}>
+<Pair single id="deathwaking-dance-su" flavor="An Ashavic dancer can unravel undead and haunts.">Deathwaking Dance (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Ability">When he starts the performance and each round he maintains it, all haunts and undead creatures within 30 feet take positive energy damage equal to 1d6 + the Ashavic dancer's Charisma modifier. A successful Will save negates this damage.</Pair>
+</Ability>
+<Ability id="untethering-steps-su" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="untethering-steps-su">Untethering Steps (Su)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">An Ashavic dancer can use his performance to hinder a number of undead creatures within 30 feet to which the dancer has line of sight. Each round he maintains the performance, the Ashavic dancer attempts a Perform (dance) skill check and compares the result to all of the targets' CMD scores. Any target whose CMD is equaled or exceeded by the result of the Perform (dance) check becomes <Link to="/misc/sickened">sickened</Link> by the dancer's movements for 1 round. Any target with a CMD that is exceeded by 10 or more also becomes <Link to="/misc/staggered">staggered</Link> for 1 round.</Pair>
+<Pair title="At 3rd Level">He can only target one undead creature.</Pair>
+<Pair title="At 5th Level">He can now target 2 undead creatures at once.</Pair>
+<Pair title="At 7th Level">He can now target 3 undead creatures at once.</Pair>
+<Pair title="At 9th Level">He can now target 4 undead creatures at once.</Pair>
+</Ability>
+<Ability id="soothing-performance-su" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="soothing-performance-su">Soothing Performance (Su)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">An Ashavic dancer gains the <Link to="/performance/soothing_performance">soothing performance</Link> bardic performance.</Pair>
+</Ability>
+<Ability id="exorcists-waltz-su" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="exorcists-waltz-su" flavor={<>An Ashavic dancer can use his <em>Ashavic performance</em> to attempt to end an ongoing compulsion or possession effect.</>}>Exorcist's Waltz (Su)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Ability">Using this ability requires 4 rounds of consecutive performance, and the target must be able to see the dancer perform and be within 30 feet. If the target is possessed, the target gains a new saving throw to end the possession effect; otherwise, this functions as <Link to="/spell/break_enchantment">break enchantment</Link>, using the Ashavic dancer's caster level for the effect. Any possessing entity cast out in this manner cannot attempt to possess that target again for 24 hours.</Pair>
+</Ability>
+<Ability id="true-sparks-guidance-su" extraClasses="subAbility" icon={["aura","lower"]}>
+<Pair single id="true-sparks-guidance-su" flavor="An Ashavic dancer can lure the dead back into their graves.">True Spark's Guidance (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability"><p>He can target one undead creature within 60 feet each round he maintains this performance - the targeted undead can resist the effects with a successful Will save. If the creature first became undead within the affected area, or if an open grave under the effects of <Link to="/spell/hallow">hallow</Link> or <Link to="/spell/consecrate">consecrate</Link> is in the area, the undead takes a -4 penalty on this saving throw.</p>
+<p>On a successful saving throw, the target's speed is halved for 1 round (this includes all forms of movement such as fly or swim). If the undead fails its save, it immediately takes 10 points of damage per class level of the Ashavic dancer and is <Link to="/misc/staggered">staggered</Link> for 1 round, and it takes a -4 penalty on future saving throws against this performance for 24 hours.</p>
+</Pair>
+</Ability>
+<Ability id="ashavic-rites-su" icon={["boost","lower"]}>
+<Pair single id="ashavic-rites-su">Ashavic Rites (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Passive Ability">An Ashavic dancer's mind-affecting <em>Ashavic performances</em> overcome an undead creature's immunity to mind-affecting effects, even if the undead is mindless.</Pair>
+<Pair title="Ability">While maintaining any Ashavic or bardic performance, he can spend 1 additional round of the performance when he casts a mind-affecting spell to allow that spell to overcome an undead creature's immunity to mind-affecting effects as well.</Pair>
+</Ability>
+<Ability id="peerless-dancer-ex" icon={["power"]}>
+<Pair single id="peerless-dancer-ex">Peerless Dancer (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">An Ashavic dancer gains <em>versatile performance,</em> as per the <Link to="/class/bard">bard</Link> class feature. He must choose Perform (dance) as his Perform skill with this ability.</Pair>
+<Pair title="At 6th Level">An Ashavic dancer chooses one of the following skills and adds it to the list of skills that are associated with Perform (dance) for the purpose of versatile performance: <Link to="/skill/bluff">Bluff</Link>, <Link to="/skill/diplomacy">Diplomacy</Link>, <Link to="/skill/intimidate">Intimidate</Link>, or <Link to="/skill/sense_motive">Sense Motive</Link></Pair>
+<Pair title="At 8th Level">He chooses a second skill from that list.</Pair>
+<Pair title="At 10th Level">He chooses a third skill from that list.</Pair>
+<Pair title="Special">If he had versatile performance in Perform (dance) before adding his first level in this prestige class, he gains <Link to="/feat/skill_focus">Skill Focus</Link> (Perform [dance]) as a bonus feat instead.</Pair>
+</Ability>
+<Ability id="versatile-performance-ex" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="versatile-performance-ex" flavor="Relevant text from the bard class ability.">Versatile Performance (Ex)</Pair>
+<Pair title="Choice"><p>You can choose one type of Perform skill, using your bonus in that skill in place of your bonus in associated skills. When substituting in this way, you use your total Perform skill bonus, including class skill bonus, in place of its associated skill's bonus, whether or not you have ranks in that skill or if it is a class skill.</p>
+<p>Perform (dance) can replace <Link to="/skill/acrobatics">Acrobatics</Link> and <Link to="/skill/fly">Fly</Link> checks.</p>
+</Pair>
+</Ability>
+<Ability id="ghostly-grace-su" icon={["boost","aura"]}>
+<Pair single id="ghostly-grace-su">Ghostly Grace (Su)</Pair>
+<Pair title="At 4th Level">During an Ashavic dancer's <em>Ashavic performance,</em> all weapon attacks he makes are treated as if they had the <Link to="/magic-enh/ghost_touch">ghost touch</Link> weapon special ability, and his spells have their full effect against incorporeal creatures, as per the <Link to="/feat/ectoplasmic_spell">Ectoplasmic Spell</Link> feat.</Pair>
+<Pair title="At 9th Level">Allies within 30 feet also receive these benefits during his <em>Ashavic performance.</em></Pair>
+</Ability>
 </>};
 const _aspis_agent = {title: "Aspis Agent", jsx: <><h2 id="pclass-aspis_agent-aspis-agent">Aspis Agent</h2>
 <p><strong>Sources</strong> <Link to="/source/adventurers_guide">Adventurer's Guide pg. 30</Link>, <Link to="/source/paths_of_prestige">Paths of Prestige pg. 8</Link></p>

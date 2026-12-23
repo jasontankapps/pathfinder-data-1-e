@@ -865,7 +865,7 @@
 			"",
 			"::ab[Lay On Hands (Su)]{l=2 icon=aid-touch flavor=\"A paladin can heal wounds (her own or those of others) by touch.\" order=uswa useLMod=\"half your paladin~Charisma\" standard=\"You heal 1d6 hit points of damage for every two paladin levels you possess. Despite the name of this ability, you only need one free hand to use this ability.\" swift=\"You can heal yourself instead of another creature, as above.\" ability=\"Alternatively, as a melee touch attack, you can use this healing power to deal damage to undead creatures, dealing 1d6 points of damage for every two paladin levels you possess. This doesn't provoke an attack of opportunity. Undead do not receive a saving throw against this damage.\"}",
 			"",
-			"::ab[Aura of Courage (Su)]{jl=\"Courage, Health, and Mercy\" l=3 icon=def-aura passive=\"You are immune to fear (magical or otherwise). Each ally ‹misc/emanation>«within 10 feet of you› gains a +4 morale bonus on saving throws against fear effects. This ability functions only while you are conscious, not if you're unconscious or dead.\"}",
+			"::ab[Aura of Courage (Su)]{jl=\"Courage, Health, and Mercy\" l=3 icon=def-aura-protect passive=\"You are immune to fear (magical or otherwise). Each ally ‹misc/emanation>«within 10 feet of you› gains a +4 morale bonus on saving throws against fear effects. This ability functions only while you are conscious, not if you're unconscious or dead.\"}",
 			"",
 			"::ab[Divine Health (Ex)]{l=3 icon=def passive=\"You are immune to all diseases, including supernatural and magical diseases, including ‹curse/mummy rot›.\"}",
 			"",
