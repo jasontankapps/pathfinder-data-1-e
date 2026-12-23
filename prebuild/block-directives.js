@@ -616,7 +616,7 @@ const getBlockDirectives = (globalVariable, marker = "::") => {
 					"simple", "martial", "weaps", "wExtra",
 					"light", "medium", "heavy",
 					"shields", "tower", "aExtra",
-					"extra"
+					"extra", "prestige"
 				], [], logError);
 				const marked2 = makeNewMarkedInstance();
 				return makeProfBlock({maybeClear, attrs, marked2, flags, convertEncodedInfo, logError})

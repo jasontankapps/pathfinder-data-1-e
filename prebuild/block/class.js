@@ -79,12 +79,25 @@ export const makeClassBlock = ({maybeClear, attrs, marked2, convertEncodedInfo})
 }
 
 export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncodedInfo, logError}) => {
+	// simple?    gains prof in simple weapons
+	// martial?   gains prof in martial weapons
+	// weaps?=""  tilde-deliminated list of weapons (link format)
+	// wExtra?="" an extra weapon added verbatim
+	// light?     prof in light armor
+	// medium?    prof in medium armor
+	// heavy?     prof in heavy armor
+	// shields?   prof in regular shields
+	//   shields?="" added verbatim as explanation of shield proficiency
+	// tower?     prof in tower shields
+	// aExtra?="" extra line added to armor/shield section verbatim
+	// extra?=""  extra line added verbatim below all other sections
+	// prestige?  indicates a prestige class, which calls for different display behavior
 	const {
 		simple, martial, weaps = "",
 		wExtra,
 		light, medium, heavy,
 		shields, tower, aExtra,
-		extra
+		extra, prestige
 	} = attrs;
 	//
 	// START CODE
@@ -93,6 +106,7 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 	light && armors.push("Light");
 	medium && armors.push("Medium");
 	heavy && armors.push("Heavy");
+	const hasArmorSection = !prestige || (armors.length > 0 || shields || tower);
 	const output = [
 		`${maybeClear}<table className="class p">`,
 		`<thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead>`,
@@ -126,7 +140,7 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 			`<tr><th scope="row" rowSpan={${
 				wL.length + Math.ceil(w.length / 2) + (wExtra ? 1 : 0)
 			}}${
-				armors.length > 0 || shields || tower ? "" : ` className="sw"`
+				hasArmorSection ? "" : ` className="sw"`
 			}>Weapons</th>`
 		);
 		let pastFirstLine = false;
@@ -143,20 +157,20 @@ export const makeProfBlock = ({maybeClear, attrs, marked2, flags, convertEncoded
 				output.push(`${pastFirstLine ? "<tr>" : ""}<td>${one}</td><td>${two}</td></tr>`);
 			} else {
 				// Only one present
-				output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2} ${
-					wExtra || (armors.length > 0) || shields || tower ? "" : ` className="sw"`
+				output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}${
+					wExtra || hasArmorSection ? "" : ` className="sw"`
 				}>${one}</td></tr>`);
 			}
 			pastFirstLine = true;
 		}
 		if(wExtra) {
 			output.push(`${pastFirstLine ? "<tr>" : ""}<td colSpan={2}${
-				armors.length > 0 || shields || tower ? "" : ` className="se"`
+				hasArmorSection ? "" : ` className="se"`
 			}>${marked2.parseInline(convertEncodedInfo(wExtra))}</td></tr>`);
 			pastFirstLine = true;
 		}
 	}
-	if(armors.length > 0 || shields || tower) {
+	if(hasArmorSection) {
 		const armorString = armors.length === 0 ? "No" : (
 			armors.length === 1 ? armors[0] + " armor" : (
 				armors.length === 2 ? armors.join(" and ") + " armors" : (
