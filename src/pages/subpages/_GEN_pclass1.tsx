@@ -75,7 +75,6 @@ const _agent_of_the_grave = {title: "Agent of the Grave", jsx: <><h2 id="pclass-
 <td>+1 level of existing class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>All of the following are class features of the agent of the grave prestige class.</p>
 <table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">Agents of the grave gain no proficiency with any weapons or armor.</td></tr></tbody></table>
 <Message spellcastboost att={{"when":true,"c":"agent of the grave","he":true}} />
 <Ability id="inspired-necromancy-ex" icon={["boost"]}>
@@ -449,10 +448,10 @@ const _arcane_archer = {title: "Arcane Archer", jsx: <><h2 id="pclass-arcane_arc
 </Ability>
 </>};
 const _deadeye_devotee_arcane_archer = {title: "Deadeye Devotee (Arcane Archer)", jsx: <><h2 id="pclass-deadeye_devotee_arcane_archer-deadeye-devotee-arcane-archer">Deadeye Devotee (Arcane Archer)</h2>
-<p><strong>Sources</strong> <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 374</Link></p>
+<p><strong>Sources</strong> <Link to="/source/paizo_blog___hodgepodge_from_the_grand_lodge">Paizo Blog - Hodgepodge from the Grand Lodge</Link></p>
 <p>Dedicated followers of Erastil become closer to their god by mastering archery and caring for each other. They can tap into the power of the Elk Father, who guides and empowers their arrows.</p>
 <p><strong>This is an archetype of the <Link to="/pclass/arcane_archer">Arcane Archer</Link>.</strong> It shares the same abilities and progression of that class, with the following changes:</p>
-<ClassBlock prereqs bab={6} feats="Point-Blank Shot,Precise Shot,Weapon Focus|(longbow)" deity="Erastil" spells="Ability to cast 1st-level arcane spells" lg ln ng al="Lawful good, lawful neutral, or neutral good" />
+<ClassBlock prereqs bab={6} feats="Point-Blank Shot,Precise Shot,Weapon Focus|(longbow)" deity="Erastil" spells="Ability to cast 1st-level divine spells" lg ln ng al="Lawful good, lawful neutral, or neutral good" />
 <Message spellcastboost att={{"divine":true,"c":"arcane archer","he":true}} />
 <Ability id="energy-arrow-su" icon={["magic","zap"]}>
 <Pair single id="energy-arrow-su">Energy Arrow (Su)</Pair>
@@ -1359,7 +1358,7 @@ const _aspis_agent = {title: "Aspis Agent", jsx: <><h2 id="pclass-aspis_agent-as
 <p><strong>Sources</strong> <Link to="/source/adventurers_guide">Adventurer's Guide pg. 30</Link>, <Link to="/source/paths_of_prestige">Paths of Prestige pg. 8</Link></p>
 <p>The <Link to="/rule/aspis_consortium">Aspis Consortium</Link> employs many unscrupulous individuals in its ongoing plots to achieve wealth and dominion throughout the Inner Sea region. Aspis agents are the Consortium's chief instruments in this endeavor: public ambassadors who put a pleasant and disarming face forward while diverting attention from the company's true interests and activities.</p>
 <p>Aspis agents research ancient lore to discover long-lost treasures; then they organize expeditions to recover them for their leaders (usually higher-ranking Aspis agents). Their careful study of the traps and hazards of ancient ruins helps agents evade danger while leaving such threats intact for competing treasure hunters to face.</p>
-<ClassBlock prereqs skills="Appraise 5 ranks, Bluff 5 ranks, Craft (traps) 5 ranks, Disable Device 5 ranks, Intimidate 5 ranks, Knowledge (history) 5 ranks, Perception 5 ranks" special={<>Proficiency with the <Link to="/eq-weapon/whip">whip</Link>, as well as either the trap sense class feature or the ability to cast detect secret doors</>} noAlign />
+<ClassBlock prereqs skills="Appraise 5 ranks, Bluff 5 ranks, Craft (traps) 5 ranks, Disable Device 5 ranks, Intimidate 5 ranks, Knowledge (history) 5 ranks, Perception 5 ranks" special={<>Proficiency with the <Link to="/eq-weapon/whip">whip</Link>, as well as either the <Link to="/ability/trap_sense">trap sense</Link> class feature or the ability to cast <Link to="/spell/detect_secret_doors">detect secret doors</Link></>} noAlign />
 <ClassBlock noAlign bluff dis ka kh sm soh umd hd={8} skp={4} />
 <h3 id="pclass-aspis_agent-class-features">Class Features</h3>
 <ScrollContainer id="pclass-aspis_agent--table-0"><table>
@@ -1454,29 +1453,105 @@ const _aspis_agent = {title: "Aspis Agent", jsx: <><h2 id="pclass-aspis_agent-as
 <td>Agency secrets, trap sense +4</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are features of the Aspis agent prestige class.</p>
-<p><strong>Trap Sense (Ex):</strong> An Aspis agent gains a +1 bonus to her AC and on Reflex saves to avoid traps; this bonus increases by 1 at 4th level and every 3 levels thereafter. This ability stacks with any trap sense bonuses that are gained from other classes.</p>
-<p><strong>Trapfinding (Ex):</strong> This ability functions as per the <Link to="/class/rogue">rogue</Link> class feature. Levels in Aspis agent stack with levels from any other class that grants this ability for the purposes of determining an Aspis agent's total trapfinding bonus.</p>
-<p><strong>Agency Secrets:</strong> At 2nd level and every 2 levels thereafter, an Aspis agent gains one of the following agency secrets. An Aspis agent can't select an individual agency secret more than once (unless otherwise stated in the secret's text).</p>
-<blockquote>
-<p><strong>Bluster (Ex):</strong> The Aspis agent takes no penalty on Intimidate checks against larger creatures, and larger creatures gain no bonus on Intimidate checks against her.</p>
-<p><strong>Bonus Feat:</strong> The Aspis agent can choose one of the following as a bonus feat: <Link to="/feat/advanced_ranger_trap">Advanced Ranger Trap</Link>, <Link to="/feat/antagonize">Antagonize</Link>, <Link to="/feat/combat_expertise">Combat Expertise</Link>, <Link to="/feat/enforcer">Enforcer</Link>, <Link to="/feat/greater_dirty_trick">Greater Dirty Trick</Link>, <Link to="/feat/improved_dirty_trick">Improved Dirty Trick</Link>, <Link to="/feat/improved_whip_mastery">Improved Whip Mastery</Link>, <Link to="/feat/intimidating_prowess">Intimidating Prowess</Link>, <Link to="/feat/learn_ranger_trap">Learn Ranger Trap</Link>, <Link to="/feat/skill_focus">Skill Focus</Link> (Intimidate), or <Link to="/feat/whip_mastery">Whip Mastery</Link>. She must meet the prerequisites of the selected bonus feat. An Aspis agent can select this agency secret twice.</p>
-<p><strong>Conceal Thoughts (Su):</strong> The Aspis agent who is targeted with <Link to="/spell/detect_thoughts">detect thoughts</Link> or a similar effect can choose what thoughts are actually detected, while her true thoughts remain private. This does not affect mind-affecting effects other than thought-reading.</p>
-<p><strong>Exotic Performance:</strong> The Aspis agent with the bardic performance or the versatile performance class feature increases her effective bard level by 1 for all effects related to performances, including learning new types of performances and increasing the effects of her performances.</p>
-<p><strong>Hidden Stash (Ex/Sp):</strong> The Aspis agent gains a bonus equal to her class level on Sleight of Hand checks to hide small objects on her person. In addition, once per day she can hide the magical properties of one item as per magic aura.</p>
-<p><strong>Master Caster:</strong> The Aspis agent who can cast spells as a bard, inquisitor, or mesmerist increases her caster level for that class by 1. She does not gain other benefits of that class other than spells per day, spells known, and an increased caster level. If the agent has levels in more than one of these classes, she must choose which class to apply this increase to when she takes this agency secret. An Aspis agent can select this agency secret twice.</p>
-<p><strong>Rogue Talent:</strong> The Aspis agent can select one <Link to="/ability/rogue_talent">rogue talent</Link> for which she qualifies. Her Aspis agent levels stack with class levels for any rogue talents she has with level-dependent effects, whether they were gained from this prestige class or another class. An Aspis agent with at least 1 level in a class that grants access to rogue talents can select this agency secret twice.</p>
-<p><strong>Shrunken Smuggle (Sp):</strong> The Aspis agent can cast <Link to="/spell/shrink_item">shrink item</Link> once per day as a spell-like ability, using her class level as her caster level. In addition, while the item is shrunken, it is also affected as per <Link to="/spell/nondetection">nondetection</Link>. This effect ends when the item returns to its proper size.</p>
-<p><strong>Vigilante Agent (Ex):</strong> The Aspis agent with vigilante class levels can select one <Link to="/ability/social_talents">social talent</Link> for which she qualifies. If she can gain <Link to="/ability/vigilante_talents">vigilante talents</Link> from her vigilante class levels, she can instead select one vigilante talent for which she qualifies. Her Aspis agent levels stack with her vigilante class levels for any such talents she has with level-dependent effects, whether they were gained with this prestige class or another class. An Aspis agent with at least 1 vigilante level can select this agency secret twice.</p>
-</blockquote>
-<p><strong>Mask Alignment (Su):</strong> At 2nd level, as a standard action, an Aspis agent can alter her alignment aura to deceive effects that detect alignment. She can emulate a different aura of her choice or to radiate no alignment aura. This affects only alignment detection, not effects that cause harm or are otherwise based on alignment. This effect lasts until she dismisses it or changes her alignment aura again.</p>
-<p>At 6th level, an Aspis agent targeted with an effect that detects alignment or with any alignment-based effect can automatically identify the effect by attempting a Spellcraft check. If successful, she can mask her alignment as an immediate action.</p>
-<p>At 10th level, when an Aspis agent assumes a false alignment aura, she is treated as having that alignment for all effects of magic items, spells, and spell-like or supernatural effects (such as <Link to="/spell/forbiddance">forbiddance</Link>, <Link to="/spell/sympathy">sympathy</Link>, or an <Link to="/magic-enh/unholy">unholy</Link> weapon), including magical traps based on alignment. While masking her alignment, she ignores these types of effects that relate to her true alignment.</p>
-<p><strong>Ambush Trap (Ex):</strong> At 3rd level, an Aspis agent can specially rig a mechanical trap she has either crafted or bypassed by exceeding its Disable Device DC by 10. A trap so rigged can be triggered by the Aspis agent as a move action as long as she is adjacent to the trap. She adds her trap sense bonus to the trap's Perception DC and to the trap's attack rolls, and adds her sneak attack damage to the damage the trap deals to affected creatures that are flat-footed or otherwise denied their Dexterity bonus to AC.</p>
-<p><strong>Sneak Attack (Ex):</strong> At 3rd level, an Aspis agent gains sneak attack as per the <Link to="/class/rogue">rogue</Link> ability. Initially, the extra damage dealt is 1d6, and it increases by 1d6 at 6th level and at 9th level. If an Aspis agent gains a sneak attack bonus from another source, the bonuses on damage stack.</p>
-<p><strong>Crucial Taunt (Ex):</strong> At 5th level, an Aspis agent can combine smugness and mockery with Bluff checks to feint, Intimidate checks to demoralize, and dirty trick combat maneuver checks, gaining a bonus equal to half her class level on these checks. She can then delay the effect of the successful check for up to 1 day per class level, spending an immediate action to trigger it later. The Aspis agent must be within 60 feet of her target to use or trigger a crucial taunt. This is a language-dependent effect.</p>
-<p><strong>Improved Trap Sense (Ex):</strong> At 7th level, an Aspis agent's trap sense bonus applies to saving throws to avoid trap effects.</p>
-<p><strong>Remote Activation (Ex):</strong> At 8th level, an Aspis agent can use her ambush trap ability on a trap up to 30 feet away.</p>
+<Ability id="trap-sense-ex" icon={["def"]}>
+<Pair single id="trap-sense-ex">Trap Sense (Ex)</Pair>
+<Pair title="Passive Ability">An Aspis agent gains a +1 bonus to her AC and on Reflex saves to avoid traps.</Pair>
+<Pair title="At 4th Level">This bonus becomes +2.</Pair>
+<Pair title="At 7th Level">This bonus increases to +3.</Pair>
+<Pair title="At 10th Level">This bonus becomes +4.</Pair>
+<Pair title="Special">This ability stacks with any trap sense bonuses that are gained from other classes.</Pair>
+</Ability>
+<Ability id="trapfinding-ex" icon={["boost"]}>
+<Pair single id="trapfinding-ex">Trapfinding (Ex)</Pair>
+<Pair title="Ability">This ability functions as per the <Link to="/ability/trapfinding">rogue class feature</Link>. Levels in Aspis agent stack with levels from any other class that grants this ability for the purposes of determining an Aspis agent's total trapfinding bonus.</Pair>
+</Ability>
+<Ability id="agency-secrets" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="agency-secrets">Agency Secrets</Pair>
+<Pair title="At 2nd Level">An Aspis agent gains one of the following <em>agency secrets.</em></Pair>
+<Pair title="At 4th Level">The Aspis agent selects a 2nd <em>agency secret.</em></Pair>
+<Pair title="At 6th Level">The Aspis agent picks a 3rd <em>agency secret.</em></Pair>
+<Pair title="At 8th Level">The Aspis agent chooses a 4th <em>agency secret.</em></Pair>
+<Pair title="At 10th Level">The Aspis agent selects a 5th <em>agency secret.</em></Pair>
+<Pair title="Special">An Aspis agent can't select an individual <em>agency secret</em> more than once (unless otherwise stated in the secret's text).</Pair>
+</Ability>
+<Ability id="bluster-ex" extraClasses="subAbility" icon={["boost","def"]}>
+<Pair single id="bluster-ex">Bluster (Ex)</Pair>
+<Pair title="Passive Ability">The Aspis agent takes no penalty on <Link to="/skill/intimidate">Intimidate</Link> checks against larger creatures, and larger creatures gain no bonus on Intimidate checks against her.</Pair>
+</Ability>
+<Ability id="bonus-feat" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="bonus-feat">Bonus Feat</Pair>
+<Pair title="Ability">The Aspis agent can choose one of the following as a bonus feat: <Link to="/feat/advanced_ranger_trap">Advanced Ranger Trap</Link>, <Link to="/feat/antagonize">Antagonize</Link>, <Link to="/feat/combat_expertise">Combat Expertise</Link>, <Link to="/feat/enforcer">Enforcer</Link>, <Link to="/feat/greater_dirty_trick">Greater Dirty Trick</Link>, <Link to="/feat/improved_dirty_trick">Improved Dirty Trick</Link>, <Link to="/feat/improved_whip_mastery">Improved Whip Mastery</Link>, <Link to="/feat/intimidating_prowess">Intimidating Prowess</Link>, <Link to="/feat/learn_ranger_trap">Learn Ranger Trap</Link>, <Link to="/feat/skill_focus">Skill Focus</Link> (Intimidate), or <Link to="/feat/whip_mastery">Whip Mastery</Link>. She must meet the prerequisites of the selected bonus feat.</Pair>
+<Pair title="Special">An Aspis agent can select this <em>agency secret</em> twice.</Pair>
+</Ability>
+<Ability id="conceal-thoughts-su" extraClasses="subAbility" icon={["def"]}>
+<Pair single id="conceal-thoughts-su">Conceal Thoughts (Su)</Pair>
+<Pair title="Ability">The Aspis agent who is targeted with <Link to="/spell/detect_thoughts">detect thoughts</Link> or a similar effect can choose what thoughts are actually detected, while her true thoughts remain private. This does not affect mind-affecting effects other than thought-reading.</Pair>
+</Ability>
+<Ability id="exotic-performance" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="exotic-performance">Exotic Performance</Pair>
+<Pair title="Ability">The Aspis agent with the <em>bardic performance</em> or the <em>versatile performance</em> class feature increases her effective bard level by 1 for all effects related to performances, including learning new types of performances and increasing the effects of her performances.</Pair>
+</Ability>
+<Ability id="hidden-stash-exsp" extraClasses="subAbility" icon={["def","magic"]}>
+<Pair single id="hidden-stash-exsp">Hidden Stash (Ex/Sp)</Pair>
+<Pair title="Passive Ability">The Aspis agent gains a bonus equal to her class level on <Link to="/skill/sleight_of_hand">Sleight of Hand</Link> checks to hide small objects on her person.</Pair>
+<Pair title="Ability">Once per day she can hide the magical properties of one item as per <Link to="/spell/magic_aura">magic aura</Link>.</Pair>
+</Ability>
+<Ability id="master-caster" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="master-caster">Master Caster</Pair>
+<Pair title="Ability">The Aspis agent who can cast spells as a bard, inquisitor, or mesmerist increases her caster level for that class by 1. She does not gain other benefits of that class other than spells per day, spells known, and an increased caster level. If the agent has levels in more than one of these classes, she must choose which class to apply this increase to when she takes this <em>agency secret.</em></Pair>
+<Pair title="Special">An Aspis agent can select this <em>agency secret</em> twice.</Pair>
+</Ability>
+<Ability id="rogue-talent" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="rogue-talent">Rogue Talent</Pair>
+<Pair title="Ability">The Aspis agent can select one <Link to="/ability/rogue_talent">rogue talent</Link> for which she qualifies. Her Aspis agent levels stack with class levels for any rogue talents she has with level-dependent effects, whether they were gained from this prestige class or another class.</Pair>
+<Pair title="Special">An Aspis agent with at least 1 level in a class that grants access to rogue talents can select this <em>agency secret</em> twice.</Pair>
+</Ability>
+<Ability id="shrunken-smuggle-sp" extraClasses="subAbility" icon={["magic"]}>
+<Pair single id="shrunken-smuggle-sp">Shrunken Smuggle (Sp)</Pair>
+<Pair title="Ability">The Aspis agent can cast <Link to="/spell/shrink_item">shrink item</Link> once per day as a spell-like ability, using her class level as her caster level. In addition, while the item is shrunken, it is also affected as per <Link to="/spell/nondetection">nondetection</Link>. This effect ends when the item returns to its proper size.</Pair>
+</Ability>
+<Ability id="vigilante-agent-ex" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="vigilante-agent-ex">Vigilante Agent (Ex)</Pair>
+<Pair title="Prerequisites">At least 1 <Link to="/class/vigilante">vigilante</Link> level</Pair>
+<Pair title="Ability">The Aspis agent can select one <Link to="/ability/social_talents">social talent</Link> for which she qualifies. If she can gain <Link to="/ability/vigilante_talents">vigilante talents</Link> from her vigilante class levels, she can instead select one vigilante talent for which she qualifies. Her Aspis agent levels stack with her vigilante class levels for any such talents she has with level-dependent effects, whether they were gained with this prestige class or another class.</Pair>
+<Pair title="Special">An Aspis agent can select this <em>agency secret</em> twice.</Pair>
+</Ability>
+<Ability id="mask-alignment-su" icon={["aura","def"]}>
+<Pair single id="mask-alignment-su">Mask Alignment (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Standard Action">An Aspis agent can alter her alignment aura to deceive effects that detect alignment. She can emulate a different aura of her choice or to radiate no alignment aura. This affects only alignment detection, not effects that cause harm or are otherwise based on alignment. This effect lasts until she dismisses it or changes her alignment aura again.</Pair>
+<Pair title="At 6th Level">An Aspis agent targeted with an effect that detects alignment or with any alignment-based effect can automatically identify the effect by attempting a <Link to="/skill/spellcraft">Spellcraft</Link> check. If successful, she can mask her alignment as an <strong className="hl">immediate action</strong>.</Pair>
+<Pair title="At 10th Level">When an Aspis agent assumes a false alignment aura, she is treated as having that alignment for all effects of magic items, spells, and spell-like or supernatural effects (such as <Link to="/spell/forbiddance">forbiddance</Link>, <Link to="/spell/sympathy">sympathy</Link>, or an <Link to="/magic-enh/unholy">unholy</Link> weapon), including magical traps based on alignment. While masking her alignment, she ignores these types of effects that relate to her true alignment.</Pair>
+</Ability>
+<Ability id="ambush-trap-ex" icon={["power"]}>
+<Pair single id="ambush-trap-ex">Ambush Trap (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">An Aspis agent can specially rig a mechanical trap she has either crafted or bypassed by exceeding its <Link to="/skill/disable_device">Disable Device</Link> DC by 10. A trap so rigged can be triggered by the Aspis agent as a <strong className="hl">move action</strong> as long as she is adjacent to the trap. She adds her <em>trap sense</em> bonus to the trap's Perception DC and to the trap's attack rolls, and adds her sneak attack damage to the damage the trap deals to affected creatures that are <Link to="/rule/flat_footed">flat-footed</Link> or otherwise denied their Dexterity bonus to AC.</Pair>
+</Ability>
+<Ability id="sneak-attack-ex" icon={["power"]}>
+<Pair single id="sneak-attack-ex">Sneak Attack (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">An Aspis agent gains <Link to="/ability/sneak_attack">sneak attack</Link> as per the rogue ability. Initially, the extra damage dealt is +1d6.</Pair>
+<Pair title="At 6th Level">The damage becomes +2d6.</Pair>
+<Pair title="At 9th Level">The extra damage increases to +3d6.</Pair>
+<Pair title="Special">If an Aspis agent gains a sneak attack bonus from another source, the bonuses on damage stack.</Pair>
+</Ability>
+<Ability id="crucial-taunt-ex" icon={["boost","lower"]}>
+<Pair single id="crucial-taunt-ex">Crucial Taunt (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">An Aspis agent can combine smugness and mockery with <Link to="/skill/bluff">Bluff</Link> checks to feint, <Link to="/skill/intimidate">Intimidate</Link> checks to demoralize, and <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver checks, gaining a bonus equal to <Link to="/misc/half">half</Link> her class level on these checks. She can then delay the effect of the successful check for up to 1 day per class level, spending an <strong className="hl">immediate action</strong> to trigger it later.</Pair>
+<Pair title="Special">The Aspis agent must be within 60 feet of her target to use or trigger a <em>crucial taunt.</em> This is a language-dependent effect.</Pair>
+</Ability>
+<Ability id="improved-trap-sense-ex" icon={["def"]}>
+<Pair single id="improved-trap-sense-ex">Improved Trap Sense (Ex)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Passive Ability">An Aspis agent's <em>trap sense</em> bonus applies to saving throws to avoid trap effects.</Pair>
+</Ability>
+<Ability id="remote-activation-ex" icon={["boost"]}>
+<Pair single id="remote-activation-ex">Remote Activation (Ex)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Ability">An Aspis agent can use her <em>ambush trap</em> ability on a trap up to 30 feet away.</Pair>
+</Ability>
 </>};
 const _assassin = {title: "Assassin", jsx: <><h2 id="pclass-assassin-assassin">Assassin</h2>
 <p><strong>Sources</strong> <Link to="/source/prpg_core_rulebook">PRPG Core Rulebook pg. 378</Link></p>
@@ -1579,28 +1654,83 @@ const _assassin = {title: "Assassin", jsx: <><h2 id="pclass-assassin-assassin">A
 <td>+5 save bonus against poison, angel of death</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>All of the following are class features of the assassin prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> Assassins are proficient with the crossbow (hand, light, or heavy), dagger (any type), dart, rapier, sap, shortbow (normal and composite), and short sword. Assassins are proficient with light armor but not with shields.</p>
-<p><strong>Sneak Attack:</strong> This is exactly like the <Link to="/class/rogue">rogue</Link> ability of the same name. The extra damage dealt increases by +1d6 every other level (1st, 3rd, 5th, 7th, and 9th). If an assassin gets a sneak attack bonus from another source, the bonuses on damage stack.</p>
-<p><strong>Death Attack (Ex):</strong> If an assassin studies his victim for 3 rounds and then makes a sneak attack with a melee weapon that successfully deals damage, the sneak attack has the additional effect of possibly either paralyzing or killing the target (assassin's choice). Studying the victim is a standard action. The death attack fails if the target detects the assassin or recognizes the assassin as an enemy (although the attack might still be a sneak attack if the target is denied his Dexterity bonus to his Armor Class or is flanked). If the victim of such a death attack fails a Fortitude save (DC 10 + the assassin's class level + the assassin's Int modifier) against the kill effect, she dies. If the saving throw fails against the paralysis effect, the victim is rendered helpless and unable to act for 1d6 rounds plus 1 round per level of the assassin. If the victim's saving throw succeeds, the attack is just a normal sneak attack. Once the assassin has completed the 3 rounds of study, he must make the death attack within the next 3 rounds.</p>
-<p>If a death attack is attempted and fails (the victim makes her save) or if the assassin does not launch the attack within 3 rounds of completing the study, 3 new rounds of study are required before he can attempt another death attack.</p>
-<p><strong>Poison Use:</strong> Assassins are trained in the use of poison and cannot accidentally poison themselves when applying poison to a blade (see Poison).</p>
-<p><strong>Save Bonus against Poison:</strong> At 2nd level, the assassin gains a +1 saving throw bonus against poisons. This bonus increase by +1 every two levels.</p>
-<p><strong>Uncanny Dodge (Ex):</strong> At 2nd level, an assassin cannot be caught flat-footed, even if the attacker is invisible. He still loses his Dexterity bonus to AC if immobilized. An assassin with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint action against him.</p>
-<p>If an assassin already has uncanny dodge from a different class, he automatically gains improved uncanny dodge instead.</p>
-<p><strong>Hidden Weapons (Ex):</strong> At 4th level, an assassin becomes a master at hiding weapons on his body. He adds his assassin level to all Sleight of Hand skill checks made to prevent others from noticing them.</p>
-<p><strong>True Death (Su):</strong> Starting at 4th level, anyone slain by an assassin's death attack becomes more difficult to bring back from the dead. Spellcasters attempting to bring a creature back from the dead using <Link to="/spell/raise_dead">raise dead</Link> or similar magic must make a caster level check with a DC equal to 15 + the assassin's level or the spell fails and the material component is wasted. Casting <Link to="/spell/remove_curse">remove curse</Link> the round before attempting to bring the creature back from the dead negates this chance. The DC of the remove curse is 10 + the assassin's level.</p>
-<p><strong>Improved Uncanny Dodge (Ex):</strong> At 5th level and higher, an assassin can no longer be flanked. This defense denies a rogue the ability to sneak attack the assassin by flanking him, unless the attacker has at least four more rogue levels than the target has assassin levels.</p>
-<p>If a character already has uncanny dodge from another class, the levels from the classes that grant uncanny dodge stack to determine the minimum rogue level required to flank the character.</p>
-<p><strong>Quiet Death (Ex):</strong> At 6th level, whenever an assassin kills a creature using his death attack during a surprise round, he can also make a Stealth check, opposed by Perception checks of those in the vicinity to prevent them from identifying him as the assailant. If successful, those nearby might not even notice that the target is dead for a few moments, allowing the assassin to avoid detection.</p>
-<p><strong>Hide in Plain Sight (Su):</strong> At 8th level, an assassin can use the Stealth skill even while being observed. As long as he is within 10 feet of an area of dim light, an assassin can hide himself from view in the open without having anything to actually hide behind. He cannot, however, hide in his own shadow.</p>
-<p><strong>Swift Death (Ex):</strong> At 9th level, once per day, an assassin can make a death attack against a foe without studying the foe beforehand. He must still sneak attack his foe using a melee weapon that deals damage.</p>
-<p><strong>Angel of Death (Su):</strong> At 10th level, the assassin becomes a master of death. Once per day, when the assassin makes a successful death attack, he can cause the target's body to crumble to dust. This prevents <Link to="/spell/raise_dead">raise dead</Link> and <Link to="/spell/resurrection">resurrection</Link> (although <Link to="/spell/true_resurrection">true resurrection</Link> works as normal). The assassin must declare the use of this ability before the attack is made. If the attack misses or the target successfully saves against the death attack, this ability is wasted with no effect.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><th scope="row" rowSpan={4}>Weapons</th><td><Link to="/eq-weapon/crossbow">crossbow« (hand, light, or heavy)</Link></td><td><Link to="/eq-weapon/dagger">dagger« (any type)</Link></td></tr><tr><td><Link to="/eq-weapon/dart">dart</Link></td><td><Link to="/eq-weapon/rapier">rapier</Link></td></tr><tr><td><Link to="/eq-weapon/sap">sap</Link></td><td><Link to="/eq-weapon/shortbow">shortbow« (normal and composite)</Link></td></tr><tr><td colSpan={2}><Link to="/eq-weapon/short_sword">short sword</Link></td></tr><tr><th>Armor?</th><td colSpan={2}>Light armor</td></tr><tr><th className="sw">Shields?</th><td colSpan={2} className="se">No</td></tr></tbody></table>
+<Ability id="sneak-attack" icon={["power"]}>
+<Pair single id="sneak-attack">Sneak Attack</Pair>
+<Pair title="Ability">This is exactly like the <Link to="/ability/sneak_attack">rogue ability</Link> of the same name. If an assassin gets a sneak attack bonus from another source, the bonuses on damage stack.</Pair>
+<Pair title="At 1st Level">The extra damage is +1d6.</Pair>
+<Pair title="At 3rd Level">The extra damage becomes +2d6.</Pair>
+<Pair title="At 5th Level">The extra damage increases to +3d6.</Pair>
+<Pair title="At 7th Level">The extra damage becomes +4d6.</Pair>
+<Pair title="At 9th Level">The extra damage increases to +5d6.</Pair>
+</Ability>
+<Ability id="death-attack-ex" icon={["melee","lower"]}>
+<Pair single id="death-attack-ex">Death Attack (Ex)</Pair>
+<Pair title="Ability"><p>If an assassin studies his victim for 3 rounds and then makes a sneak attack with a melee weapon that successfully deals damage, the sneak attack has the additional effect of possibly either paralyzing or killing the target (assassin's choice).</p>
+<p>Studying the victim is a <strong className="hl">standard action</strong>. The death attack fails if the target detects the assassin or recognizes the assassin as an enemy (although the attack might still be a sneak attack if the target is denied his Dexterity bonus to his Armor Class or is flanked).</p>
+<p>If the victim of such a death attack fails a Fortitude save (DC 10 + the assassin's class level + the assassin's Int modifier) against the kill effect, she dies. If the saving throw fails against the paralysis effect, the victim is rendered <Link to="/misc/helpless">helpless</Link> and unable to act for 1d6 rounds plus 1 round per level of the assassin. If the victim's saving throw succeeds, the attack is just a normal sneak attack.</p>
+<p>Once the assassin has completed the 3 rounds of study, he must make the death attack within the next 3 rounds. If a death attack is attempted and fails (the victim makes her save) or if the assassin does not launch the attack within 3 rounds of completing the study, 3 new rounds of study are required before he can attempt another death attack.</p>
+</Pair>
+</Ability>
+<Ability id="poison-use" icon={["def"]}>
+<Pair single id="poison-use">Poison Use</Pair>
+<Pair title="Ability">Assassins are trained in the use of poison and cannot accidentally poison themselves when applying poison to a blade.</Pair>
+</Ability>
+<Ability id="save-bonus-against-poison" icon={["def"]}>
+<Pair single id="save-bonus-against-poison">Save Bonus against Poison</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Passive Ability">The assassin gains a saving throw bonus against poison equal to <Link to="/misc/half">half</Link> of his assassin level.</Pair>
+</Ability>
+<Ability id="uncanny-dodge-ex" icon={["def"]}>
+<Pair single id="uncanny-dodge-ex">Uncanny Dodge (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Passive Ability">An assassin cannot be caught <Link to="/rule/flat_footed">flat-footed</Link>, even if the attacker is invisible. He still loses his Dexterity bonus to AC if immobilized.</Pair>
+<Pair title="Special"><p>An assassin with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the <Link to="/rule/feint">feint</Link> action against him.</p>
+<p>If an assassin already has <em>uncanny dodge</em> from a different class, he automatically gains <em>improved uncanny dodge</em> instead.</p>
+</Pair>
+</Ability>
+<Ability id="hidden-weapons-ex" icon={["def"]}>
+<Pair single id="hidden-weapons-ex" flavor="An assassin becomes a master at hiding weapons on his body.">Hidden Weapons (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">He adds his assassin level to all <Link to="/skill/sleight_of_hand">Sleight of Hand</Link> skill checks made to prevent others from noticing them.</Pair>
+</Ability>
+<Ability id="true-death-su" icon={["lower"]}>
+<Pair single id="true-death-su" flavor={<>Anyone slain by an assassin's <em>death attack</em> becomes more difficult to bring back from the dead.</>}>True Death (Su)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">Spellcasters attempting to bring a creature back from the dead using <Link to="/spell/raise_dead">raise dead</Link> or similar magic must make a caster level check with a DC equal to 15 + the assassin's level or the spell fails and the material component is wasted. The DC of the remove curse is 10 + the assassin's level.</Pair>
+<Pair title="Special">Casting <Link to="/spell/remove_curse">remove curse</Link> the round before attempting to bring the creature back from the dead negates this chance.</Pair>
+</Ability>
+<Ability id="improved-uncanny-dodge-ex" icon={["def"]}>
+<Pair single id="improved-uncanny-dodge-ex">Improved Uncanny Dodge (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Passive Ability">An assassin can no longer be <Link to="/rule/flanked">flanked</Link>. This defense denies a rogue the ability to sneak attack the assassin by flanking him, unless the attacker has at least four more rogue levels than the target has assassin levels.</Pair>
+<Pair title="Special">If a character already has <em>uncanny dodge</em> from another class, the levels from the classes that grant <em>uncanny dodge</em> stack to determine the minimum rogue level required to flank the character.</Pair>
+</Ability>
+<Ability id="quiet-death-ex" icon={["def"]}>
+<Pair single id="quiet-death-ex">Quiet Death (Ex)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">Whenever an assassin kills a creature using his <em>death attack</em> during a surprise round, he can also make a <Link to="/skill/stealth">Stealth</Link> check, opposed by <Link to="/skill/perception">Perception</Link> checks of those in the vicinity to prevent them from identifying him as the assailant. If successful, those nearby might not even notice that the target is dead for a few moments, allowing the assassin to avoid detection.</Pair>
+</Ability>
+<Ability id="hide-in-plain-sight-su" icon={["def"]}>
+<Pair single id="hide-in-plain-sight-su">Hide in Plain Sight (Su)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Ability">An assassin can use the Stealth skill even while being observed. As long as he is within 10 feet of an area of <Link to="/rule/dim_light">dim light</Link>, an assassin can hide himself from view in the open without having anything to actually hide behind. He cannot, however, hide in his own shadow.</Pair>
+</Ability>
+<Ability id="swift-death-ex" icon={["boost"]}>
+<Pair single id="swift-death-ex">Swift Death (Ex)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Ability">Once per day, an assassin can make a <em>death attack</em> against a foe without studying the foe beforehand. He must still sneak attack his foe using a melee weapon that deals damage.</Pair>
+</Ability>
+<Ability id="angel-of-death-su" icon={["lower"]}>
+<Pair single id="angel-of-death-su" flavor="The assassin becomes a master of death.">Angel of Death (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">Once per day, when the assassin makes a successful <em>death attack,</em> he can cause the target's body to crumble to dust. This prevents <Link to="/spell/raise_dead">raise dead</Link> and <Link to="/spell/resurrection">resurrection</Link> (although <Link to="/spell/true_resurrection">true resurrection</Link> works as normal). The assassin must declare the use of this ability before the attack is made. If the attack misses or the target successfully saves against the <em>death attack,</em> this ability is wasted with no effect.</Pair>
+</Ability>
 </>};
 const _battle_herald = {title: "Battle Herald", jsx: <><h2 id="pclass-battle_herald-battle-herald">Battle Herald</h2>
 <p><strong>Sources</strong> <Link to="/source/advanced_players_guide">Advanced Player's Guide pg. 260</Link></p>
 <p>In every army there are leaders who surpass the average cold-hearted mercenary, battle-scarred veteran, or wizened drill instructor, not so much in their skill at arms but in their ability to inspire and lead others. Battle heralds are just such captains-skilled warriors to be sure, but ones who have honed the art of leadership to a keen edge and keep it as ready as their sword as a means to victory. Battle heralds tap into reservoirs of courage, skill, bravery, and perseverance that those who serve with them never knew they had, and their allies often find themselves ascending the mount of triumph following the battle herald's glorious (if often tattered) banner.</p>
-<ClassBlock prereqs bab={4} skills="Diplomacy 5 ranks, Intimidate 5 ranks, Perform (oratory) 5 ranks, Profession (soldier) 2 ranks" special="Challenge and inspire courage class features" noAlign />
+<ClassBlock prereqs bab={4} skills="Diplomacy 5 ranks, Intimidate 5 ranks, Perform (oratory) 5 ranks, Profession (soldier) 2 ranks" special={<><em>Challenge</em> and <em>inspire courage</em> class features</>} noAlign />
 <ClassBlock noAlign bluff craft diplo ha heal intm ke kh kl kno per prof ride sm hd={10} skp={4} />
 <h3 id="pclass-battle_herald-class-features">Class Features</h3>
 <ScrollContainer id="pclass-battle_herald--table-0"><table>
@@ -1695,40 +1825,135 @@ const _battle_herald = {title: "Battle Herald", jsx: <><h2 id="pclass-battle_her
 <td>Complex commands, inspiring command (+4)</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the battle herald prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> A battle herald gains no proficiency with any weapon or armor.</p>
-<p><strong>Inspiring Command (Ex):</strong> A battle herald uses her keen tactical acumen and decisive judgment to lead others to victory, as well as her mastery of command to assist herself and her allies in battle.</p>
-<p>All battle heralds may use inspiring command to <Link to="/performance/inspire_courage">inspire courage</Link> (as the bardic performance ability); bard and battle herald levels stack to determine the bonuses provided by inspire courage.</p>
-<p>At 1st level, and every two levels thereafter, the battle herald chooses one command to learn. Unless otherwise noted, these abilities provide a competence bonus equal to the battle herald's inspiring command bonus to her and to all allies within 60 feet able to see or hear her. Commands marked with an asterisk have the same range as above but only affect a certain number of allies (which can include the battle herald).</p>
-<p>Issuing an inspiring command is a move action. At 5th level, this becomes a swift action, and at 10th level, it becomes an immediate action. Maintaining an inspiring command is a free action that cannot be disrupted, but its effects end immediately if the battle herald is killed or otherwise prevented from taking actions (such as being dazed, helpless, or stunned). The battle herald cannot have more than one command in effect at a time. She may use this ability for a number of rounds per day equal to 4 + her Charisma modifier, plus 2 additional rounds per level after 1st. She may use rounds of bardic performance to issue inspiring commands, but not vice versa. Inspiring commands are language-dependent, mind-affecting effects. The battle herald cannot maintain an inspiring command and a bardic performance at the same time (this does not preclude abilities such as persistent command or the Lingering Performance feat, which continue an inspiring command or bardic performance after the battle herald stops maintaining it).</p>
-<blockquote>
-<p><strong>Battle Magic*:</strong> One ally gains a bonus on caster level checks and <Link to="/rule/concentration">concentration</Link> checks equal to the battle herald's command bonus.</p>
-<p><strong>Inspire Hardiness:</strong> Allies gain DR/- equal to the battle herald's inspiring command bonus.</p>
-<p><strong>Inspired Tactics:</strong> Allies apply the battle herald's inspiring command bonus on critical hit confirmation rolls, on combat maneuver checks, and as a dodge bonus to AC against any attacks of opportunity provoked by combat maneuvers.</p>
-<p><strong>Keep Your Heads:</strong> Allies apply the battle herald's inspiring command bonus on Will saves and concentration checks.</p>
-<p><strong>None Shall Fall*:</strong> A number of allies equal to the battle herald's inspiring command bonus heal 1d6 points of damage. Targeted allies who are poisoned may attempt a new poison saving throw with a bonus equal to the battle herald's inspiring command bonus; a failed save has no additional effect, but a successful save counts toward curing the poison. This healing is not positive energy and can heal undead creatures.</p>
-<p><strong>Pincer Maneuver:</strong> Allies apply the battle herald's inspiring command bonus to attack and damage rolls when flanking and as a dodge bonus to AC against attacks of opportunity provoked by movement (including standing from prone).</p>
-<p><strong>Rally:</strong> Allies affected by a fear effect may attempt a new saving throw against each fear effect on them; this new save has a bonus equal to the battle herald's inspiring command bonus.</p>
-<p><strong>Reveille:</strong> Allies affected by exhaustion, fatigue, or sleep effects may attempt a new saving throw against each such effect; this new save has a bonus equal to the battle herald's inspiring command bonus. Allies who are sleeping normally automatically awaken when this ability is used.</p>
-<p><strong>Scatter*:</strong> A number of allies equal to the battle herald's inspiring command bonus gain the benefits of the <Link to="/feat/wind_stance">Wind Stance</Link> feat.</p>
-<p><strong>Shake It Off*:</strong> One ally subject to an ongoing condition may attempt a new saving throw to negate the effects with a bonus equal to the battle herald's inspiring command bonus. This ability does not help against instantaneous effects, effects that require recurring saving throws to avoid additional penalties (such as diseases and poisons), or effects that do not allow a saving throw.</p>
-<p><strong>Sound the Charge:</strong> Allies apply the battle herald's inspiring command bonus to attack and damage rolls. Charging allies increase their speed by 5 feet times the battle herald's inspiring command bonus.</p>
-<p><strong>Sound the Retreat:</strong> Allies gain the benefit of the <Link to="/feat/lightning_stance">Lightning Stance</Link> feat. The battle herald must have the scatter ability to select this ability.</p>
-<p><strong>Stand Firm:</strong> Allies apply the battle herald's inspiring command bonus to CMD and on Fortitude saves.</p>
-<p><strong>Teamwork:</strong> Allies add the battle herald's inspiring command bonus on skill checks or attack rolls made when using the aid another action, and if successful, the assisted ally increases the aid another bonus by an amount equal to the battle herald's inspiring command bonus.</p>
-<p><strong>Tuck and Roll:</strong> Allies apply the battle herald's inspiring command bonus on Reflex saves and Acrobatics checks.</p>
-</blockquote>
-<p><strong>Improved Leadership (Ex):</strong> A battle herald with the <Link to="/feat/leadership">Leadership</Link> feat adds her inspiring command bonus to her leadership score.</p>
-<p><strong>Voice of Authority (Ex):</strong> A battle herald is skilled at shouting commands over the din of the battlefield and signaling allies when speech is impossible. She gains a +2 bonus on Diplomacy and Intimidate checks with creatures with which she shares a language. In addition, her allies gain a bonus equal to the battle herald's class level on Perception or Sense Motive checks to hear her commands or interpret her secret messages conveyed with Bluff. The battle herald's levels stack with cavalier levels for the purpose of the cavalier's tactician ability.</p>
-<p><strong>Easy March (Ex):</strong> At 2nd level, allies within 60 feet of the battle herald can hustle or force march during overland travel without ill effects for a number of hours per day equal to 1 hour times her inspiring command bonus.</p>
-<p><strong>Inspire Greatness (Ex):</strong> At 4th level, a battle herald may use her inspiring command ability to inspire greatness (as the 9th-level bardic performance ability). This ability affects one creature at 4th level, two at 7th, and three at 10th.</p>
-<p><strong>Banner (Ex):</strong> At 5th level, a battle herald may fly a battle standard that inspires her allies. This ability is identical to the <Link to="/class/cavalier">cavalier's</Link> banner ability, and cavalier levels stack with battle herald levels to determine the bonuses provided by the banner.</p>
-<p><strong>Teamwork Feat:</strong> At 6th level, a battle herald receives a <Link to="/main/teamwork_feat">teamwork feat</Link> as a bonus feat. She must meet the prerequisites for this feat. She can use her cavalier tactician ability as a move action to grant this feat to allies (if she has the cavalier greater tactician ability, this is a swift action).</p>
-<p><strong>Demanding Challenge (Ex):</strong> This ability is identical to the 12th-level cavalier demanding challenge ability.</p>
-<p><strong>Persistent Commands (Ex):</strong> At 8th level, a battle herald may allow her inspiring commands to persist even if she is incapacitated and unable to maintain them. If the player chooses, the effects of the battle herald's inspiring commands persist for a number of rounds equal to her Charisma bonus (these count toward her number of rounds per day limit). This ability does not apply if the battle herald intentionally stops maintaining an inspiring command - only if she is dazed, held, stunned, killed, and so on, and is unable to maintain them. If the battle herald recovers from incapacity while an inspiring command is ongoing, she may resume maintaining it as a free action.</p>
-<p><strong>Inspire Last Stand (Ex):</strong> At 9th level, a battle herald may use inspiring command to grant herself and all allies within 30 feet the benefits of the <Link to="/feat/diehard">Diehard</Link> feat. Conscious affected creatures also gain the benefits of inspire courage while at negative hit points.</p>
-<p><strong>Complex Commands (Ex):</strong> At 10th level, a battle herald can have more than one command ability in effect at one time. Each must be begun separately and requires a separate maintenance cost. This allows the battle herald to have more than one single-target command (such as battle magic) in effect at the same time. The effects of multiple instances of the same command ability do not stack, even if the bonuses provided by that ability would normally stack (for example, if the battle herald maintains two pincer maneuver commands, her allies do not get double the bonus, even though dodge bonuses normally stack).</p>
-<p>The battle herald can also maintain one bardic performance in addition to her inspiring commands, though each must be begun separately and each requires its own maintenance cost.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">A battle herald gains no proficiency with any weapon or armor.</td></tr></tbody></table>
+<Ability id="inspiring-command-ex" extraClasses="hasSubs" icon={["power","aura"]}>
+<Pair single id="inspiring-command-ex" flavor="A battle herald uses her keen tactical acumen and decisive judgment to lead others to victory, as well as her mastery of command to assist herself and her allies in battle.">Inspiring Command (Ex)</Pair>
+<Pair title="Ability"><p>All battle heralds may use <em>inspiring command</em> to <Link to="/performance/inspire_courage">inspire courage</Link> (as the bardic performance ability); bard and battle herald levels stack to determine the bonuses provided by <em>inspire courage.</em></p>
+<p>At 1st level the battle herald chooses one <em>command</em> to learn, and later learns more <em>commands.</em> Unless otherwise noted, these abilities provide a competence bonus equal to the battle herald's <em>inspiring command</em> bonus to her and to all allies within 60 feet able to see or hear her. Commands marked with an asterisk (&#42;) have the same range as above but only affect a certain number of allies (which can include the battle herald).</p>
+<p>Issuing an <em>inspiring command</em> is a <strong className="hl">move action</strong>. Maintaining an <em>inspiring command</em> is a <strong className="hl">free action</strong> that cannot be disrupted, but its effects end immediately if the battle herald is killed or otherwise prevented from taking actions (such as being <Link to="/misc/dazed">dazed</Link>, <Link to="/misc/helpless">helpless</Link>, or <Link to="/misc/stunned">stunned</Link>). The battle herald cannot have more than one <em>command</em> in effect at a time.</p>
+</Pair>
+<Pair title="Usage">She may use this ability for a number of rounds per day equal to 2 + her Charisma modifier, plus double her battle hearald level. She may use rounds of bardic performance to issue <em>inspiring commands,</em> but not vice versa.</Pair>
+<Pair title="At 3rd Level">She chooses a 2nd command to learn.</Pair>
+<Pair title="At 5th Level">She chooses her 3rd command to learn. Issuing an <em>inspiring command</em> is now a <strong className="hl">swift action</strong>.</Pair>
+<Pair title="At 7th Level">She chooses a 4th command to learn.</Pair>
+<Pair title="At 9th Level">She chooses her 5th command to learn.</Pair>
+<Pair title="At 10th Level">Issuing an <em>inspiring command</em> is now an <strong className="hl">immediate action</strong>.</Pair>
+<Pair title="Special"><em>Inspiring commands</em> are language-dependent, mind-affecting effects. The battle herald cannot maintain an <em>inspiring command</em> and a bardic performance at the same time (this does not preclude abilities such as <em>persistent command</em> or the <Link to="/feat/lingering_performance">Lingering Performance</Link> feat, which continue an <em>inspiring command</em> or bardic performance after the battle herald stops maintaining it).</Pair>
+</Ability>
+<Ability id="battle-magic42" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="battle-magic42">Battle Magic&#42;</Pair>
+<Pair title="Passive Ability">One ally gains a bonus on caster level checks and <Link to="/rule/concentration">concentration</Link> checks equal to the battle herald's <em>inspiring command</em> bonus.</Pair>
+</Ability>
+<Ability id="inspire-hardiness" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="inspire-hardiness">Inspire Hardiness</Pair>
+<Pair title="Passive Ability">Allies gain DR/- equal to the battle herald's <em>inspiring command</em> bonus.</Pair>
+</Ability>
+<Ability id="inspired-tactics" extraClasses="subAbility" icon={["boost","protect"]}>
+<Pair single id="inspired-tactics">Inspired Tactics</Pair>
+<Pair title="Passive Ability">Allies apply the battle herald's <em>inspiring command</em> bonus on critical hit confirmation rolls, on combat maneuver checks, and as a dodge bonus to AC against any attacks of opportunity provoked by combat maneuvers.</Pair>
+</Ability>
+<Ability id="keep-your-heads" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="keep-your-heads">Keep Your Heads</Pair>
+<Pair title="Passive Ability">Allies apply the battle herald's <em>inspiring command</em> bonus on Will saves and concentration checks.</Pair>
+</Ability>
+<Ability id="none-shall-fall42" extraClasses="subAbility" icon={["aid"]}>
+<Pair single id="none-shall-fall42">None Shall Fall&#42;</Pair>
+<Pair title="Ability">A number of allies equal to the battle herald's <em>inspiring command</em> bonus heal 1d6 points of damage. Targeted allies who are poisoned may attempt a new poison saving throw with a bonus equal to the battle herald's <em>inspiring command</em> bonus; a failed save has no additional effect, but a successful save counts toward curing the poison.</Pair>
+<Pair title="Special">This healing is not positive energy and can heal undead creatures.</Pair>
+</Ability>
+<Ability id="pincer-maneuver" extraClasses="subAbility" icon={["boost","protect"]}>
+<Pair single id="pincer-maneuver">Pincer Maneuver</Pair>
+<Pair title="Passive Ability">Allies apply the battle herald's <em>inspiring command</em> bonus to attack and damage rolls when <Link to="/rule/flanking">flanking</Link> and as a dodge bonus to AC against attacks of opportunity provoked by movement (including standing from <Link to="/rule/prone">prone</Link>).</Pair>
+</Ability>
+<Ability id="rally" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="rally">Rally</Pair>
+<Pair title="Passive Ability">Allies affected by a fear effect may attempt a new saving throw against each fear effect on them; this new save has a bonus equal to the battle herald's <em>inspiring command</em> bonus.</Pair>
+</Ability>
+<Ability id="reveille" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="reveille">Reveille</Pair>
+<Pair title="Passive Ability">Allies affected by exhaustion, fatigue, or sleep effects may attempt a new saving throw against each such effect; this new save has a bonus equal to the battle herald's <em>inspiring command</em> bonus. Allies who are sleeping normally automatically awaken when this ability is used.</Pair>
+</Ability>
+<Ability id="scatter42" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="scatter42">Scatter&#42;</Pair>
+<Pair title="Ability">A number of allies equal to the battle herald's <em>inspiring command</em> bonus gain the benefits of the <Link to="/feat/wind_stance">Wind Stance</Link> feat.</Pair>
+</Ability>
+<Ability id="shake-it-off42" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="shake-it-off42">Shake It Off&#42;</Pair>
+<Pair title="Ability">One ally subject to an ongoing condition may attempt a new saving throw to negate the effects with a bonus equal to the battle herald's <em>inspiring command</em> bonus. This ability does not help against instantaneous effects, effects that require recurring saving throws to avoid additional penalties (such as diseases and poisons), or effects that do not allow a saving throw.</Pair>
+</Ability>
+<Ability id="sound-the-charge" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="sound-the-charge">Sound the Charge</Pair>
+<Pair title="Passive Ability">Allies apply the battle herald's <em>inspiring command</em> bonus to attack and damage rolls. <Link to="/rule/charging">Charging</Link> allies increase their speed by 5 feet &times; the battle herald's <em>inspiring command</em> bonus.</Pair>
+</Ability>
+<Ability id="sound-the-retreat" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="sound-the-retreat">Sound the Retreat</Pair>
+<Pair title="Prerequisites"><em>Scatter</em></Pair>
+<Pair title="Ability">Allies gain the benefit of the <Link to="/feat/lightning_stance">Lightning Stance</Link> feat.</Pair>
+</Ability>
+<Ability id="stand-firm" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="stand-firm">Stand Firm</Pair>
+<Pair title="Passive Ability">Allies apply the battle herald's <em>inspiring command</em> bonus to CMD and on Fortitude saves.</Pair>
+</Ability>
+<Ability id="teamwork" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="teamwork">Teamwork</Pair>
+<Pair title="Ability">Allies add the battle herald's <em>inspiring command</em> bonus on skill checks or attack rolls made when using the <Link to="/rule/aid_another">aid another</Link> action, and if successful, the assisted ally increases the <Link to="/rule/aid_another_2">aid another</Link> bonus by an amount equal to the battle herald's <em>inspiring command</em> bonus.</Pair>
+</Ability>
+<Ability id="tuck-and-roll" extraClasses="subAbility" icon={["protect"]}>
+<Pair single id="tuck-and-roll">Tuck and Roll</Pair>
+<Pair title="Passive Ability">Allies apply the battle herald's <em>inspiring command</em> bonus on Reflex saves and Acrobatics checks.</Pair>
+</Ability>
+<Ability id="improved-leadership-ex" icon={["boost"]}>
+<Pair single id="improved-leadership-ex">Improved Leadership (Ex)</Pair>
+<Pair title="Passive Ability">A battle herald with the <Link to="/feat/leadership">Leadership</Link> feat adds her <em>inspiring command</em> bonus to her leadership score.</Pair>
+</Ability>
+<Ability id="voice-of-authority-ex" icon={["boost"]}>
+<Pair single id="voice-of-authority-ex">Voice of Authority (Ex)</Pair>
+<Pair title="Ability">A battle herald is skilled at shouting commands over the din of the battlefield and signaling allies when speech is impossible. She gains a +2 bonus on <Link to="/skill/diplomacy">Diplomacy</Link> and <Link to="/skill/intimidate">Intimidate</Link> checks with creatures with which she shares a language. In addition, her allies gain a bonus equal to the battle herald's class level on <Link to="/skill/perception">Perception</Link> or <Link to="/skill/sense_motive">Sense Motive</Link> checks to hear her commands or interpret her secret messages conveyed with <Link to="/skill/bluff">Bluff</Link>.</Pair>
+<Pair title="Special">The battle herald's levels stack with cavalier levels for the purpose of the cavalier's <em>tactician</em> ability.</Pair>
+</Ability>
+<Ability id="easy-march-ex" icon={["boost"]}>
+<Pair single id="easy-march-ex">Easy March (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">Allies within 60 feet of the battle herald can <Link to="/rule/hustle">hustle or force march</Link> during overland travel without ill effects for a number of hours per day equal to 1 hour &times; her <em>inspiring command</em> bonus.</Pair>
+</Ability>
+<Ability id="inspire-greatness-ex" icon={["boost"]}>
+<Pair single id="inspire-greatness-ex">Inspire Greatness (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Ability">A battle herald may use her <em>inspiring command</em> ability to <Link to="/performance/inspire_greatness">inspire greatness</Link> (as the 9th-level bardic performance ability) in one creature.</Pair>
+<Pair title="At 7th Level">She can affect two creatures.</Pair>
+<Pair title="At 10th Level">She can affect three at the same time.</Pair>
+</Ability>
+<Ability id="banner-ex" icon={["power"]}>
+<Pair single id="banner-ex">Banner (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">A battle herald may fly a battle standard that inspires her allies. This ability is identical to the <Link to="/class/cavalier">cavalier's</Link> <em>banner</em> ability, and cavalier levels stack with battle herald levels to determine the bonuses provided by the <em>banner.</em></Pair>
+</Ability>
+<Ability id="teamwork-feat" icon={["power"]}>
+<Pair single id="teamwork-feat">Teamwork Feat</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">A battle herald receives a <Link to="/main/teamwork_feat">teamwork feat</Link> as a bonus feat. She must meet the prerequisites for this feat. She can use her cavalier <em>tactician</em> ability as a <strong className="hl">move action</strong> to grant this feat to allies (if she has the cavalier <em>greater tactician</em> ability, this is a <strong className="hl">swift action</strong>).</Pair>
+</Ability>
+<Ability id="demanding-challenge-ex" icon={["power"]}>
+<Pair single id="demanding-challenge-ex">Demanding Challenge (Ex)</Pair>
+<Pair title="Ability">This ability is identical to the 12th-level cavalier <em>demanding challenge</em> ability.</Pair>
+</Ability>
+<Ability id="persistent-commands-ex" icon={["boost"]}>
+<Pair single id="persistent-commands-ex">Persistent Commands (Ex)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Ability">A battle herald may allow her <em>inspiring commands</em> to persist even if she is incapacitated and unable to maintain them. If the player chooses, the effects of the battle herald's <em>inspiring commands</em> persist for a number of rounds equal to her Charisma bonus (these count toward her number of rounds per day limit). This ability does not apply if the battle herald intentionally stops maintaining an <em>inspiring command</em> - only if she is dazed, held, stunned, killed, and so on, and is unable to maintain them. If the battle herald recovers from incapacity while an <em>inspiring command</em> is ongoing, she may resume maintaining it as a free action.</Pair>
+</Ability>
+<Ability id="inspire-last-stand-ex" icon={["aura","power","boost"]}>
+<Pair single id="inspire-last-stand-ex">Inspire Last Stand (Ex)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Ability">A battle herald may use <em>inspiring command</em> to grant herself and all allies within 30 feet the benefits of the <Link to="/feat/diehard">Diehard</Link> feat. Conscious affected creatures also gain the benefits of <em>inspire courage</em> while at negative hit points.</Pair>
+</Ability>
+<Ability id="complex-commands-ex" icon={["boost"]}>
+<Pair single id="complex-commands-ex">Complex Commands (Ex)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability"><p>A battle herald can have more than one <em>command</em> ability in effect at one time. Each must be begun separately and requires a separate maintenance cost. This allows the battle herald to have more than one single-target <em>command</em> (such as <em>battle magic</em>) in effect at the same time. The effects of multiple instances of the same <em>command</em> ability do not stack, even if the bonuses provided by that ability would normally stack (for example, if the battle herald maintains two <em>pincer maneuver</em> commands, her allies do not get double the bonus, even though dodge bonuses normally stack).</p>
+<p>The battle herald can also maintain one bardic performance in addition to her <em>inspiring commands,</em> though each must be begun separately and each requires its own maintenance cost.</p>
+</Pair>
+</Ability>
 </>};
 const _bellflower_tiller = {title: "Bellflower Tiller", jsx: <><h2 id="pclass-bellflower_tiller-bellflower-tiller">Bellflower Tiller</h2>
 <p><strong>Sources</strong> <Link to="/source/adventurers_guide">Adventurer's Guide pg. 40</Link>, <Link to="/source/paths_of_prestige">Paths of Prestige pg. 10</Link></p>
