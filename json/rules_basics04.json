@@ -805,6 +805,7 @@
 	"hustle": { "redirect": "overland_movement" },
 	"hustling": { "redirect": "overland_movement" },
 	"forced_march": { "redirect": "overland_movement" },
+	"overland_travel": { "redirect": "overland_movement" },
 	"evasion_and_pursuit": {
 		"name": "Evasion and Pursuit",
 		"sources": [ "PRPG Core Rulebook" ],

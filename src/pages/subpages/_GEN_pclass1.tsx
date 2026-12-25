@@ -4,6 +4,7 @@ import Ability from '../../components/Ability';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
 import Message from '../../components/Message';
+import Icons from '../../components/Icons';
 import ClassBlock from '../../components/ClassBlock';
 const _not_found = {title: "Unknown", jsx: <><h2 id="pclass-not_found-error">Error</h2>
 <p>Unable to find the requested prestige class.</p>
@@ -2055,22 +2056,56 @@ const _bellflower_tiller = {title: "Bellflower Tiller", jsx: <><h2 id="pclass-be
 <td>Scarecrow +5, teamwork feat</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the Bellflower tiller prestige class.</p>
-<p><strong>Bellflower Crop (Ex):</strong> As a standard action, a Bellflower tiller can designate a number of allies up to 3 + her Charisma modifier as part of her Bellflower crop. Members of a crop must remain within 30 feet of the Bellflower tiller to gain any benefits from abilities that affect a Bellflower crop, regardless of the ability's source (whether it's a Bellflower harvester, irrigator, or tiller). If any leave this range, the Bellflower tiller must designate these allies again for them to be included in her crop. At 7th level, this range increases to 60 feet.</p>
-<p><strong>Swift Sower (Ex):</strong> A Bellflower tiller's base land speed is treated as being +10 feet faster when determining her overland travel speed while traveling long distances and while outside of combat. Members of her Bellflower crop can use either the Bellflower tiller's overland travel speed or their own, whichever is better. At 6th level, the bonus to speed increases to +20 feet.</p>
-<p><strong>Crop Guardian (Ex):</strong> At 2nd level, whenever a Bellflower tiller uses the aid another action for a member of her Bellflower crop, she grants a +3 bonus instead of the normal +2. Levels in the Bellflower tiller prestige class stack with any <Link to="/class/vigilante">vigilante</Link> levels she has when calculating the effects of the Bellflower harvester's crop vigilance ability.</p>
-<p><strong>Scarecrow (Ex):</strong> At 2nd level, a Bellflower tiller receives a +1 morale bonus on attack and damage rolls against creatures that threaten attacks of opportunity against members of her Bellflower crop. At 4th level and every 2 levels thereafter, these bonuses increase by 1, to a maximum of +5 at 10th level.</p>
-<p><strong>Teamwork Feat:</strong> At 2nd level, a Bellflower tiller gains a bonus feat in addition to those gained from normal advancement. This bonus feat must be a teamwork feat, and the Bellflower tiller must meet the prerequisites of the selected bonus feat. At 6th level and 10th level, the Bellflower tiller gains an additional bonus teamwork feat.</p>
-<p><strong>Sneak Attack:</strong> At 3rd level, a Bellflower tiller gains a sneak attack that functions like the <Link to="/class/rogue">rogue</Link> class feature of the same name. The extra damage is 1d6 at 3rd level and increases by 1d6 every 3 levels thereafter. If a Bellflower tiller gets a sneak attack bonus from another source, the bonuses on damage stack.</p>
-<p><strong>Favored Barn (Ex):</strong> At 5th level, a Bellflower tiller grows familiar with and develops trusted contacts in a particular community. While inside the limits of this community, she gains a +2 bonus on initiative checks and Knowledge (local), Perception, Stealth, and Survival checks. Any ally designated as part of the Bellflower tiller's crop receives a bonus on these skills equal to half the tiller's bonus. A Bellflower tiller traveling through her favored community leaves no trail and cannot be tracked (although she can leave a trail if she so desires).</p>
-<p>Provided that she isn't in immediate danger (such as fleeing from pursuers right on her heels), a Bellflower tiller can always find a safe place for her and members of her crop to rest in her chosen community. At such a location, she and her allies are fed, clothed, and provided with basic medical attention (as if attended by a person with a Heal bonus of +10).</p>
-<p>At 7th level and 9th level, the Bellflower tiller can select an additional community in which to receive these bonuses. Each time she selects a new community, the skill bonus and initiative bonus in any one chosen community (including the one just selected, if so desired) increases by 2.</p>
-<p>For the purposes of this ability, a community can be any settlement of 100 or more individuals. Outlying farms, fields, and houses are considered part of a community.</p>
+<Ability id="bellflower-crop-ex" icon={["info","aura"]}>
+<Pair single id="bellflower-crop-ex">Bellflower Crop (Ex)</Pair>
+<Pair title="Standard Action">A Bellflower tiller can designate a number of allies up to 3 + her Charisma modifier as part of her <em>Bellflower crop.</em> Members of a crop must remain within 30 feet of the Bellflower tiller to gain any benefits from abilities that affect a <em>Bellflower crop,</em> regardless of the ability's source (whether it's a <Link to="/arc-vigilante/bellflower_harvester">Bellflower harvester</Link>, <Link to="/arc-rogue/bellflower_irrigator">irrigator</Link>, or tiller). If any leave this range, the Bellflower tiller must designate these allies again for them to be included in her crop.</Pair>
+<Pair title="At 7th Level">This range increases to 60 feet.</Pair>
+</Ability>
+<Ability id="swift-sower-ex" icon={["boost"]}>
+<Pair single id="swift-sower-ex">Swift Sower (Ex)</Pair>
+<Pair title="Passive Ability">A Bellflower tiller's base land speed is treated as being +10 feet faster when determining her <Link to="/rule/overland_travel">overland travel</Link> speed while traveling long distances and while outside of combat. Members of her <em>Bellflower crop</em> can use either the Bellflower tiller's overland travel speed or their own, whichever is better.</Pair>
+<Pair title="At 6th Level">The bonus to speed increases to +20 feet.</Pair>
+</Ability>
+<Ability id="crop-guardian-ex" icon={["boost"]}>
+<Pair single id="crop-guardian-ex">Crop Guardian (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">Whenever a Bellflower tiller uses the <Link to="/rule/aid_another">aid another</Link> action for a member of her <em>Bellflower crop,</em> she grants a +3 bonus instead of the normal +2. Levels in the Bellflower tiller prestige class stack with any <Link to="/class/vigilante">vigilante</Link> levels she has when calculating the effects of the Bellflower harvester's <em>crop vigilance</em> ability.</Pair>
+</Ability>
+<Ability id="scarecrow-ex" icon={["boost"]}>
+<Pair single id="scarecrow-ex">Scarecrow (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A Bellflower tiller receives a morale bonus on attack and damage rolls against creatures that threaten attacks of opportunity against members of her <em>Bellflower crop.</em> This morale bonus is equal to <Link to="/misc/half">half</Link> of her Bellflower tiller level.</Pair>
+</Ability>
+<Ability id="teamwork-feat" icon={["power"]}>
+<Pair single id="teamwork-feat">Teamwork Feat</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A Bellflower tiller gains a bonus feat in addition to those gained from normal advancement. This bonus feat must be a <Link to="/main/teamwork_feats">teamwork feat</Link>, and the Bellflower tiller must meet the prerequisites of the selected bonus feat.</Pair>
+<Pair title="At 6th Level">She gains an additional bonus teamwork feat.</Pair>
+<Pair title="At 10th Level">She gains an additional bonus teamwork feat.</Pair>
+</Ability>
+<Ability id="sneak-attack" icon={["power"]}>
+<Pair single id="sneak-attack">Sneak Attack</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">A Bellflower tiller gains a <Link to="/ability/sneak_attack">sneak attack</Link> that functions like the rogue class feature of the same name. If a Bellflower tiller gets a sneak attack bonus from another source, the bonuses on damage stack.</Pair>
+<Pair title="At 3rd Level">The extra damage is +1d6</Pair>
+<Pair title="At 6th Level">The extra damage becomes +2d6.</Pair>
+<Pair title="At 9th Level">The extra damage increases to +3d6.</Pair>
+</Ability>
+<Ability id="favored-barn-ex" icon={["boost","def"]}>
+<Pair single id="favored-barn-ex">Favored Barn (Ex)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">A Bellflower tiller grows familiar with and develops trusted contacts in a particular community. While inside the limits of this community, she gains a +2 bonus on initiative checks and <Link to="/skill/knowledge_local">Knowledge (local)</Link>, <Link to="/skill/perception">Perception</Link>, <Link to="/skill/stealth">Stealth</Link>, and <Link to="/skill/survival">Survival</Link> checks. Any ally designated as part of the Bellflower tiller's <em>crop</em> receives a bonus on these skills equal to half the tiller's bonus.</Pair>
+<Pair title="Passive Ability">A Bellflower tiller traveling through her favored community leaves no trail and cannot be tracked (although she can leave a trail if she so desires).</Pair>
+<Pair title="Ability">Provided that she isn't in immediate danger (such as fleeing from pursuers right on her heels), a Bellflower tiller can always find a safe place for her and members of her <em>crop</em> to rest in her chosen community. At such a location, she and her allies are fed, clothed, and provided with basic medical attention (as if attended by a person with a <Link to="/skill/heal">Heal</Link> bonus of +10).</Pair>
+<Pair title="At 7th Level">She can select an additional community in which to receive these bonuses. The skill bonus and initiative bonus in any one chosen community (including the one just selected, if so desired) increases by 2.</Pair>
+<Pair title="At 9th Level">She can select an additional community in which to receive these bonuses. The skill bonus and initiative bonus in any one chosen community (including the one just selected, if so desired) increases by 2.</Pair>
+<Pair title="Special">For the purposes of this ability, a community can be any settlement of 100 or more individuals. Outlying farms, fields, and houses are considered part of a community.</Pair>
+</Ability>
 </>};
 const _blackfire_adept = {title: "Blackfire Adept", jsx: <><h2 id="pclass-blackfire_adept-blackfire-adept">Blackfire Adept</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_prestige">Paths of Prestige pg. 12</Link></p>
-<p>A loosely organized order of nihilistic alienists and demonologists, the Blackfire Adepts study the power of unmaking as it manifests throughout the multiverse. They focus their obsessive research on blackfire. This eldritch phenomenon burns away the fibers of reality wherever it touches, thinning the walls between planes - especially between the Material Plane and the dark and unholy pits of the evil Outer Planes. Some pursue blackfire for purely academic purposes, but most seek to harness and wield its energy to loose the destructive power of the multiverse upon all creation.</p>
-<p>The Riftwardens diametrically oppose the Blackfire Adepts. While Adepts seek to harness the might of the evil Outer Planes for their own, constantly opening planar gateways in hopes of catching glimpses of the elusive blackfire, Riftwardens instead attempt to close these portals. Because Riftwardens hinder the efforts of Blackfire Adepts, the summoners take whatever opportunities come their way to sabotage or corrupt these hated rivals.</p>
+<p>A loosely organized order of nihilistic alienists and demonologists, the Blackfire Adepts study the power of unmaking as it manifests throughout the multiverse. They focus their obsessive research on <em>blackfire.</em> This eldritch phenomenon burns away the fibers of reality wherever it touches, thinning the walls between planes - especially between the Material Plane and the dark and unholy pits of the evil Outer Planes. Some pursue <em>blackfire</em> for purely academic purposes, but most seek to harness and wield its energy to loose the destructive power of the multiverse upon all creation.</p>
+<p>The <Link to="/pclass/riftwarden">Riftwardens</Link> diametrically oppose the Blackfire Adepts. While Adepts seek to harness the might of the evil Outer Planes for their own, constantly opening planar gateways in hopes of catching glimpses of the elusive <em>blackfire,</em> Riftwardens instead attempt to close these portals. Because Riftwardens hinder the efforts of Blackfire Adepts, the summoners take whatever opportunities come their way to sabotage or corrupt these hated rivals.</p>
 <ClassBlock prereqs feats="Augment Summoning,Spell Focus|(conjuration)" skills="Knowledge (planes) 5 ranks, Spellcraft 5 ranks" spells={<>Able to cast <Link to="/spell/summon_monster_iii">summon monster III</Link> as a spell or spell-like ability</>} special="Able to speak Abyssal and Infernal" ln le n ne cn ce al="Any nongood" />
 <ClassBlock noAlign bluff intm ka kp sm spc hd={6} skp={4} />
 <h3 id="pclass-blackfire_adept-class-features">Class Features</h3>
@@ -2177,19 +2212,56 @@ const _blackfire_adept = {title: "Blackfire Adept", jsx: <><h2 id="pclass-blackf
 <td>+1 level of spellcasting class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the Blackfire Adept prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> A Blackfire Adept gains no additional weapon or armor proficiencies.</p>
-<p><strong>Sacred Summons:</strong> A Blackfire Adept gains <Link to="/feat/sacred_summons">Sacred Summons</Link> as a bonus feat at 1st level, as if she had an evil aura (regardless of her actual alignment).</p>
-<p><strong>Blackfire Taint (Su):</strong> At 2nd level, as a standard action, a Blackfire Adept can corrupt the planar substrate into strands of blackfire that create a destructive resonance between herself and a target within 30 feet. She gains a +1 profane bonus on attack rolls and caster level checks against the target, and the target takes a -1 penalty on saving throws against the adept's attacks (or -2 if the attack is a conjuration effect). The taint lasts a number of rounds equal to her class level, though a successful Will save (DC 10 + the Blackfire Adept's class level + the Blackfire Adept's Charisma modifier) reduces this to 1 round. The effect immediately ends if the target moves more than 30 feet away from the Blackfire Adept.</p>
-<p>The profane bonus and penalty become +2 and -2 (-3 against conjuration effects) at 6th level. They become +3 and -3 (-4 against conjuration effects) at 10th level.</p>
-<p><strong>Blackfire Pact (Su):</strong> At 3rd level, a Blackfire Adept may choose one evil outsider subtype from among the following: asura, daemon, demodand, demon, devil, div, kyton, oni, qlippoth, or rakshasa. Against outsiders with that subtype, she gains a +1 profane bonus on saving throws, caster level checks, Charisma checks, and Charisma-based skill checks. When using the <Link to="/spell/planar_ally">planar ally</Link> or <Link to="/spell/planar_binding">planar binding</Link> spells, she can call 2 additional Hit Dice of outsiders with the chosen subtype, and those creatures gain temporary hit points equal to her class level, a +1 profane bonus on saving throws, and a +1 profane bonus to the caster level DC for effects that would banish, dismiss, or dispel them.</p>
-<p>At 6th level and 9th level, the Blackfire Adept may select an additional evil outsider subtype for her blackfire pact. In addition, the bonus against any one of her selected subtypes (including the one just selected, if so desired) increases by +1.</p>
-<p><strong>Blackfire Eruption (Sp):</strong> At 4th level, a Blackfire Adept can sacrifice a prepared spell or spell slot of 4th level or higher, calling forth a searing ebon vortex in the spell's stead. A blackfire eruption acts as <Link to="/spell/unholy_blight">unholy blight</Link>, but its maximum damage is increased by 1d8 points (2d6 against good outsiders) per level of the sacrificed spell above 4th. A blackfire eruption ignores the hardness of objects, as it unravels their fundamental reality. A creature slain or an object destroyed by a blackfire eruption is reduced to ash, as by the <Link to="/spell/disintegrate">disintegrate</Link> spell. This is a conjuration effect.</p>
-<p><strong>Breaching (Su):</strong> At 5th level, when a Blackfire Adept attempts to call or summon a creature from one of her blackfire pact subtypes into an area where summoning is blocked by a magical effect (such as <Link to="/spell/magic_circle_against_evil">magic circle against evil</Link>, <Link to="/spell/forbiddance">forbiddance</Link>, or <Link to="/spell/dimensional_lock">dimensional lock</Link>), or when a creature within 30 feet she has called or summoned from her blackfire pact would have its attacks against a creature blocked by such an effect, as a swift action she can sacrifice a prepared spell or spell slot of the same level as the warding effect. If her caster level is higher than the caster level of the warding effect, it is immediately negated. If it is the same or lower, a caster level check (DC 11 + the caster level of the warding) is required to negate the warding effect.</p>
-<p>At 10th level, a Blackfire Adept's breaching can penetrate and destroy an <Link to="/spell/antimagic_field">antimagic field</Link>, a <Link to="/spell/prismatic_sphere">prismatic sphere</Link>, or an extradimensional shelter like a <Link to="/spell/mages_magnificent_mansion">mage's magnificent mansion</Link>, though a caster level check is always required regardless of the Blackfire Adept's caster level. She can summon creatures into a naturally magic-dead area (such as the Mana Wastes) with a successful DC 31 caster level check, but the magic-dead area is not negated.</p>
-<p><strong>Breaching Legion (Su):</strong> At 7th level, when a Blackfire Adept summons a creature from one of her blackfire pact subtypes, she can choose to allow that creature to use any innate summoning abilities it possesses. The creatures it summons are not under the Blackfire Adept's control. Once this decision is made, it cannot be reversed until the summoned creature is sent back to whence it came.</p>
-<p><strong>Accursed Sympathy (Su):</strong> At 8th level, whenever a Blackfire Adept or her called or summoned creature deals hit point damage to a target affected by her blackfire taint, as a swift action she can increase the damage dealt by the attack by 1 hit point per class level. If the target dies, the Blackfire Adept gains temporary hit points equal to 1/2 the target's total number of Hit Dice. These temporary hit points last 1 hour and do not stack.</p>
-<p><strong>Riftward Breaching (Su):</strong> At 10th level, whenever one or more creatures appear via a conjuration effect (including calling, summoning, or teleportation effects) within 30 feet of a Blackfire Adept, she can as an immediate action unleash a blackfire eruption that targets all such creatures within 30 feet (but does not affect other creatures). Creatures that fail their saving throws are immediately transported to a random plane in the evil Outer Planes as though affected by a <Link to="/spell/plane_shift">plane shift</Link> spell.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">A Blackfire Adept gains no additional weapon or armor proficiencies.</td></tr></tbody></table>
+<Ability id="sacred-summons" icon={["power"]}>
+<Pair single id="sacred-summons">Sacred Summons</Pair>
+<Pair title="At 1st Level">A Blackfire Adept gains <Link to="/feat/sacred_summons">Sacred Summons</Link> as a bonus feat, as if she had an evil aura (regardless of her actual alignment).</Pair>
+</Ability>
+<Ability id="blackfire-taint-su" icon={["boost","lower"]}>
+<Pair single id="blackfire-taint-su">Blackfire Taint (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Standard Action">A Blackfire Adept can corrupt the planar substrate into strands of <em>blackfire</em> that create a destructive resonance between herself and a target within 30 feet. She gains a +1 profane bonus on attack rolls and caster level checks against the target, and the target takes a -1 penalty on saving throws against the adept's attacks (or -2 if the attack is a conjuration effect).</Pair>
+<Pair title="At 6th Level">The profane bonus and penalty become +2 and -2 (-3 against conjuration effects).</Pair>
+<Pair title="At 10th Level">The profane bonus and penalty become +3 and -3 (-4 against conjuration effects).</Pair>
+<Pair title="Special">The <em>taint</em> lasts a number of rounds equal to her class level, though a successful Will save (DC 10 + the Blackfire Adept's class level + the Blackfire Adept's Charisma modifier) reduces this to 1 round. The effect immediately ends if the target moves more than 30 feet away from the Blackfire Adept.</Pair>
+</Ability>
+<Ability id="blackfire-pact-su" icon={["def","boost"]}>
+<Pair single id="blackfire-pact-su">Blackfire Pact (Su)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Choice">A Blackfire Adept may choose one evil outsider subtype from among the following: asura, daemon, demodand, demon, devil, div, kyton, oni, qlippoth, or rakshasa.</Pair>
+<Pair title="Passive Ability">Against outsiders with the chosen subtype, she gains a +1 profane bonus on saving throws, caster level checks, Charisma checks, and Charisma-based skill checks.</Pair>
+<Pair title="Ability">When using the <Link to="/spell/planar_ally">planar ally</Link> or <Link to="/spell/planar_binding">planar binding</Link> spells, she can call 2 additional Hit Dice of outsiders with the chosen subtype, and those creatures gain <Link to="/rule/temporary_hit_points">temporary hit points</Link> equal to her class level, a +1 profane bonus on saving throws, and a +1 profane bonus to the caster level DC for effects that would banish, dismiss, or dispel them.</Pair>
+<Pair title="At 6th Level">The Blackfire Adept may select an additional evil outsider subtype for her <em>blackfire pact.</em> In addition, the bonus against any one of her selected subtypes (including the one just selected, if so desired) increases by +1.</Pair>
+<Pair title="At 9th Level">The Blackfire Adept may select an additional evil outsider subtype for her <em>blackfire pact.</em> In addition, the bonus against any one of her selected subtypes (including the one just selected, if so desired) increases by +1.</Pair>
+</Ability>
+<Ability id="blackfire-eruption-sp" icon={["power"]}>
+<Pair single id="blackfire-eruption-sp">Blackfire Eruption (Sp)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Ability">A Blackfire Adept can sacrifice a prepared spell or spell slot of 4th level or higher, calling forth a searing ebon vortex in the spell's stead. A <em>blackfire eruption</em> acts as <Link to="/spell/unholy_blight">unholy blight</Link>, but its maximum damage is increased by 1d8 points (2d6 against good outsiders) per level of the sacrificed spell above 4th.</Pair>
+<Pair title="Special">A <em>blackfire eruption</em> ignores the hardness of objects, as it unravels their fundamental reality. A creature slain or an object destroyed by a <em>blackfire eruption</em> is reduced to ash, as by the <Link to="/spell/disintegrate">disintegrate</Link> spell. This is a conjuration effect.</Pair>
+</Ability>
+<Ability id="breaching-su" icon={["power","lower"]}>
+<Pair single id="breaching-su">Breaching (Su)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Swift Action">When a Blackfire Adept attempts to call or summon a creature from one of her <em>blackfire pact</em> subtypes into an area where summoning is blocked by a magical effect (such as <Link to="/spell/magic_circle_against_evil">magic circle against evil</Link>, <Link to="/spell/forbiddance">forbiddance</Link>, or <Link to="/spell/dimensional_lock">dimensional lock</Link>), or when a creature within 30 feet she has called or summoned from her <em>blackfire pact</em> would have its attacks against a creature blocked by such an effect, she can sacrifice a prepared spell or spell slot of the same level as the warding effect. If her caster level is higher than the caster level of the warding effect, it is immediately negated. If it is the same or lower, a caster level check (DC 11 + the caster level of the warding) is required to negate the warding effect.</Pair>
+<Pair title="At 10th Level">A Blackfire Adept's <em>breaching</em> can penetrate and destroy an <Link to="/spell/antimagic_field">antimagic field</Link>, a <Link to="/spell/prismatic_sphere">prismatic sphere</Link>, or an extradimensional shelter like a <Link to="/spell/mages_magnificent_mansion">mage's magnificent mansion</Link>, though a caster level check is always required regardless of the Blackfire Adept's caster level. She can summon creatures into a naturally magic-dead area (such as the Mana Wastes) with a successful DC 31 caster level check, but the magic-dead area is not negated.</Pair>
+</Ability>
+<Ability id="breaching-legion-su" icon={["boost"]}>
+<Pair single id="breaching-legion-su">Breaching Legion (Su)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Ability">When a Blackfire Adept summons a creature from one of her <em>blackfire pact</em> subtypes, she can choose to allow that creature to use any innate summoning abilities it possesses. The creatures it summons are not under the Blackfire Adept's control.</Pair>
+<Pair title="Special">Once this decision is made, it cannot be reversed until the summoned creature is sent back to whence it came.</Pair>
+</Ability>
+<Ability id="accursed-sympathy-su" icon={["boost","aid"]}>
+<Pair single id="accursed-sympathy-su">Accursed Sympathy (Su)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Swift Action">Whenever a Blackfire Adept or her called or summoned creature deals hit point damage to a target affected by her <em>blackfire taint</em> she can increase the damage dealt by the attack by 1 hit point per class level. If the target dies, the Blackfire Adept gains temporary hit points equal to &frac12; the target's total number of Hit Dice. These temporary hit points last 1 hour and do not stack.</Pair>
+</Ability>
+<Ability id="riftward-breaching-su" icon={["magic"]}>
+<Pair single id="riftward-breaching-su">Riftward Breaching (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Immediate Action">Whenever one or more creatures appear via a conjuration effect (including calling, summoning, or teleportation effects) within 30 feet of a Blackfire Adept, she can unleash a <em>blackfire eruption</em> that targets all such creatures within 30 feet (but does not affect other creatures). Creatures that fail their saving throws are immediately transported to a random plane in the evil Outer Planes as though affected by a <Link to="/spell/plane_shift">plane shift</Link> spell.</Pair>
+</Ability>
 </>};
 const _bloatmage = {title: "Bloatmage", jsx: <><h2 id="pclass-bloatmage-bloatmage">Bloatmage</h2>
 <p><strong>Sources</strong> <Link to="/source/city_of_strangers">City of Strangers pg. 60</Link></p>
@@ -2302,20 +2374,55 @@ const _bloatmage = {title: "Bloatmage", jsx: <><h2 id="pclass-bloatmage-bloatmag
 <td>+1 level of existing arcane class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>All of the following are class features of the bloatmage prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> Bloatmages gain no proficiency with any weapon or armor.</p>
-<p><strong>Spells per Day/Spells Known:</strong> When a new bloatmage level is gained, the character gains new spells as if she had also gained a level in an arcane spellcasting class she belonged to before adding the prestige class. She does not, however, gain other benefits a character of that class would have gained, except for additional spells per day, spells known (if she is a spontaneous spellcaster), and an increased effective level of spellcasting. If the character had more than one arcane spellcasting class before becoming a bloatmage, she must decide which class she adds the new level to for the purpose of determining spells per day.</p>
-<p><strong>Blood Pool:</strong> At 1st level, a bloatmage gains a pool of blood points, representing an overload of her system with excess blood to extend her arcane abilities beyond their normal level. A bloatmage's normal pool of blood points is equal to her bloatmage level. Blood points can be spent at the time of casting to cast a spell without using that spell's spell slot. The spell slot remains unused (for spontaneous casters), or the spell is recalled as if it had not been cast (for spellcasters who prepare spells). Retaining a spell or spell slot in this manner costs a number of blood points equal to the spell's level, and these points must be spent at the time of casting. Blood points do not give spellcasters access to spells they don't already know or have prepared.</p>
-<p>In addition, the bloatmage may push herself via her bloat ability in order to gain a number of extra blood points, but such exertion is a dangerous gamble. If the bloatmage's current number of blood points is greater than her class level but less than or equal to twice her class level, she gains the sickened condition. If her exertions push her beyond twice her normal blood point level, she immediately flies into a homicidal rage, striking out randomly with her most damaging attacks and abilities at friends and foes alike for 1d6 rounds or until her blood pool is reduced to 0 (whichever comes first). At the end of the rage, her blood points drop to 0, her hit points drop to -1, and she begins dying.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">Bloatmages gain no proficiency with any weapon or armor.</td></tr></tbody></table>
+<Message spellcastboost att={{"when":true,"arcane":true,"c":"bloatmage"}} />
+<Ability id="blood-pool" icon={["power"]}>
+<Pair single id="blood-pool">Blood Pool</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Ability"><p>A bloatmage gains a pool of blood points, representing an overload of her system with excess blood to extend her arcane abilities beyond their normal level. A bloatmage's normal pool of blood points is equal to her bloatmage level.</p>
+<p>Blood points can be spent at the time of casting to cast a spell without using that spell's spell slot. The spell slot remains unused (for spontaneous casters), or the spell is recalled as if it had not been cast (for spellcasters who prepare spells). Retaining a spell or spell slot in this manner costs a number of blood points equal to the spell's level, and these points must be spent at the time of casting. Blood points do not give spellcasters access to spells they don't already know or have prepared.</p>
+<p><Icons id="pclass-bloatmage-warning-icons" wrapper="postfixIcon" list={["warning"]} /> In addition, the bloatmage may push herself via her <em>bloat</em> ability in order to gain a number of extra blood points, but such exertion is a dangerous gamble. If the bloatmage's current number of blood points is greater than her class level but less than or equal to twice her class level, she gains the <Link to="/misc/sickened">sickened</Link> condition. If her exertions push her beyond twice her normal blood point level, she immediately flies into a homicidal rage, striking out randomly with her most damaging attacks and abilities at friends and foes alike for 1d6 rounds or until her blood pool is reduced to 0 (whichever comes first). At the end of the rage, her blood points drop to 0, her hit points drop to -1, and she begins <Link to="/misc/dying">dying</Link>.</p>
 <p>Each day, when the bloatmage rests to regain spells, she regains blood points up to her class level but not beyond (so if her bloatmage level is 5 but she currently has 8 points, she remains at 8 until she spends the extra points).</p>
-<p>Some bloatmages conduct constant rituals involving leeches or exsanguination in an attempt to regulate their systems. These rituals, which must be undertaken daily during spell preparation, give the bloatmage the option of subtracting 1 point from any bloating rolls (see below) after the results are known, but at the price of a non-cumulative -2 penalty to Constitution. This penalty cannot be removed, save by the bloatmage abandoning the rituals for a day (also during spell preparation), which removes it immediately.</p>
-<p><strong>Bloat:</strong> A bloatmage can exert herself as a free action to instantly gain extra blood points, but doing so puts her at risk of a dangerous collapse. At 1st level, the bloatmage can bloat once per day to gain 1d4 points. At 4th, she can bloat twice per day, and the die roll becomes 1d8. At 8th, she can bloat three times per day, and the roll becomes 1d12.</p>
-<p><strong>Hemophilia:</strong> Bloatmages are particularly susceptible to bleed effects, and the DC of any Heal check made to stop a bleed effect is 5 higher than normal. In addition, anytime a bleeding wound is inflicted on a bloatmage, she loses 1 blood point. This loss of blood points is cumulative for multiple bleed attacks, but not each time she takes damage from the same attack.</p>
-<p><strong>Corpulence:</strong> At 3rd level, a bloatmage becomes so massive that her rolls of fatty, blood-laden flesh grant her a +1 natural armor bonus. At 7th level, this bonus increases to +2 but reduces her speed by 10 feet. This penalty stacks with the penalty from the Bloatmage Initiate feat. This reduction in speed can never reduce the bloatmage's speed below 5 feet, nor does it affect magical flying effects.</p>
-<p><strong>Absorb Bloodline:</strong> At 10th level, a bloatmage can temporarily access all of the bloodline powers of a given <Link to="/ability/sorcerer_bloodlines">sorcerer bloodline</Link> as if she were a sorcerer of a level equaling her total arcane spellcaster level (including bloatmage levels) by consuming blood tied to that bloodline. By drinking 1 pint of fresh blood (which inflicts 1 point of Constitution damage) from a sorcerer with the given bloodline or from a creature affiliated with that bloodline, the bloatmage gains the ability to use the bloodline powers (but not bonus spells, proficiencies, and so on) as appropriate to her level for 1 hour. This ability is usable once per day and drinking the blood normally requires a full minute, but bloatmages with the <Link to="/feat/brew_potion">Brew Potion</Link> feat can distill the blood into a potion-sized draught that can be stored and consumed as a standard action.</p>
-<p>Any bloodlines absorbed are in addition to the original bloodline of a bloatmage with sorcerer levels. Though the bloatmage gains no physical nourishment from drinking blood, this practice is likely responsible for many of the stories linking bloatmages and vampires.</p>
+</Pair>
+<Pair title="Special">Some bloatmages conduct constant rituals involving leeches or exsanguination in an attempt to regulate their systems. These rituals, which must be undertaken daily during spell preparation, give the bloatmage the option of subtracting 1 point from any bloating rolls (see below) after the results are known, but at the price of a non-cumulative -2 penalty to Constitution. This penalty cannot be removed, save by the bloatmage abandoning the rituals for a day (also during spell preparation), which removes it immediately.</Pair>
+</Ability>
+<Ability id="bloat" icon={["boost"]}>
+<Pair single id="bloat">Bloat</Pair>
+<Pair title="Free Action">A bloatmage can exert herself to instantly gain extra blood points, but doing so puts her at risk of a dangerous collapse.</Pair>
+<Pair title="At 1st Level">The bloatmage can <em>bloat</em> once per day to gain 1d4 points.</Pair>
+<Pair title="At 4th Level">She can <em>bloat</em> twice per day, and the die roll becomes 1d8.</Pair>
+<Pair title="At 8th Level">She can <em>bloat</em> three times per day, and the roll becomes 1d12.</Pair>
+</Ability>
+<Ability id="hemophilia" icon={["down"]}>
+<Pair single id="hemophilia">Hemophilia</Pair>
+<Pair title="Passive Ability">Bloatmages are particularly susceptible to <Link to="/rule/bleed">bleed</Link> effects, and the DC of any <Link to="/skill/heal">Heal</Link> check made to stop a bleed effect is 5 higher than normal. In addition, anytime a bleeding wound is inflicted on a bloatmage, she loses 1 blood point. This loss of blood points is cumulative for multiple bleed attacks, but not each time she takes damage from the same attack.</Pair>
+</Ability>
+<Ability id="corpulence" icon={["def","down"]}>
+<Pair single id="corpulence">Corpulence</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Passive Ability">A bloatmage becomes so massive that her rolls of fatty, blood-laden flesh grant her a +1 natural armor bonus.</Pair>
+<Pair title="At 7th Level">This bonus increases to +2 but reduces her speed by 10 feet. This penalty stacks with the penalty from the Bloatmage Initiate feat. This reduction in speed can never reduce the bloatmage's speed below 5 feet, nor does it affect magical flying effects.</Pair>
+</Ability>
+<Ability id="absorb-bloodline" icon={["power"]}>
+<Pair single id="absorb-bloodline">Absorb Bloodline</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability"><p>A bloatmage can temporarily access all of the bloodline powers of a given <Link to="/ability/sorcerer_bloodlines">sorcerer bloodline</Link> as if she were a sorcerer of a level equaling her total arcane spellcaster level (including bloatmage levels) by consuming blood tied to that bloodline. By drinking 1 pint of fresh blood (which inflicts 1 point of <Link to="/rule/constitution_damage">Constitution damage</Link>) from a sorcerer with the given bloodline or from a creature affiliated with that bloodline, the bloatmage gains the ability to use the bloodline powers (but not bonus spells, proficiencies, and so on) as appropriate to her level for 1 hour. This ability is usable once per day and drinking the blood normally requires a full minute, but bloatmages with the <Link to="/feat/brew_potion">Brew Potion</Link> feat can distill the blood into a potion-sized draught that can be stored and consumed as a <strong className="hl">standard action</strong>.</p>
+<p>Any bloodlines absorbed are in addition to the original bloodline of a bloatmage with sorcerer levels. Though the bloatmage gains no physical nourishment from drinking blood, this practice is likely responsible for many of the stories linking bloatmages and <Link to="/template/vampire">vampires</Link>.</p>
 <p>In addition to sorcerers of the given bloodline, the following list presents a few examples of creatures whose blood is considered affiliated to a bloodline. There may be others who work equally well, at the GM's discretion.</p>
-<p><strong>Aberrant:</strong> any aberration.<br/><strong>Abyssal:</strong> any chaotic evil outsider.<br/><strong>Arcane:</strong> any arcane caster, or any creature with an arcane spell or spell-like ability of at least 3rd-level.<br/><strong>Celestial:</strong> any good outsider.<br/><strong>Destined:</strong> any creature able to cast divination spells.<br/><strong>Draconic:</strong> any dragon or creature with the dragon type.<br/><strong>Elemental:</strong> any creature with an elemental or energy subtype (air, cold, earth, fire, water), provided it has flesh and blood (such as a <Link to="/monster/salamander">salamander</Link>, but not a <Link to="/monster/fire_elemental">fire elemental</Link>).<br/><strong>Fey:</strong> any fey or gnome.<br/><strong>Infernal:</strong> any lawful evil outsider.<br/><strong>Undead:</strong> any undead creature with flesh and blood (such as <Link to="/template/vampire">vampires</Link> or <Link to="/monster/ghoul">ghouls</Link>, but not <Link to="/template/skeleton">skeletons</Link>).</p>
+<ul>
+<li><Link to="/sorcbloodline/aberrant">Aberrant</Link>: Any aberration.</li>
+<li><Link to="/sorcbloodline/abyssal">Abyssal</Link>: Any chaotic evil outsider.</li>
+<li><Link to="/sorcbloodline/arcane">Arcane</Link>: Any arcane caster, or any creature with an arcane spell or spell-like ability of at least 3rd-level.</li>
+<li><Link to="/sorcbloodline/celestial">Celestial</Link>: Any good outsider.</li>
+<li><Link to="/sorcbloodline/destined">Destined</Link>: Any creature able to cast divination spells.</li>
+<li><Link to="/sorcbloodline/draconic">Draconic</Link>: Any dragon or creature with the dragon type.</li>
+<li><Link to="/sorcbloodline/elemental">Elemental</Link>: Any creature with an elemental or energy subtype (air, cold, earth, fire, water), provided it has flesh and blood (such as a <Link to="/monster/salamander">salamander</Link>, but not a <Link to="/monster/fire_elemental">fire elemental</Link>).</li>
+<li><Link to="/sorcbloodline/fey">Fey</Link>: Any fey or gnome.</li>
+<li><Link to="/sorcbloodline/infernal">Infernal</Link>: Any lawful evil outsider.</li>
+<li><Link to="/sorcbloodline/undead">Undead</Link>: Any undead creature with flesh and blood (such as vampires or <Link to="/monster/ghoul">ghouls</Link>, but not <Link to="/template/skeleton">skeletons</Link>).</li>
+</ul>
+</Pair>
+</Ability>
 </>};
 const _brewkeeper = {title: "Brewkeeper", jsx: <><h2 id="pclass-brewkeeper-brewkeeper">Brewkeeper</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_the_righteous">Paths of the Righteous pg. 6</Link></p>
@@ -2426,35 +2533,102 @@ const _brewkeeper = {title: "Brewkeeper", jsx: <><h2 id="pclass-brewkeeper-brewk
 <td>+1 level of existing spellcasting class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>These are the class features of the brewkeeper prestige class.</p>
-<p><strong>Spells per Day:</strong> A brewkeeper who has <Link to="/class/alchemist">alchemist</Link> levels can choose alchemist as the class to enhance with this ability, increasing her alchemist extracts per day.</p>
-<p><strong>Distilled Spells (Su):</strong> A brewkeeper can spend 1 minute distilling an extract or spell she has prepared or an unused spell slot into a draught. When she does so with an alchemist extract, the draught functions as if enhanced by the infusion discovery. Spells can be distilled only if they qualify to be created as a potion or oil from the spell but without the limitation of being a 3rd- or lower-level spell. Once a draught is created, it persists for up to 24 hours, even if it is no longer in the brewkeeper's possession. After this point, the draught becomes inert and the brewkeeper regains the use of that extract or spell slot (although she must still prepare that slot normally, as if she had cast the spell or used the extract from that slot during the day). As long as the draught remains potent, it continues to occupy one of the brewkeeper's daily extract or spell slots. A draught functions as a potion or oil, and can be used by any creature.</p>
-<p><strong>Faithful Drinker (Ex):</strong> When a brewkeeper drinks a potion, elixir, mutagen, draught, or other magical beverage, the brewkeeper gains a +2 sacred bonus on Will saves for 1 round.</p>
-<p><strong>Brew Reservoir (Su):</strong> At 2nd level, a brewkeeper gains a reservoir of brew points that she can use to apply helpful or harmful homebrews to her draughts, extracts, and spells. A brewkeeper can add only one such effect to a single draught, extract, or spell at a time. The number of points in a brew reservoir is equal to 3 + her brewkeeper level. The brew reservoir is replenished whenever the brewkeeper prepares her spells or extracts.</p>
-<p><strong>Helpful Homebrew (Su):</strong> At 2nd level and every 2 class levels thereafter, a brewkeeper can select one metamagic feat from the list in the following paragraph. She can spend points from her brew reservoir as a swift action to add a metamagic effect to a spell as she casts it, an extract as she drinks it, or a draught as she creates it. She does not need to meet the feat's prerequisites in order to select the effect. Using this ability costs a number of brew points equal to the metamagic feat's level increase (minimum 1).</p>
-<p>The metamagic effects available (and the brewkeeper level at which she can select them) are: <Link to="/feat/empower_spell">Empower Spell</Link> (4th), <Link to="/feat/extend_spell">Extend Spell</Link> (2nd), <Link to="/feat/fleeting_spell">Fleeting Spell</Link> (4th), <Link to="/feat/maximize_spell">Maximize Spell</Link> (6th), <Link to="/feat/silent_spell">Silent Spell</Link> (4th), and <Link to="/feat/tenacious_spell">Tenacious Spell</Link> (2nd).</p>
-<p><strong>Harmful Homebrew (Su):</strong> At 3rd level, a brewkeeper can enhance her attacks with a harmful homebrew. Whenever she hits a creature with a splash weapon or a touch spell, she can spend 1 brew point as a swift action to add an effect to the spell or splash weapon. These additional effects caused by a harmful homebrew apply regardless of whether or not the target succeeds at any saving throws associated with the touch spell or splash weapon's normal affects. The target can attempt a Fortitude save to avoid the effect of the harmful homebrew (DC = 10 + 1/2 the brewkeeper's caster level + the brewkeeper's highest mental ability score modifier). On a successful save, the target becomes sickened for 1 round (as if suffering, temporarily, the effects of intoxication), but on a failed save, the target is afflicted with the harmful homebrew's effect, as chosen by the brewkeeper from the options below. <Link to="/rule/conditions">Conditions</Link> inflicted by hindering homebrews don't stack.</p>
-<p>At 3rd level, the brewkeeper can select one of the following effects when she successfully affects a creature with a harmful homebrew. Every 3 class levels thereafter, the brewkeeper can apply an additional harmful homebrew effect to her touch spell or splash weapon, for a total of three effects at 9th level.</p>
-<blockquote>
-<p><strong>Entangled:</strong> The target becomes entangled in its gear until it spends a full-round action adjusting itself.</p>
-<p><strong>Fatigued:</strong> The target is fatigued for 1 round.</p>
-<p><strong>Prone:</strong> The target falls prone.</p>
-</blockquote>
-<p>At 6th level, the brewkeeper adds the following harmful homebrews to the list of those she can select.</p>
-<blockquote>
-<p><strong>Confused:</strong> The target is confused for 1 round.</p>
-<p><strong>Dazed:</strong> The target is dazed for 1 round.</p>
-<p><strong>Staggered:</strong> The target is staggered for 1 round.</p>
-</blockquote>
-<p>At 9th level, the brewkeeper adds the following homebrews to the list of those she can select.</p>
-<blockquote>
-<p><strong>Exhausted:</strong> The target is exhausted for 1 round, and then fatigued for 1 round after that. The brewkeeper must have applied the fatigued condition to the harmful homebrew before selecting this effect.</p>
-<p><strong>Nauseated:</strong> The target is nauseated for 1 round.</p>
-</blockquote>
-<p><strong>Potion Master (Ex):</strong> At 3rd level, a brewkeeper can, as a move action, add a chaser of alcohol when she drinks a potion or administers a potion to a willing creature. If she does so, she uses her own caster level instead of the potion's caster level when determining the effects of the potion. She can also apply the effects of a helpful homebrew to a potion at this time as if it were a draught she had created.</p>
-<p><strong>Brew Specialization (Su):</strong> At 5th level, a brewkeeper can apply the effects of two helpful homebrews or harmful homebrews instead of one when she takes a swift action to apply a homebrew's effect. She must still pay the full brew point cost for the homebrews she applies.</p>
-<p><strong>Quick Brewing (Su):</strong> At 7th level, a brewkeeper can create a draught as a full-round action.</p>
-<p><strong>True Brewkeeper (Su):</strong> At 10th level, a brewkeeper can create a draught as part of a spell's normal casting time or as part of the action to draw an extract, effectively allowing her to spontaneously create draughts. In addition, she can apply up to three homebrew effects at once. When the brewkeeper uses her faithful drinker ability, the sacred bonus granted applies to all saving throws for 1 round.</p>
+<Ability id="spells-per-day" icon={["info"]}>
+<Pair single id="spells-per-day">Spells per Day</Pair>
+<Pair title="Choice">A brewkeeper who has <Link to="/class/alchemist">alchemist</Link> levels can choose alchemist as the class to enhance with this ability, increasing her alchemist extracts per day.</Pair>
+</Ability>
+<Ability id="distilled-spells-su" icon={["magic"]}>
+<Pair single id="distilled-spells-su">Distilled Spells (Su)</Pair>
+<Pair title="Ability"><p>A brewkeeper can spend 1 minute distilling an extract or spell she has prepared or an unused spell slot into a draught. When she does so with an alchemist extract, the draught functions as if enhanced by the <Link to="/discovery/infusion">infusion</Link> discovery. Spells can be distilled only if they qualify to be created as a potion or oil from the spell but without the limitation of being a 3rd- or lower-level spell.</p>
+<p>Once a draught is created, it persists for up to 24 hours, even if it is no longer in the brewkeeper's possession. After this point, the draught becomes inert and the brewkeeper regains the use of that extract or spell slot (although she must still prepare that slot normally, as if she had cast the spell or used the extract from that slot during the day). As long as the draught remains potent, it continues to occupy one of the brewkeeper's daily extract or spell slots.</p>
+</Pair>
+<Pair title="Special">A draught functions as a potion or oil, and can be used by any creature.</Pair>
+</Ability>
+<Ability id="faithful-drinker-ex" icon={["def"]}>
+<Pair single id="faithful-drinker-ex">Faithful Drinker (Ex)</Pair>
+<Pair title="Passive Ability">When a brewkeeper drinks a potion, elixir, mutagen, draught, or other magical beverage, the brewkeeper gains a +2 sacred bonus on Will saves for 1 round.</Pair>
+</Ability>
+<Ability id="brew-reservoir-su" icon={["power"]}>
+<Pair single id="brew-reservoir-su">Brew Reservoir (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A brewkeeper gains a reservoir of brew points that she can use to apply helpful or harmful homebrews to her draughts, extracts, and spells. A brewkeeper can add only one such effect to a single draught, extract, or spell at a time. The number of points in a <em>brew reservoir</em> is equal to 3 + her brewkeeper level. The <em>brew reservoir</em> is replenished whenever the brewkeeper prepares her spells or extracts.</Pair>
+</Ability>
+<Ability id="helpful-homebrew-su" icon={["boost"]}>
+<Pair single id="helpful-homebrew-su">Helpful Homebrew (Su)</Pair>
+<Pair title="At 2nd level">A brewkeeper can select either <Link to="/feat/extend_spell">Extend Spell</Link> or <Link to="/feat/tenacious_spell">Tenacious Spell</Link>.</Pair>
+<Pair title="Swift Action">She can spend points from her <em>brew reservoir</em> to add the chosen metamagic effect to a spell as she casts it, an extract as she drinks it, or a draught as she creates it. She does not need to meet the feat's prerequisites in order to select the effect. Using this ability costs a number of brew points equal to the metamagic feat's level increase (minimum 1).</Pair>
+<Pair title="At 4th Level">She can select another metamagic feat, and her list of choices becomes <Link to="/feat/empower_spell">Empower Spell</Link>, <Link to="/feat/fleeting_spell">Fleeting Spell</Link>, <Link to="/feat/silent_spell">Silent Spell</Link>, and the feat she didn't select at 2nd level.</Pair>
+<Pair title="At 6th Level">She can select a 3rd feat, and <Link to="/feat/maximize_spell">Maximize Spell</Link> is added to the list of feats.</Pair>
+<Pair title="At 8th Level">She can pick a 4th metamagic feat from the list.</Pair>
+<Pair title="At 10th Level">She can pick her 5th metamagic feat from the list.</Pair>
+</Ability>
+<Ability id="harmful-homebrew-su" extraClasses="hasSubs" icon={["boost"]}>
+<Pair single id="harmful-homebrew-su" flavor={<>A brewkeeper can enhance her attacks with a <em>harmful homebrew.</em></>}>Harmful Homebrew (Su)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Swift Action"><p>Whenever she hits a creature with a splash weapon or a touch spell, she can spend 1 brew point to add an effect to the spell or splash weapon. These additional effects caused by a <em>harmful homebrew</em> apply regardless of whether or not the target succeeds at any saving throws associated with the touch spell or splash weapon's normal affects.</p>
+<p>The target can attempt a Fortitude save to avoid the effect of the <em>harmful homebrew</em> (DC = 10 + 1/2 the brewkeeper's caster level + the brewkeeper's highest mental ability score modifier). On a successful save, the target becomes <Link to="/misc/sickened">sickened</Link> for 1 round (as if suffering, temporarily, the effects of intoxication), but on a failed save, the target is afflicted with the <em>harmful homebrew's</em> effect, as chosen by the brewkeeper from the options below. Conditions inflicted by hindering homebrews don't stack.</p>
+</Pair>
+<Pair title="Special">In one swift action, she can apply a number of <em>harmful homebrews</em> equal to <Link to="/misc/one_third">one-third</Link> of her brewkeeper level.</Pair>
+</Ability>
+<Ability id="entangled" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="entangled">Entangled</Pair>
+<Pair title="Ability">The target becomes <Link to="/rule/entangled">entangled</Link> in its gear until it spends a full-round action adjusting itself.</Pair>
+</Ability>
+<Ability id="fatigued" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="fatigued">Fatigued</Pair>
+<Pair title="Ability">The target is <Link to="/misc/fatigued">fatigued</Link> for 1 round.</Pair>
+</Ability>
+<Ability id="prone" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="prone">Prone</Pair>
+<Pair title="Ability">The target falls <Link to="/rule/prone">prone</Link>.</Pair>
+</Ability>
+<Ability id="confused" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="confused">Confused</Pair>
+<Pair title="Prerequisites">6th-level brewkeeper</Pair>
+<Pair title="Ability">The target is <Link to="/misc/confused">confused</Link> for 1 round.</Pair>
+</Ability>
+<Ability id="dazed" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="dazed">Dazed</Pair>
+<Pair title="Prerequisites">6th-level brewkeeper</Pair>
+<Pair title="Ability">The target is <Link to="/misc/dazed">dazed</Link> for 1 round.</Pair>
+</Ability>
+<Ability id="staggered" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="staggered">Staggered</Pair>
+<Pair title="Prerequisites">6th-level brewkeeper</Pair>
+<Pair title="Ability">The target is <Link to="/misc/staggered">staggered</Link> for 1 round.</Pair>
+</Ability>
+<Ability id="exhausted" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="exhausted">Exhausted</Pair>
+<Pair title="Prerequisites">9th-level brewkeeper</Pair>
+<Pair title="Ability">The target is <Link to="/misc/exhausted">exhausted</Link> for 1 round, and then fatigued for 1 round after that.</Pair>
+<Pair title="Special">The brewkeeper must have applied the <em>fatigued</em> condition to the <em>harmful homebrew</em> before selecting this effect.</Pair>
+</Ability>
+<Ability id="nauseated" extraClasses="subAbility" icon={["lower"]}>
+<Pair single id="nauseated">Nauseated</Pair>
+<Pair title="Prerequisites">9th-level brewkeeper</Pair>
+<Pair title="Ability">The target is <Link to="/misc/nauseated">nauseated</Link> for 1 round.</Pair>
+</Ability>
+<Ability id="potion-master-ex" icon={["boost"]}>
+<Pair single id="potion-master-ex">Potion Master (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Move-Equivalent Action">A brewkeeper can add a chaser of alcohol when she drinks a potion or administers a potion to a willing creature. If she does so, she uses her own caster level instead of the potion's caster level when determining the effects of the potion. She can also apply the effects of a <em>helpful homebrew</em> to a potion at this time as if it were a draught she had created.</Pair>
+</Ability>
+<Ability id="brew-specialization-su" icon={["boost"]}>
+<Pair single id="brew-specialization-su">Brew Specialization (Su)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability">A brewkeeper can apply the effects of two <em>helpful homebrews</em> or <em>harmful homebrews</em> instead of one when she takes a <strong className="hl">swift action</strong> to apply a <em>homebrew's</em> effect. She must still pay the full brew point cost for the <em>homebrews</em> she applies.</Pair>
+</Ability>
+<Ability id="quick-brewing-su" icon={["boost"]}>
+<Pair single id="quick-brewing-su">Quick Brewing (Su)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Ability">A brewkeeper can create a draught as a <strong className="hl">full-round action</strong>.</Pair>
+</Ability>
+<Ability id="true-brewkeeper-su" icon={["boost"]}>
+<Pair single id="true-brewkeeper-su">True Brewkeeper (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">A brewkeeper can create a draught as part of a spell's normal casting time or as part of the action to draw an extract, effectively allowing her to spontaneously create draughts. In addition, she can apply up to three <em>homebrew</em> effects at once.</Pair>
+<Pair title="Passive Ability">When the brewkeeper uses her <em>faithful drinker</em> ability, the sacred bonus granted applies to all saving throws for 1 round.</Pair>
+</Ability>
 </>};
 const _brother_of_the_seal = {title: "Brother of the Seal", jsx: <><h2 id="pclass-brother_of_the_seal-brother-of-the-seal">Brother of the Seal</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_prestige">Paths of Prestige pg. 14</Link></p>
