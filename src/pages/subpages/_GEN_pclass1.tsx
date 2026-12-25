@@ -2566,7 +2566,7 @@ const _brewkeeper = {title: "Brewkeeper", jsx: <><h2 id="pclass-brewkeeper-brewk
 <Pair single id="harmful-homebrew-su" flavor={<>A brewkeeper can enhance her attacks with a <em>harmful homebrew.</em></>}>Harmful Homebrew (Su)</Pair>
 <Pair title="Gained">At 3rd Level</Pair>
 <Pair title="Swift Action"><p>Whenever she hits a creature with a splash weapon or a touch spell, she can spend 1 brew point to add an effect to the spell or splash weapon. These additional effects caused by a <em>harmful homebrew</em> apply regardless of whether or not the target succeeds at any saving throws associated with the touch spell or splash weapon's normal affects.</p>
-<p>The target can attempt a Fortitude save to avoid the effect of the <em>harmful homebrew</em> (DC = 10 + 1/2 the brewkeeper's caster level + the brewkeeper's highest mental ability score modifier). On a successful save, the target becomes <Link to="/misc/sickened">sickened</Link> for 1 round (as if suffering, temporarily, the effects of intoxication), but on a failed save, the target is afflicted with the <em>harmful homebrew's</em> effect, as chosen by the brewkeeper from the options below. Conditions inflicted by hindering homebrews don't stack.</p>
+<p>The target can attempt a Fortitude save to avoid the effect of the <em>harmful homebrew</em> (DC = 10 + &frac12; the brewkeeper's caster level + the brewkeeper's highest mental ability score modifier). On a successful save, the target becomes <Link to="/misc/sickened">sickened</Link> for 1 round (as if suffering, temporarily, the effects of intoxication), but on a failed save, the target is afflicted with the <em>harmful homebrew's</em> effect, as chosen by the brewkeeper from the options below. Conditions inflicted by hindering homebrews don't stack.</p>
 </Pair>
 <Pair title="Special">In one swift action, she can apply a number of <em>harmful homebrews</em> equal to <Link to="/misc/one_third">one-third</Link> of her brewkeeper level.</Pair>
 </Ability>
@@ -2634,7 +2634,7 @@ const _brother_of_the_seal = {title: "Brother of the Seal", jsx: <><h2 id="pclas
 <p><strong>Sources</strong> <Link to="/source/paths_of_prestige">Paths of Prestige pg. 14</Link></p>
 <p>In Kaer Maga, a city known for its secrets, one of the greatest mysteries is the massive eldritch seal hidden deep below Oriat. For centuries, this portal has been safeguarded by an order of monks known as the Brothers of the Seal, ensuring that none disturbed the mighty vault and unleashed what powers lay locked within. With the passage of time, however, the truth of what the seal hid was lost even to its guardians. As secret-keepers disappeared and records were lost, the Brothers of the Seal maintained their vigil but began to wonder what they guarded, and for whom, and realized that no one truly knew the answers anymore.</p>
 <p>This realization and subsequent schism split the group into two factions. The Faithful believe they must keep the sacred trust of guardianship no matter who decreed it. The Scions, on the other hand, claim that promises to masters long gone need not be kept. Meanwhile, a marginalized third faction of the brotherhood has formed, composed of those who seek to unite their brethren once more.</p>
-<ClassBlock prereqs feats="Improved Unarmed Strike,Stunning Fist" skills="Knowledge (arcana) 5 ranks" special="Flurry of blows class feature" lg ln le al="Any lawful" />
+<ClassBlock prereqs feats="Improved Unarmed Strike,Stunning Fist" skills="Knowledge (arcana) 5 ranks" special={<><em>Flurry of blows</em> class feature</>} lg ln le al="Any lawful" />
 <ClassBlock noAlign dd ke kh per sm spc stl hd={8} skp={4} />
 <h3 id="pclass-brother_of_the_seal-class-features">Class Features</h3>
 <ScrollContainer id="pclass-brother_of_the_seal--table-0"><table>
@@ -2729,27 +2729,79 @@ const _brother_of_the_seal = {title: "Brother of the Seal", jsx: <><h2 id="pclas
 <td>Unraveling</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the Brother of the Seal prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> A Brother of the Seal gains no additional weapon or armor proficiencies.</p>
-<p><strong>Unarmed Combat (Ex):</strong> A Brother of the Seal's class levels stack with any <Link to="/class/monk">monk</Link> levels for the purposes of determining his flurry of blows, stunning fist, and unarmed strike class features (including determining damage dealt by his unarmed strike attacks).</p>
-<p><strong>Water Splitting Stone (Ex):</strong> When attacking an object, a Brother of the Seal ignores 1 point of hardness per class level.</p>
-<p><strong>Gatekeeper (Sp):</strong> At 2nd level, a Brother of the Seal may select either <Link to="/spell/hold_portal">hold portal</Link> or <Link to="/spell/arcane_lock">arcane lock</Link>, and he gains the ability to cast the selected spell once per day. Once made, this choice cannot be reversed. At 6th level, and again at 10th level, a Brother of the Seal may cast the selected spell an additional time per day.</p>
-<p><strong>Trapfinding (Ex):</strong> At 2nd level, a Brother of the Seal adds 1/2 his class level on Perception and Disable Device checks made to find or disarm traps, and he can use Disable Device to disarm magical traps.</p>
-<p><strong>Runefinding (Ex):</strong> At 3rd level, a Brother of the Seal's trapfinding bonus becomes equal to his level while dealing with magical glyphs, symbols, runes, and writings. In addition, he gains the <Link to="/talent/trap_spotter">trap spotter</Link> rogue talent, but it applies only to trapped magical writings.</p>
-<p><strong>Awesome Blow (Ex):</strong> At 4th level, a Brother of the Seal gains <Link to="/feat/awesome_blow">Awesome Blow</Link> as a bonus feat, even if he does not meet the prerequisites, adding his Wisdom modifier on awesome blow combat maneuver checks and dealing damage to his target equal to that dealt by his unarmed strike. Hardness ignored by the Brother of the Seal's water splitting stone ability applies when determining damage dealt to an obstacle while using an awesome blow combat maneuver.</p>
-<p>A Brother of the Seal can expend 1 ki point or one use of Stunning Fist in conjunction with this ability to affect a creature of his own size with an awesome blow, or 2 ki points or two uses of Stunning Fist to affect a creature one size larger. Using Stunning Fist or ki points in this fashion has no effect other than increasing the size of creature he can affect with his awesome blow.</p>
-<p>At 8th level, a Brother of the Seal can affect creatures up to his size with his Awesome Blow feat without expending a use of Stunning Fist or a ki point. In addition, he may affect a creature of any size larger than itself by spending 1 ki point or one use of Stunning Fist per size category of difference.</p>
-<p><strong>Unsealing (Su):</strong> At 5th level, a Brother of the Seal can attempt to breach magical wards or protections, including abjurations, glyphs, runes, symbols, and other magical writings. He must touch the warded object, creature, or area - which can be done as part of an unarmed strike for normal damage or as a melee touch attack that deals no damage - and expend one use of Stunning Fist to dispel the effect (as <Link to="/spell/dispel_magic">dispel magic</Link>, caster level equal to his character level). If the unsealing is successful, the effect is destroyed and the Brother of the Seal suffers no harm from it, even if it normally harms those who touch it. If the unsealing fails, the Brother of the Seal suffers any normal effects for touching the warded area, object, or creature, and it remains intact unless it would normally be destroyed upon being interacted with.</p>
-<p><strong>Domino Strike (Ex):</strong> At 6th level, when a Brother of the Seal's awesome blow combat maneuver succeeds and knocks his target into an obstacle (including another creature), he adds his class level to the normal 1d6 points of damage taken by the target and the obstacle.</p>
-<p><strong>Hands of Stone (Su):</strong> At 7th level, a Brother of the Seal increases his unarmed strike damage as though he were a creature one size larger.</p>
-<p><strong>Rapid Slam (Ex):</strong> At 8th level, a Brother of the Seal can use his Awesome Blow feat once per round as part of a flurry of blows. Alternatively, he can make an awesome blow combat maneuver as part of a charge or as part of the same standard action he uses to perform another combat feat that involves an attack (such as <Link to="/feat/cleave">Cleave</Link> or <Link to="/feat/vital_strike">Vital Strike</Link>). He can still only make an awesome blow maneuver once per round regardless of how many attacks he makes.</p>
-<p><strong>Cascading Strike (Ex):</strong> At 9th level, when a Brother of the Seal's awesome blow maneuver succeeds and knocks the target into another creature of its size or smaller, the Brother of the Seal may attempt an awesome blow combat maneuver at a -2 penalty against this second creature. If successful, the Brother deals his unarmed strike damage to this second target (rather than the normal damage for striking an obstacle) and knocks that target back 10 feet. The Brother of the Seal can make additional awesome blow combat maneuvers each time a target strikes a creature behind it, with a cumulative -2 penalty for each additional target. All targets must be in a straight line. If a target is knocked simultaneously into several smaller creatures, the Brother can choose only one of them to affect with cascading strike.</p>
-<p><strong>Unraveling (Su):</strong> At 10th level, a Brother of the Seal's unsealing ability can destroy force effects and abjuration, conjuration, and evocation effects that create stationary barriers (such as <Link to="/spell/prismatic_sphere">prismatic sphere</Link>, <Link to="/spell/tiny_hut">tiny hut</Link>, or <Link to="/spell/wall_of_ice">wall of ice</Link>), even if the effect cannot normally be subjected to <Link to="/spell/dispel_magic">dispel magic</Link>.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">A Brother of the Seal gains no additional weapon or armor proficiencies.</td></tr></tbody></table>
+<Ability id="unarmed-combat-ex" icon={["boost"]}>
+<Pair single id="unarmed-combat-ex">Unarmed Combat (Ex)</Pair>
+<Pair title="Ability">A Brother of the Seal's class levels stack with any <Link to="/class/monk">monk</Link> levels for the purposes of determining his <em>flurry of blows, stunning fist,</em> and <em>unarmed strike</em> class features (including determining damage dealt by his <em>unarmed strike</em> attacks).</Pair>
+</Ability>
+<Ability id="water-splitting-stone-ex" icon={["boost"]}>
+<Pair single id="water-splitting-stone-ex">Water Splitting Stone (Ex)</Pair>
+<Pair title="Passive Ability">When attacking an object, a Brother of the Seal ignores 1 point of <Link to="/rule/hardness">hardness</Link> per class level.</Pair>
+</Ability>
+<Ability id="gatekeeper-sp" icon={["magic"]}>
+<Pair single id="gatekeeper-sp">Gatekeeper (Sp)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A Brother of the Seal may select either <Link to="/spell/hold_portal">hold portal</Link> or <Link to="/spell/arcane_lock">arcane lock</Link>, and he gains the ability to cast the selected spell once per day. Once made, this choice cannot be reversed.</Pair>
+<Pair title="At 6th Level">He may cast the spell twice a day.</Pair>
+<Pair title="At 10th Level">He may cast the selected spell three times per day.</Pair>
+</Ability>
+<Ability id="trapfinding-ex" icon={["boost","power"]}>
+<Pair single id="trapfinding-ex">Trapfinding (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A Brother of the Seal adds <Link to="/misc/half">half</Link> his class level on <Link to="/skill/perception">Perception</Link> and <Link to="/skill/disable_device">Disable Device</Link> checks made to find or disarm traps, and he can use Disable Device to disarm magical traps.</Pair>
+</Ability>
+<Ability id="runefinding-ex" icon={["boost","power"]}>
+<Pair single id="runefinding-ex">Runefinding (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Ability">A Brother of the Seal's <em>trapfinding</em> bonus becomes equal to his level while dealing with magical <Link to="/main/symbol_spells">glyphs, symbols, runes,</Link> and writings. In addition, he gains the <Link to="/talent/trap_spotter">trap spotter</Link> rogue talent, but it applies only to trapped magical writings.</Pair>
+</Ability>
+<Ability id="awesome-blow-ex" icon={["power","boost"]}>
+<Pair single id="awesome-blow-ex">Awesome Blow (Ex)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Ability"><p>A Brother of the Seal gains <Link to="/feat/awesome_blow">Awesome Blow</Link> as a bonus feat, even if he does not meet the prerequisites, adding his Wisdom modifier on <em>awesome blow</em> combat maneuver checks and dealing damage to his target equal to that dealt by his unarmed strike. Hardness ignored by the Brother of the Seal's <em>water splitting stone</em> ability applies when determining damage dealt to an obstacle while using an <em>awesome blow</em> combat maneuver.</p>
+<p>A Brother of the Seal can expend 1 ki point or one use of Stunning Fist in conjunction with this ability to affect a creature of his own size with an <em>awesome blow,</em> or 2 ki points or two uses of Stunning Fist to affect a creature one size larger. Using Stunning Fist or ki points in this fashion has no effect other than increasing the size of creature he can affect with his <em>awesome blow.</em></p>
+</Pair>
+<Pair title="At 8th Level">A Brother of the Seal can affect creatures up to his size with his Awesome Blow feat without expending a use of Stunning Fist or a ki point. In addition, he may affect a creature of any size larger than itself by spending 1 ki point or one use of Stunning Fist per size category of difference.</Pair>
+</Ability>
+<Ability id="unsealing-su" icon={["melee","touch","lower"]}>
+<Pair single id="unsealing-su">Unsealing (Su)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Ability"><p>A Brother of the Seal can attempt to breach magical wards or protections, including abjurations, glyphs, runes, symbols, and other magical writings. He must touch the warded object, creature, or area - which can be done as part of an unarmed strike for normal damage or as a melee touch attack that deals no damage - and expend one use of Stunning Fist to dispel the effect (as <Link to="/spell/dispel_magic">dispel magic</Link>, caster level equal to his character level).</p>
+<p>If the <em>unsealing</em> is successful, the effect is destroyed and the Brother of the Seal suffers no harm from it, even if it normally harms those who touch it. If the <em>unsealing</em> fails, the Brother of the Seal suffers any normal effects for touching the warded area, object, or creature, and it remains intact unless it would normally be destroyed upon being interacted with.</p>
+</Pair>
+</Ability>
+<Ability id="domino-strike-ex" icon={["boost"]}>
+<Pair single id="domino-strike-ex">Domino Strike (Ex)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">When a Brother of the Seal's <em>awesome blow</em> combat maneuver succeeds and knocks his target into an obstacle (including another creature), he adds his class level to the normal 1d6 points of damage taken by the target and the obstacle.</Pair>
+</Ability>
+<Ability id="hands-of-stone-su" icon={["boost"]}>
+<Pair single id="hands-of-stone-su">Hands of Stone (Su)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Ability">A Brother of the Seal increases his unarmed strike damage as though he were a creature <Link to="/misc/one_size_larger">one size larger</Link>.</Pair>
+</Ability>
+<Ability id="rapid-slam-ex" icon={["boost"]}>
+<Pair single id="rapid-slam-ex">Rapid Slam (Ex)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Ability">A Brother of the Seal can use his Awesome Blow feat once per round as part of a <em>flurry of blows.</em> Alternatively, he can make an <em>awesome blow</em> combat maneuver as part of a <Link to="/rule/charge">charge</Link> or as part of the same standard action he uses to perform another combat feat that involves an attack (such as <Link to="/feat/cleave">Cleave</Link> or <Link to="/feat/vital_strike">Vital Strike</Link>). He can still only make an <em>awesome blow</em> maneuver once per round regardless of how many attacks he makes.</Pair>
+</Ability>
+<Ability id="cascading-strike-ex" icon={["melee"]}>
+<Pair single id="cascading-strike-ex">Cascading Strike (Ex)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Ability"><p>When a Brother of the Seal's <em>awesome blow</em> maneuver succeeds and knocks the target into another creature of its size or smaller, the Brother of the Seal may attempt an <em>awesome blow</em> combat maneuver at a -2 penalty against this second creature. If successful, the Brother deals his unarmed strike damage to this second target (rather than the normal damage for striking an obstacle) and knocks that target back 10 feet.</p>
+<p>The Brother of the Seal can make additional <em>awesome blow</em> combat maneuvers each time a target strikes a creature behind it, with a cumulative -2 penalty for each additional target. All targets must be in a straight line. If a target is knocked simultaneously into several smaller creatures, the Brother can choose only one of them to affect with <em>cascading strike.</em></p>
+</Pair>
+</Ability>
+<Ability id="unraveling-su" icon={["boost"]}>
+<Pair single id="unraveling-su">Unraveling (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">A Brother of the Seal's <em>unsealing</em> ability can destroy force effects and abjuration, conjuration, and evocation effects that create stationary barriers (such as <Link to="/spell/prismatic_sphere">prismatic sphere</Link>, <Link to="/spell/tiny_hut">tiny hut</Link>, or <Link to="/spell/wall_of_ice">wall of ice</Link>), even if the effect cannot normally be subjected to <Link to="/spell/dispel_magic">dispel magic</Link>.</Pair>
+</Ability>
 </>};
 const _champion_of_irori = {title: "Champion of Irori", jsx: <><h2 id="pclass-champion_of_irori-champion-of-irori">Champion of Irori</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_prestige">Paths of Prestige pg. 16</Link></p>
 <p>The little-known champions of Irori give their lives in service to the perfection and uplift of society, their ultimate goal to create a safe and orderly world within which each person can find and perfect her true purpose in service to the whole. In their ethos, only through the accumulated perfection of each individual can societal transformation truly occur. Though Irori's core teachings apply equally to good, evil, and neutral individuals, champions of Irori focus on embodying and promulgating the virtues of hard work, discipline, and devotion to the causes of justice, truth, and the pursuit of perfection. It is only through this pursuit that individuals can realize true joy and liberate themselves from the cycles of reincarnation to serve the Master of Masters in the life beyond life.</p>
-<ClassBlock prereqs skills="Knowledge (religion) 5 ranks, 5 ranks total in Linguistics or other Knowledge skills" deity="Irori" special="Smite evil class feature, still mind class feature" lg al="Lawful good" />
+<ClassBlock prereqs skills="Knowledge (religion) 5 ranks, 5 ranks total in Linguistics or other Knowledge skills" deity="Irori" special={<><em>Smite evil</em> class feature, <em>still mind</em> class feature</>} lg al="Lawful good" />
 <ClassBlock noAlign acro diplo ea heal ka kd ke kg kh kl kna kno kp kr per sm spc hd={8} skp={4} />
 <h3 id="pclass-champion_of_irori-class-features">Class Features</h3>
 <ScrollContainer id="pclass-champion_of_irori--table-0"><table>
@@ -2844,23 +2896,89 @@ const _champion_of_irori = {title: "Champion of Irori", jsx: <><h2 id="pclass-ch
 <td>Whirlwind smite</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the champion of Irori prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> A champion of Irori gains no additional weapon or armor proficiencies.</p>
-<p><strong>Detect Chaos (Sp):</strong> This ability functions like a <Link to="/class/paladin">paladin's</Link> detect evil ability, but detects chaos instead of evil.</p>
-<p><strong>Martial Artist (Ex):</strong> The class levels of a champion of Irori stack with monk levels for determining the effect of his AC bonus, flurry of blows, stunning fist, and unarmed strike class features.</p>
-<p><strong>Smite Chaos (Su):</strong> At 1st level, a champion of Irori gains an additional use of his paladin's smite evil ability. In addition, he can choose to use his smite evil ability to smite chaos instead, affecting chaotic-aligned creatures and dealing 2 points of damage per class level on the first successful attack against outsiders with the chaotic subtype, chaotic-aligned aberrations, and fey. Levels in this class stack with paladin levels for the purpose of determining how much damage a paladin of Irori deals to targets of his smite. A champion of Irori cannot have both a smite evil and smite chaos effect active at the same time; using one while the other is active immediately ends the older effect. At 8th level, a champion of Irori gains an additional use of his smite evil ability.</p>
-<p><strong>Ki Pool (Su):</strong> At 2nd level, a champion of Irori gains a ki pool equal to 1/2 his class level + his Wisdom modifier; this functions like the <Link to="/class/monk">monk</Link> ability of the same name, and levels in this class stack with levels in other classes that grant a ki pool. In addition to the normal uses of this ki pool, a champion of Irori may expend 2 ki points to trigger either his lay on hands ability (if he has it) or his smite evil ability. His class levels stack with paladin levels when determining the effect of such abilities.</p>
-<p><strong>Pursuit of Knowledge (Ex):</strong> At 2nd level, a champion of Irori adds 1/2 his class level on all Knowledge checks and can make Knowledge skill checks untrained.</p>
-<p><strong>Sweeping Smite (Ex):</strong> At 3rd level, as a standard action, a champion of Irori can make a single unarmed strike while using his smite evil or smite chaos ability. If the attack hits, he can make another attack at the same bonus against an evil or chaotic creature adjacent to the first and also within reach. He gains the benefits of smite chaos or smite evil (whichever he was already using), except for additional damage for the first attack, against that creature until the beginning of his next turn. This does not require an additional daily use of smite evil or smite chaos.</p>
-<p>At 6th level, a champion of Irori can use this ability to attack any number of opponents, as long as each is within his threatened area and adjacent to the previous target. This ability functions similarly to the <Link to="/feat/cleave">Cleave</Link> and <Link to="/feat/great_cleave">Great Cleave</Link> feats, but does not stack with them and does not result in an AC penalty.</p>
-<p><strong>Valiant Stand (Su):</strong> At 4th level, a champion of Irori gains a sacred bonus on attack rolls and to AC equal to 1/2 his class level when adjacent to more than one opponent. He does not gain this bonus if he is also adjacent to an ally.</p>
-<p><strong>Shield the Weak (Su):</strong> At 5th level, as an immediate action once per round, a champion of Irori can shield a number of adjacent allies equal to his Wisdom modifier from a burst, cone, line, or spread effect that allows a Reflex saving throw and which he and his allies are all affected by. The champion of Irori must forgo his own saving throw, but adjacent allies gain improved cover against the effect, providing a +4 bonus on Reflex saves and improved evasion against the effect.</p>
-<p><strong>Skill Mastery:</strong> At 6th level, a champion of Irori becomes well practiced in a certain number of his skills. This ability functions exactly like the skill mastery advanced rogue talent.</p>
-<p><strong>Perfect Opening (Ex):</strong> At 7th level, once per round a champion of Irori can make an attack of opportunity against an enemy he threatens when that enemy confirms a critical hit against the champion or an ally. The champion of Irori can make this attack of opportunity even if he would be killed or incapacitated by the critical hit, resolving the attack after the critical hit deals damage but before he falls unconscious or dies. If the champion of Irori's attack of opportunity hits, it is automatically a critical threat.</p>
-<p><strong>One Finger (Su):</strong> At 8th level, as a standard action, a champion of Irori can resolve a single unarmed attack as a melee touch attack.</p>
-<p><strong>Perfect Strike (Su):</strong> At 9th level, a champion of Irori can expend 1 point from his ki pool as a swift action to perfect the next unarmed attack he makes before the end of his turn. Attack and damage rolls are rolled twice and the champion of Irori selects which result to use.</p>
-<p><strong>Whirlwind Smite (Ex):</strong> At 10th level, as a full-round action, a champion of Irori can make one unarmed strike against every creature he threatens, as if he possessed the <Link to="/feat/whirlwind_attack">Whirlwind Attack</Link> feat (though he can use it only with unarmed strikes). He can also trigger either his smite evil or smite chaos ability while doing so, gaining its benefits against every creature he attacks for a number of rounds equal to his Wisdom bonus.</p>
-<p><strong>Code of Conduct:</strong> A champion of Irori embraces law and goodness as other paladins do, conducting himself with honor and protecting the innocent; he loses all class features if he ever willingly commits an evil act. A champion of Irori must avoid entanglements that would distract him from the pursuit of perfection, and may not incur debts nor give loans to others - though he is encouraged to give freely to those in need. He likewise turns away potential followers of any sort, and may not recruit (and must discharge from service, if already acquired) any cohort, follower, animal companion, familiar, special mount, or similar creature.</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><td colSpan={3} className="sw se">A champion of Irori gains no additional weapon or armor proficiencies.</td></tr></tbody></table>
+<Ability id="detect-chaos-sp" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="detect-chaos-sp">Detect Chaos (Sp)</Pair>
+<Pair title="Ability">This ability functions like a <Link to="/class/paladin">paladin's</Link> <em>detect evil</em> ability, but detects chaos instead of evil.</Pair>
+</Ability>
+<Ability id="detect-evil-sp" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="detect-evil-sp" flavor="Text from the paladin ability.">Detect Evil (Sp)</Pair>
+<Pair title="Ability">At will, you can use <Link to="/spell/detect_evil">detect evil</Link>, as the spell.</Pair>
+<Pair title="Move-Equivalent Action">You can concentrate on a single item or individual within 60 feet and determine if it is evil, learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not <em>detect evil</em> in any other object or individual within range.</Pair>
+</Ability>
+<Ability id="martial-artist-ex" icon={["boost"]}>
+<Pair single id="martial-artist-ex">Martial Artist (Ex)</Pair>
+<Pair title="Ability">The class levels of a champion of Irori stack with monk levels for determining the effect of his <em>AC bonus, flurry of blows, stunning fist,</em> and <em>unarmed strike</em> class features.</Pair>
+</Ability>
+<Ability id="smite-chaos-su" icon={["boost","power"]}>
+<Pair single id="smite-chaos-su">Smite Chaos (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Ability"><p>A champion of Irori gains an additional use of his paladin's <em>smite evil</em> ability. In addition, he can choose to use his <em>smite evil</em> ability to <em>smite chaos</em> instead, affecting chaotic-aligned creatures and dealing 2 points of damage per class level on the first successful attack against outsiders with the chaotic subtype, chaotic-aligned aberrations, and fey.</p>
+<p>Levels in this class stack with paladin levels for the purpose of determining how much damage a paladin of Irori deals to targets of his smite. A champion of Irori cannot have both a <em>smite evil</em> and <em>smite chaos</em> effect active at the same time; using one while the other is active immediately ends the older effect.</p>
+</Pair>
+<Pair title="At 8th Level">A champion of Irori gains an additional use of his <em>smite evil</em> ability.</Pair>
+</Ability>
+<Ability id="ki-pool-su" icon={["power"]}>
+<Pair single id="ki-pool-su">Ki Pool (Su)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability"><p>A champion of Irori gains a ki pool equal to <Link to="/misc/half">half</Link> his class level + his Wisdom modifier; this functions like the <Link to="/class/monk">monk</Link> ability of the same name, and levels in this class stack with levels in other classes that grant a ki pool.</p>
+<p>In addition to the normal uses of this ki pool, a champion of Irori may expend 2 ki points to trigger either his <Link to="/ability/lay_on_hands">lay on hands</Link> ability (if he has it) or his <em>smite evil</em> ability. His class levels stack with paladin levels when determining the effect of such abilities.</p>
+</Pair>
+</Ability>
+<Ability id="pursuit-of-knowledge-ex" icon={["boost","power"]}>
+<Pair single id="pursuit-of-knowledge-ex">Pursuit of Knowledge (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A champion of Irori adds &frac12; his class level on all <Link to="/skill/knowledge">Knowledge</Link> checks and can make Knowledge skill checks untrained.</Pair>
+</Ability>
+<Ability id="sweeping-smite-ex" icon={["boost"]}>
+<Pair single id="sweeping-smite-ex">Sweeping Smite (Ex)</Pair>
+<Pair title="Gained">At 3rd Level</Pair>
+<Pair title="Standard Action">A champion of Irori can make a single unarmed strike while using his <em>smite evil</em> or <em>smite chaos</em> ability. If the attack hits, he can make another attack at the same bonus against an evil or chaotic creature adjacent to the first and also within reach. He gains the benefits of <em>smite chaos</em> or <em>smite evil</em> (whichever he was already using), except for additional damage for the first attack, against that creature until the beginning of his next turn. This does not require an additional daily use of <em>smite evil</em> or <em>smite chaos.</em></Pair>
+<Pair title="At 6th Level">A champion of Irori can use this ability to attack any number of opponents, as long as each is within his threatened area and adjacent to the previous target.</Pair>
+<Pair title="Special">This ability functions similarly to the <Link to="/feat/cleave">Cleave</Link> and <Link to="/feat/great_cleave">Great Cleave</Link> feats, but does not stack with them and does not result in an AC penalty.</Pair>
+</Ability>
+<Ability id="valiant-stand-su" icon={["boost"]}>
+<Pair single id="valiant-stand-su">Valiant Stand (Su)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Passive Ability">A champion of Irori gains a sacred bonus on attack rolls and to AC equal to &frac12; his class level when adjacent to more than one opponent. He does not gain this bonus if he is also adjacent to an ally.</Pair>
+</Ability>
+<Ability id="shield-the-weak-su" icon={["protect"]}>
+<Pair single id="shield-the-weak-su">Shield the Weak (Su)</Pair>
+<Pair title="Gained">At 5th Level</Pair>
+<Pair title="Immediate Action">Once per round, a champion of Irori can shield a number of adjacent allies equal to his Wisdom modifier from a burst, cone, line, or spread effect that allows a Reflex saving throw and which he and his allies are all affected by. The champion of Irori must forgo his own saving throw, but adjacent allies gain improved <Link to="/rule/cover">cover</Link> against the effect, providing a +4 bonus on Reflex saves and <Link to="/ability/improved_evasion">improved evasion</Link> against the effect.</Pair>
+</Ability>
+<Ability id="skill-mastery" icon={["power"]}>
+<Pair single id="skill-mastery">Skill Mastery</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">A champion of Irori becomes well practiced in a certain number of his skills. This ability functions exactly like the <Link to="/talent/skill_mastery">skill mastery</Link> advanced rogue talent.</Pair>
+</Ability>
+<Ability id="perfect-opening-ex" icon={["melee"]}>
+<Pair single id="perfect-opening-ex">Perfect Opening (Ex)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Ability">Once per round a champion of Irori can make an attack of opportunity against an enemy he threatens when that enemy confirms a critical hit against the champion or an ally. The champion of Irori can make this attack of opportunity even if he would be killed or incapacitated by the critical hit, resolving the attack after the critical hit deals damage but before he falls unconscious or dies. If the champion of Irori's attack of opportunity hits, it is automatically a critical threat.</Pair>
+</Ability>
+<Ability id="one-finger-su" icon={["touch"]}>
+<Pair single id="one-finger-su">One Finger (Su)</Pair>
+<Pair title="Gained">At 8th Level</Pair>
+<Pair title="Standard Action">A champion of Irori can resolve a single unarmed attack as a melee touch attack.</Pair>
+</Ability>
+<Ability id="perfect-strike-su" icon={["roll"]}>
+<Pair single id="perfect-strike-su">Perfect Strike (Su)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Swift Action">A champion of Irori can expend 1 point from his ki pool to perfect the next unarmed attack he makes before the end of his turn. Attack and damage rolls are rolled twice and the champion of Irori selects which result to use.</Pair>
+</Ability>
+<Ability id="whirlwind-smite-ex" icon={["melee"]}>
+<Pair single id="whirlwind-smite-ex">Whirlwind Smite (Ex)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Full-Round Action">A champion of Irori can make one unarmed strike against every creature he threatens, as if he possessed the <Link to="/feat/whirlwind_attack">Whirlwind Attack</Link> feat (though he can use it only with unarmed strikes). He can also trigger either his <em>smite evil</em> or <em>smite chaos</em> ability while doing so, gaining its benefits against every creature he attacks for a number of rounds equal to his Wisdom bonus.</Pair>
+</Ability>
+<Ability id="code-of-conduct" icon={["info","warning"]}>
+<Pair single id="code-of-conduct">Code of Conduct</Pair>
+<Pair title="Info"><p>A champion of Irori embraces law and goodness as other paladins do, conducting himself with honor and protecting the innocent; he loses all class features if he ever willingly commits an evil act.</p>
+<p>A champion of Irori must avoid entanglements that would distract him from the pursuit of perfection, and may not incur debts nor give loans to others - though he is encouraged to give freely to those in need.</p>
+<p>He likewise turns away potential followers of any sort, and may not recruit (and must discharge from service, if already acquired) any cohort, follower, animal companion, familiar, special mount, or similar creature.</p>
+</Pair>
+</Ability>
 </>};
 const _chernasardo_warden = {title: "Chernasardo Warden", jsx: <><h2 id="pclass-chernasardo_warden-chernasardo-warden">Chernasardo Warden</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_116_fangs_of_war">Pathfinder #116: Fangs of War pg. 68</Link></p>
