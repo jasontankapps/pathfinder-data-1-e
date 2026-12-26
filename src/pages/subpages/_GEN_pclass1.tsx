@@ -1,6 +1,7 @@
 import Link from '../../components/Link';
 import Pair from '../../components/AbPair';
 import Ability from '../../components/Ability';
+import {Block,Row,Cell} from '../../components/Block';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
 import Message from '../../components/Message';
@@ -3079,33 +3080,94 @@ const _chernasardo_warden = {title: "Chernasardo Warden", jsx: <><h2 id="pclass-
 <td>Aligned class, phantom strike</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>All of the following are class features of the Chernasardo warden prestige class.</p>
-<p><strong>Weapon and Armor Proficiency:</strong> Chernasardo wardens are proficient with all simple and martial weapons, and light armor and bucklers.</p>
-<p><strong>Forest Magic (Sp):</strong> A Chernasardo warden is one with the forest and gains a number of spell-like abilities due to this arboreal affinity. She uses her Chernasardo warden level as her caster level. She can select one of the following spells to gain as a spell-like ability at 1st level, usable once per day: <Link to="/spell/alarm">alarm</Link>, <Link to="/spell/detect_snares_and_pits">detect snares and pits</Link>, <Link to="/spell/endure_elements">endure elements</Link>, <Link to="/spell/entangle">entangle</Link>, <Link to="/spell/jump">jump</Link>, <Link to="/spell/longstrider">longstrider</Link>, or <Link to="/spell/pass_without_trace">pass without trace</Link>. Spell-like abilities selected from this list can be used three times per day at 3rd level and five times per day at 5th level.</p>
-<p>At 3rd level she gains a second spell-like ability and adds the following spells to her available choices: <Link to="/spell/fog_cloud">fog cloud</Link>, <Link to="/spell/snare">snare</Link>, <Link to="/spell/spider_climb">spider climb</Link>, and <Link to="/spell/spike_growth">spike growth</Link>. Spell-like abilities selected from this list can be used once per day at 3rd level, three times per day at 5th level, and five times per day at 7th level.</p>
-<p>At 5th level she gains a third spell-like ability and adds the following spells to her available choices: <Link to="/spell/barkskin">barkskin</Link>, <Link to="/spell/cure_light_wounds">cure light wounds</Link>, <Link to="/spell/darkvision">darkvision</Link>, <Link to="/spell/gravity_bow">gravity bow</Link>, <Link to="/spell/lead_blades">lead blades</Link>, <Link to="/spell/plant_growth">plant growth</Link>, and <Link to="/spell/spectral_scout">spectral scout</Link>. Spell-like abilities from this list can be used once per day at 5th level, three times per day at 7th level, and five times per day at 9th level.</p>
-<p>At 7th level she gains a fourth spell-like ability and adds the following spells to her available choices: <Link to="/spell/commune_with_nature">commune with nature</Link>, <Link to="/spell/cure_moderate_wounds">cure moderate wounds</Link>, <Link to="/spell/nondetection">nondetection</Link>, <Link to="/spell/sylvan_hideaway">sylvan hideaway</Link>, and <Link to="/spell/tree_shape">tree shape</Link>. Spell-like abilities selected from this list can be used once per day at 7th level and three times per day at 9th level.</p>
-<p>At 9th level, she gains a fifth spell-like ability and adds the following spells to her available choices: <Link to="/spell/cure_serious_wounds">cure serious wounds</Link>, <Link to="/spell/discern_lies">discern lies</Link>, <Link to="/spell/freedom_of_movement">freedom of movement</Link>, and <Link to="/spell/tree_stride">tree stride</Link>. Spell-like abilities selected from this list can be used once per day.</p>
-<p><strong>Unchained Heart (Ex):</strong> A Chernasardo warden's free spirit goes far beyond simple stubbornness. At 1st level, she gains a +2 bonus on Will saving throws made against compulsions and mind-affecting effects. If she succeeds at this saving throw, the Chernasardo warden gains a +1 bonus on attack rolls against the source of the spell or effect for 1d4 rounds. The bonus on saving throws increases to +3 at 4th level and +4 at 7th level.</p>
-<p><strong>Aligned Class (Ex):</strong> Chernasardo wardens come from all walks of life, each offering a unique perspective and skill set. At 2nd level, a Chernasardo warden must choose a class she belonged to before adding the prestige class to be her aligned class. She gains all the class features for one additional level of her aligned class as if she had gained a level in it. She gains the class features of an additional level of her aligned class at 4th, 6th, 8th, and 10th levels. She still retains the Hit Dice, base attack bonus, saving throw bonuses, and skill ranks of the prestige class.</p>
-<p><strong>Bonus Feats:</strong> At 2nd, 5th, and 8th levels, a Chernasardo warden gains a bonus feat. She must meet the bonus feat's prerequisites. She can choose one from the following list: <Link to="/feat/broken_wing_gambit">Broken Wing Gambit</Link>, <Link to="/feat/combat_expertise">Combat Expertise</Link>, <Link to="/feat/combat_patrol">Combat Patrol</Link>, <Link to="/feat/delayed_spell">Delayed Spell</Link>, <Link to="/feat/greater_dirty_trick">Greater Dirty Trick</Link>, <Link to="/feat/improved_dirty_trick">Improved Dirty Trick</Link>, <Link to="/feat/learn_ranger_trap">Learn Ranger Trap</Link>, <Link to="/feat/overwatch_style">Overwatch Style</Link>, <Link to="/feat/overwatch_tactician">Overwatch Tactician</Link>, <Link to="/feat/overwatch_vortex">Overwatch Vortex</Link>, <Link to="/feat/paired_opportunists">Paired Opportunists</Link>, <Link to="/feat/quick_trapper">Quick Trapper</Link>, <Link to="/feat/shot_on_the_run">Shot on the Run</Link>, <Link to="/feat/silent_spell">Silent Spell</Link>, <Link to="/feat/spring_attack">Spring Attack</Link>, <Link to="/feat/still_spell">Still Spell</Link>, <Link to="/feat/target_of_opportunity">Target of Opportunity</Link>, <Link to="/feat/weapon_trick">Weapon Trick</Link>, and <Link to="/feat/whirlwind_attack">Whirlwind Attack</Link>.</p>
-<p><strong>Guerrilla Tactics (Ex):</strong> A Chernasardo warden is an expert at hit-and-run attacks, sabotage, and subterfuge. At 3rd level, she can use the following tactics in combat. She can gain the bonus of only a single tactic at a time, but can switch between them as a swift action. If the Chernasardo warden becomes confused, frightened, panicked, or shaken, she cannot gain any bonuses from guerrilla tactics for as long as the condition persists.</p>
-<blockquote>
-<p><strong>Exploit Weakness:</strong> When flanking an enemy, a Chernasardo warden can forgo the +2 bonus on attack rolls from flanking until the start of her next turn in order to further punish the foe. On a successful hit against a flanked enemy while forgoing the attack bonus, the Chernasardo warden can perform a disarm, sunder, or trip combat maneuver against the target as a swift action at her full base attack bonus. This action still provokes attacks of opportunity as normal.</p>
-<p><strong>Sneak Attack:</strong> A Chernasardo warden gains sneak attack +1d6. This increases to +2d6 at 6th level and +3d6 at 9th level.</p>
-<p><strong>Sniping Prowess:</strong> The Chernasardo warden takes advantage of any available cover. Her penalty on Stealth checks to snipe changes to -16. The penalty changes to -12 at 6th level and -8 at 9th level.</p>
-<p><strong>Sprite Step:</strong> When moving through wooded terrain, the Chernasardo warden gains a +4 competence bonus on Acrobatics and Climb checks. While climbing, she does not lose her Dexterity bonus to AC and does not take a penalty for climbing quickly.</p>
-</blockquote>
-<p><strong>Advanced Tactics (Ex):</strong> At 6th level, a Chernasardo warden adds the following tactics to her list of choices.</p>
-<blockquote>
-<p><strong>Preemptive Strike:</strong> The Chernasardo warden strikes before her targets can react. When acting during a surprise round, she can take one move action and one standard action. She cannot take a full-round action during a surprise round, as normal.</p>
-<p><strong>Trick Shot:</strong> This tactic allows the Chernasardo warden to attempt Dirty Trick combat maneuver checks with a ranged weapon at a -4 penalty. At 9th level, this penalty changes to -2.</p>
-</blockquote>
-<p><strong>Second Tactic (Ex):</strong> At 9th level, a Chernasardo warden is able to benefit from two tactics at a time. She can change one of these at a time as a swift action.</p>
-<p><strong>Phantom Strike (Ex):</strong> At 10th level, a Chernasardo warden becomes a true master of the battlefield. She can always move at her full speed across nonmagical difficult terrain and does not take movement penalties due to poor visibility.</p>
-<p>A number of times per day equal to her Intelligence modifier, when the Chernasardo warden deals weapon damage to an opponent who is unaware of her presence, she can deal an additional 2d6 points of precision damage or cause the target to cower for 2d6 rounds. The target receives a Will saving throw to negate the cowering effect (DC = 10 + half the Chernasardo warden's character level + her Intelligence modifier).</p>
+<table className="class p"><thead><tr><th className="nw ne ion-text-center" scope="col" colSpan={3}>Weapon and Armor Proficiencies</th></tr></thead><tbody><tr><th scope="row" rowSpan={2}>Weapons</th><td colSpan={2}>All <Link to="/main/equipment_weapons_simple">simple weapons</Link></td></tr><tr><td colSpan={2}>All <Link to="/main/equipment_weapons_martial">martial weapons</Link></td></tr><tr><th>Armor?</th><td colSpan={2}>Light armor</td></tr><tr><th className="sw">Shields?</th><td colSpan={2} className="se">Only <Link to="/eq-armor/buckler">bucklers</Link></td></tr></tbody></table>
+<Ability id="forest-magic-sp" icon={["magic"]}>
+<Pair single id="forest-magic-sp">Forest Magic (Sp)</Pair>
+<Pair title="Ability"><p>A Chernasardo warden is one with the forest and gains a number of spell-like abilities due to this arboreal affinity. She uses her Chernasardo warden level as her caster level.</p>
+<Block size="minimal">
+<Row><Cell>List A</Cell><Cell><Link to="/spell/alarm">Alarm</Link>, <Link to="/spell/detect_snares_and_pits">detect snares and pits</Link>, <Link to="/spell/endure_elements">endure elements</Link>, <Link to="/spell/entangle">entangle</Link>, <Link to="/spell/jump">jump</Link>, <Link to="/spell/longstrider">longstrider</Link>, <Link to="/spell/pass_without_trace">pass without trace</Link></Cell></Row>
+<Row><Cell>List B</Cell><Cell><Link to="/spell/fog_cloud">Fog cloud</Link>, <Link to="/spell/snare">snare</Link>, <Link to="/spell/spider_climb">spider climb</Link>, <Link to="/spell/spike_growth">spike growth</Link></Cell></Row>
+<Row><Cell>List C</Cell><Cell><Link to="/spell/barkskin">Barkskin</Link>, <Link to="/spell/cure_light_wounds">cure light wounds</Link>, <Link to="/spell/darkvision">darkvision</Link>, <Link to="/spell/gravity_bow">gravity bow</Link>, <Link to="/spell/lead_blades">lead blades</Link>, <Link to="/spell/plant_growth">plant growth</Link>, <Link to="/spell/spectral_scout">spectral scout</Link></Cell></Row>
+<Row><Cell>List D</Cell><Cell><Link to="/spell/commune_with_nature">Commune with nature</Link>, <Link to="/spell/cure_moderate_wounds">cure moderate wounds</Link>, <Link to="/spell/nondetection">nondetection</Link>, <Link to="/spell/sylvan_hideaway">sylvan hideaway</Link>, <Link to="/spell/tree_shape">tree shape</Link></Cell></Row>
+<Row><Cell>List E</Cell><Cell><Link to="/spell/cure_serious_wounds">Cure serious wounds</Link>, <Link to="/spell/discern_lies">discern lies</Link>, <Link to="/spell/freedom_of_movement">freedom of movement</Link>, <Link to="/spell/tree_stride">tree stride</Link></Cell></Row></Block>
+</Pair>
+<Pair title="At 1st Level">She can select a spell from List A to gain as a spell-like ability, usable once per day.</Pair>
+<Pair title="At 3rd Level">She gains a second spell-like ability from either List A or List B. Spell-like abilities selected from List A can now be used three times per day. Those from List B are usable once a day.</Pair>
+<Pair title="At 5th Level">She gains a third spell-like ability from List A, B, or C. Spell-like abilities from List A can now be used five times a day. Those from List B can now be used three times a day. Those from List C are usable once a day.</Pair>
+<Pair title="At 7th Level">She gains a fourth spell-like ability from List A, B, C, or D. Spell-like abilities from List B can now be used five times a day. Those from List C can now be used three times a day. Those from List D are usable once a day.</Pair>
+<Pair title="At 9th Level">She gains a fifth spell-like ability from any List. Spell-like abilities from List C can now be used five times a day. Those from List D can now be used three times a day. Those from List E are usable once a day.</Pair>
+</Ability>
+<Ability id="unchained-heart-ex" icon={["def","boost"]}>
+<Pair single id="unchained-heart-ex" flavor="A Chernasardo warden's free spirit goes far beyond simple stubbornness.">Unchained Heart (Ex)</Pair>
+<Pair title="At 1st Level">She gains a +2 bonus on Will saving throws made against compulsions and mind-affecting effects. If she succeeds at this saving throw, the Chernasardo warden gains a +1 bonus on attack rolls against the source of the spell or effect for 1d4 rounds.</Pair>
+<Pair title="At 4th Level">The bonus on saving throws increases to +3.</Pair>
+<Pair title="At 7th Level">It becomes +4.</Pair>
+</Ability>
+<Ability id="aligned-class-ex" icon={["boost"]}>
+<Pair single id="aligned-class-ex" flavor="Chernasardo wardens come from all walks of life, each offering a unique perspective and skill set.">Aligned Class (Ex)</Pair>
+<Pair title="At 2nd Level">A Chernasardo warden must choose a class she belonged to before adding the prestige class to be her <em>aligned class.</em> She gains all the class features for one additional level of her <em>aligned class</em> as if she had gained a level in it. She still retains the Hit Dice, base attack bonus, saving throw bonuses, and skill ranks of the prestige class.</Pair>
+<Pair title="At 4th Level">She gains the class features of an additional level of her <em>aligned class,</em> following the rules above.</Pair>
+<Pair title="At 6th Level">She gains the class features of an additional level of her <em>aligned class,</em> following the rules above.</Pair>
+<Pair title="At 8th Level">She gains the class features of an additional level of her <em>aligned class,</em> following the rules above.</Pair>
+<Pair title="At 10th Level">She gains the class features of an additional level of her <em>aligned class,</em> following the rules above.</Pair>
+</Ability>
+<Ability id="bonus-feats" icon={["power"]}>
+<Pair single id="bonus-feats">Bonus Feats</Pair>
+<Pair title="At 2nd Level">A Chernasardo warden gains a bonus feat. She must meet the bonus feat's prerequisites. She can choose one from the following list: <Link to="/feat/broken_wing_gambit">Broken Wing Gambit</Link>, <Link to="/feat/combat_expertise">Combat Expertise</Link>, <Link to="/feat/combat_patrol">Combat Patrol</Link>, <Link to="/feat/delayed_spell">Delayed Spell</Link>, <Link to="/feat/greater_dirty_trick">Greater Dirty Trick</Link>, <Link to="/feat/improved_dirty_trick">Improved Dirty Trick</Link>, <Link to="/feat/learn_ranger_trap">Learn Ranger Trap</Link>, <Link to="/feat/overwatch_style">Overwatch Style</Link>, <Link to="/feat/overwatch_tactician">Overwatch Tactician</Link>, <Link to="/feat/overwatch_vortex">Overwatch Vortex</Link>, <Link to="/feat/paired_opportunists">Paired Opportunists</Link>, <Link to="/feat/quick_trapper">Quick Trapper</Link>, <Link to="/feat/shot_on_the_run">Shot on the Run</Link>, <Link to="/feat/silent_spell">Silent Spell</Link>, <Link to="/feat/spring_attack">Spring Attack</Link>, <Link to="/feat/still_spell">Still Spell</Link>, <Link to="/feat/target_of_opportunity">Target of Opportunity</Link>, <Link to="/feat/weapon_trick">Weapon Trick</Link>, and <Link to="/feat/whirlwind_attack">Whirlwind Attack</Link>.</Pair>
+<Pair title="At 5th Level">She gains another feat, following the rules above.</Pair>
+<Pair title="At 8th Level">She gains another feat, following the rules above.</Pair>
+</Ability>
+<Ability id="guerrilla-tactics-ex" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="guerrilla-tactics-ex" flavor="A Chernasardo warden is an expert at hit-and-run attacks, sabotage, and subterfuge.">Guerrilla Tactics (Ex)</Pair>
+<Pair title="At 3rd Level">She can use the following <em>tactics</em> in combat. She can gain the bonus of only a single <em>tactic</em> at a time, but can switch between them as a <strong className="hl">swift action</strong>. If the Chernasardo warden becomes confused, frightened, panicked, or shaken, she cannot gain any bonuses from <em>guerrilla tactics</em> for as long as the condition persists.</Pair>
+</Ability>
+<Ability id="exploit-weakness" extraClasses="subAbility" icon={["down","melee"]}>
+<Pair single id="exploit-weakness">Exploit Weakness</Pair>
+<Pair title="Ability">When <Link to="/rule/flanking">flanking</Link> an enemy, a Chernasardo warden can forgo the +2 bonus on attack rolls from flanking until the start of her next turn in order to further punish the foe. On a successful hit against a flanked enemy while forgoing the attack bonus, the Chernasardo warden can perform a <Link to="/rule/disarm">disarm</Link>, <Link to="/rule/sunder">sunder</Link>, or <Link to="/rule/trip">trip</Link> combat maneuver against the target as a <strong className="hl">swift action</strong> at her full base attack bonus. This action still provokes attacks of opportunity as normal.</Pair>
+</Ability>
+<Ability id="sneak-attack" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="sneak-attack">Sneak Attack</Pair>
+<Pair title="Ability">A Chernasardo warden gains <Link to="/ability/sneak_attack">sneak attack</Link> +1d6.</Pair>
+<Pair title="At 6th Level">This increases to +2d6.</Pair>
+<Pair title="At 9th Level">This becomes +3d6.</Pair>
+</Ability>
+<Ability id="sniping-prowess" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="sniping-prowess" flavor="The Chernasardo warden takes advantage of any available cover.">Sniping Prowess</Pair>
+<Pair title="Passive Ability">Her penalty on <Link to="/skill/stealth">Stealth</Link> checks to snipe changes to -16.</Pair>
+<Pair title="At 6th Level">The penalty changes to -12.</Pair>
+<Pair title="At 9th Level">The penalty becomes -8.</Pair>
+</Ability>
+<Ability id="sprite-step" extraClasses="subAbility" icon={["boost","def"]}>
+<Pair single id="sprite-step">Sprite Step</Pair>
+<Pair title="Passive Ability">When moving through wooded terrain, the Chernasardo warden gains a +4 competence bonus on <Link to="/skill/acrobatics">Acrobatics</Link> and <Link to="/skill/climb">Climb</Link> checks. While climbing, she does not lose her Dexterity bonus to AC and does not take a penalty for climbing quickly.</Pair>
+</Ability>
+<Ability id="advanced-tactics-ex" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="advanced-tactics-ex">Advanced Tactics (Ex)</Pair>
+<Pair title="Gained">At 6th Level</Pair>
+<Pair title="Ability">A Chernasardo warden adds the following tactics to her list of choices.</Pair>
+</Ability>
+<Ability id="preemptive-strike" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="preemptive-strike" flavor="The Chernasardo warden strikes before her targets can react.">Preemptive Strike</Pair>
+<Pair title="Ability">When acting during a surprise round, she can take one move action and one standard action. She cannot take a full-round action during a surprise round, as normal.</Pair>
+</Ability>
+<Ability id="trick-shot" extraClasses="subAbility" icon={["ranged"]}>
+<Pair single id="trick-shot">Trick Shot</Pair>
+<Pair title="Ability">This <em>tactic</em> allows the Chernasardo warden to attempt <Link to="/rule/dirty_trick">Dirty Trick</Link> combat maneuver checks with a ranged weapon at a -4 penalty.</Pair>
+<Pair title="At 9th Level">This penalty changes to -2.</Pair>
+</Ability>
+<Ability id="second-tactic-ex" icon={["boost"]}>
+<Pair single id="second-tactic-ex">Second Tactic (Ex)</Pair>
+<Pair title="Gained">At 9th Level</Pair>
+<Pair title="Ability">A Chernasardo warden is able to benefit from two <em>tactics</em> at a time. She can change one of these at a time as a <strong className="hl">swift action</strong>.</Pair>
+</Ability>
+<Ability id="phantom-strike-ex" icon={["boost","def","lower"]}>
+<Pair single id="phantom-strike-ex" flavor="A Chernasardo warden becomes a true master of the battlefield.">Phantom Strike (Ex)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Ability">She can always move at her full speed across nonmagical difficult terrain and does not take movement penalties due to poor visibility.</Pair>
+<Pair title="Ability">A number of times per day equal to her Intelligence modifier, when the Chernasardo warden deals weapon damage to an opponent who is unaware of her presence, she can deal an additional 2d6 points of precision damage or cause the target to <Link to="/misc/cower">cower</Link> for 2d6 rounds. The target receives a Will saving throw to negate the cowering effect (DC = 10 + half the Chernasardo warden's character level + her Intelligence modifier).</Pair>
+</Ability>
 </>};
-const _crimson_templar = {title: "Crimson Templar", jsx: <><h2 id="pclass-crimson_templar-crimson-templar">Crimson Templar</h2>
+const _crimson_templar = {hasJL:true,title: "Crimson Templar", jsx: <><div className="jumpList" id="pclass-crimson_templar-jumplist"><h2>Jump to:</h2><ul><li><InnerLink toTop to="pclass-crimson_templar-ex-crimson-templars">Ex-Crimson Templars</InnerLink></li></ul></div><h2 id="pclass-crimson_templar-crimson-templar">Crimson Templar</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_the_righteous">Paths of the Righteous pg. 8</Link></p>
 <p>Even the most devout followers of good can recognize the need for ruthlessness when opposing true evil. The crimson templars of Ragathiel are taught that mercy is a virtue reserved for only those capable of accepting redemption. They must learn this lesson well, for they are trained to face the heartless legions of Hell. These women and men are Heaven's assassins, and they tread a bloody path so the oaths of others remain untarnished. Their mission is a thankless one, as righteous allies often view them as just a step away from corruption.</p>
 <ClassBlock prereqs bab={6} feats="Power Attack,Vital Strike" deity="Ragathiel" weaponprof="Bastard sword" lg al="Lawful good" />
@@ -3203,20 +3265,70 @@ const _crimson_templar = {title: "Crimson Templar", jsx: <><h2 id="pclass-crimso
 <td>Divine boon 3, fiendish studies +6</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are the class features of the crimson templar prestige class.</p>
-<p><strong>Fiendish Studies (Ex):</strong> As a move action, a crimson templar can study an outsider with the evil subtype he can see. The crimson templar then gains a +2 bonus on Bluff, Disguise, Intimidate, Knowledge, Perception, Sense Motive, Stealth, and Survival checks against that outsider, and a +2 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of crimson templar class abilities against that opponent increase by 2. A crimson templar can maintain these bonuses against only one evil outsider at a time; these bonuses remain in effect until either the outsider is dead or the crimson templar studies a new evil outsider.</p>
-<p>If a crimson templar deals sneak attack damage to an evil outsider, he can study that target as an immediate action, allowing him to apply his fiendish studies bonuses against that target (including to the weapon damage roll). At 2nd level, a crimson templar can study an evil outsider as a move or swift action.</p>
-<p>At 5th and 10th levels, the bonuses on weapon attack rolls, damage rolls, and skill checks and to the DCs of crimson templar abilities against an evil outsider increase by 2. In addition, at 5th level and 10th levels, the crimson templar is able to maintain these bonuses against an additional evil outsider at the same time. The crimson templar can end these bonuses as a free action, allowing him to study another target.</p>
-<p>The bonuses from fiendish studies stack with any bonuses gained from the <Link to="/class/slayer">slayer's</Link> studied target ability or a <Link to="/class/ranger">ranger's</Link> favored enemy ability.</p>
-<p><strong>Obedience:</strong> At 1st level, a crimson templar gains <Link to="/feat/deific_obedience">Deific Obedience</Link> as a bonus feat. If the crimson templar already has this feat or <Link to="/feat/celestial_obedience">Celestial Obedience</Link>, he instead gains a bonus combat feat.</p>
-<p><strong>Shield of Wings (Su):</strong> At 1st level, a crimson templar gains fire resistance 5. This increases to fire resistance 10 at 3rd level, increases to fire resistance 30 at 6th level, and becomes immunity to fire at 9th level. As a swift action, a crimson templar can manifest a set of five burning wings from his back to gain a fly speed of 40 feet (average maneuverability) for a number of minutes equal to his crimson templar level. He can dismiss these wings as a move action, but any remaining duration is lost. While the crimson templar has these wings, and for a number of minutes equal to the number of minutes the crimson templar had wings after the duration ends or the wings are dismissed, the crimson templar does not have the fire resistance or immunity granted by shield of wings.</p>
-<p><strong>Ruthlessness (Ex):</strong> At 2nd level, a crimson templar can use a <Link to="/eq-weapon/bastard_sword">bastard sword</Link> to deliver a coup de grace to a helpless opponent as a standard action.</p>
-<p><strong>Sneak Attack (Ex):</strong> This ability is like the rogue ability of the same name. The extra damage dealt is 1d6 at 2nd level and increases by 1d6 every 3 levels thereafter. If a crimson templar gains sneak attack from another source, the bonuses to damage stack.</p>
-<p><strong>Bonus Feat:</strong> At 3rd level, 6th level, and 9th level, the crimson templar gains a bonus <Link to="/main/combat_feat">combat feat</Link>. He must still meet any prerequisites for these bonus feats.</p>
-<p><strong>Divine Boon:</strong> At 4th level, the crimson templar gains Ragathiel's first boon. At 7th level, he gains the second boon. At 10th level, he gains the third boon. This ability allows the crimson templar to access these boons earlier than with the <Link to="/feat/deific_obedience">Deific Obedience</Link> or <Link to="/feat/celestial_obedience">Celestial Obedience</Link> feat alone; it does not grant additional uses of the boons once the character reaches the necessary Hit Dice to earn the boons normally.</p>
-<p><strong>Heavenly Fire (Su):</strong> At 4th level, the crimson templar can incinerate unaware evil foes with pure celestial flame. If the crimson templar deals sneak attack damage to a creature he has successfully used his fiendish studies ability on, the sneak attack wreathes the target in crimson fire. The target must attempt a Fortitude saving throw (DC = 10 + the crimson templar's class level + his Charisma modifier). If the target fails this save, it takes an additional 1d6 points of damage per class level the crimson templar has. Half of this damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance or immunity to fire-based attacks. On a successful save, the target takes the sneak attack damage as normal but does not take any of the heavenly fire damage. A crimson templar can use heavenly fire a number of times per day equal to his crimson templar level.</p>
-<p><strong>Immolate (Su):</strong> At 7th level, whenever the crimson templar reduces a creature with an evil alignment to negative hit points with a sneak attack or coup de grace, the target must attempt a Fortitude saving throw (DC = 10 + the crimson templar's class level + his Charisma modifier). If the target fails this save, it is entirely disintegrated, leaving behind only a trace of fine ash (as per <Link to="/spell/disintegrate">disintegrate</Link>). If an evil target is reduced to negative hit points from the heavenly fire ability, it receives no saving throw against this effect. This ability has no effect if the target does not have an evil alignment.</p>
-<h3 id="pclass-crimson_templar-ex-crimson-templars">Ex-Crimson Templars</h3>
+<Ability id="fiendish-studies-ex" icon={["boost"]}>
+<Pair single id="fiendish-studies-ex">Fiendish Studies (Ex)</Pair>
+<Pair title="Move-Equivalent Action">A crimson templar can study an outsider with the evil subtype he can see. The crimson templar then gains a +2 bonus on <Link to="/skill/bluff">Bluff</Link>, <Link to="/skill/disguise">Disguise</Link>, <Link to="/skill/intimidate">Intimidate</Link>, <Link to="/skill/knowledge">Knowledge</Link>, <Link to="/skill/perception">Perception</Link>, <Link to="/skill/sense_motive">Sense Motive</Link>, <Link to="/skill/stealth">Stealth</Link>, and <Link to="/skill/survival">Survival</Link> checks against that outsider, and a +2 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of crimson templar class abilities against that opponent increase by 2. A crimson templar can maintain these bonuses against only one evil outsider at a time; these bonuses remain in effect until either the outsider is dead or the crimson templar studies a new evil outsider.</Pair>
+<Pair title="Ability">If a crimson templar deals sneak attack damage to an evil outsider, he can study that target as an <strong className="hl">immediate action</strong>, allowing him to apply his fiendish studies bonuses against that target (including to the weapon damage roll).</Pair>
+<Pair title="At 2nd Level">A crimson templar can study an evil outsider as a move or <strong className="hl">swift action</strong>.</Pair>
+<Pair title="At 5th Level">The bonuses on weapon attack rolls, damage rolls, and skill checks and to the DCs of crimson templar abilities against an evil outsider increase to +4. In addition, the crimson templar is able to maintain these bonuses against two evil outsiders at the same time.</Pair>
+<Pair title="At 10th Level">The bonues become +6, and the crimson templar can maintain them against three evil outsiders at the same time.</Pair>
+<Pair title="Special">The crimson templar can end these bonuses as a <strong className="hl">free action</strong>, allowing him to study another target. The bonuses from fiendish studies stack with any bonuses gained from the <Link to="/class/slayer">slayer's</Link> <em>studied target</em> ability or a <Link to="/class/ranger">ranger's</Link> <em>favored enemy</em> ability.</Pair>
+</Ability>
+<Ability id="obedience" icon={["power"]}>
+<Pair single id="obedience">Obedience</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Ability">A crimson templar gains <Link to="/feat/deific_obedience">Deific Obedience</Link> as a bonus feat. If the crimson templar already has this feat or <Link to="/feat/celestial_obedience">Celestial Obedience</Link>, he instead gains a bonus combat feat.</Pair>
+</Ability>
+<Ability id="shield-of-wings-su" icon={["def","power"]}>
+<Pair single id="shield-of-wings-su">Shield of Wings (Su)</Pair>
+<Pair title="Gained">At 1st Level</Pair>
+<Pair title="Passive Ability">A crimson templar gains fire <Link to="/umr/resistance">resistance</Link> 5.</Pair>
+<Pair title="Swift Action"><p>A crimson templar can manifest a set of five burning wings from his back to gain a fly speed of 40 feet (average maneuverability) for a number of minutes equal to his crimson templar level. He can dismiss these wings as a <strong className="hl">move action</strong>, but any remaining duration is lost.</p>
+<p>While the crimson templar has these wings, and for a number of minutes equal to the number of minutes the crimson templar had wings after the duration ends or the wings are dismissed, the crimson templar does not have the fire resistance or immunity granted by <em>shield of wings.</em></p>
+</Pair>
+<Pair title="At 3rd Level">The fire resistance becomes 10.</Pair>
+<Pair title="At 6th Level">The fire resistance increases to 30.</Pair>
+<Pair title="At 9th Level">The fire resistance becomes fire immunity.</Pair>
+</Ability>
+<Ability id="ruthlessness-ex" icon={["boost"]}>
+<Pair single id="ruthlessness-ex">Ruthlessness (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">A crimson templar can use a <Link to="/eq-weapon/bastard_sword">bastard sword</Link> to deliver a <Link to="/misc/coup_de_grace">coup de grace</Link> to a <Link to="/misc/helpless">helpless</Link> opponent as a <strong className="hl">standard action</strong>.</Pair>
+</Ability>
+<Ability id="sneak-attack-ex" icon={["power"]}>
+<Pair single id="sneak-attack-ex">Sneak Attack (Ex)</Pair>
+<Pair title="Gained">At 2nd Level</Pair>
+<Pair title="Ability">This ability is like the <Link to="/ability/sneak_attack">rogue ability of the same name</Link>. The extra damage dealt is +1d6.</Pair>
+<Pair title="At 5th Level">The extra damage becomes +2d6.</Pair>
+<Pair title="At 8th Level">The extra damage increases to +3d6.</Pair>
+<Pair title="Special">If a crimson templar gains sneak attack from another source, the bonuses to damage stack.</Pair>
+</Ability>
+<Ability id="bonus-feat" icon={["power"]}>
+<Pair single id="bonus-feat">Bonus Feat</Pair>
+<Pair title="At 3rd Level">The crimson templar gains a bonus <Link to="/main/combat_feat">combat feat</Link>.</Pair>
+<Pair title="At 6th Level">He selects a second bonus combat feat.</Pair>
+<Pair title="At 9th Level">He gains a third bonus combat feat.</Pair>
+<Pair title="Special">He must still meet any prerequisites for these bonus feats.</Pair>
+</Ability>
+<Ability id="divine-boon" icon={["boost"]}>
+<Pair single id="divine-boon">Divine Boon</Pair>
+<Pair title="At 4th Level">The crimson templar gains Ragathiel's first boon.</Pair>
+<Pair title="At 7th Level">He gains the second boon.</Pair>
+<Pair title="At 10th Level">He gains the third boon.</Pair>
+<Pair title="Special">This ability allows the crimson templar to access these boons earlier than with the <Link to="/feat/deific_obedience">Deific Obedience</Link> or <Link to="/feat/celestial_obedience">Celestial Obedience</Link> feat alone; it does not grant additional uses of the boons once the character reaches the necessary Hit Dice to earn the boons normally.</Pair>
+</Ability>
+<Ability id="heavenly-fire-su" icon={["boost"]}>
+<Pair single id="heavenly-fire-su" flavor="The crimson templar can incinerate unaware evil foes with pure celestial flame.">Heavenly Fire (Su)</Pair>
+<Pair title="Gained">At 4th Level</Pair>
+<Pair title="Usage">1 time/day per crimson templar level</Pair>
+<Pair title="Ability">If the crimson templar deals sneak attack damage to a creature he has successfully used his <em>fiendish studies</em> ability on, the sneak attack wreathes the target in crimson fire. The target must attempt a Fortitude saving throw (DC = 10 + the crimson templar's class level + his Charisma modifier). If the target fails this save, it takes an additional 1d6 points of damage per class level the crimson templar has. Half of this damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance or immunity to fire-based attacks. On a successful save, the target takes the sneak attack damage as normal but does not take any of the <em>heavenly fire</em> damage.</Pair>
+</Ability>
+<Ability id="immolate-su" icon={["lower"]}>
+<Pair single id="immolate-su">Immolate (Su)</Pair>
+<Pair title="Gained">At 7th Level</Pair>
+<Pair title="Ability">Whenever the crimson templar reduces a creature with an evil alignment to negative hit points with a sneak attack or <em>coup de grace,</em> the target must attempt a Fortitude saving throw (DC = 10 + the crimson templar's class level + his Charisma modifier). If the target fails this save, it is entirely disintegrated, leaving behind only a trace of fine ash (as per <Link to="/spell/disintegrate">disintegrate</Link>). If an evil target is reduced to negative hit points from the <em>heavenly fire</em> ability, it receives no saving throw against this effect. This ability has no effect if the target does not have an evil alignment.</Pair>
+</Ability>
+<h3 id="pclass-crimson_templar-ex-crimson-templars" data-hash-target>Ex-Crimson Templars</h3>
 <p>A crimson templar who ceases to be lawful good or who kills any creature with a good alignment loses all crimson templar class features. He can't progress any further in levels as a crimson templar. He regains his abilities and advancement potential if he atones for his violations (as per <Link to="/spell/atonement">atonement</Link>), as appropriate.</p>
 </>};
 const _cyphermage = {title: "Cyphermage", jsx: <><h2 id="pclass-cyphermage-cyphermage">Cyphermage</h2>
@@ -3328,26 +3440,88 @@ const _cyphermage = {title: "Cyphermage", jsx: <><h2 id="pclass-cyphermage-cyphe
 <td>+1 level of arcane spellcasting class</td>
 </tr>
 </tbody></table></ScrollContainer>
-<p>The following are class features of the Cyphermage prestige class.</p>
-<p><strong>Cypher Lore:</strong> As a Cyphermage gains levels, he begins mastering written magic such as scrolls, glyphs, and symbols. He also begins to discover ancient Thassilonian magics that further bolster his power. These discoveries are known collectively as cypher lore. At each level except for 10th, the Cyphermage learns a new way to enhance his magic, chosen from the list of cypher lore discoveries below.</p>
-<blockquote>
-<p><strong>Analyze Scroll (Su):</strong> As a free action, the Cyphermage can automatically discern the contents of a magic scroll, as if he were using <Link to="/spell/read_magic">read magic</Link>. He gains an insight bonus equal to his Cyphermage level on Use Magic Device checks to cast spells from scrolls.</p>
-<p><strong>Bypass Symbol (Su):</strong> When the Cyphermage attempts a saving throw against a magical glyph, symbol, sigil, or similar written trap, as an immediate action he can attempt a Spellcraft check against the same DC to delay the trap's effects for 1d6 rounds. Once the delay is over, the trap has its normal effect. The Cyphermage must be at least 8th level to select this lore.</p>
-<p><strong>Defensive Scrollcaster (Ex):</strong> The Cyphermage gains a +4 bonus on concentration checks to cast spells defensively when casting spells from scrolls.</p>
-<p><strong>Enhance Scroll (Su):</strong> As a swift action, the Cyphermage can cause any scroll spell he reads to function using his caster level rather than the scroll's caster level. He can use this ability a number of times per day equal to one-third his Cyphermage level (minimum 1).</p>
-<p><strong>Extended Scroll (Su):</strong> As a swift action, the Cyphermage can double the duration of any spell he reads from a scroll as if the spell were modified by <Link to="/feat/extend_spell">Extend Spell</Link>. He can use this ability a number of times per day equal to one-third his Cyphermage level (minimum 1).</p>
-<p><strong>Focused Scroll (Su):</strong> As a swift action, the Cyphermage can add a bonus equal to twice his Intelligence modifier on any caster level checks attempted when activating a scroll spell, including checks to overcome spell resistance. He can use this ability a number of times per day equal to one-third his Cyphermage level (minimum 1).</p>
-<p><strong>Giant's Master (Ex):</strong> The Cyphermage has unraveled several of Thassilon's methods of commanding and controlling giants. As a swift action whenever he uses a mind-affecting spell or effect on a humanoid with the giant subtype, he increases the DCs of spells he casts by 2. The Cyphermage must be at least 6th level to select this lore.</p>
-<p><strong>Glyph Finder (Ex):</strong> The Cyphermage can locate <Link to="/spell/glyph_of_warding">glyphs of warding</Link>, <Link to="/spell/symbol_of_death">symbol</Link> spells, and similar magical spell traps that use writing as if he were a rogue. He can use Perception or Knowledge (arcana) to notice such traps, and can use Disable Device or Spellcraft to disable these types of traps.</p>
-<p><strong>Insightful Scroll (Su):</strong> As a swift action, the Cyphermage can alter a spell he's casting from a scroll to use his own spellcasting ability score (for example, Intelligence for wizards) and relevant feats to set the save DC for the spell. He can use this ability a number of times per day equal to one-third his Cyphermage level (minimum 1).</p>
-<p><strong>Rune Trap (Ex):</strong> Whenever the Cyphermage casts a spell that creates a trap that uses magical writing (such as <Link to="/spell/explosive_runes">explosive runes</Link>, <Link to="/spell/illusory_script">illusory script</Link>, <Link to="/spell/sepia_snake_sigil">sepia snake sigil</Link>, or a <em>symbol</em> spell), as a swift action he can include Thassilonian runes in the writing. This increases the Perception DCs to notice it, Disable Device DCs to disarm it, and caster level DCs to dispel it by 4. The Cyphermage must be at least 6th level to select this lore.</p>
-<p><strong>Swift Scrivener (Ex):</strong> The Cyphermage can scribe up to two scrolls per day, so long as the total market price of all scrolls scribed that day does not exceed 1,000 gp. The Cyphermage reduces the casting time of all <em>symbol</em> spells to 1 minute.</p>
-<p><strong>Swift Scroll (Ex):</strong> The Cyphermage does not provoke attacks of opportunity when retrieving a stored scroll. If the Cyphermage moves at least 10 feet, he can retrieve a scroll as a free action combined with his movement.</p>
-<p><strong>Thassilonian Focus (Ex):</strong> The Cyphermage chooses one of the seven schools of Thassilonian magic (if the Cyphermage is a <Link to="/arcaneschool/thassilonian_magic">Thassilonian Magic</Link> specialist, he must choose the same school of magic for his Thassilonian focus as he chose for his specialization). He gains a +2 insight bonus on all saving throws against spells and spell-like abilities from that school of magic.</p>
-<p><strong>Thassilonian Incantation (Su):</strong> The Cyphermage has discovered a way to empower language-dependent spells when speaking Thassilonian. When he does so, the save DCs of the spells increase by 1, but those targeted by such a spell's effects must still be able to understand Thassilonian to be affected by it. If the Cyphermage also has the rune trap cypher lore, the Cyphermage can include Thassilonian runes in any spell he casts that creates magical writing (such as a symbol or explosive runes). Doing so doubles the spell's casting time, but causes the spell effect to manifest at +1 caster level.</p>
-<p><strong>Thassilonian Summoning (Ex):</strong> The Cyphermage has learned how to summon strange creatures to his aid when he casts certain summon monster spells. He adds <Link to="/monster/sinspawn">sinspawn</Link> to the list of monsters he can conjure with <Link to="/spell/summon_monster_iii">summon monster III</Link>, <Link to="/monster/lamia">lamias</Link> to the list of monsters he can conjure with <Link to="/spell/summon_monster_vi">summon monster VI</Link>, and <Link to="/monster/shining_child">shining children</Link> to the list of monsters he can conjure with <Link to="/spell/summon_monster_ix">summon monster IX</Link>. The Cyphermage must be at least 6th level to select this lore.</p>
-</blockquote>
-<p><strong>Cypherlord (Su):</strong> At 10th level, a Cyphermage gains a +5 insight bonus on saving throws against the effects of magical symbols, glyphs, sigils, and similar writing-based spells and traps. He selects one of his cypher lore abilities that requires a swift action to activate; thereafter, he can activate that ability as a free action.</p>
+<Ability id="cypher-lore" extraClasses="hasSubs" icon={["power"]}>
+<Pair single id="cypher-lore">Cypher Lore</Pair>
+<Pair title="Ability">As a Cyphermage gains levels, he begins mastering written magic such as scrolls, glyphs, and symbols. He also begins to discover ancient Thassilonian magics that further bolster his power. These discoveries are known collectively as <em>cypher lore.</em> At each level except for 10th, the Cyphermage learns a new way to enhance his magic, chosen from the list of <em>cypher lore</em> discoveries below.</Pair>
+</Ability>
+<Ability id="analyze-scroll-su" extraClasses="subAbility" icon={["power","boost"]}>
+<Pair single id="analyze-scroll-su">Analyze Scroll (Su)</Pair>
+<Pair title="Free Action">The Cyphermage can automatically discern the contents of a magic scroll, as if he were using <Link to="/spell/read_magic">read magic</Link>.</Pair>
+<Pair title="Passive Ability">He gains an insight bonus equal to his Cyphermage level on <Link to="/skill/use_magic_device">Use Magic Device</Link> checks to cast spells from scrolls.</Pair>
+</Ability>
+<Ability id="bypass-symbol-su" extraClasses="subAbility" icon={["def"]}>
+<Pair single id="bypass-symbol-su">Bypass Symbol (Su)</Pair>
+<Pair title="Prerequisites">8th-level Cyphermage</Pair>
+<Pair title="Immediate Action">When the Cyphermage attempts a saving throw against a magical <Link to="/main/symbol_sspells">glyph, symbol, sigil,</Link> or similar written trap, he can attempt a <Link to="/skill/spellcraft">Spellcraft</Link> check against the same DC to delay the trap's effects for 1d6 rounds. Once the delay is over, the trap has its normal effect.</Pair>
+</Ability>
+<Ability id="defensive-scrollcaster-ex" extraClasses="subAbility" icon={["def"]}>
+<Pair single id="defensive-scrollcaster-ex">Defensive Scrollcaster (Ex)</Pair>
+<Pair title="Passive Ability">The Cyphermage gains a +4 bonus on concentration checks to cast spells defensively when casting spells from scrolls.</Pair>
+</Ability>
+<Ability id="enhance-scroll-su" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="enhance-scroll-su">Enhance Scroll (Su)</Pair>
+<Pair title="Usage">A number of times/day equal to <Link to="/misc/one_third">one-third</Link> of his Cyphermage level (minimum 1).</Pair>
+<Pair title="Swift Action">The Cyphermage can cause any scroll spell he reads to function using his caster level rather than the scroll's caster level.</Pair>
+</Ability>
+<Ability id="extended-scroll-su" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="extended-scroll-su">Extended Scroll (Su)</Pair>
+<Pair title="Usage">A number of times/day equal to one-third of his Cyphermage level (minimum 1).</Pair>
+<Pair title="Swift Action">The Cyphermage can double the duration of any spell he reads from a scroll as if the spell were modified by <Link to="/feat/extend_spell">Extend Spell</Link>.</Pair>
+</Ability>
+<Ability id="focused-scroll-su" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="focused-scroll-su">Focused Scroll (Su)</Pair>
+<Pair title="Usage">A number of times/day equal to one-third of his Cyphermage level (minimum 1).</Pair>
+<Pair title="Swift Action">The Cyphermage can add a bonus equal to twice his Intelligence modifier on any caster level checks attempted when activating a scroll spell, including checks to overcome spell resistance.</Pair>
+</Ability>
+<Ability id="giants-master-ex" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="giants-master-ex" flavor="The Cyphermage has unraveled several of Thassilon's methods of commanding and controlling giants.">Giant's Master (Ex)</Pair>
+<Pair title="Prerequisites">6th-level Cyphermage</Pair>
+<Pair title="Swift Action">Whenever he uses a mind-affecting spell or effect on a humanoid with the giant subtype, he increases the DCs of spells he casts by 2.</Pair>
+</Ability>
+<Ability id="glyph-finder-ex" extraClasses="subAbility" icon={["power"]}>
+<Pair single id="glyph-finder-ex">Glyph Finder (Ex)</Pair>
+<Pair title="Ability">The Cyphermage can locate <Link to="/spell/glyph_of_warding">glyphs of warding</Link>, <em>symbol</em> spells, and similar magical spell traps that use writing <Link to="/ability/trapfinding">as if he were a rogue</Link>. He can use <Link to="/skill/perception">Perception</Link> or <Link to="/skill/knowledge_arcana">Knowledge (arcana)</Link> to notice such traps, and can use <Link to="/skill/disable_device">Disable Device</Link> or <Link to="/skill/spellcraft">Spellcraft</Link> to disable these types of traps.</Pair>
+</Ability>
+<Ability id="insightful-scroll-su" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="insightful-scroll-su">Insightful Scroll (Su)</Pair>
+<Pair title="Usage">A number of times/day equal to one-third of his Cyphermage level (minimum 1).</Pair>
+<Pair title="Swift Action">The Cyphermage can alter a spell he's casting from a scroll to use his own spellcasting ability score (for example, Intelligence for wizards) and relevant feats to set the save DC for the spell.</Pair>
+</Ability>
+<Ability id="rune-trap-ex" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="rune-trap-ex">Rune Trap (Ex)</Pair>
+<Pair title="Prerequisites">6th-level Cyphermage</Pair>
+<Pair title="Swift Action">Whenever the Cyphermage casts a spell that creates a trap that uses magical writing (such as <Link to="/spell/explosive_runes">explosive runes</Link>, <Link to="/spell/illusory_script">illusory script</Link>, <Link to="/spell/sepia_snake_sigil">sepia snake sigil</Link>, or a <em>symbol</em> spell), he can include Thassilonian runes in the writing. This increases the Perception DCs to notice it, Disable Device DCs to disarm it, and caster level DCs to dispel it by 4.</Pair>
+</Ability>
+<Ability id="swift-scrivener-ex" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="swift-scrivener-ex">Swift Scrivener (Ex)</Pair>
+<Pair title="Ability">The Cyphermage can scribe up to two scrolls per day, so long as the total market price of all scrolls scribed that day does not exceed 1,000 gp.</Pair>
+<Pair title="Passive Ability">The Cyphermage reduces the casting time of all <em>symbol</em> spells to 1 minute.</Pair>
+</Ability>
+<Ability id="swift-scroll-ex" extraClasses="subAbility" icon={["def"]}>
+<Pair single id="swift-scroll-ex">Swift Scroll (Ex)</Pair>
+<Pair title="Passive Ability">The Cyphermage does not provoke attacks of opportunity when retrieving a stored scroll.</Pair>
+<Pair title="Ability">If the Cyphermage moves at least 10 feet, he can retrieve a scroll as a <strong className="hl">free action</strong> combined with his movement.</Pair>
+</Ability>
+<Ability id="thassilonian-focus-ex" extraClasses="subAbility" icon={["def"]}>
+<Pair single id="thassilonian-focus-ex">Thassilonian Focus (Ex)</Pair>
+<Pair title="Passive Ability">The Cyphermage chooses one of the seven schools of Thassilonian magic (if the Cyphermage is a <Link to="/arcaneschool/thassilonian_magic">Thassilonian Magic</Link> specialist, he must choose the same school of magic for his Thassilonian focus as he chose for his specialization). He gains a +2 insight bonus on all saving throws against spells and spell-like abilities from that school of magic.</Pair>
+</Ability>
+<Ability id="thassilonian-incantation-su" extraClasses="subAbility" icon={["boost","warning"]}>
+<Pair single id="thassilonian-incantation-su">Thassilonian Incantation (Su)</Pair>
+<Pair title="Ability">The Cyphermage has discovered a way to empower language-dependent spells when speaking Thassilonian. When he does so, the save DCs of the spells increase by 1, but those targeted by such a spell's effects must still be able to understand Thassilonian to be affected by it.</Pair>
+<Pair title="Special">If the Cyphermage also has the <em>rune trap cypher lore,</em> the Cyphermage can include Thassilonian runes in any spell he casts that creates magical writing (such as a symbol or explosive runes). Doing so doubles the spell's casting time, but causes the spell effect to manifest at +1 caster level.</Pair>
+</Ability>
+<Ability id="thassilonian-summoning-ex" extraClasses="subAbility" icon={["boost"]}>
+<Pair single id="thassilonian-summoning-ex" flavor="The Cyphermage has learned how to summon strange creatures to his aid when he casts certain summon monster spells.">Thassilonian Summoning (Ex)</Pair>
+<Pair title="Prerequisites">6th-level Cyphermage</Pair>
+<Pair title="Ability">He adds <Link to="/monster/sinspawn">sinspawn</Link> to the list of monsters he can conjure with <Link to="/spell/summon_monster_iii">summon monster III</Link>, <Link to="/monster/lamia">lamias</Link> to the list of monsters he can conjure with <Link to="/spell/summon_monster_vi">summon monster VI</Link>, and <Link to="/monster/shining_child">shining children</Link> to the list of monsters he can conjure with <Link to="/spell/summon_monster_ix">summon monster IX</Link>.</Pair>
+</Ability>
+<Ability id="cypherlord-su" icon={["def"]}>
+<Pair single id="cypherlord-su">Cypherlord (Su)</Pair>
+<Pair title="Gained">At 10th Level</Pair>
+<Pair title="Passive Ability">A Cyphermage gains a +5 insight bonus on saving throws against the effects of magical symbols, glyphs, sigils, and similar writing-based spells and traps.</Pair>
+<Pair title="Ability">He selects one of his <em>cypher lore</em> abilities that requires a swift action to activate; thereafter, he can activate that ability as a <strong className="hl">free action</strong>.</Pair>
+</Ability>
 </>};
 const _daggermark_poisoner = {title: "Daggermark Poisoner", jsx: <><h2 id="pclass-daggermark_poisoner-daggermark-poisoner">Daggermark Poisoner</h2>
 <p><strong>Sources</strong> <Link to="/source/paths_of_prestige">Paths of Prestige pg. 18</Link></p>
