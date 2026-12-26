@@ -1111,7 +1111,7 @@ const _pact_witch = {title: "Pact Witch", jsx: <><h2 id="arc-witch-pact_witch-pa
 </tbody></table></ScrollContainer>
 </Pair>
 </Ability>
-<Ability id="planar-pact-spells" extraClasses="hasSubs" icon={["learn"]}>
+<Ability id="planar-pact-spells" icon={["learn"]}>
 <Pair single id="planar-pact-spells">Planar Pact Spells</Pair>
 <Pair title="Info">Instead of learning new spells from a patron, a pact witch learns new spells from his planar pact, starting at 2nd level and again every 2 levels thereafter, as listed below.</Pair>
 <Pair plain title="2nd"><Link to="/spell/protection_from_evil">Protection from evil</Link> (or chaos, law, or good, as appropriate to your chosen plane)</Pair>

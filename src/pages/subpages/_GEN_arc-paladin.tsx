@@ -1319,7 +1319,7 @@ const _silver_champion = {title: "Silver Champion", jsx: <><h2 id="arc-paladin-s
 <Pair title="Ability">A silver champion gains a <Link to="/sidekick/drake">drake companion</Link>.</Pair>
 <Pair title="Special">If the drake companion is at least one size larger than the silver champion, it gains the <em>mount</em> drake power as a bonus power. However, a silver champion doesn't gain additional uses per day of <em>smite evil</em> at 4th, 10th, and 16th levels, and doesn't gain mercies at 6th, 12th, and 18th levels.</Pair>
 </Ability>
-<Ability id="dragon-magic" extraClasses="hasSubs" icon={["learn","down"]}>
+<Ability id="dragon-magic" icon={["learn","down"]}>
 <Pair single id="dragon-magic">Dragon Magic</Pair>
 <Pair hl title="Alters">Spellcasting</Pair>
 <Pair title="Info">The silver champion does not have access to the normal paladin spell list. She instead adds the 1st- through 4th-level spells from the domains granted by Apsu (<Link to="/domain/artifice">Artifice</Link>, <Link to="/domain/good">Good</Link>, <Link to="/domain/law">Law</Link>, <Link to="/domain/scalykind">Scalykind</Link>, <Link to="/domain/travel">Travel</Link>) and the god's associated subdomains (Archon, Construct, Dragon, Exploration, Toil, and Trade) to her class spell list. (The list of spells is included below.) A silver champion casts one fewer spell of each level than normal. If this reduces the number to less than 0, she can't cast spells of that level.</Pair>

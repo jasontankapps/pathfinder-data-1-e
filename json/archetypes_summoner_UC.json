@@ -138,7 +138,7 @@
 			"",
 			"::ab[Type]{icon=info info=\"The eidolon is still an outsider, and its statistics don't change, but it also counts as a plant. As it isn't truly a plant, it doesn't gain the plant immunities.\"}",
 			"",
-			";;;ab{head title=\"Base Form\" icon=info action=Info alter=Eidolon}",
+			";;;ab{title=\"Base Form\" icon=info action=Info alter=Eidolon}",
 			"",
 			"The leshy caller chooses one of the base forms listed below for her eidolon. When the eidolon is summoned in an environment matching one of these base forms, the leshy caller can change the eidolon's base form to the matching form by sacrificing one daily use of her *summon nature's ally* ability as a @FA.",
 			"",

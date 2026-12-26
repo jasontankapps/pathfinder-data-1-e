@@ -276,7 +276,7 @@ const _leshy_caller = {title: "Leshy Caller", jsx: <><h2 id="arc-summoner-leshy_
 <Pair single id="type">Type</Pair>
 <Pair title="Info">The eidolon is still an outsider, and its statistics don't change, but it also counts as a plant. As it isn't truly a plant, it doesn't gain the plant immunities.</Pair>
 </Ability>
-<Ability id="base-form" extraClasses="hasSubs" icon={["info"]}>
+<Ability id="base-form" icon={["info"]}>
 <Pair single id="base-form">Base Form</Pair>
 <Pair hl title="Alters">Eidolon</Pair>
 <Pair title="Info"><p>The leshy caller chooses one of the base forms listed below for her eidolon. When the eidolon is summoned in an environment matching one of these base forms, the leshy caller can change the eidolon's base form to the matching form by sacrificing one daily use of her <em>summon nature's ally</em> ability as a <strong className="hl">free action</strong>.</p>
@@ -834,7 +834,7 @@ const _wild_caller_hotw = {title: "Wild Caller (HotW)", jsx: <><h2 id="arc-summo
 <Pair single id="type">Type</Pair>
 <Pair title="Info">The eidolon has the <Link to="/type/plant">plant</Link> creature type and <Link to="/subtype/extraplanar">extraplanar</Link> subtype. Unlike other plant creatures, the eidolon is not immune to mind-affecting or polymorph effects, though it does gain immunity to paralysis, poison, sleep effects, and stunning.</Pair>
 </Ability>
-<Ability id="base-form" extraClasses="hasSubs" icon={["info"]}>
+<Ability id="base-form" icon={["info"]}>
 <Pair single id="base-form">Base Form</Pair>
 <Pair hl title="Alters">Eidolon</Pair>
 <Pair title="Info"><p>The wild caller chooses one of the base forms listed below for his plant eidolon. When the eidolon is summoned in an environment matching one of these base forms, the wild caller can choose to change the eidolon's base form to the matching form by sacrificing one daily use of his <em>summon nature's ally</em> ability as a <strong className="hl">free action</strong>.</p>

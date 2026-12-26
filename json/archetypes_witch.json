@@ -690,7 +690,7 @@
 			"",
 			":::",
 			"",
-			"::ab[Planar Pact Spells]{head icon=learn info=\"Instead of learning new spells from a patron, a pact witch learns new spells from his planar pact, starting at 2nd level and again every 2 levels thereafter, as listed below.\" s2=\"Protection from evil|(or chaos, law, or good, as appropriate to your chosen plane)\" s4=\"Time shudder\" s6=\"Infuse self\" s8=\"Lesser planar ally\" s10=\"Plane shift|(as a 5th level spell)\" s12=\"Planar ally\" s14=Banishment s16=\"Greater planar ally\" s18=Gate}",
+			"::ab[Planar Pact Spells]{icon=learn info=\"Instead of learning new spells from a patron, a pact witch learns new spells from his planar pact, starting at 2nd level and again every 2 levels thereafter, as listed below.\" s2=\"Protection from evil|(or chaos, law, or good, as appropriate to your chosen plane)\" s4=\"Time shudder\" s6=\"Infuse self\" s8=\"Lesser planar ally\" s10=\"Plane shift|(as a 5th level spell)\" s12=\"Planar ally\" s14=Banishment s16=\"Greater planar ally\" s18=Gate}",
 			"",
 			":::ab{l=6 title=\"Planar Familiar\" action=Ability icon=power alter=Familiar replace=\"6th-level hex\"}",
 			"",
