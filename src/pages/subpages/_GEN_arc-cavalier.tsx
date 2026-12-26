@@ -1434,9 +1434,9 @@ const _verdivant = {title: "Verdivant", jsx: <><h2 id="arc-cavalier-verdivant-ve
 <Ability id="bolsterbloom-su" extraClasses="subAbility" icon={["aid","aura"]}>
 <Pair single id="bolsterbloom-su">Bolsterbloom (Su)</Pair>
 <Pair title="At 5th Level">The verdivant and his allies within 30 feet gain fast healing 1.</Pair>
+<Pair title="At 9th Level">This becomes fast healing 2.</Pair>
 <Pair title="At 14th Level">This becomes fast healing 3.</Pair>
 <Pair title="At 17th Level">This becomes fast healing 4.</Pair>
-<Pair title="At 9th Level">This becomes fast healing 2.</Pair>
 </Ability>
 <Ability id="charged-blossoms-su" extraClasses="subAbility" icon={["def","aura"]}>
 <Pair single id="charged-blossoms-su">Charged Blossoms (Su)</Pair>

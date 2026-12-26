@@ -739,7 +739,7 @@
 			"",
 			"::ab[Weapon and Armor Proficiency]{icon=down info=\"A viking is not proficient with heavy armor or tower shields.\" alter=\"Weapon and armor proficiencies\"}",
 			"",
-			"::ab[Fearsome (Ex)]{icon=power l2=\"A viking can attempt an Intimidate check to demoralize an opponent as a @MA.\" l10=\"She can do so as a @WA.\" imp18=\"She can attempt to demoralize a foe as a @FA once per round.\" replace=Bravery}",
+			"::ab[Fearsome (Ex)]{icon=power l2=\"A viking can attempt an Intimidate check to demoralize an opponent as a @MA.\" l10=\"She can do so as a @WA.\" l18=\"She can attempt to demoralize a foe as a @FA once per round.\" replace=Bravery}",
 			"",
 			"::ab[Shield Defense (Ex)]{l=3 icon=def flavor=\"A viking learns the art of fighting with a shield.\" passive=\"Whenever she is wearing medium, light, or no armor and using a shield, the viking's shield bonus to AC increases by 1.\" incrementPlain incrementAt=\"The shield bonus to AC now increases~7~11~15~2\" incrementDesc=by replace=\"Armor training\"}",
 			"",

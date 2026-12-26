@@ -378,7 +378,7 @@
 			"",
 			"::ab[Dream Infiltrator (Sp)]{head icon=aid flavor=\"A dreamthief can enter dreams, whether to learn secrets or meddle more directly.\" l8=\"A dreamthief can cast ‹spell/dream scan› once per day as a spell-like ability.\" l12=\"Once per day she can cast either *dream scan* or ‹spell/dream travel› as a spell-like ability.\" special=\"The caster level of these spell-like abilities is equal to her rogue level.\" replace=\"Improved uncanny dodge~rogue talent gained at 12th level\"}",
 			"",
-			"::ab[Touch Treatment (Su)]{flavor=\"Text from the mesmerist ability.\" next icon=aid l3=\"You can help allies shake off harmful conditions - especially those that affect their minds - by channeling psychic energy through your healing hands. You must be able to touch your target. You can remove the *fascinated* or *shaken* condition from your target each time you use this ability. This is the &quot&minor&quot& ability.\" imp6=\"You can now also remove the *confused, dazed, frightened,* and *sickened* conditions. This is the &quot&moderate&quot& ability.\" imp10=\"You can now also remove the *cowering, nauseated, panicked,* and *stunned* conditions. This is the &quot&greater&quot& ability.\" imp14=\"You can instead expend one use of touch treatment to replicate the effects of ‹spell/break enchantment›. This targets only one creature you are touching and follows all other restrictions of touch treatment.\"}"
+			"::ab[Touch Treatment (Su)]{flavor=\"Text from the mesmerist ability.\" next icon=aid l3=\"You can help allies shake off harmful conditions - especially those that affect their minds - by channeling psychic energy through your healing hands. You must be able to touch your target. You can remove the *fascinated* or *shaken* condition from your target each time you use this ability. This is the &quot&minor&quot& ability.\" l6=\"You can now also remove the *confused, dazed, frightened,* and *sickened* conditions. This is the &quot&moderate&quot& ability.\" l10=\"You can now also remove the *cowering, nauseated, panicked,* and *stunned* conditions. This is the &quot&greater&quot& ability.\" l14=\"You can instead expend one use of touch treatment to replicate the effects of ‹spell/break enchantment›. This targets only one creature you are touching and follows all other restrictions of touch treatment.\"}"
 		]
 	},
 	"driver": {
@@ -1231,7 +1231,7 @@
 			"",
 			"::ab[Scam Artist (Ex)]{icon=boost passive=\"A sharper gains a bonus equal to half her rogue level (minimum +1) on all Bluff and Sleight of Hand checks.\" replace=Trapfinding}",
 			"",
-			"::ab[Sticky Fingers (Ex)]{icon=power l2=\"A sharper receives ‹feat/Improved Steal› as a bonus feat.\" l6=\"She receives ‹feat/Greater Steal› as a bonus feat.\" imp8=\"She receives ‹feat/Quick Steal› as a bonus feat.\" special=\"The sharper gains these feats even if she doesn't meet the prerequisites.\" replace=\"Rogue talents gained at 2nd, 6th, and 8th levels\"}",
+			"::ab[Sticky Fingers (Ex)]{icon=power l2=\"A sharper receives ‹feat/Improved Steal› as a bonus feat.\" l6=\"She receives ‹feat/Greater Steal› as a bonus feat.\" l8=\"She receives ‹feat/Quick Steal› as a bonus feat.\" special=\"The sharper gains these feats even if she doesn't meet the prerequisites.\" replace=\"Rogue talents gained at 2nd, 6th, and 8th levels\"}",
 			"",
 			"::ab[Lucky Save (Su)]{icon=def flavor=\"When a sharper's wits aren't enough to pull her out of a bad situation, her luck still just might save her.\" l3=\"She gains a +1 luck bonus on all saving throws.\" increment=\"This bonus~3~6\" replace=\"Trap sense\"}",
 			"",
@@ -1371,7 +1371,7 @@
 			"",
 			"::ab[Investigator Talents (Ex)]{l=2 icon=power ability=\"Each time she selects a new rogue talent, a snoop can instead select one of the following investigator talents: ‹invtalent/eidetic recollection›, ‹invtalent/empathy›, ‹invtalent/hidden agendas›, ‹invtalent/inspired alertness›, ‹invtalent/inspired intimidator›, ‹invtalent/item lore›, or ‹invtalent/underworld inspiration›. Her effective investigator level for the purpose of these talents is equal to her rogue level.\" special=\"She still can't use inspiration on attack rolls or saving throws (so, for instance, she can't use the second part of *hidden agendas*).\"}",
 			"",
-			"::ab[Uncanny Snoop (Ex)]{icon=boost l4=\"A snoop gains a +2 bonus on Intimidate checks when trying to force an opponent to give her information (or Bluff and Diplomacy checks for the same purpose if she has the ‹talent/coax information› rogue talent). She also gains a +2 bonus on Sense Motive checks to tell if someone's information is false.\" imp8=\"These bonuses increase to +4.\" replace=\"Uncanny dodge~improved uncanny dodge\"}",
+			"::ab[Uncanny Snoop (Ex)]{icon=boost l4=\"A snoop gains a +2 bonus on Intimidate checks when trying to force an opponent to give her information (or Bluff and Diplomacy checks for the same purpose if she has the ‹talent/coax information› rogue talent). She also gains a +2 bonus on Sense Motive checks to tell if someone's information is false.\" l8=\"These bonuses increase to +4.\" replace=\"Uncanny dodge~improved uncanny dodge\"}",
 			"",
 			"::ab[Master of Whispers (Ex)]{l=8 icon=power ability=\"A snoop receives the ‹talent/rumormonger› advanced rogue talent.\" replace=\"Rogue talent gained at 8th level\"}",
 			"",

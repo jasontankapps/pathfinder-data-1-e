@@ -422,7 +422,7 @@
 			"",
 			"::ab[Trailblazer (Ex)]{l=7 icon=boost ability=\"A fortune-finder can move through any sort of ‹rule/difficult terrain› at his normal speed. Terrain that is enchanted or magically manipulated to impede movement, however, still affects the fortune-finder.\" replace=\"Woodland stride\"}",
 			"",
-			"::ab[Fast Study (Ex)]{icon=boost l11=\"A fortune-finder can study an opponent using *adaptable study* as a @HLswift or @MA. In addition to this, he can maintain bonuses from *adaptable study* against one additional opponent.\" imp19=\"He can study an opponent using *adaptable study* as an @HLimmediate, @HLswift, or @HLmove action and can maintain the bonuses from *adaptable study* against a total of three opponents.\" replace=\"Quarry~improved quarry\"}",
+			"::ab[Fast Study (Ex)]{icon=boost l11=\"A fortune-finder can study an opponent using *adaptable study* as a @HLswift or @MA. In addition to this, he can maintain bonuses from *adaptable study* against one additional opponent.\" l19=\"He can study an opponent using *adaptable study* as an @HLimmediate, @HLswift, or @HLmove action and can maintain the bonuses from *adaptable study* against a total of three opponents.\" replace=\"Quarry~improved quarry\"}",
 			"",
 			"::ab[Master Explorer (Ex)]{l=20 icon=boost flavor=\"A fortune-finder becomes a master explorer.\" ability=\"He can move through any sort of terrain that impedes movement at his full speed, even if it is enchanted or magically manipulated to impede motion.\" order=ar fullround=\"He can study one opponent he can see and has already studied with *adaptable study,* increasing the benefits he gains from that ability to equal his full *favored enemy* bonus.\" replace=\"Master hunter\"}"
 		]

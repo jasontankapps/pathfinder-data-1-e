@@ -196,7 +196,7 @@
 			"",
 			":::",
 			"",
-			"::ab[Wand Mastery (Ex)]{icon=boost l10=\"When a magician uses a wand containing a spell on his spell list, he uses his Charisma bonus to set the wand's save.\" imp16=\"When using such a wand, he uses his caster level in place of the wand's caster level.\" replace=\"Jack of all trades\"}"
+			"::ab[Wand Mastery (Ex)]{icon=boost l10=\"When a magician uses a wand containing a spell on his spell list, he uses his Charisma bonus to set the wand's save.\" l16=\"When using such a wand, he uses his caster level in place of the wand's caster level.\" replace=\"Jack of all trades\"}"
 		]
 	},
 	"masked_performer": {
