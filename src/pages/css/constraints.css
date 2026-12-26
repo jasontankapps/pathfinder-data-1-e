@@ -41,16 +41,20 @@ ion-content {
 	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
 ),
 .constraintXS :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
-	max-inline-size: min(var(--base-width), 20rem);
+	--constrained-width: min(var(--base-width), 20rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintXS div.tableWrap {
-	max-inline-size: min(calc(var(--base-width) - 2rem), 18rem);
+	--constrained-width: min(calc(var(--base-width) - 2rem), 18rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintXS div.tabular {
-	max-inline-size: min(calc(var(--base-width) - 4rem), 16rem);
+	--constrained-width: min(calc(var(--base-width) - 4rem), 16rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintXS :is(.subAbility,.subTrait) {
-	max-inline-size: min(calc(var(--base-width) - 2.5rem), 17.5rem) !important;
+	--constrained-width: min(calc(var(--base-width) - 2.5rem), 17.5rem) !important;
+	max-inline-size: var(--constrained-width);
 }
 
 .constraintS :is(ion-label,ion-label > p),
@@ -58,16 +62,20 @@ ion-content {
 	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
 ),
 .constraintS :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
-	max-inline-size: min(var(--base-width), 30rem);
+	--constrained-width: min(var(--base-width), 30rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintS div.tableWrap {
-	max-inline-size: min(calc(var(--base-width) - 2rem), 28rem);
+	--constrained-width: min(calc(var(--base-width) - 2rem), 28rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintS div.tabular {
-	max-inline-size: min(calc(var(--base-width) - 4rem), 26rem);
+	--constrained-width: min(calc(var(--base-width) - 4rem), 26rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintS :is(.subAbility,.subTrait) {
-	max-inline-size: min(calc(var(--base-width) - 2.5rem), 27.5rem) !important;
+	--constrained-width: min(calc(var(--base-width) - 2.5rem), 27.5rem) !important;
+	max-inline-size: var(--constrained-width);
 }
 
 .constraintM :is(ion-label,ion-label > p),
@@ -75,16 +83,20 @@ ion-content {
 	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
 ),
 .constraintM :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
-	max-inline-size: min(var(--base-width), 40rem);
+	--constrained-width: min(var(--base-width), 40rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintM div.tableWrap {
-	max-inline-size: min(calc(var(--base-width) - 2rem), 38rem);
+	--constrained-width: min(calc(var(--base-width) - 2rem), 38rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintM div.tabular {
-	max-inline-size: min(calc(var(--base-width) - 4rem), 36rem);
+	--constrained-width: min(calc(var(--base-width) - 4rem), 36rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintM :is(.subAbility,.subTrait) {
-	max-inline-size: min(calc(var(--base-width) - 2.5rem), 37.5rem) !important;
+	--constrained-width: min(calc(var(--base-width) - 2.5rem), 37.5rem) !important;
+	max-inline-size: var(--constrained-width);
 }
 
 .constraintL :is(ion-label,ion-label > p),
@@ -92,16 +104,20 @@ ion-content {
 	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
 ),
 .constraintL :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
-	max-inline-size: min(var(--base-width), 50rem);
+	--constrained-width: min(var(--base-width), 50rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintL div.tableWrap {
-	max-inline-size: min(calc(var(--base-width) - 2rem), 48rem);
+	--constrained-width: min(calc(var(--base-width) - 2rem), 48rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintL div.tabular {
-	max-inline-size: min(calc(var(--base-width) - 4rem), 46rem);
+	--constrained-width: min(calc(var(--base-width) - 4rem), 46rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintL :is(.subAbility,.subTrait) {
-	max-inline-size: min(calc(var(--base-width) - 2.5rem), 47.5rem) !important;
+	--constrained-width: min(calc(var(--base-width) - 2.5rem), 47.5rem) !important;
+	max-inline-size: var(--constrained-width);
 }
 
 .constraintXL :is(ion-label,ion-label > p),
@@ -109,16 +125,20 @@ ion-content {
 	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
 ),
 .constraintXL :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
-	max-inline-size: min(var(--base-width), 60rem);
+	--constrained-width: min(var(--base-width), 60rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintXL div.tableWrap {
-	max-inline-size: min(calc(var(--base-width) - 2rem), 58rem);
+	--constrained-width: min(calc(var(--base-width) - 2rem), 58rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintXL div.tabular {
-	max-inline-size: min(calc(var(--base-width) - 4rem), 56rem);
+	--constrained-width: min(calc(var(--base-width) - 4rem), 56rem);
+	max-inline-size: var(--constrained-width);
 }
 .constraintXL :is(.subAbility,.subTrait) {
-	max-inline-size: min(calc(var(--base-width) - 2.5rem), 57.5rem) !important;
+	--constrained-width: min(calc(var(--base-width) - 2.5rem), 57.5rem) !important;
+	max-inline-size: var(--constrained-width);
 }
 
 /*

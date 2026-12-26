@@ -246,7 +246,7 @@ div.table {
 	grid-template-columns: minmax(min-content, 1fr) 3fr;
 	border-radius: 0.75rem;
 	inline-size: max-content;
-	max-inline-size: 100%;
+	max-inline-size: var(--constrained-width, var(--base-width, 100%)) !important;
 }
 div.table + div.table {
 	margin-block-start: 1rem;

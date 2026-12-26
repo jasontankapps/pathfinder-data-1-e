@@ -21,6 +21,7 @@ div.basicContent div.ability.alternate {
 	--ab-contrast-border: var(--ion-color-quaternary-border);
 }
 div.basicContent div.ability {
+	--ab-width: calc(var(--constrained-width, var(--base-width)) - 3rem - 2px);
 	background: var(--ab-background);
 	margin-inline: 0.25rem;
 	display: grid;
@@ -38,9 +39,9 @@ div.basicContent div.ability.indent {
 div.basicContent div.ability.indent2 {
 	margin-inline-start: 2.25rem;
 }
-div.basicContent div.ability div.sideNoteWrap div.tableWrap {
-	max-inline-size: 100%;
-	inline-size: auto;
+div.basicContent div.ability div.sideNoteWrap div.tableWrap,
+div.basicContent div.ability div.table {
+	max-inline-size: var(--ab-width) !important;
 }
 div.basicContent div.ability div.table {
 	border-color: var(--ab-contrast-subheader);
@@ -111,7 +112,7 @@ div.basicContent div.ability.trait div.abIcon {
 	inset-block-start: -1px;
 	inset-block-end: -1px;
 	inset-inline-start: 0;
-	width: calc(2.5rem);
+	inline-size: 2.5rem;
 	padding-inline-start: 0;
 	background: var(--ion-background-color);
 	clip-path: margin-box ellipse(100% 50% at 0 50%);
@@ -131,8 +132,8 @@ div.basicContent div.ability.trait:not(.subTrait) div:is(.abStart, .abSingle) {
 	padding-inline-start: calc(2.5rem + 2px);
 }
 div.basicContent div.ability.trait div.abStart {
-	min-inline-size: calc((100% - 2.5rem - 2px) / 4);
-	max-inline-size: calc((100% - 2.5rem - 2px) / 4 * 3);
+	min-inline-size: calc((var(--ab-width) - 2.5rem - 2px) / 4);
+	max-inline-size: calc((var(--ab-width) - 2.5rem - 2px) / 4 * 3);
 }
 div.basicContent div.ability.trait div.abEnd {
 	padding-inline-start: calc(2.5rem + 2px);
@@ -204,8 +205,8 @@ div.abStart {
 	float: inline-start;
 	text-align: end;
 	inline-size: min-content;
-	min-inline-size: 25%;
-	max-inline-size: 75%;
+	min-inline-size: calc(var(--ab-width) / 4);
+	max-inline-size: calc(var(--ab-width) / 4 * 3);
 	background-color: var(--ab-subheader);
 	margin: 0;
 	margin-inline-end: 0.5rem;
