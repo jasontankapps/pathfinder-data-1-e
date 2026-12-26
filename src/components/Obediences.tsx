@@ -11,6 +11,10 @@ import Icons from './Icons';
 import Markdown from './Markdown';
 import './obediences/obedience.css';
 
+const convertLinksAndNewlines = (input: string) => {
+	return convertLinks(input).split("~~~").join("\n\n");
+}
+
 interface SourceObject {
 	source?: string
 	sourcePage?: string | number
@@ -20,6 +24,7 @@ interface Boons extends SourceObject {
 	icons1?: IconType[]
 	boon2: string
 	icons2?: IconType[]
+	// The third sentinel boon has a chance of being a React element
 	boon3: string | ReactNode
 	icons3?: IconType[]
 }
@@ -72,24 +77,28 @@ const BoonContent = (props: BoonContentProps) => {
 			<div className="boonHeader">First Boon</div>
 			<div className="boon">
 				{icons1 ? <Icons id={id+"icon-1"} wrapper="postfixIcon" list={icons1} /> : ""}
-				<Markdown>{convertLinks(boon1)}</Markdown>
+				<Markdown>{convertLinksAndNewlines(boon1)}</Markdown>
 			</div>
 			<div className="boonHeader">Second Boon</div>
 			<div className="boon">
 				{icons2 ? <Icons id={id+"icon-2"} wrapper="postfixIcon" list={icons2} /> : ""}
-				<Markdown>{convertLinks(boon2)}</Markdown>
+				<Markdown>{convertLinksAndNewlines(boon2)}</Markdown>
 			</div>
 			<div className="boonHeader">Third Boon</div>
 			<div className="boon">
 				{icons3 ? <Icons id={id+"icon-3"} wrapper="postfixIcon" list={icons3} /> : ""}
-				{(typeof boon3 === "string") ? <Markdown>{convertLinks(boon3)}</Markdown> : boon3}
+				{
+					// The third sentinel boon has a chance of being a React element
+					(typeof boon3 === "string")
+						? <Markdown>{convertLinksAndNewlines(boon3)}</Markdown>
+						: boon3
+				}
 			</div>
 		</div>
 	);
 };
 
 const Trio = (props: Full) => {
-	// The third sentinel boon has a chance of being a React element
 	const {exalted, evangelist, sentinel} = props;
 	return (
 		<IonAccordionGroup expand="inset">
@@ -226,8 +235,8 @@ export const Obediences = (props: ObedienceProps) => {
 					<div slot="content">
 						<p><strong>Sources</strong> <Link to={"/source/" + convertTextToLink(source)}>{source} pg. {sourcePage}</Link></p>
 						<Ability id="basic-obedience" icon={benefitIcons}>
-							<Pair title="Obedience"><Markdown>{convertLinks(basicObedience)}</Markdown></Pair>
-							<Pair title="Benefit"><Markdown>{convertLinks(basicBenefit)}</Markdown></Pair>
+							<Pair title="Obedience"><Markdown>{convertLinksAndNewlines(basicObedience)}</Markdown></Pair>
+							<Pair title="Benefit"><Markdown>{convertLinksAndNewlines(basicBenefit)}</Markdown></Pair>
 						</Ability>
 					</div>
 				</IonAccordion>

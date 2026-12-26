@@ -27,7 +27,7 @@ const RagePowerPage: React.FC = () => {
 		hasJL={hasJL}
 		id={id || "not_found"}
 		title={title}
-		prefix={"ragepower"}
+		prefix="ragepower"
 		topLink={topLink || tL}
 		topLinkInfo={empty}
 		things={empty}
