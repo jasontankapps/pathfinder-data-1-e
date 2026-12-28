@@ -214,41 +214,5 @@
 			]
 		},
 		"topLink": [ "Trickster", "rule/trickster" ]
-	},
-	"universal_path_abilities": {
-		"name": "Universal Path Abilities",
-		"sources": [],
-		"compileFrom": {
-			"source": "mythic",
-			"targets": [
-				[
-					"!!!accordion{title=\"1st-Tier Universal Path Abilities\"}",
-					""
-				],
-				{
-					"limit": "Tier 1 Universal"
-				},
-				[
-					"!!!",
-					"",
-					"!!!accordion{title=\"3rd-Tier Universal Path Abilities\"}"
-				],
-				{
-					"limit": "Tier 3 Universal"
-				},
-				[
-					"!!!",
-					"",
-					"!!!accordion{title=\"6th-Tier Universal Path Abilities\"}"
-				],
-				{
-					"limit": "Tier 6 Universal"
-				},
-				[
-					"!!!"
-				]
-			]
-		},
-		"topLink": [ "Mythic Paths", "rule/mythic_paths" ]
 	}
 }

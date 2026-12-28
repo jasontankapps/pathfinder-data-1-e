@@ -2080,7 +2080,7 @@ const _bellflower_tiller = {title: "Bellflower Tiller", jsx: <><h2 id="pclass-be
 <Ability id="teamwork-feat" icon={["power"]}>
 <Pair single id="teamwork-feat">Teamwork Feat</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Ability">A Bellflower tiller gains a bonus feat in addition to those gained from normal advancement. This bonus feat must be a <Link to="/main/teamwork_feats">teamwork feat</Link>, and the Bellflower tiller must meet the prerequisites of the selected bonus feat.</Pair>
+<Pair title="Ability">A Bellflower tiller gains a bonus feat in addition to those gained from normal advancement. This bonus feat must be a <Link to="/main/teamwork_feat">teamwork feat</Link>, and the Bellflower tiller must meet the prerequisites of the selected bonus feat.</Pair>
 <Pair title="At 6th Level">She gains an additional bonus teamwork feat.</Pair>
 <Pair title="At 10th Level">She gains an additional bonus teamwork feat.</Pair>
 </Ability>
@@ -3452,7 +3452,7 @@ const _cyphermage = {title: "Cyphermage", jsx: <><h2 id="pclass-cyphermage-cyphe
 <Ability id="bypass-symbol-su" extraClasses="subAbility" icon={["def"]}>
 <Pair single id="bypass-symbol-su">Bypass Symbol (Su)</Pair>
 <Pair title="Prerequisites">8th-level Cyphermage</Pair>
-<Pair title="Immediate Action">When the Cyphermage attempts a saving throw against a magical <Link to="/main/symbol_sspells">glyph, symbol, sigil,</Link> or similar written trap, he can attempt a <Link to="/skill/spellcraft">Spellcraft</Link> check against the same DC to delay the trap's effects for 1d6 rounds. Once the delay is over, the trap has its normal effect.</Pair>
+<Pair title="Immediate Action">When the Cyphermage attempts a saving throw against a magical <Link to="/main/symbol_spells">glyph, symbol, sigil,</Link> or similar written trap, he can attempt a <Link to="/skill/spellcraft">Spellcraft</Link> check against the same DC to delay the trap's effects for 1d6 rounds. Once the delay is over, the trap has its normal effect.</Pair>
 </Ability>
 <Ability id="defensive-scrollcaster-ex" extraClasses="subAbility" icon={["def"]}>
 <Pair single id="defensive-scrollcaster-ex">Defensive Scrollcaster (Ex)</Pair>
