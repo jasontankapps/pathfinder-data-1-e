@@ -19,7 +19,7 @@ interface SourceObject {
 	source?: string
 	sourcePage?: string | number
 }
-interface Boons extends SourceObject {
+export interface Boons extends SourceObject {
 	boon1: string
 	icons1?: IconType[]
 	boon2: string
