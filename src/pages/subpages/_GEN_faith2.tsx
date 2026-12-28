@@ -683,7 +683,7 @@ const _brigh = {hasJL:true,title: "Brigh", jsx: <><div className="jumpList" id="
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/latten_mechanism">Latten Mechanism</Link> (Herald)›</li>
+<li><Link to="/monster/latten_mechanism">Latten Mechanism</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -902,7 +902,7 @@ const _calistria = {hasJL:true,title: "Calistria", jsx: <><div className="jumpLi
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/menotherian_the">Menotherian, The</Link> (Herald)›</li>
+<li><Link to="/monster/menotherian_the">Menotherian, The</Link> (Herald)</li>
 <li><Link to="/monster/vendenopterix">Vendenopterix</Link></li>
 </ul>
 </div></IonAccordion>
@@ -1070,7 +1070,7 @@ const _cayden_cailean = {hasJL:true,title: "Cayden Cailean", jsx: <><div classNa
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/ataxian">Ataxian</Link></li>
-<li><Link to="/monster/thais">Thais</Link> (Herald)›</li>
+<li><Link to="/monster/thais">Thais</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>

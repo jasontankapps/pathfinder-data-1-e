@@ -821,7 +821,7 @@ const _lamashtu = {hasJL:true,title: "Lamashtu", jsx: <><div className="jumpList
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/swaithe">Swaithe</Link></li>
-<li><Link to="/monster/yethazmari">Yethazmari</Link> (Herald)›</li>
+<li><Link to="/monster/yethazmari">Yethazmari</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>

@@ -1575,7 +1575,7 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/gravedragger">Gravedragger</Link> (Herald)›</li>
+<li><Link to="/monster/gravedragger">Gravedragger</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>

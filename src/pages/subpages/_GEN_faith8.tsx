@@ -1121,7 +1121,7 @@ const _torag = {hasJL:true,title: "Torag", jsx: <><div className="jumpList" id="
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/chalkost">Chalkost</Link></li>
-<li><Link to="/monster/grand_defender_the">Grand Defender, The</Link> (Herald)›</li>
+<li><Link to="/monster/grand_defender_the">Grand Defender, The</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -1494,7 +1494,7 @@ const _urgathoa = {hasJL:true,title: "Urgathoa", jsx: <><div className="jumpList
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/mothers_maw">Mother's Maw</Link> (Herald)›</li>
+<li><Link to="/monster/mothers_maw">Mother's Maw</Link> (Herald)</li>
 <li><Link to="/monster/pallid_angel">Pallid Angel</Link></li>
 <li><Link to="/monster/sarcovalt">Sarcovalt</Link></li>
 </ul>

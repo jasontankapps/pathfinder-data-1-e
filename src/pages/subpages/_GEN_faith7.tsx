@@ -390,7 +390,7 @@ const _pharasma = {hasJL:true,title: "Pharasma", jsx: <><div className="jumpList
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/ahmuuth">Ahmuuth</Link></li>
-<li><Link to="/monster/steward_of_the_skein">Steward of the Skein</Link> (Herald)›</li>
+<li><Link to="/monster/steward_of_the_skein">Steward of the Skein</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -972,7 +972,7 @@ const _rovagug = {hasJL:true,title: "Rovagug", jsx: <><div className="jumpList" 
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/tarrasque">Tarrasque</Link> (Herald)›</li>
+<li><Link to="/monster/tarrasque">Tarrasque</Link> (Herald)</li>
 <li><Link to="/monster/thognorok">Thognorok</Link></li>
 </ul>
 </div></IonAccordion>
@@ -1265,7 +1265,7 @@ const _sarenrae = {hasJL:true,title: "Sarenrae", jsx: <><div className="jumpList
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/sunlord_thalachos">Sunlord Thalachos</Link> (Herald)›</li>
+<li><Link to="/monster/sunlord_thalachos">Sunlord Thalachos</Link> (Herald)</li>
 <li><Link to="/monster/yhohm">Yhohm</Link></li>
 </ul>
 </div></IonAccordion>
@@ -1607,7 +1607,7 @@ const _shelyn = {hasJL:true,title: "Shelyn", jsx: <><div className="jumpList" id
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/dapsara">Dapsara</Link></li>
-<li><Link to="/monster/spirit_of_adoration_the">Spirit of Adoration, The</Link> (Herald)›</li>
+<li><Link to="/monster/spirit_of_adoration_the">Spirit of Adoration, The</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>

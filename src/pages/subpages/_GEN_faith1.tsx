@@ -163,7 +163,7 @@ const _abadar = {hasJL:true,title: "Abadar", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/lawgiver">Lawgiver</Link> (Herald)›</li>
+<li><Link to="/monster/lawgiver">Lawgiver</Link> (Herald)</li>
 <li><Link to="/monster/orsheval">Orsheval</Link></li>
 </ul>
 </div></IonAccordion>
@@ -1320,7 +1320,7 @@ const _asmodeus = {hasJL:true,title: "Asmodeus", jsx: <><div className="jumpList
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/monster/accomplice_devil">Accomplice Devil (Hesperian)</Link></li>
-<li><Link to="/monster/basileus">Basileus</Link> (Herald)›</li>
+<li><Link to="/monster/basileus">Basileus</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>

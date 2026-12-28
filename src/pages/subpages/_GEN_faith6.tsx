@@ -288,7 +288,7 @@ const _minderhal = {hasJL:true,title: "Minderhal", jsx: <><div className="jumpLi
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/great_elder_iuu">Great Elder Iuu</Link> (Herald)›</li>
+<li><Link to="/monster/great_elder_iuu">Great Elder Iuu</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -815,7 +815,7 @@ const _nethys = {hasJL:true,title: "Nethys", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/arcanotheign">Arcanotheign</Link> (Herald)›</li>
+<li><Link to="/monster/arcanotheign">Arcanotheign</Link> (Herald)</li>
 <li><Link to="/monster/burleev">Burleev</Link></li>
 </ul>
 </div></IonAccordion>

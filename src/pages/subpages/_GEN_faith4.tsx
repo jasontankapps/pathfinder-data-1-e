@@ -141,7 +141,7 @@ const _gozreh = {hasJL:true,title: "Gozreh", jsx: <><div className="jumpList" id
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/personification_of_fury">Personification of Fury</Link> (Herald)›</li>
+<li><Link to="/monster/personification_of_fury">Personification of Fury</Link> (Herald)</li>
 <li><Link to="/monster/xocothian">Xocothian</Link></li>
 </ul>
 </div></IonAccordion>
@@ -356,7 +356,7 @@ const _groetus = {hasJL:true,title: "Groetus", jsx: <><div className="jumpList" 
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/ends_voice">End's Voice</Link> (Herald)›</li>
+<li><Link to="/monster/ends_voice">End's Voice</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
 </IonAccordionGroup></div>
@@ -1190,7 +1190,7 @@ const _iomedae = {hasJL:true,title: "Iomedae", jsx: <><div className="jumpList" 
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/hand_of_the_inheritor">Hand of the Inheritor</Link> (Herald)›</li>
+<li><Link to="/monster/hand_of_the_inheritor">Hand of the Inheritor</Link> (Herald)</li>
 <li><Link to="/monster/iophanite">Iophanite</Link></li>
 </ul>
 </div></IonAccordion>
@@ -1380,7 +1380,7 @@ const _irori = {hasJL:true,title: "Irori", jsx: <><div className="jumpList" id="
 </div></IonAccordion>
 <IonAccordion value="Monsters"><IonItem color="light" slot="header"><IonLabel>Monsters</IonLabel></IonItem><div slot="content">
 <ul>
-<li><Link to="/monster/old_man_the">Old Man, The</Link> (Herald)›</li>
+<li><Link to="/monster/old_man_the">Old Man, The</Link> (Herald)</li>
 <li><Link to="/monster/pavbagha">Pavbagha</Link></li>
 </ul>
 </div></IonAccordion>
