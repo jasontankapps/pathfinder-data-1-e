@@ -5,7 +5,6 @@ import {Block,Row,Cell} from '../../components/Block';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
 import Message from '../../components/Message';
-import Icons from '../../components/Icons';
 import ClassBlock from '../../components/ClassBlock';
 const _not_found = {title: "Unknown", jsx: <><h2 id="pclass-not_found-error">Error</h2>
 <p>Unable to find the requested prestige class.</p>
@@ -583,7 +582,13 @@ const _arcane_trickster = {title: "Arcane Trickster", jsx: <><h2 id="pclass-arca
 </Ability>
 <Ability id="sneak-attack" icon={["power"]}>
 <Pair single id="sneak-attack">Sneak Attack</Pair>
-<Pair title="Ability">This is exactly like the <Link to="/ability/sneak_attack">rogue ability</Link> of the same name. The extra damage dealt increases by +1d6 every other level (2nd, 4th, 6th, 8th, and 10th). If an arcane trickster gets a sneak attack bonus from another source, the bonuses on damage stack.</Pair>
+<Pair title="Ability">This is exactly like the <Link to="/ability/sneak_attack">rogue ability</Link> of the same name.</Pair>
+<Pair title="At 2nd Level">The extra damage dealt is equal to +1d6.</Pair>
+<Pair title="At 4th Level">The extra damage becomes +2d6.</Pair>
+<Pair title="At 6th Level">The extra damage increases to +3d6.</Pair>
+<Pair title="At 8th Level">The extra damage becomes +4d6.</Pair>
+<Pair title="At 10th Level">The extra damage increases to +5d6.</Pair>
+<Pair title="Special">If an arcane trickster gets a sneak attack bonus from another source, the bonuses on damage stack.</Pair>
 </Ability>
 <Ability id="impromptu-sneak-attack-ex" icon={["melee","ranged","boost"]}>
 <Pair single id="impromptu-sneak-attack-ex">Impromptu Sneak Attack (Ex)</Pair>
@@ -1335,7 +1340,7 @@ const _ashavic_dancer = {title: "Ashavic Dancer", jsx: <><h2 id="pclass-ashavic_
 <Pair title="Passive Ability">An Ashavic dancer's mind-affecting <em>Ashavic performances</em> overcome an undead creature's immunity to mind-affecting effects, even if the undead is mindless.</Pair>
 <Pair title="Ability">While maintaining any Ashavic or bardic performance, he can spend 1 additional round of the performance when he casts a mind-affecting spell to allow that spell to overcome an undead creature's immunity to mind-affecting effects as well.</Pair>
 </Ability>
-<Ability id="peerless-dancer-ex" icon={["power"]}>
+<Ability id="peerless-dancer-ex" extraClasses="hasSubs" icon={["power"]}>
 <Pair single id="peerless-dancer-ex">Peerless Dancer (Ex)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
 <Pair title="Ability">An Ashavic dancer gains <em>versatile performance,</em> as per the <Link to="/class/bard">bard</Link> class feature. He must choose Perform (dance) as his Perform skill with this ability.</Pair>
@@ -2057,7 +2062,7 @@ const _bellflower_tiller = {title: "Bellflower Tiller", jsx: <><h2 id="pclass-be
 <td>Scarecrow +5, teamwork feat</td>
 </tr>
 </tbody></table></ScrollContainer>
-<Ability id="bellflower-crop-ex" icon={["info","aura"]}>
+<Ability id="bellflower-crop-ex" icon={["info","select","aura"]}>
 <Pair single id="bellflower-crop-ex">Bellflower Crop (Ex)</Pair>
 <Pair title="Standard Action">A Bellflower tiller can designate a number of allies up to 3 + her Charisma modifier as part of her <em>Bellflower crop.</em> Members of a crop must remain within 30 feet of the Bellflower tiller to gain any benefits from abilities that affect a <em>Bellflower crop,</em> regardless of the ability's source (whether it's a <Link to="/arc-vigilante/bellflower_harvester">Bellflower harvester</Link>, <Link to="/arc-rogue/bellflower_irrigator">irrigator</Link>, or tiller). If any leave this range, the Bellflower tiller must designate these allies again for them to be included in her crop.</Pair>
 <Pair title="At 7th Level">This range increases to 60 feet.</Pair>
@@ -2070,7 +2075,8 @@ const _bellflower_tiller = {title: "Bellflower Tiller", jsx: <><h2 id="pclass-be
 <Ability id="crop-guardian-ex" icon={["boost"]}>
 <Pair single id="crop-guardian-ex">Crop Guardian (Ex)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
-<Pair title="Ability">Whenever a Bellflower tiller uses the <Link to="/rule/aid_another">aid another</Link> action for a member of her <em>Bellflower crop,</em> she grants a +3 bonus instead of the normal +2. Levels in the Bellflower tiller prestige class stack with any <Link to="/class/vigilante">vigilante</Link> levels she has when calculating the effects of the Bellflower harvester's <em>crop vigilance</em> ability.</Pair>
+<Pair title="Ability">Whenever a Bellflower tiller uses the <Link to="/rule/aid_another">aid another</Link> action for a member of her <em>Bellflower crop,</em> she grants a +3 bonus instead of the normal +2.</Pair>
+<Pair title="Special">Levels in the Bellflower tiller prestige class stack with any <Link to="/class/vigilante">vigilante</Link> levels she has when calculating the effects of the Bellflower harvester's <em>crop vigilance</em> ability.</Pair>
 </Ability>
 <Ability id="scarecrow-ex" icon={["boost"]}>
 <Pair single id="scarecrow-ex">Scarecrow (Ex)</Pair>
@@ -2092,7 +2098,7 @@ const _bellflower_tiller = {title: "Bellflower Tiller", jsx: <><h2 id="pclass-be
 <Pair title="At 6th Level">The extra damage becomes +2d6.</Pair>
 <Pair title="At 9th Level">The extra damage increases to +3d6.</Pair>
 </Ability>
-<Ability id="favored-barn-ex" icon={["boost","def"]}>
+<Ability id="favored-barn-ex" icon={["boost","def","aid"]}>
 <Pair single id="favored-barn-ex">Favored Barn (Ex)</Pair>
 <Pair title="Gained">At 5th Level</Pair>
 <Pair title="Ability">A Bellflower tiller grows familiar with and develops trusted contacts in a particular community. While inside the limits of this community, she gains a +2 bonus on initiative checks and <Link to="/skill/knowledge_local">Knowledge (local)</Link>, <Link to="/skill/perception">Perception</Link>, <Link to="/skill/stealth">Stealth</Link>, and <Link to="/skill/survival">Survival</Link> checks. Any ally designated as part of the Bellflower tiller's <em>crop</em> receives a bonus on these skills equal to half the tiller's bonus.</Pair>
@@ -2218,7 +2224,7 @@ const _blackfire_adept = {title: "Blackfire Adept", jsx: <><h2 id="pclass-blackf
 <Pair single id="sacred-summons">Sacred Summons</Pair>
 <Pair title="At 1st Level">A Blackfire Adept gains <Link to="/feat/sacred_summons">Sacred Summons</Link> as a bonus feat, as if she had an evil aura (regardless of her actual alignment).</Pair>
 </Ability>
-<Ability id="blackfire-taint-su" icon={["boost","lower"]}>
+<Ability id="blackfire-taint-su" icon={["select","boost","lower"]}>
 <Pair single id="blackfire-taint-su">Blackfire Taint (Su)</Pair>
 <Pair title="Gained">At 2nd Level</Pair>
 <Pair title="Standard Action">A Blackfire Adept can corrupt the planar substrate into strands of <em>blackfire</em> that create a destructive resonance between herself and a target within 30 feet. She gains a +1 profane bonus on attack rolls and caster level checks against the target, and the target takes a -1 penalty on saving throws against the adept's attacks (or -2 if the attack is a conjuration effect).</Pair>
@@ -2382,17 +2388,19 @@ const _bloatmage = {title: "Bloatmage", jsx: <><h2 id="pclass-bloatmage-bloatmag
 <Pair title="Gained">At 1st Level</Pair>
 <Pair title="Ability"><p>A bloatmage gains a pool of blood points, representing an overload of her system with excess blood to extend her arcane abilities beyond their normal level. A bloatmage's normal pool of blood points is equal to her bloatmage level.</p>
 <p>Blood points can be spent at the time of casting to cast a spell without using that spell's spell slot. The spell slot remains unused (for spontaneous casters), or the spell is recalled as if it had not been cast (for spellcasters who prepare spells). Retaining a spell or spell slot in this manner costs a number of blood points equal to the spell's level, and these points must be spent at the time of casting. Blood points do not give spellcasters access to spells they don't already know or have prepared.</p>
-<p><Icons id="pclass-bloatmage-warning-icons" wrapper="postfixIcon" list={["warning"]} /> In addition, the bloatmage may push herself via her <em>bloat</em> ability in order to gain a number of extra blood points, but such exertion is a dangerous gamble. If the bloatmage's current number of blood points is greater than her class level but less than or equal to twice her class level, she gains the <Link to="/misc/sickened">sickened</Link> condition. If her exertions push her beyond twice her normal blood point level, she immediately flies into a homicidal rage, striking out randomly with her most damaging attacks and abilities at friends and foes alike for 1d6 rounds or until her blood pool is reduced to 0 (whichever comes first). At the end of the rage, her blood points drop to 0, her hit points drop to -1, and she begins <Link to="/misc/dying">dying</Link>.</p>
 <p>Each day, when the bloatmage rests to regain spells, she regains blood points up to her class level but not beyond (so if her bloatmage level is 5 but she currently has 8 points, she remains at 8 until she spends the extra points).</p>
 </Pair>
 <Pair title="Special">Some bloatmages conduct constant rituals involving leeches or exsanguination in an attempt to regulate their systems. These rituals, which must be undertaken daily during spell preparation, give the bloatmage the option of subtracting 1 point from any bloating rolls (see below) after the results are known, but at the price of a non-cumulative -2 penalty to Constitution. This penalty cannot be removed, save by the bloatmage abandoning the rituals for a day (also during spell preparation), which removes it immediately.</Pair>
 </Ability>
-<Ability id="bloat" icon={["boost"]}>
+<Ability id="bloat" icon={["boost","warning"]}>
 <Pair single id="bloat">Bloat</Pair>
 <Pair title="Free Action">A bloatmage can exert herself to instantly gain extra blood points, but doing so puts her at risk of a dangerous collapse.</Pair>
 <Pair title="At 1st Level">The bloatmage can <em>bloat</em> once per day to gain 1d4 points.</Pair>
 <Pair title="At 4th Level">She can <em>bloat</em> twice per day, and the die roll becomes 1d8.</Pair>
 <Pair title="At 8th Level">She can <em>bloat</em> three times per day, and the roll becomes 1d12.</Pair>
+<Pair title="Special"><p>If the bloatmage's current number of blood points is greater than her class level but less than or equal to twice her class level, she gains the <Link to="/misc/sickened">sickened</Link> condition.</p>
+<p>If her exertions push her beyond twice her normal blood point level, she immediately flies into a homicidal rage, striking out randomly with her most damaging attacks and abilities at friends and foes alike for 1d6 rounds or until her blood pool is reduced to 0 (whichever comes first). At the end of the rage, her blood points drop to 0, her hit points drop to -1, and she begins <Link to="/misc/dying">dying</Link>.</p>
+</Pair>
 </Ability>
 <Ability id="hemophilia" icon={["down"]}>
 <Pair single id="hemophilia">Hemophilia</Pair>
@@ -3144,7 +3152,7 @@ const _chernasardo_warden = {title: "Chernasardo Warden", jsx: <><h2 id="pclass-
 <Ability id="advanced-tactics-ex" extraClasses="hasSubs" icon={["power"]}>
 <Pair single id="advanced-tactics-ex">Advanced Tactics (Ex)</Pair>
 <Pair title="Gained">At 6th Level</Pair>
-<Pair title="Ability">A Chernasardo warden adds the following tactics to her list of choices.</Pair>
+<Pair title="Ability">A Chernasardo warden adds the following <em>tactics</em> to her list of choices.</Pair>
 </Ability>
 <Ability id="preemptive-strike" extraClasses="subAbility" icon={["power"]}>
 <Pair single id="preemptive-strike" flavor="The Chernasardo warden strikes before her targets can react.">Preemptive Strike</Pair>

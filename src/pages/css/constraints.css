@@ -38,7 +38,9 @@ ion-content {
 
 .constraintXS ion-item:not(.mainItem) :is(ion-label, ion-label p),
 .constraintXS div.simple :is(
-	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
+	p, blockquote, td, th, li, aside,
+	div:is(.p, .capstones, .columnar, .table, .constrained),
+	table:is(.p, .class)
 ),
 .constraintXS :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
 	--constrained-width: min(var(--base-width), 20rem);
@@ -59,7 +61,9 @@ ion-content {
 
 .constraintS :is(ion-label,ion-label > p),
 .constraintS div.simple :is(
-	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
+	p, blockquote, td, th, li, aside,
+	div:is(.p, .capstones, .columnar, .table, .constrained),
+	table:is(.p, .class)
 ),
 .constraintS :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
 	--constrained-width: min(var(--base-width), 30rem);
@@ -80,7 +84,9 @@ ion-content {
 
 .constraintM :is(ion-label,ion-label > p),
 .constraintM div.simple :is(
-	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
+	p, blockquote, td, th, li, aside,
+	div:is(.p, .capstones, .columnar, .table, .constrained),
+	table:is(.p, .class)
 ),
 .constraintM :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
 	--constrained-width: min(var(--base-width), 40rem);
@@ -101,7 +107,9 @@ ion-content {
 
 .constraintL :is(ion-label,ion-label > p),
 .constraintL div.simple :is(
-	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
+	p, blockquote, td, th, li, aside,
+	div:is(.p, .capstones, .columnar, .table, .constrained),
+	table:is(.p, .class)
 ),
 .constraintL :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
 	--constrained-width: min(var(--base-width), 50rem);
@@ -122,7 +130,9 @@ ion-content {
 
 .constraintXL :is(ion-label,ion-label > p),
 .constraintXL div.simple :is(
-	p, blockquote, td, th, li, aside, div:is(.p, .capstones, .columnar, .table, .constrained), table.p
+	p, blockquote, td, th, li, aside,
+	div:is(.p, .capstones, .columnar, .table, .constrained),
+	table:is(.p, .class)
 ),
 .constraintXL :is(ion-item, .main) div:is(.p, .capstones, .columnar, .table, .constrained) {
 	--constrained-width: min(var(--base-width), 60rem);
