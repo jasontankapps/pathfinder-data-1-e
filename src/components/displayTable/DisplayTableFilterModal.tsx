@@ -137,7 +137,7 @@ const DisplayTableFilterModal: FC<FilterProps> = (props) => {
 			return title;
 		}
 		return title[0];
-	});
+	}).map(title => title.replaceAll("*wbr*", ""));
 
 	const headers = columns.slice(1).map(col => col.header);
 

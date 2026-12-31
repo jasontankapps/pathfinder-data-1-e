@@ -1671,7 +1671,7 @@
 				],
 				"data": [
 					[ [ "Mistmail", "mistmail" ], "armor", 2250, 25, { "sort": 1, "data": "No" } ],
-					[ [ "Kiml&eacute; Coat", "kimle_coat" ], "armor", 2300, 15, { "sort": 1, "data": "No" } ],
+					[ [ "Kimlé Coat", "kimle_coat" ], "armor", 2300, 15, { "sort": 1, "data": "No" } ],
 					[ [ "Grim Gloom Mail", "grim_gloom_mail" ], "armor", 2380, 40, { "sort": 1, "data": "No" } ],
 					[ [ "Inheritor's Breastplate", "inheritors_breastplate" ], "armor", 2430, 30, { "sort": 1, "data": "No" } ],
 					[ [ "Otyugh Hide", "otyugh_hide" ], "armor", 2565, 25, { "sort": 1, "data": "No" } ],
