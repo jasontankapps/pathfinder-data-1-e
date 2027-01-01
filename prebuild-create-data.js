@@ -1168,7 +1168,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	// Check groupFlags for Ionic components
 	groupFlags.list && ionic.push("IonList");
 	if(groupFlags.accordion) {
-		ionic.push("IonAccordionGroup", "IonAccordion", "IonItem", "IonLabel");
+		ionic.push("IonAccordion", "IonItem", "IonLabel");
 	} else {
 		groupFlags.item && ionic.push("IonItem");
 		groupFlags.label && ionic.push("IonLabel");
@@ -1181,6 +1181,7 @@ Object.entries(all_usable_groups).forEach((pairing, groupindex) => {
 	groupFlags.rawdatum && imports.push(`import { RawDatum } from '../../types';`);
 	groupFlags.displaytable && imports.push(`import DisplayTable from '../../components/DisplayTable';`);
 	groupFlags.header && imports.push(`import Header from '../../components/Header';`);
+	groupFlags.accordion && imports.push(`import AccordionGroup from '../../components/AccordionGroup';`);
 	groupFlags.link ? imports.push(
 			`import Link${groupFlags.thlink ? ", {ThLink}" : ""} from '../../components/Link';`
 		) : (

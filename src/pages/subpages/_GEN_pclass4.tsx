@@ -1,4 +1,5 @@
-import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import {IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import AccordionGroup from '../../components/AccordionGroup';
 import Link from '../../components/Link';
 import ScrollContainer from '../../components/ScrollContainer';
 import ClassBlock from '../../components/ClassBlock';
@@ -1002,7 +1003,7 @@ const _evangelist = {title: "Evangelist", jsx: <><h2 id="pclass-evangelist-evang
 <p>Though all faiths have their dedicated priests and righteous warriors, gods inspire devotion from a wide range of individuals. Rogues who specialize in stealth and poisons might swear allegiance to Norgorber, while wandering bards sing songs in praise of Desna. Even the most powerful deity is not too proud to turn such followers aside, for the worship of passionate acolytes is precious regardless of their backgrounds, professions, races, or ages, and they might lead others to the faith by example. These unusual but skillful followers of the gods are called evangelists.</p>
 <p>An evangelist could have a childhood rooted in wealth or poverty, hail from the north or the south, and may have been raised in her faith or come to it late in life. She may follow one path strictly or dabble in multiple professions. She may be of any race and pledge her faith to any of the core deities. Of all the preeminent followers of the core deities, the evangelist is the hardest to predict and shows the most variety in her abilities.</p>
 <p>While any worshiper of any deity can become an evangelist, the unique focus of each faith inspires individuals of different backgrounds to aspire to this path within that faith. Below are examples of the class types most likely to become evangelists in each of the major faiths of the Inner Sea region"</p>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Evangelist Backgrounds"><IonItem color="light" slot="header"><IonLabel>Evangelist Backgrounds</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Evangelist Backgrounds"><IonAccordion value="Evangelist Backgrounds"><IonItem color="light" slot="header"><IonLabel>Evangelist Backgrounds</IonLabel></IonItem><div slot="content">
 <ul>
 <li><strong><Link to="/faith/abadar">Abadar</Link>:</strong> Alchemist, cavalier, inquisitor, monk, wizard  </li>
 <li><strong><Link to="/faith/asmodeus">Asmodeus</Link>:</strong> Cavalier, magus, monk, rogue, summoner  </li>
@@ -1025,7 +1026,7 @@ const _evangelist = {title: "Evangelist", jsx: <><h2 id="pclass-evangelist-evang
 <li><strong><Link to="/faith/urgathoa">Urgathoa</Link>:</strong> Magus, rogue, witch, wizard  </li>
 <li><strong><Link to="/faith/zon_kuthon">Zon-Kuthon</Link>:</strong> Inquisitor, monk, rogue, summoner, witch</li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <ClassBlock prereqs feats="Deific Obedience" deityText="a single, specific deity" special="Any one of the following: base attack bonus +5, 5 ranks in any skill other than Knowledge (religion), or ability to cast 3rd-level spells" noAlignmentTable al="Within one step of chosen deity" />
 <ClassBlock noAlign craft diplo heal kr per prof hd={8} skp={6} />
 <h3 id="pclass-evangelist-class-features">Class Features</h3>

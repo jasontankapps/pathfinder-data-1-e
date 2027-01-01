@@ -236,6 +236,7 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 					// sub: if present, this is an accordion only
 					//      if not present, the accordion gets its own group
 					// master: this is an accordion group only
+					//         and is used to create id for the group
 					// id: added to title to create accordion value
 					// className: added to the accordion group, only
 					// innerClassName: added as className to accordion, only
@@ -246,9 +247,15 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 					flags.accordion = true;
 					const cn = className ? ` className="${className}"` : "";
 					if(master) {
-						return `<div className="constrained"><IonAccordionGroup${cn} expand="inset">${
+						if(master === "master") {
+							console.log("Missing unique accordion-master id in [", prefix, "]");
+						}
+						return `<div className="constrained"><AccordionGroup${cn} id="${master}">${
 							children
-						}</IonAccordionGroup></div>\n`;
+						}</AccordionGroup></div>\n`;
+					}
+					if(!title) {
+						console.log("Missing accordion title in [", prefix, "]");
 					}
 					const icn = innerClassName ? ` className="${innerClassName}"` : "";
 					const color = textColor ? ` color="${textColor}"` : "";
@@ -262,11 +269,12 @@ const getContainerDirectives = (globalVariable, marker = ":::") => {
 						}</IonLabel></IonItem><div slot="content">\n${
 							children
 						}</div></IonAccordion>`;
-					return sub ?
-						accordion + "\n"
-					: `<div className="constrained"><IonAccordionGroup${cn} expand="inset">${
+					if(sub) {
+						return accordion + "\n";
+					}
+					return `<div className="constrained"><AccordionGroup${cn} id="${title}">${
 						accordion
-					}</IonAccordionGroup></div>\n`;
+					}</AccordionGroup></div>\n`;
 				}
 				case "blockquote": {
 					// Known tag

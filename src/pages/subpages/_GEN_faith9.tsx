@@ -1,4 +1,5 @@
-import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import {IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import AccordionGroup from '../../components/AccordionGroup';
 import Link from '../../components/Link';
 import ScrollContainer from '../../components/ScrollContainer';
 import InnerLink from '../../components/InnerLink';
@@ -58,7 +59,7 @@ const _urxehl = {hasJL:true,title: "Urxehl", jsx: <><div className="jumpList" id
 <h2 id="faith-urxehl-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_urxehl />
 <h2 id="faith-urxehl-associated-with-urxehl" data-hash-target>Associated with Urxehl</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/demonic_persuasion">Demonic Persuasion</Link></li>
@@ -78,7 +79,7 @@ const _urxehl = {hasJL:true,title: "Urxehl", jsx: <><div className="jumpList" id
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-urxehl-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 100</Link><br/>Although he is considered the patron of the <Link to="/family/troll">troll</Link> race, the demon lord greatly despises the twisted giants that share his form. Even so, the trolls remain his strongest worshipers, the most religious of which believe that Father Urxehl gifted them with regeneration so they could survive his terrible rages and depredations. The fact that he despises them so instills within the troll faithful a paradoxical need and drive to earn Urxehl's favor and respect. That he will never give them to a troll matters not to the troll - the concept that one's father (even in such a spiritual sense as this) could so hate his offspring only inspires troll worshipers to redouble their attempts to please their abusive patron. Troll priests often prepare spells that both protect them from fire and allow them to utilize fire as a weapon, primarily as a way for them to maintain control of those they lead through fear.</p>
 <p>Urxehl appears as a towering horned troll, nearly 20 feet tall, with rust-red hide, a pale tan belly, and a long spiked tongue. He can command storms with ease and direct the flow and power of forest fires with a thought. He benefits from incredible regenerative capabilities, and bits of his flesh or drops of his blood that fall from his frame have a horrific tendency to grow into troll-like demons that serve his will. Urxehl's furious hatred of trolls extends even to his own form, and he often claws and tears at his face and body in a futile attempt to shape his visage into something other than that which he loathes. Yet his regeneration is more than a match for these brutal, self-inflicted wounds. Curiously, flesh shed and blood spilled via this self-harm do not grow into monstrous servants; instead, they swiftly rot away, producing a reek of corruption and decay powerful enough to cause blindness and extended nausea in those unfortunate enough to come near. Urxehl often takes advantage of this trait in battle when not directly facing foes in melee; since he and his demonic minions are unaffected by this poisonous miasma, the Trollfather often lops off fingers or rips out chunks of flesh deliberately to create areas of unbearable fetor on the battlefield that he then uses to his strategic advantage.</p>
@@ -101,7 +102,7 @@ const _uskyeria = {hasJL:true,title: "Uskyeria", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="NG" g="Female" d="Animal,Good,Repose,Strength" s="Agathion,Feather,Ferocity,Fur" w="Scimitar" />
 <FaithInfo pan="empyreal" aoc="Hunting, prudence, slumber" symbol="Crossed scimitars" animal="Bear" color="Brown, red" />
 <h2 id="faith-uskyeria-associated-with-uskyeria" data-hash-target>Associated with Uskyeria</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits and Feats"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -112,7 +113,7 @@ const _uskyeria = {hasJL:true,title: "Uskyeria", jsx: <><div className="jumpList
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-uskyeria-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 55</Link><br/>Uskyeria's natural form is that of a giant bear with gold-streaked red fur. The Saintly Slumberer and her agents teach mortals how to hunt while respecting the animals they kill and preserving the areas in which they hunt. Insomniacs also pray to Uskyeria to bless them with deep and restful sleep.</p>
 </>};
@@ -136,7 +137,7 @@ const _valani = {hasJL:true,title: "Valani", jsx: <><div className="jumpList" id
 <h2 id="faith-valani-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_valani />
 <h2 id="faith-valani-associated-with-valani" data-hash-target>Associated with Valani</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits and Feats"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -147,7 +148,7 @@ const _valani = {hasJL:true,title: "Valani", jsx: <><div className="jumpList" id
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-valani-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 26</Link><br/>It is said that trees bend beneath the force of Valani's laugh and his wrathful roar can split the ground around him. Valani's hot temper is well known among the empyreal lords, and his peers respect him for his mastery over the forces of nature. Fireshaker understands that change cannot be forestalled and that growth requires destruction in order for goodness to take root in what was once evil soil.</p>
 <p>Valani is a massive figure, standing 10 feet tall with the thick arms and legs of a primate and the head of a boar. His wavy dark hair falls free under a crown of spiked grass and purple flowers. The skin left uncovered by ornate armor crafted from tiles of shell and obsidian is dark brown and ruddy, as if the light of a fire were always burning just beneath his flesh. When angered - which is often - his majestic features contort into an expression of awful rage. Aside from his wrath, Valani is also known for being a proud and wise father countless times over. Dozens of tribes on serene islands through the multiverse claim their blessings stem from being favored children of Fireshaker.</p>
@@ -161,7 +162,7 @@ const _vale = {hasJL:true,title: "Vale", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-vale-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vale />
 <h2 id="faith-vale-associated-with-vale" data-hash-target>Associated with Vale</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Class Options"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -169,7 +170,7 @@ const _vale = {hasJL:true,title: "Vale", jsx: <><div className="jumpList" id="fa
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-vale-description" data-hash-target>Description</h2>
 <p>The Court of Ancestors washed ashore in the Boneyard, borne on the first wave in the River of Souls by the collective weight of mortal cultures and the influence they impose on living hearts. Vale serves the Boneyard as chief prosecutor, in that they champion the cause of judging souls based only upon external criteria and impact, without regard for individual intentions. As a gatherer of knowledge and advocate for agnostics, Vale also finds themself the Boneyard's authority on matters of faith unrelated to gods, such as superstitions.</p>
 <p>Vale manifests as several naked, androgynous figures merged into a single being, crowned with a floating circle of white crystal. Their domain is the Mall of Jurisprudence, a winding network of libraries and offices.</p>
@@ -183,14 +184,14 @@ const _valmallos = {hasJL:true,title: "Valmallos", jsx: <><div className="jumpLi
 <h2 id="faith-valmallos-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_valmallos />
 <h2 id="faith-valmallos-associated-with-valmallos" data-hash-target>Associated with Valmallos</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Class Options"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/proctor">Proctor</Link></li>
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-valmallos-description" data-hash-target>Description</h2>
 <p>By nature of their supernatural genesis, most outsiders easily command magic to do their bidding. However, the aligned essence of these beings guides their actions, ensuring they use magic in a manner that befits their nature and the multiverse's needs. Mortals, on the other hand, greedily seek out and exploit magic, possessing neither the underlying instincts to use it responsibly nor the eternity of practice to do so perfectly. But whether mortal spellcasters are cognizant of it or not, magic is a fundamental force guided by principles, and whenever simple creatures would trivialize or abuse magic, Valmallos presides.</p>
 <p>Valmallos considers mortals unpredictable and reckless, and seeks to keep them from treating magic as a toy. In part, he is responsible for the array of complex material, somatic, and verbal components so prevalent in magic, many of which act as gatekeepers to ensure an amateur cannot wield magic without putting in the requisite training and practice to use the power responsibly. As a result, Valmallos typically approves of wizards' methodologies, and his faithful handle sorcerers and other innate spellcasters with extreme caution - and sometimes even with prejudice. Valmallos regards most other mortal spellcasters on a case-by-case basis, and the way in which one has used magic in the past matters far more to him than the esoteric tradition that granted the power in the first place.</p>
@@ -205,11 +206,11 @@ const _vapula = {hasJL:true,title: "Vapula", jsx: <><div className="jumpList" id
 <h2 id="faith-vapula-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vapula />
 <h2 id="faith-vapula-associated-with-vapula" data-hash-target>Associated with Vapula</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-vapula-description" data-hash-target>Description</h2>
 <p>Known as the Keeper of the Pyrite Vault, Vapula oversees that mighty treasure house. He employs a legion of white-gauntleted heresy devils to help him protect and manage the priceless loot within.</p>
 </>};
@@ -220,7 +221,7 @@ const _varg = {hasJL:true,title: "Varg", jsx: <><div className="jumpList" id="fa
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Earth,Evil,War" s="Demon (Chaos),Demon (Evil),Fear,Metal,Tactics" w="Greataxe" />
 <FaithInfo pan="orc" aoc="Iron, siege engines, war" symbol="Crumbling, smoking tower" animal="Woolly rhinoceros" color="Green, iron gray" />
 <h2 id="faith-varg-associated-with-varg" data-hash-target>Associated with Varg</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Class Options"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetype<ul>
 <li>Antipaladin<ul>
@@ -230,7 +231,7 @@ const _varg = {hasJL:true,title: "Varg", jsx: <><div className="jumpList" id="fa
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-varg-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/belkzen_hold_of_the_orc_hordes">Belkzen, Hold of the Orc Hordes pg. 30</Link><br/>Varg is the orc god of innovation, tactics, and technology. He taught the orcs how to forge blades and to build complex siege engines. While all orc gods are war gods, the Iron Warrior is the master of strategy. He disdains battle plans that rely solely on enthusiasm and overwhelming numbers to win the day. Instead, Varg teaches orcs, if not discipline, at least more efficient ways to use their strength. Varg favors weapons that not only deal damage, but also instill fear. The Iron Warrior knows that intimidation can defeat an enemy as quickly as any wound, and he sees no shame in striking from behind at a foe in retreat.</p>
 <p>Varg is depicted as an orc general wearing half-plate armor that was assembled from varied sources. He never wears a helm that would hinder his ability to see and hear what is happening on the battlefield. Varg has honed his abilities through countless battles against his brothers and the gods of other pantheons. When not opposing the Iron Warrior, the other orc gods depend on him to equip their armies. Varg is the most inventive and forward thinking of orc gods, but his genius is only for battle. His followers have little interest in using technology to improve other aspects of orc life, and the most devout of his faithful see innovation in other arenas as a blasphemous misuse of Varg's gifts.</p>
@@ -244,7 +245,7 @@ const _vavaalrav = {hasJL:true,title: "Vavaalrav", jsx: <><div className="jumpLi
 <h2 id="faith-vavaalrav-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vavaalrav />
 <h2 id="faith-vavaalrav-associated-with-vavaalrav" data-hash-target>Associated with Vavaalrav</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Class Options"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -252,7 +253,7 @@ const _vavaalrav = {hasJL:true,title: "Vavaalrav", jsx: <><div className="jumpLi
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-vavaalrav-description" data-hash-target>Description</h2>
 <p>The brooding master of the spires and steeples, Vavaalrav is the architect of the Boneyard, manifested from the mortal need to leave a legacy for the fallen. He is the patron and protector of sacred sites, and his cold, earthy breath flows through the world's mausoleums with eerie reverence. He has no patience for those who disturb sacred spaces, and many mortals - both <Link to="/faith/pharasma">Pharasmins</Link> and those who are simply superstitious - carve his holy symbol into tombs or fashion headstones in its shape to help protect the site from foul spirits and grave robbers. Those gargoyles who take up residence on cathedrals, temples, and tombs also pay at least lip service to this usher.</p>
 <p>Vavaalrav makes his home in the Wailing Tor, a tall, steepled tower in the heart of the Eight Courts. He manifests as a skeletal gray figure garbed in a breastplate, robe, and wings of stone, with three eyes upon his right hand. Whether his countenance bears any eyes as well remains unknown, as the Steeple's Skull covers the top half of his head with a delicate silk veil.</p>
@@ -275,7 +276,7 @@ const _venkelvore = {hasJL:true,title: "Venkelvore", jsx: <><div className="jump
 <Tabular format="faithdata" a="NE" g="Female" d="Death,Destruction,Earth,Evil" s="Catastrophe,Daemon,Torture,Undead" w="Spear" />
 <FaithInfo pan="goblin" aoc="Famine, graves, torture" symbol="Half-eaten piece of food" animal="Crow" color="Gray, green" />
 <h2 id="faith-venkelvore-associated-with-venkelvore" data-hash-target>Associated with Venkelvore</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/restless_hunger">Restless Hunger</Link></li>
 </ul>
@@ -288,7 +289,7 @@ const _venkelvore = {hasJL:true,title: "Venkelvore", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-venkelvore-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 189</Link><br/>Venkelvore's ceaseless hunger leads her to constantly steal food from the lairs of the other hero-gods, putting her in conflict with <Link to="/faith/zogmugot">Zogmugot</Link>. Only sentient humanoid flesh satisfies her hunger for even a short time. She is the fattest and most beautiful of the barghest hero-gods.</p>
 <p><strong>Sources</strong> <Link to="/source/gods_and_magic">Gods and Magic pg. 51</Link><br/>Consort to <Link to="/faith/hadregash">Hadregash</Link>, she is the fattest and most beautiful of the demigods. She is so obsessed with feeding herself that her minions sometimes suffer for it.</p>
@@ -346,15 +347,15 @@ const _vildeis = {hasJL:true,title: "Vildeis", jsx: <><div className="jumpList" 
 <Obedience_vildeis />
 <h2 id="faith-vildeis-paladin-code" data-hash-target>Paladin Code</h2>
 <p>The paladins of Vildeis are eager and self-denying martyrs in search of a good cause. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Paladin Creed"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Sacrifice defies the selfishness of evil. I will not shy from a sacrifice that would help the greater good.</li>
 <li>Evil does not rest, so good cannot either. I will not be complacent, but rather seek out evil to oppose.</li>
 <li>Family is a rare refuge from the evils of the world, but it cannot keep me from my cause. I will not favor my own family over other innocents.</li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-vildeis-associated-with-vildeis" data-hash-target>Associated with Vildeis</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/scar_seeker">Scar Seeker</Link></li>
@@ -378,7 +379,7 @@ const _vildeis = {hasJL:true,title: "Vildeis", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-vildeis-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 27</Link><br/>Legend tells that Vildeis despises evil more than any other empyreal lord. Other angels rail furiously against the darkness and spend eternity battling its agents. But when Vildeis emerged from the ether of Heaven, it is said, she could not cope with the mere idea of evil - what reality allows such an abomination to exist? To preserve her sanity, Vildeis blinded herself so she could not see the foulness that so often tainted existence and dedicated herself wholly to destroying that which pained her so. Now, her zealous championing of rightness leaves her no peace. She cannot rest, cannot laugh, cannot pause to appreciate her efforts. Only action and repeated sacrifice keep her damaged spirit whole.</p>
 <p>The Cardinal Martyr's body is marked with countless scars, each one a celestial rune representing a sacrifice she has made. Crimson ribbons cover her useless eyes, and her magnificent red wings carry her aloft as she embarks on divine quests. Her curved dagger, <em>Cicatrix,</em> is never far from her side. Those who stand in Vildeis's shadow hear a maddening chorus of screams, the voices of all the martyred throughout the Great Beyond.</p>
@@ -392,11 +393,11 @@ const _vois = {hasJL:true,title: "Vois", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-vois-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vois />
 <h2 id="faith-vois-associated-with-vois" data-hash-target>Associated with Vois</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-vois-description" data-hash-target>Description</h2>
 <p>The Croaking Count is an enormous, six-legged, crimson-skinned toad who delights in drowning his enemies.</p>
 </>};
@@ -409,7 +410,7 @@ const _vonymos = {hasJL:true,title: "Vonymos", jsx: <><div className="jumpList" 
 <h2 id="faith-vonymos-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_vonymos />
 <h2 id="faith-vonymos-associated-with-vonymos" data-hash-target>Associated with Vonymos</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Class Options"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Classes<ul>
 <li><Link to="/pclass/mortal_usher">Mortal Usher</Link></li>
@@ -417,7 +418,7 @@ const _vonymos = {hasJL:true,title: "Vonymos", jsx: <><div className="jumpList" 
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-vonymos-description" data-hash-target>Description</h2>
 <p>Vonymos is born from the overwhelming grief mortals experience in the wake of loss, and they embody both the positive and negative things that can grow from that mourning. They represent depression, isolation, and desperation, but also glorious last stands and renewed vigor, playing a role as a muse among the ushers. Vonymos tends to souls fallen to suicide, martyrdom, and catastrophes such as natural disasters and plague. Many feel the usher's presence as a churning flood of feelings that builds until emotional walls crumble before the tide, but others experience the Mourning Storm's touch as lightning and fire driving them to desperate action.</p>
 <p>Vonymos dwells near a glass willow overlooking the Storm of Shards - a cascade of broken, floating stones that drift at the edge of the Spire. The usher sometimes manifests as a wheel of water and wails ringing a single coppery-brown eye, or as a cross between a crow and a knight.</p>
@@ -441,7 +442,7 @@ const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id
 <FaithInfo pan="osirion" aoc="Good serpents, the River Sphinx, wisdom" symbol="Uraeus" animal="Uraeus" />
 <h2 id="faith-wadjet-paladin-code" data-hash-target>Paladin Code</h2>
 <p>Paladins of Wadjet are stoic yet gentle defenders of the people, devoted especially to those living near rivers and other bodies of water. They are relentless in their crusade against <Link to="/faith/apep">Apep</Link>, the evil god of snakes and darkness. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Paladin Creed"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>The just and innocent are my wards. I will keep them safe and protected from evil to my last breath.</li>
 <li>There are those who cannot travel to find what they need. If I find myself lacking in just actions, I will journey and find those who need my help.</li>
@@ -450,13 +451,13 @@ const _wadjet = {hasJL:true,title: "Wadjet", jsx: <><div className="jumpList" id
 <li>Apep and his minions seek to destroy others. I am the only one who stands against his will. When I can, I will journey to cleanse his presence in this world.</li>
 <li>Water is life. I must protect the rivers and waters to keep them safe and pure for all, as even the pharaoh thirsts.</li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-wadjet-associated-with-wadjet" data-hash-target>Associated with Wadjet</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/snake_handler">Snake Handler</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-wadjet-description" data-hash-target>Description</h2>
 <p>The great River Sphinx, the heart of Osirian life in both ancient and modern times, is embodied in the snake goddess Wadjet, who is said to dwell in the papyrus marshes in the river's delta. Wadjet is the patron and protector of Osirion, and she nourishes the kingdom as the River Sphinx sustains the land and its people. A teacher and giver of wisdom, Wadjet is the mother of the <Link to="/monster/uraeus">uraeuses</Link>, the race of two-headed winged serpents who are her emissaries and spirits of caution, guidance, and protection.</p>
 <p>Wadjet appears as a woman with the head of a cobra, with winged arms outspread in a protective pose, or as a winged cobra with a woman's face, raised and ready to strike in defense of her land and people. A protector of kings, Wadjet supports <Link to="/faith/ra">Ra</Link> and <Link to="/faith/horus">Horus</Link> as deities of rulership, but as the guardian of all Osirion, she works with <Link to="/faith/khepri">Khepri</Link> to protect the common folk as well.</p>
@@ -469,7 +470,7 @@ const _wendo = {hasJL:true,title: "Wendo (JuJu)", jsx: <><div className="jumpLis
 <Tabular format="faithdata" a="Varies" g="Varies" v="v" w="Varies" />
 <FaithInfo pan="other" aoc="Varies" symbol="Varies" animal="Varies" cow=": Mwangi Expanse (Kibwe, Mzali), Sargava (Kalabuto), The Shackles (Mgange Cove)" nat="Mwangi" />
 <h2 id="faith-wendo-associated-with-wendo-juju" data-hash-target>Associated with Wendo (JuJu)</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/wendifa_apprentice">Wendifa Apprentice</Link></li>
@@ -504,7 +505,7 @@ const _wendo = {hasJL:true,title: "Wendo (JuJu)", jsx: <><div className="jumpLis
 <li><Link to="/template/juju_zombie">Juju Zombie</Link></li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-wendo-description" data-hash-target>Description</h2>
 <p>The tribal people of the Mwangi Expanse walk a path between the mortal world and the spirit world, or <em>hanajuju.</em> Those who follow their ancient traditions believe that countless entities known as <em>wendo</em> move among mortals, shaping fate and guiding destiny. Though not gods, the wendo are capricious and demand worship in exchange for cooperation. Only the <em>wendifa,</em> juju oracles whose craft is passed down through oral tradition from lost civilizations, can divine what the wendo want. Wendifa lead rites and sacrifices to gain insight from the wendo and offer their followers some protection from the unforgiving forces of nature. Wendifa of great power can bend the spirits of both nature and the living to their will, earning them respect from both foes and followers.</p>
 <p>To the uninitiated, juju is a complicated system of objects and symbols for protection and power. Some even believe it to be an organized religion with a standard set of beliefs and rituals. Those with greater experience know that juju is a living, breathing faith - an ever-evolving collection of traditions transmitted by word of mouth from one generation to the next. Fetishes, power objects, and ancient sigils are the tools of worship, but they are not the heart of juju, nor are the practices of one tribe common to all.</p>
@@ -586,7 +587,7 @@ const _winlas = {hasJL:true,title: "Winlas", jsx: <><div className="jumpList" id
 <h2 id="faith-winlas-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_winlas />
 <h2 id="faith-winlas-associated-with-winlas" data-hash-target>Associated with Winlas</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits and Feats"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -597,7 +598,7 @@ const _winlas = {hasJL:true,title: "Winlas", jsx: <><div className="jumpList" id
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-winlas-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 28</Link><br/>In his palatial quarters in the Great Library of Harmonious Scripture, Winlas maintains a massive tome detailing every sacred ceremony in existence, knowledge that he uses to counteract the evil done by profane observances.</p>
 <p>Winlas stands 11 feet tall and has skin the shade of unspoiled parchment. His white silk robe is impeccably clean beneath his heavy tunic of blue brocade trimmed in gold. A sweeping tapestry depicting countless religious rituals - each one minutely detailed in silver thread - hangs from his shoulders, and he wears a four-pointed crown of beaten gold. Depictions of the lord of ceremonies show him as an old man with a heavy tome in his arms.</p>
@@ -612,11 +613,11 @@ const _wylgart = {hasJL:true,title: "Wylgart", jsx: <><div className="jumpList" 
 <h2 id="faith-wylgart-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_wylgart />
 <h2 id="faith-wylgart-associated-with-wylgart" data-hash-target>Associated with Wylgart</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-wylgart-description" data-hash-target>Description</h2>
 <p>The highest-ranking judge in Caina, the Unbroken Word condemns souls passing through the spires of the Eighth.</p>
 </>};
@@ -629,7 +630,7 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 <h2 id="faith-xhamen_dor-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xhamen_dor />
 <h2 id="faith-xhamen_dor-associated-with-xhamen-dor" data-hash-target>Associated with Xhamen-Dor</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -654,8 +655,8 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_113_what_grows_within">Pathfinder #113: What Grows Within pg. 65</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -677,7 +678,7 @@ const _xhamen_dor = {hasJL:true,title: "Xhamen-Dor", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_113_what_grows_within">Pathfinder #113: What Grows Within pg. 66</Link></p>
 <Grid  cols={["C","W"]} rows={[["Insanity","7",""],["Wall of Thorns","6","6"]]} />
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-xhamen_dor-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/pathfinder_109_in_search_of_sanity">Pathfinder #109: In Search of Sanity pg. 72</Link><br/>The sentient infestation known as Xhamen-Dor, first cultivated in the sewers of the alien city of Carcosa, infected and transformed countless worlds before some ancient catastrophe or miscalculation nearly destroyed it. Reduced to a single blot of fungoid sentience trapped within a comet, the Great Old One eventually came to Golarion during Earthfall, accidentally plucked from the sky just as the Starstone was in the aboleths' assault upon the doomed nation of Azlant. Where Xhamen-Dor's comet came to rest is unknown, but its cult agrees that the fallen star that bears the Great Old One's core lies in the depths of a large but remote lake somewhere in the world.</p>
 <p>Since that date, Xhamen-Dor has slowly begun wakening, growing and sending filaments of its fungoid body throughout the world to rise up here and there to infest and spread. Those <Link to="/template/seeded">infected</Link> by the Inmost Blot first become sickly, then begin to simultaneously decay and transform, eventually becoming undead monsters animated by a combination of necromantic energy and the alien fungal masses that writhe in their cores. Cultists of Xhamen-Dor often take these parasitic creatures into themselves under the belief that they will live on as part of the creatures that emerge from their bodies, but just as often use unsuspecting sacrifices to serve as hosts.</p>
@@ -692,11 +693,11 @@ const _xhasnaphar = {hasJL:true,title: "Xhasnaphar", jsx: <><div className="jump
 <h2 id="faith-xhasnaphar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xhasnaphar />
 <h2 id="faith-xhasnaphar-associated-with-xhasnaphar" data-hash-target>Associated with Xhasnaphar</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-xhasnaphar-description" data-hash-target>Description</h2>
 <p>The Faceless Truth lives in an annex of Idolisque, tormenting mortals who were once beautiful.</p>
 </>};
@@ -720,7 +721,7 @@ const _xoveron = {hasJL:true,title: "Xoveron", jsx: <><div className="jumpList" 
 <h2 id="faith-xoveron-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_xoveron />
 <h2 id="faith-xoveron-associated-with-xoveron" data-hash-target>Associated with Xoveron</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/demonic_persuasion">Demonic Persuasion</Link></li>
@@ -740,7 +741,7 @@ const _xoveron = {hasJL:true,title: "Xoveron", jsx: <><div className="jumpList" 
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-xoveron-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 103</Link><br/>Some believe that the Horned Prince can look out of the stone eyes of any gargoyle perched atop a ruined building to watch the world below, and that it is from these vantage points he selects those he wishes to torment. Whether or not this is true, the monstrous <Link to="/monster/gargoyle">gargoyles</Link> of the world certainly venerate horned Xoveron as their lord. He appears as a four-armed, four-headed gargoyle; when he moves, the sound of stone grinding on stone fills the air, as if the demon lord were composed not of mere flesh but of some unholy stone come to demonic life. His goal is nothing less than the emptying of the cities of the world so that he may reign over the resulting desolation.</p>
 <p>Xoveron is the patron not only of gargoyles but also of the dreaded <Link to="/monster/nabasu">nabasu</Link> demons, and he often sends the latter into the Material Plane to spread his cruelties. Xoveron's association with these demons sometimes drives cultists to seek out newly "born" nabasus, so that the cultist can offer itself to the demon as tribute. Usually, the demon takes a few cultists to feed upon, but it always takes care to spare some, urging them to find more victims to bring to it to aid its growth. A nabasu will often honor a cultist who has been particularly productive and helpful in this regard by saving the worshiper to be eaten last. Being the life consumed that finally enables a nabasu to ascend into the role of a fully grown <Link to="/monster/vrolikai">vrolikai</Link> demon is among the highest honors a worshiper in Xoveron's faith can hope for.</p>
@@ -785,12 +786,12 @@ const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList
 <h2 id="faith-yamasoth-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yamasoth />
 <h2 id="faith-yamasoth-associated-with-yamasoth" data-hash-target>Associated with Yamasoth</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Spells"><IonItem color="light" slot="header"><IonLabel>Spells</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Spells"><IonAccordion value="Spells"><IonItem color="light" slot="header"><IonLabel>Spells</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/spell/qlippoth_appearance">Qlippoth Appearance</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_135_runeplague">Pathfinder #135: Runeplague pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -808,7 +809,7 @@ const _yamasoth = {hasJL:true,title: "Yamasoth", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/pathfinder_135_runeplague">Pathfinder #135: Runeplague pg. 74</Link></p>
 <Grid  cols={["C","W"]} rows={[["Baleful Polymorph","5","5"],["Polymorph","5","5"],["Polymorph, Greater","7",""]]} />
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-yamasoth-description" data-hash-target>Description</h2>
 <p>Yamasoth, the Polymorph Plague, is a strange beast indeed. His stony body evokes the image of a nightmarish octopus with too many tentacles, each partially connected by a leathery web. Each tentacle ends in a different method of inflicting pain, be it blade, claw, pincer, or serpent's head. Yamasoth's "face" (if it can be called such) consists of a single huge maw filled with teeth and stinging tongues. Several eyes surround this mouth, but one hidden deep in his throat remains closed except in combat, when the lord can open it to use a terrible <Link to="/umr/gaze">gaze</Link> weapon that transforms enemies into feral monsters. Yamasoth rules a vast kingdom in the cavern realm of Sekatar-Seraktis - a kingdom populated entirely by the hideous results of his strange and vile experiments into the secrets of flesh and the heresies of life.</p>
 </>};
@@ -830,11 +831,11 @@ const _yan_gant_y_tan = {hasJL:true,title: "Yan-gant-y-tan", jsx: <><div classNa
 <h2 id="faith-yan_gant_y_tan-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yan_gant_y_tan />
 <h2 id="faith-yan_gant_y_tan-associated-with-yan-gant-y-tan" data-hash-target>Associated with Yan-gant-y-tan</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-yan_gant_y_tan-description" data-hash-target>Description</h2>
 <p>Said to inhabit a realm that constantly teleports to new corners of Stygia, the infernal duke known as the Wandering carries all manner of hellish terrors under a black cloak formed from undulating night. A single glance at one of these terrors can supposedly tear the life from a mortal's flesh.</p>
 </>};
@@ -847,14 +848,14 @@ const _ydajisk = {hasJL:true,title: "Ydajisk", jsx: <><div className="jumpList" 
 <h2 id="faith-ydajisk-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ydajisk />
 <h2 id="faith-ydajisk-associated-with-ydajisk" data-hash-target>Associated with Ydajisk</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Class Options"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Prestige Class<ul>
 <li><Link to="/pclass/proctor">Proctor</Link></li>
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-ydajisk-description" data-hash-target>Description</h2>
 <p>Ydajisk manifests as a skein of iridescent poetry outlining a massive serpent vaguely resembling an <Link to="/monster/izfiitar">izfiitar</Link>, surrounded by a cloud of drifting symbols, sounds, and other sensory experiences manifesting and dissolving back into nothing. Despite Ydajisk's title, they eschew discrete sex or gender, their form shifting from moment to moment to suit their whimsy. Ydajisk holds a wealth of lost books, including copies of Tabris's collected works, The Withered Footsteps of the Dire Shepherd, and rubbings of the Codex of the Infinite Planes.</p>
 <p>Ydajisk's clergy wanders, chronicling the languages of dying civilizations, worlds on the edge of ecological collapse, and worlds threatened by divine conflict. Ydajisk's Library of Stolen Words occupies an island of stone orbiting the monstrous, star-sized Felikar's Whirlpool, meandering about in defiance of the devouring current. The library remotely feeds upon distant sources, transcribing knowledge into Ydajisk's collection of books, magically bottled words, and preserved sensations.</p>
@@ -866,7 +867,7 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="CE" g="Male" d="Chaos,Evil,Nobility,Scalykind,War" s="Demon (Chaos),Demon (Evil),Hubris (Nobility)&#42;,Leadership,Martyr,Saurian,Tactics" w="Dagger" />
 <FaithInfo pan="other" otherPan={["scale"]} aoc="Serpentfolk, immortality, poison" symbol="Snake skull and ouroboros" animal="Snake" color="Green, red" />
 <h2 id="faith-ydersius-associated-with-ydersius" data-hash-target>Associated with Ydersius</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/serpentine_squeeze">Serpentine Squeeze</Link></li>
 </ul>
@@ -884,8 +885,8 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_42_sanctum_of_the_serpent_god">Pathfinder #42: Sanctum of the Serpent God pg. 71</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -912,7 +913,7 @@ const _ydersius = {hasJL:true,title: "Ydersius", jsx: <><div className="jumpList
 <p><strong>Sources</strong> <Link to="/source/pathfinder_42_sanctum_of_the_serpent_god">Pathfinder #42: Sanctum of the Serpent God pg. 71</Link></p>
 <Grid  cols={["C","D","W"]} rows={[["Accelerate Poison","2","","2"],["Beast Shape I",<>3&#42;</>,"",<>3&#42;</>],["Beast Shape II",<>4&#42;</>,"",<>4&#42;</>],["Beast Shape III",<>5&#42;</>,"",<>5&#42;</>],["Venomous Bolt",<>4&dagger;</>,<>4&dagger;</>,<>4&dagger;</>]]} notes={[<><b>&#42;</b> Can only be used to take the form of a snake or serpent.</>,<><b>&dagger;</b> The arrow or bolt appears to be a rigid viper that bites its target with poisoned fangs.</>]} />
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-ydersius-description" data-hash-target>Description</h2>
 <p>Long ago, Ydersius took an active role in the affairs of his people. He was the embodiment of the might and power of the serpentfolk empire, a living god who walked among his worshipers and led them to great victories. He commanded serpentfolk armies, raised great cities, and bred with mortal serpentfolk females to produce semidivine offspring that led and ruled the far-flung outposts of the serpentfolk empire in his stead.</p>
 <p>But in the waning days of the Age of Legend, Ydersius was brought low by a mortal champion - the Azlanti heroine Savith led an army into the trackless jungles of Garund, and while her followers battled the serpentfolk armies in the subterranean city of Ilmurea, she faced Ydersius himself in his hallowed sanctum and defeated him. But though she was a paragon of Azlanti warrior spirit whose likes have never been seen since, Savith was still mortal, and no mortal may truly slay a god. Savith cleaved Ydersius's head from his body, but she was unable to kill him. To prevent Ydersius's legendary powers of regeneration from restoring him to full power, Savith banished the god's headless, thrashing body into the depths of the Darklands, and cast his decapitated, still-living head into a lake of fire. But even thus sundered, Ydersius had his final revenge on his vanquisher, for Savith soon succumbed to her wounds, poisoned by the snake-god's virulent threefold venom.</p>
@@ -929,7 +930,7 @@ const _yhidothrus = {hasJL:true,title: "Yhidothrus", jsx: <><div className="jump
 <h2 id="faith-yhidothrus-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_yhidothrus />
 <h2 id="faith-yhidothrus-associated-with-yhidothrus" data-hash-target>Associated with Yhidothrus</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/demonic_persuasion">Demonic Persuasion</Link></li>
@@ -949,7 +950,7 @@ const _yhidothrus = {hasJL:true,title: "Yhidothrus", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-yhidothrus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 105</Link>, <Link to="/source/book_of_the_damned___volume_2_lords_of_chaos">Book of the Damned - Volume 2: Lords of Chaos pg. 28</Link><br/>Yhidothrus is a hideous demon lord associated with the negative aspects of time - aging, the destruction of all matter via erosion, and entropy. Among humanity, Yhidothrus's cultists are typically loners obsessed with the encroaching threat of old age; desperate to avoid their fate, these few turn to blasphemy and demon worship as a means of escape. Many become <Link to="/template/lich">liches</Link> as a result of their obsession - a Yhidothrin lich typically appears worm-eaten and moist compared to the typical specimen of that kind of undead. Others in his cult avoid death by transforming into the monstrosities known as the <Link to="/template/worm_that_walks">worms that walk</Link> - either as the result of their obedience to the demon lord (see <em>The Very Worm That Gnaws</em> above) or through other fell rituals. Very few of these cultists actively seek to contact Yhidothrus or call upon the worm's powers directly, as they fear the immense demon lord just as their more sane kin would.</p>
 <p>Yhidothrus appears as an immense worm with oily, night-black flesh and a mouth that folds back to reveal a dozen hook-like ivory jaws surrounding a gullet ringed with countless teeth. None but the mad can claim to have seen what lies at the other end of the Ravager Worm's impossibly long body, and the accounts of such lunatics are not to be trusted - but nearly all of them seem to contain similar elements, suggesting that the farther one travels along Yhidothrus's body, the more ancient it grows. These rumors suggest that the far end of Yhidothrus remains rooted in a deep, forgotten Abyssal crevice where the qlippoth still rule and the concept of mortal sin, and thus the very idea of demonic life, has not yet penetrated. Scholars and philosophers have come to agree that this may be the most likely explanation - but if true, this explanation raises more questions than it answers. Was Yhidothrus originally a qlippoth lord, and is he, in fact, still a qlippoth lord at the far end of his body? If Yhidothrus were to break free from his source, would he be able to climb out of the Abyss entirely to encircle the Great Beyond itself? And perhaps most disturbingly, what of the mind-numbing rumors that what is believed to be Yhidothrus's body is nothing more than the tip of some unimaginably vast leviathan's tongue?</p>
@@ -961,7 +962,7 @@ const _yig = {hasJL:true,title: "Yig", jsx: <><div className="jumpList" id="fait
 <Tabular format="faithdata" a="CN" g="Male" d="Chaos,Community,Protection,Scalykind" s="Defense,Dragon,Revelry,Venom" w="Punching dagger" />
 <FaithInfo pan="old" aoc="Cycles, procreation, serpents" symbol="Coiled serpent with a crescent mark on its head" />
 <h2 id="faith-yig-associated-with-yig" data-hash-target>Associated with Yig</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -981,7 +982,7 @@ const _yig = {hasJL:true,title: "Yig", jsx: <><div className="jumpList" id="fait
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-yig-description" data-hash-target>Description</h2>
 <p>Of all the Great Old Ones &mdash; indeed, of all the gods of the Elder Mythos &mdash; the Father of Serpents is without a doubt the most benign. Yet those who would be so foolish as to expect kindness from Yig would do well to think again, for Yig does not suffer fools and is as likely to devour those who beseech him for aid as he is to provide aid. Even Yig's most devout worshipers realize the god may simply wish to feed at times, and on these occasions, no amount of devotion can protect the supplicant from death.</p>
 <p>Yig is worshiped primarily by nomadic societies and those who live with a close connection to the land; veneration of him is all but unknown in urban regions. He protects communities that honor him in the right ways, particularly if they follow the complex rituals required of his worship through the seasons. His favor can result in bountiful harvests, good hunts, and strong and healthy babies &mdash; at times immaculate conceptions are attributed to Yig, particularly if the resulting children bear crescent-shaped birthmarks upon their brows. Conversely, when a society has displeased or failed Yig, its children are born with crippling or monstrous deformities that leave mothers dead and fathers insane. Yig speaks through the actions of serpents, yet he is rarely worshiped by serpentfolk. Indeed, the Father of Serpents has long been at war with the god Ydersius, although since the decapitation of Ydersius, Yig has turned his attentions elsewhere.</p>
@@ -996,7 +997,7 @@ const _ylimancha = {hasJL:true,title: "Ylimancha", jsx: <><div className="jumpLi
 <h2 id="faith-ylimancha-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_ylimancha />
 <h2 id="faith-ylimancha-associated-with-ylimancha" data-hash-target>Associated with Ylimancha</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1016,7 +1017,7 @@ const _ylimancha = {hasJL:true,title: "Ylimancha", jsx: <><div className="jumpLi
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-ylimancha-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 28</Link><br/>Ylimancha watches over the coastlines of the world and battles with <Link to="/faith/pazuzu">Pazuzu</Link> for dominion over the souls of those beings who call the sky their home. Her conflict with the King of the Wind Demons began at the dawn of time when she and Pazuzu fought for the souls of winged beings as they sprang into existence. Ylimancha bitterly resents each race lost to Pazuzu's corrupting influence.</p>
 <p>The empyreal lord of coasts has two forms. One is that of a woman with the head of an osprey. In this form she carries a teak longbow strung with gold. Her other form is that of a 4-foot-tall pure white seagull with the head of a beautiful Varisian woman with short dark hair. Ylimancha can speak in both forms, and her words always carry with them the quiet echo of crashing waves.</p>
@@ -1028,7 +1029,7 @@ const _ymeri = {hasJL:true,title: "Ymeri", jsx: <><div className="jumpList" id="
 <Tabular format="faithdata" a="NE" g="Female" d="Destruction,Evil,Fire,War" s="Ash,Catastrophe,Fear,Tactics" w="Longsword" />
 <FaithInfo pan="elemental" aoc="Deserts, fire, volcanoes" symbol="Four flaming swords" animal="Megalania" color="Orange, yellow" />
 <h2 id="faith-ymeri-associated-with-ymeri" data-hash-target>Associated with Ymeri</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits and Feats"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/affinity_for_the_elements">Affinity for the Elements</Link></li>
@@ -1039,7 +1040,7 @@ const _ymeri = {hasJL:true,title: "Ymeri", jsx: <><div className="jumpList" id="
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-ymeri-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_world_guide">Inner Sea World Guide pg. 233</Link><br/>Ymeri is constantly at war with the other denizens of the plane of fire. Her wrath is as terrible as the greatest of volcanoes.</p>
 </>};
@@ -1050,7 +1051,7 @@ const _yog_sothoth = {hasJL:true,title: "Yog-Sothoth", jsx: <><div className="ju
 <Tabular format="faithdata" a="CN" g="Male" d="Darkness,Chaos,Knowledge,Travel,Void" s="Dark Tapestry,Exploration,Memory,Night,Portal&#42;,Stars,Thought" w="Dagger" />
 <FaithInfo pan="outer" aoc="Gates, space, time" symbol="Black spiral" animal="None" color="None" />
 <h2 id="faith-yog_sothoth-associated-with-yog-sothoth" data-hash-target>Associated with Yog-Sothoth</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits and Feats"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/unspeakable_bond">Unspeakable Bond</Link></li>
@@ -1061,7 +1062,7 @@ const _yog_sothoth = {hasJL:true,title: "Yog-Sothoth", jsx: <><div className="ju
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-yog_sothoth-description" data-hash-target>Description</h2>
 <p>According to some, the Dark Tapestry is not so much a location as a thing that connects all places and possibilities. These texts go on to suggest that it is conscious &mdash; that it is aware. Yog-Sothoth is normally said to dwell within the Dark Tapestry, but some ancient legends say he <em>is</em> the Dark Tapestry. Certainly he has great power over time and space, and can exist at multiple times in multiple realities. Distance has no meaning to him, yet he seems unable to properly exist in the reality shared by most mortal life. He can only partially intrude upon this dimension, taking on the shape of a slithering mass of iridescent spheres or glowing motes of light when he does. Or perhaps Yog-Sothoth can exist in this world but has no reason to do so, and what mortals see and tremble before is but his shadow.</p>
 <p>Yog-Sothoth's cultists believe he is slowly preparing the many worlds of the universe for a new age presaged by the wakening of the Great Old Ones, during which time the inhabitants of these worlds will be wiped out to make way for the true masters. Cults often call upon Yog-Sothoth to bless unborn children, turning them into monstrous hybrids that help to prepare the unsuspecting world for the time when the stars themselves shall be right for the Great Old Ones to rule once again.</p>
@@ -1074,20 +1075,20 @@ const _yuelral = {hasJL:true,title: "Yuelral", jsx: <><div className="jumpList" 
 <FaithInfo pan="elf" aoc="Crystals, jewelers, magic" symbol="Three overlapping crystals" animal="Panther" color="Blue, green, red" />
 <h2 id="faith-yuelral-paladin-code" data-hash-target>Paladin Code</h2>
 <p><strong>Sources</strong> <Link to="/source/divine_anthology">Divine Anthology pg. 20</Link><br/>The paladins of Yuelral are protectors of elven magical knowledge and of natural and magical wonders such as the <Link to="/spell/aiudara_activation">aiudara</Link>. Their tenets include the following affirmations.</p>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Paladin Creed"><IonAccordion value="Paladin Creed"><IonItem color="light" slot="header"><IonLabel>Paladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>I will never defile the beauty of nature, nor cut a raw gemstone for aesthetic reasons.</li>
 <li>I will remain vigilant for talent in craft and magic. When I notice it, I will encourage its good use.</li>
 <li>I will respect the power of magic and never allow its misuse.</li>
 <li>I will preserve the wisdom of the elves for the greater good before all other treasures.</li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-yuelral-associated-with-yuelral" data-hash-target>Associated with Yuelral</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/magics_might">Magic's Might</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-yuelral-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 183</Link><br/>Yuelral guides her followers in respecting and working with materials of the natural world. Crafters who use natural, nonmetallic, non-refined materials pray to her for guidance and skill, and their work in such material as wood, bone, and raw gemstones has a primal yet appealing aesthetic. Those who wield magic, both druids and wizards alike, also count Yuelral as their patron.</p>
 <p>Yuelral is well known as being the member of the elven pantheon who openly welcomes half-elven worshipers. Many half-elves appreciate the welcoming nature of her faith and happily worship Yuelral both for her wisdom and for the connection they feel to their heritage. Others spurn what they see as a patronizing offer from a culture that believes itself so vastly superior to its half-breed kin. Even half-elves who vehemently oppose worship of the Wise have occasionally been known to mysteriously undergo a profound change of heart, however - typically upon connecting with their heritage through some important event or personal experience.</p>
@@ -1112,11 +1113,11 @@ const _zaebos = {hasJL:true,title: "Zaebos", jsx: <><div className="jumpList" id
 <h2 id="faith-zaebos-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zaebos />
 <h2 id="faith-zaebos-associated-with-zaebos" data-hash-target>Associated with Zaebos</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-zaebos-description" data-hash-target>Description</h2>
 <p>Eternally restless, Zaebos sees himself as an idle nobleman and delights in taking what he wants.</p>
 </>};
@@ -1148,7 +1149,7 @@ const _zarongel = {hasJL:true,title: "Zarongel", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="NE" g="Male" d="Animal,Evil,Fire,Travel" s="Arson,Daemon,Fur,Smoke" w="Dogslicer" />
 <FaithInfo pan="goblin" aoc="Dog killing, fire, mounted combat" symbol="Severed dog's paw" animal="Goblin dog" color="Orange, yellow" />
 <h2 id="faith-zarongel-associated-with-zarongel" data-hash-target>Associated with Zarongel</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/wolf_cub">Wolf Cub</Link></li>
 </ul>
@@ -1161,7 +1162,7 @@ const _zarongel = {hasJL:true,title: "Zarongel", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zarongel-description" data-hash-target>Description</h2>
 <p>Zarongel boasts a magnificent pelt of living fire that was a gift from <Link to="/faith/lamashtu">Lamashtu</Link> when he became the first of the barghests to pledge his loyalty to her. The other barghests remain jealous of Zarongel's gift; <Link to="/faith/hadregash">Hadregash</Link> in particular often schemes to steal the fiery pelt for himself. Zarongel taught goblins how to kill dogs and tame goblin dogs, which is the source of his title, Bark Breaker.</p>
 </>};
@@ -1185,11 +1186,11 @@ const _zepar = {hasJL:true,title: "Zepar", jsx: <><div className="jumpList" id="
 <h2 id="faith-zepar-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zepar />
 <h2 id="faith-zepar-associated-with-zepar" data-hash-target>Associated with Zepar</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Feats"><IonAccordion value="Feats"><IonItem color="light" slot="header"><IonLabel>Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/feat/hellish_shackles">Hellish Shackles</Link></li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-zepar-description" data-hash-target>Description</h2>
 <p>Infernally talented in the arts of abduction and bodily transformation, the Forever Sire is so named because of the fiends he has made anew with his strange, tortuous experimentations.</p>
 </>};
@@ -1202,7 +1203,7 @@ const _zevgavizeb = {hasJL:true,title: "Zevgavizeb", jsx: <><div className="jump
 <h2 id="faith-zevgavizeb-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zevgavizeb />
 <h2 id="faith-zevgavizeb-associated-with-zevgavizeb" data-hash-target>Associated with Zevgavizeb</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Trait<ul>
 <li><Link to="/trait/demonic_persuasion">Demonic Persuasion</Link></li>
@@ -1222,7 +1223,7 @@ const _zevgavizeb = {hasJL:true,title: "Zevgavizeb", jsx: <><div className="jump
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zevgavizeb-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 107</Link><br/>Bestial Zevgavizeb rules the horror-filled Abyssal caves of Gluttondark, a vast network of caverns connected by subterranean rivers and great chasms. Many of the caverns of Gluttondark are the size of small planets. Such vaults are rife with jungles, mountains, seas, and swamps, with gravity pulling away from the center of the roughly spherical chambers. Strangely colored suns pulse from light to dark at the heart of these vast inverted worlds, simulating the ebb and flow of day and night. Dinosaurs, sea monsters, strange bat-like monstrosities, and worse rule these realms alongside nations of fiendish <Link to="/monster/troglodyte">troglodytes</Link>. Often, the inhabitants of one world wage war against those in neighboring caverns, for unlike the vast distances that separate planets on the Material Plane, the tangles of tunnels that weave between the worlds of Gluttondark make for relatively short journeys that can be made on foot in a matter of weeks or even days. Zevgavizeb encourages these conflicts, for the winnowing of the weak and the culling of the cowardly are the demon lord's favored methods of ensuring his minions are as powerful as they can be. When a world is finally defeated, Zevgavizeb appears within the realm to feed, devouring all life within the stony sphere before its central sun explodes, scorching what remains to ash and powder. In time, the Abyss heals these wounds and new worlds spring up within to eventually add new armies to the endless wars of Gluttondark.</p>
 <p>Zevgavizeb, a hideous beast the size of a dragon, is part dinosaur, part tentacled worm, and part bat. His personal lair is the largest of his cavern worlds - a place at the center of Gluttondark with a jungle moon floating at its core rather than a miniature pulsing sun. It is on this moon that the God of the Troglodytes slumbers and gnaws when he is not feasting on defeated realms. When no such regions lure him forth, he is content to remain in his moon den and to let events play out in the caves beyond as they will.</p>
@@ -1245,7 +1246,7 @@ const _zogmugot = {hasJL:true,title: "Zogmugot", jsx: <><div className="jumpList
 <Tabular format="faithdata" a="CE" g="Female" d="Chaos,Evil,Trickery,Water" s="Demon (Chaos),Demon (Evil),Flotsam,Oceans,Thievery" w="Sickle" />
 <FaithInfo pan="goblin" aoc="Drowning, flotsam, scavenging" symbol="Seaweed draped chest" animal="Crab" color="Blue, brown" />
 <h2 id="faith-zogmugot-associated-with-zogmugot" data-hash-target>Associated with Zogmugot</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/flounderer">Flounderer</Link></li>
 </ul>
@@ -1258,7 +1259,7 @@ const _zogmugot = {hasJL:true,title: "Zogmugot", jsx: <><div className="jumpList
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zogmugot-description" data-hash-target>Description</h2>
 <p>Zogmugot's insatiable greed leads her to scavenge wealth from even the most inhospitable places. She frequently scavenges shipwrecks, which increases her wealth but costs the lives of any minions who are not as adept at swimming as the immortal barghest.</p>
 </>};
@@ -1271,7 +1272,7 @@ const _zohls = {hasJL:true,title: "Zohls", jsx: <><div className="jumpList" id="
 <h2 id="faith-zohls-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zohls />
 <h2 id="faith-zohls-associated-with-zohls" data-hash-target>Associated with Zohls</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Traits and Feats"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/empyreal_focus">Empyreal Focus</Link></li>
@@ -1282,7 +1283,7 @@ const _zohls = {hasJL:true,title: "Zohls", jsx: <><div className="jumpList" id="
 </ul>
 </li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-zohls-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/chronicle_of_the_righteous">Chronicle of the Righteous pg. 29</Link><br/>To Zohls, the act of discovery is almost as important as the truth uncovered by it. The empyreal lord of determination and investigation, she revels in unwinding mysteries - the more complicated the better - as well as shedding light upon previously obscured events. Zohls sees existence as a series of interlocking puzzles and delights in discovering patterns. She is guided by logic more than instinct, and has trouble interacting with less perceptive beings, even fellow archons. She is an impatient empyreal lord who genuinely forgets that not everyone shares her talent for brilliant leaps of logic.</p>
 <p>Zohls often appears practically dressed in a tunic and breeches and ties back her shining chestnut hair into braids. She favors clothing of black and white, representing the light of truth and the darkness of the unknown, and she reveals her celestial nature to the deserving by unfurling magnificent wings of parchment that never wrinkles.</p>
@@ -1298,18 +1299,18 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 <h2 id="faith-zon_kuthon-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zon_kuthon />
 <h2 id="faith-zon_kuthon-associated-with-zon-kuthon" data-hash-target>Associated with Zon-Kuthon</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Divine Gift"><IonAccordion value="Divine Gift"><IonItem color="light" slot="header"><IonLabel>Divine Gift</IonLabel></IonItem><div slot="content">
 <p>The gods do not need to wait for mortals to call upon them for aid to grant boons. At times, when a character performs a particularly devout act or completes a legendary crusade, that character's deity may choose to reward her with a <Link to="/rule/divine_gifts">divine gift</Link>.</p>
 <p><strong>Sources</strong> <Link to="/source/planar_adventures">Planar Adventures pg. 81</Link><br/><Icons id="faith-zon_kuthon-power-def-icons" wrapper="prefixIcon" list={["power","def"]} /> The recipient can perform a 10-minute prayer (this can be part of her daily ritual to prepare spells) involving self-flagellation or other forms of self-inflicted pain to replace her body with a shadowy duplicate of her true form for 24 hours. During this time, the character exists as a strange, shadowy incarnation of her normal self, and is immune to <Link to="/misc/precision_damage">precision damage</Link> and <Link to="/rule/bleed">bleed</Link>, fear, negative energy, and pain effects, and she treats all piercing and slashing damage as nonlethal damage. The character is treated as undead for the purposes of determining the effects of damage or healing caused by negative or positive energy.</p>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Divine Fighting Technique"><IonAccordion value="Divine Fighting Technique"><IonItem color="light" slot="header"><IonLabel color="tertiary">Divine Fighting Technique</IonLabel></IonItem><div slot="content">
 <p><strong className="hl"><Link to="/feat/divine_fighting_technique">Divine Fighting Technique:</Link></strong> <strong>Zon-Kuthon's Flensing</strong></p>
 <p><strong>Sources</strong> <Link to="/source/weapon_masters_handbook">Weapon Master's Handbook pg. 11</Link><br/>Zon-Kuthon invites all mortals to join in inflicting and suffering pain.</p>
 <p><strong className="hl">Initial Benefit:</strong> <Icons id="faith-zon_kuthon-lower-down-icons" wrapper="postfixIcon" list={["lower","down"]} /> Once per round, when you hit a foe with a spiked chain, you can twist the chain so it painfully flenses both of you. You and your target are both <Link to="/misc/sickened">sickened</Link> for 1 round, and the target must succeed at a Fortitude save (DC = 10 + 1/2 your character level + your Wisdom bonus) or be sickened for an additional 1d4+1 rounds.</p>
 <p><strong className="hl">Advanced Prerequisite:</strong> Base Attack Bonus +10.</p>
 <p><strong className="hl">Advanced Benefit:</strong> <Icons id="faith-zon_kuthon-lower-icons" wrapper="postfixIcon" list={["lower"]} /> Whenever you sicken a foe with pain using a spiked chain (whether by <em>flensing,</em> as a <Link to="/rule/dirty_trick">dirty trick</Link> combat maneuver, or otherwise), the victim must succeed at a Fortitude save (DC = 10 + 1/2 your character level + your Wisdom bonus) or be <Link to="/misc/nauseated">nauseated</Link> for the first round of the duration.</p>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Class Options"><IonItem color="light" slot="header"><IonLabel>Class Options</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Archetypes<ul>
 <li>Alchemist<ul>
@@ -1407,8 +1408,8 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 <li><Link to="/monster/prince_in_chains_the">Prince in Chains, The</Link></li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_11_skeletons_of_scarwall">Pathfinder #11: Skeletons of Scarwall pg. 69</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1431,7 +1432,7 @@ const _zon_kuthon = {hasJL:true,title: "Zon-Kuthon", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/inner_sea_gods">Inner Sea Gods pg. 171</Link></p>
 <Grid  cols={["C","I","W"]} rows={[["Symbol of Pain","4","4","4"]]} />
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zon_kuthon-description" data-hash-target>Description</h2>
 <p>Zon-Kuthon is a twisted, cruel, jealous god who defiles flesh to bring pain and misery. He represents ever-present pain, emotional darkness, consuming envy, and debilitating loss. Unrepentantly evil, he finds only brief joy in the pain he causes others. His very existence is a corruption and parasite upon the world. His alien mind constantly seeks new ways to oppress, humiliate, demoralize, and destroy others. While his true goals are incomprehensible, his stated desire is to flay every living thing until the entire world is an intertwined mass of bleeding flesh writhing in pain-wracked ecstasy. He whips the minds of serial killers, guides the hands of torturers, and plays the nerves of the suffering like a master bard.</p>
 <p>Zon-Kuthon offers no great wisdoms, no promises of universal truth, no guarantee of rewards in the afterlife. His strange mind sees little difference between this life and the next, and he tortures living flesh and dead souls alike with hideous pleasure and delicious pain. It's possible that this bleak nihilism may be part of some more elaborate master plan incomprehensible to even his greatest priests, but so far the method and message is that existence itself is pain. His faith is lawful, following the natural hierarchy of the strong preying upon the weak, whether for food, entertainment, sex, or proof of dominance.</p>
@@ -1448,7 +1449,7 @@ const _zura = {hasJL:true,title: "Zura", jsx: <><div className="jumpList" id="fa
 <h2 id="faith-zura-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zura />
 <h2 id="faith-zura-associated-with-zura" data-hash-target>Associated with Zura</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits and Feats"><IonItem color="light" slot="header"><IonLabel>Traits and Feats</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Traits<ul>
 <li><Link to="/trait/blessing_of_the_feast">Blessing of the Feast</Link></li>
@@ -1469,7 +1470,7 @@ const _zura = {hasJL:true,title: "Zura", jsx: <><div className="jumpList" id="fa
 </li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zura-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/book_of_the_damned">Book of the Damned pg. 108</Link><br/>Zura rose from the corpse of an Azlanti queen who had succumbed to a lust for eternal life and the flesh of her own kind. Scholars point to Zura's acts as the start of Azlant's fall into decadence - and perhaps even one of the catalysts for the Age of Darkness that followed. Even today, thousands of years later, tales of her baths of blood and hideous banquets persist as legends. While many tried to assassinate her, it was her own exuberance for blood that sent her soul spiraling into the Abyss after an accidental suicide tryst with several consorts. Yet such was the weight of her sin that when her soul arrived, she rose immediately as a powerful creature - a <Link to="/monster/succubus">succubus</Link> <Link to="/template/vampire">vampire</Link> who swiftly went on to gain incredible power. She became a demon lord long before Earthfall, and by the time that event shattered Azlant, her growing cult in many of Azlant's cities was already well on its way toward undermining that nation.</p>
 <p>Zura often assumes the form of a voluptuous maiden, but in her true form, she is an emaciated woman with bat-like wings instead of arms, blood-red eyes, crimson hair, immense fangs, and taloned feet. Her worshipers are vampires or hope to someday become vampires, and her cults are strong in places where these undead are common, such as Cheliax, Ustalav, and the underground cities of the drow. Ancient Azlanti ruins dedicated to her worship have been found in several remote locations, and in some cases, powerful Azlanti vampires still tend these forgotten shrines.</p>
@@ -1494,7 +1495,7 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 <h2 id="faith-zursvaater-obedience-feats" data-hash-target>Obedience Feats</h2>
 <Obedience_zursvaater />
 <h2 id="faith-zursvaater-associated-with-zursvaater" data-hash-target>Associated with Zursvaater</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Magic Items"><IonItem color="light" slot="header"><IonLabel>Magic Items</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Magic Items"><IonItem color="light" slot="header"><IonLabel>Magic Items</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Altar<ul>
 <li><Link to="/magic-altar/altar_of_zursvaater">Altar of Zursvaater</Link></li>
@@ -1507,8 +1508,8 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 <li><Link to="/spell/stoke_the_inner_fire">Stoke the Inner Fire</Link></li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_95_anvil_of_fire">Pathfinder #95: Anvil of Fire pg. 67</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1530,7 +1531,7 @@ const _zursvaater = {hasJL:true,title: "Zursvaater", jsx: <><div className="jump
 <p><strong>Sources</strong> <Link to="/source/pathfinder_95_anvil_of_fire">Pathfinder #95: Anvil of Fire pg. 66</Link></p>
 <Grid  cols={["C","I","W"]} rows={[["Burning Gaze","2","2","2"],["Wall of Lava","8","",""]]} />
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zursvaater-description" data-hash-target>Description</h2>
 <p>This secretive deity shuns contact with most other divine beings, focusing his attention on events in the mortal world. He constantly urges his followers to war on other races, taking slaves and resources so they can improve their own equipment and conduct more effective raids. He discourages fighting between <Link to="/monster/fire_giant">fire giant</Link> clans and has been known to relocate entire settlements to prevent such conflicts. Several fire giant "kings" are <Link to="/template/half_fiend">half-fiends</Link>, usually born of fire giant queens (and apparently the male giants do not object to this cuckolding). Sculptures of Zursvaater depict a mighty, armored fire giant with a closed-faced helm, sometimes holding a heavy chain in one hand.</p>
 </>};
@@ -1544,7 +1545,7 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <Obedience_zyphus />
 <h2 id="faith-zyphus-antipaladin-code" data-hash-target>Antipaladin Code</h2>
 <p>The antipaladins of Zyphus are stealthy, and in emulation of their cruel patron deity, they're obsessed with sowing death at the most unexpected and shocking moments. Few appear openly on the field of battle except when they impersonate followers of Gorum to incite maximum collateral damage in a skirmish or war. Although all adhere to Zyphus's tenets, they vary in which parts of the code they emphasize. These tenets include the following adages.</p>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Antipaladin Creed"><IonAccordion value="Antipaladin Creed"><IonItem color="light" slot="header"><IonLabel>Antipaladin Creed</IonLabel></IonItem><div slot="content">
 <ul>
 <li>Happiness is ignorance. I will never hide the truth of anguish.</li>
 <li>I am an agent of unpredictable death. I will announce my murderous intentions only to Zyphens and those I will immediately kill.</li>
@@ -1552,9 +1553,9 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <li>Prophecies are empty promises. I will pay no heed to fortune-telling.</li>
 <li>Tragedy must spread. I will first hurt those whose pain will also hurt many others, whether because they are beloved or because they will wreak reckless vengeance.</li>
 </ul>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <h2 id="faith-zyphus-associated-with-zyphus" data-hash-target>Associated with Zyphus</h2>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="mainFaithBlock"><IonAccordion value="Traits"><IonItem color="light" slot="header"><IonLabel>Traits</IonLabel></IonItem><div slot="content">
 <ul>
 <li><Link to="/trait/accident_resistant">Accident Resistant</Link></li>
 <li><Link to="/trait/fatal_trapper">Fatal Trapper</Link></li>
@@ -1578,8 +1579,8 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <li><Link to="/monster/gravedragger">Gravedragger</Link> (Herald)</li>
 </ul>
 </div></IonAccordion>
-</IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
+</AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="spellcasting"><IonAccordion value="Summon Spells"><IonItem color="light" slot="header"><IonLabel>Summon Spells</IonLabel></IonItem><div slot="content">
 <p><strong>Sources</strong> <Link to="/source/pathfinder_89_palace_of_fallen_stars">Pathfinder #89: Palace of Fallen Stars pg. 75</Link></p>
 <p>Worshippers may summon these additional creatures.</p>
 <ul>
@@ -1601,7 +1602,7 @@ const _zyphus = {hasJL:true,title: "Zyphus", jsx: <><div className="jumpList" id
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 92</Link></p>
 <Grid  cols={["C","W"]} rows={[["Bungle","1","1"],["Daze","0","0"],["Mage Hand","0","0"],["Spectral Hand","2","2"]]} />
 </div></IonAccordion>
-</IonAccordionGroup></div>
+</AccordionGroup></div>
 <h2 id="faith-zyphus-description" data-hash-target>Description</h2>
 <p><strong>Sources</strong> <Link to="/source/inner_sea_faiths">Inner Sea Faiths pg. 90</Link><br/>Unlike <Link to="/faith/pharasma">Pharasma</Link>, who has careful, fated plans for each mortal soul, Zyphus represents chance and the unexpected aspects of mortality. It's said that every accidental death adds to his strength, and that he may someday grow powerful enough to usurp Pharasma's place. Others preach that every soul he claims allows him a brief respite from his rage as he savors its former mortality, and that these shallow sips of life motivate him to keep reaching for more.</p>
 <p>Also known as the Grim Harvestman, Zyphus both loves and hates his worshipers, known as Zyphens. On the one hand, they constantly remind him of his divine nature, feeding his ego and furthering his goals in the mortal world. But the petty deity envies his followers' mortal lives, and resents them for having what he no longer has. Communication with his followers is brief, terse, and often full of bile, encouraging ruthless actions; any apparent kindness in him is merely a lull as he seethes with quiet anger before the next outburst. Some among his faithful believe that once he usurps Pharasma's place, he will allow all souls to wander the planes unsorted and reincarnate himself as a mortal with no memories of his prior existence.</p>

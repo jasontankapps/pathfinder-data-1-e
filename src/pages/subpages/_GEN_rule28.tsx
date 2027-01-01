@@ -1,4 +1,5 @@
-import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import {IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import AccordionGroup from '../../components/AccordionGroup';
 import Link from '../../components/Link';
 import Pair from '../../components/AbPair';
 import Ability from '../../components/Ability';
@@ -1423,126 +1424,126 @@ const _the_starstone = {hasJL:true,title: "The Starstone", parent_topics: ["gm_s
 <p>In addition, every deity grants a modified version of a 3rd-tier hierophant ability (see below). You must select this path ability in order to gain the additional benefits; it is not automatically granted. If you already have mythic power and the listed ability upon taking divine patron, the other ability immediately turns into its modified version. In addition, a deity grants access to an ability from another path that reflects its interests and power.</p>
 <h3 id="rule-the_starstone-modified-3rd-tier-hierophant-path-abilities" data-hash-target>Modified 3rd-Tier Hierophant Path Abilities</h3>
 <p>Hierophants with the <em>divine patron</em> path ability can take one of the following modified path abilities at 3rd tier or higher.</p>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Abadar"><IonItem color="light" slot="header"><IonLabel>Abadar</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="Abadar"><IonAccordion value="Abadar"><IonItem color="light" slot="header"><IonLabel>Abadar</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/divine_metamastery">Divine Metamastery</Link></Cell></Row>
 <Row><Cell>Abadar's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You can expend one additional use of mythic power to increase the maximum spell slot level increase of the metamagic feat by 1 (to a maximum of 5 if you've taken this ability multiple times). For example, if you have this ability once, you can expend two uses of mythic power to pick a metamagic feat that increases the slot level of a spell by 2.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/assured_skill">Assured skill</Link> (marshal)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Asmodeus"><IonItem color="light" slot="header"><IonLabel>Asmodeus</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Asmodeus"><IonAccordion value="Asmodeus"><IonItem color="light" slot="header"><IonLabel>Asmodeus</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/alignment_insight">Alignment Insight</Link></Cell></Row>
 <Row><Cell>Asmodeus's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You can recognize outsiders of an alignment within one step of your own, even when they're magically disguised or polymorphed.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/eldritch_breach">Eldritch breach</Link> (archmage)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Calistria"><IonItem color="light" slot="header"><IonLabel>Calistria</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Calistria"><IonAccordion value="Calistria"><IonItem color="light" slot="header"><IonLabel>Calistria</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/domain_immunity">Domain Immunity</Link></Cell></Row>
 <Row><Cell>Calistria's Modification</Cell><Cell><Icons id="rule-the_starstone-magic-icons" wrapper="prefixIcon" list={["magic"]} /> Whenever you <em>turn</em> a spell, you can either reflect it back at the original caster or any other creature within 15 feet.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/treacherous_critical">Treacherous critical</Link> (trickster)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Cayden Cailean"><IonItem color="light" slot="header"><IonLabel>Cayden Cailean</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Cayden Cailean"><IonAccordion value="Cayden Cailean"><IonItem color="light" slot="header"><IonLabel>Cayden Cailean</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/domain_immunity">Domain Immunity</Link></Cell></Row>
 <Row><Cell>Cayden Cailean's Modification</Cell><Cell><Icons id="rule-the_starstone-aid-icons" wrapper="prefixIcon" list={["aid"]} /> Whenever you are targeted by a spell you're immune to, you can expend one use of mythic power to either <em>turn</em> the spell or heal 1d6 hit points per level of the spell that targeted you.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/assured_drinker">Assured drinker</Link> (trickster)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Desna"><IonItem color="light" slot="header"><IonLabel>Desna</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Desna"><IonAccordion value="Desna"><IonItem color="light" slot="header"><IonLabel>Desna</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/divine_potency">Divine Potency</Link></Cell></Row>
 <Row><Cell>Desna's Modification</Cell><Cell><Icons id="rule-the_starstone-magic-icons" wrapper="prefixIcon" list={["magic"]} /> Every time you prepare spells, roll 1d4. You gain one bonus spell slot of a level equal to the result of that roll (with a maximum of the highest spell level you can cast).<br/><br/>Once you've achieved 6th tier, you can select this ability a second time, allowing you to roll 2d4.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/impossible_speed">Impossible speed</Link> (champion)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Erastil"><IonItem color="light" slot="header"><IonLabel>Erastil</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Erastil"><IonAccordion value="Erastil"><IonItem color="light" slot="header"><IonLabel>Erastil</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/blessed_companion">Blessed Companion</Link></Cell></Row>
 <Row><Cell>Erastil's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Your companion also can select <Link to="/feat/ability_focus">Ability Focus</Link>, <Link to="/feat/improved_natural_armor">Improved Natural Armor</Link>, <Link to="/feat/improved_natural_attack">Improved Natural Attack</Link>, or <Link to="/feat/multiattack">Multiattack</Link> as a bonus feat.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/limitless_range">Limitless range</Link> (champion)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Gorum"><IonItem color="light" slot="header"><IonLabel>Gorum</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Gorum"><IonAccordion value="Gorum"><IonItem color="light" slot="header"><IonLabel>Gorum</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/hurling_vengeance">Hurling Vengeance</Link></Cell></Row>
 <Row><Cell>Gorum's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Any <Link to="/eq-weapon/greatsword">greatsword</Link> you wield also gains the <Link to="/magic-enh/keen">keen</Link> weapon special ability. If the weapon already has the keen weapon special ability, its critical multiplier instead increases to &times;3.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/blowback">Blowback</Link> (champion)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Gozreh"><IonItem color="light" slot="header"><IonLabel>Gozreh</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Gozreh"><IonAccordion value="Gozreh"><IonItem color="light" slot="header"><IonLabel>Gozreh</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/animal_friend">Animal Friend</Link></Cell></Row>
 <Row><Cell>Gozreh's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You can also use this ability to influence creatures of the plant and vermin creature types.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/raise_animal">Raise animal</Link> (guardian)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Iomedae"><IonItem color="light" slot="header"><IonLabel>Iomedae</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Iomedae"><IonAccordion value="Iomedae"><IonItem color="light" slot="header"><IonLabel>Iomedae</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/enduring_blessing">Enduring Blessing</Link></Cell></Row>
 <Row><Cell>Iomedae's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You can either extend the duration of the effect or immediately cast the same spell on a second adjacent creature.<br/><br/>If you take this ability a second time, you can use this ability to affect three creatures.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/crusader">Crusader</Link> (champion)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Irori"><IonItem color="light" slot="header"><IonLabel>Irori</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Irori"><IonAccordion value="Irori"><IonItem color="light" slot="header"><IonLabel>Irori</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/divine_metamastery">Divine Metamastery</Link></Cell></Row>
 <Row><Cell>Irori's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You are treated as though you had taken this ability an additional time.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/adamantine_mind">Adamantine mind</Link> (guardian)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Lamashtu"><IonItem color="light" slot="header"><IonLabel>Lamashtu</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Lamashtu"><IonAccordion value="Lamashtu"><IonItem color="light" slot="header"><IonLabel>Lamashtu</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/blessed_companion">Blessed Companion</Link></Cell></Row>
 <Row><Cell>Lamashtu's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You can perform a <Link to="/misc/coup_de_grace">coup de grace</Link> action to kill your own <em>blessed companion</em> and regain 1d3 uses of mythic power. This ability also applies to your new companion when your class ability allows you to regain one.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/menacing_presence">Menacing presence</Link> (marshal)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Nethys"><IonItem color="light" slot="header"><IonLabel>Nethys</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Nethys"><IonAccordion value="Nethys"><IonItem color="light" slot="header"><IonLabel>Nethys</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/arcane_knowledge">Arcane Knowledge</Link></Cell></Row>
 <Row><Cell>Nethys's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-down-icons" wrapper="prefixIcon" list={["boost","down"]} /> You can select this path ability at 3rd tier instead of 6th.<br/><br/>The spells you select can only be from the <Link to="/main/spells_sorcerer">sorcerer</Link>/<Link to="/main/spells_wizard">wizard</Link> spell list.<br/><br/>You can only choose this ability once before 6th tier, after which you can choose it multiple times as normal.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/energy_conversion">Energy conversion</Link> (archmage)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Norgorber"><IonItem color="light" slot="header"><IonLabel>Norgorber</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Norgorber"><IonAccordion value="Norgorber"><IonItem color="light" slot="header"><IonLabel>Norgorber</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/hurling_vengeance">Hurling Vengeance</Link></Cell></Row>
 <Row><Cell>Norgorber's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-magic-icons" wrapper="prefixIcon" list={["boost","magic"]} /> You can use this ability to affect a <Link to="/eq-weapon/dagger">dagger</Link> or <Link to="/eq-weapon/short_sword">short sword</Link>. When you damage a creature using a ranged attack, you can expend one use of mythic power to cast <Link to="/spell/poison">poison</Link> upon the target as a spell-like ability.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/shadow_stealth">Shadow stealth</Link> (trickster)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Pharasma"><IonItem color="light" slot="header"><IonLabel>Pharasma</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Pharasma"><IonAccordion value="Pharasma"><IonItem color="light" slot="header"><IonLabel>Pharasma</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/domain_immunity">Domain Immunity</Link></Cell></Row>
 <Row><Cell>Pharasma's Modification</Cell><Cell><Icons id="rule-the_starstone-magic-icons" wrapper="prefixIcon" list={["magic"]} /> You can select a third <Link to="/ability/domains">domain</Link> (granted by any deity). You are immune to the harmful effects of this domain.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/flash_of_omniscience">Flash of omniscience</Link> (archmage)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Rovagug"><IonItem color="light" slot="header"><IonLabel>Rovagug</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Rovagug"><IonAccordion value="Rovagug"><IonItem color="light" slot="header"><IonLabel>Rovagug</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/hurling_vengeance">Hurling Vengeance</Link></Cell></Row>
 <Row><Cell>Rovagug's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Any <Link to="/eq-weapon/greataxe">greataxe</Link> you wield also gains the <Link to="/magic-enh/vicious">vicious</Link> weapon special ability. If the weapon is already vicious, it deals an additional 1d6 points of damage to the target.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/flash_of_rage">Flash of rage</Link> (champion)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Sarenrae"><IonItem color="light" slot="header"><IonLabel>Sarenrae</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Sarenrae"><IonAccordion value="Sarenrae"><IonItem color="light" slot="header"><IonLabel>Sarenrae</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/life_current">Life Current</Link></Cell></Row>
 <Row><Cell>Sarenrae's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You are treated as though you had taken this ability an additional time.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/sacrificial_shield">Sacrificial shield</Link> (guardian)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Shelyn"><IonItem color="light" slot="header"><IonLabel>Shelyn</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Shelyn"><IonAccordion value="Shelyn"><IonItem color="light" slot="header"><IonLabel>Shelyn</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/enduring_blessing">Enduring Blessing</Link></Cell></Row>
 <Row><Cell>Shelyn's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> Select a single spell with a duration of 1 minute per level. You can use this ability to change that spell's duration to 24 hours.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/inspiring_surge">Inspiring surge</Link> (marshal)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Torag"><IonItem color="light" slot="header"><IonLabel>Torag</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Torag"><IonAccordion value="Torag"><IonItem color="light" slot="header"><IonLabel>Torag</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/hurling_vengeance">Hurling Vengeance</Link></Cell></Row>
 <Row><Cell>Torag's Modification</Cell><Cell><Icons id="rule-the_starstone-melee-ranged-icons" wrapper="prefixIcon" list={["melee","ranged"]} /> Whenever you make a successful critical hit using a <Link to="/eq-weapon/warhammer">warhammer</Link> (whether this is a ranged or melee attack), as an <strong className="hl">immediate action</strong> you may make an additional attack against a different target within 10 feet of the creature you just critically hit.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/immovable">Immovable</Link> (guardian)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Urgathoa"><IonItem color="light" slot="header"><IonLabel>Urgathoa</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Urgathoa"><IonAccordion value="Urgathoa"><IonItem color="light" slot="header"><IonLabel>Urgathoa</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/abundant_healing">Abundant Healing</Link></Cell></Row>
 <Row><Cell>Urgathoa's Modification</Cell><Cell><Icons id="rule-the_starstone-boost-icons" wrapper="prefixIcon" list={["boost"]} /> You can use this ability to affect spells that deal damage. After rolling damage when using a spell or class ability that uses negative energy to deal damage (such as an <Link to="/spell/inflict_moderate_wounds">inflict moderate wounds</Link> spell or an <Link to="/class/antipaladin">antipaladin's</Link> <em>touch of corruption</em>), you can deal a portion of that damage to other adjacent targets. You must deal at least 10 points of damage to a creature before selecting an additional creature to damage.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/control_the_mindless">Control the mindless</Link> (trickster)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="Zon-Kuthon"><IonItem color="light" slot="header"><IonLabel>Zon-Kuthon</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="Zon-Kuthon"><IonAccordion value="Zon-Kuthon"><IonItem color="light" slot="header"><IonLabel>Zon-Kuthon</IonLabel></IonItem><div slot="content">
 <Block size="minimal">
 <Row><Cell>Path Ability</Cell><Cell><Link to="/mythic/hand_of_mercy">Hand of Mercy</Link></Cell></Row>
 <Row><Cell>Zon-Kuthon's Modification</Cell><Cell><Icons id="rule-the_starstone-lower-icons" wrapper="prefixIcon" list={["lower"]} /> You can expend one use of <em>channel energy</em> to bestow any condition this ability can remove.</Cell></Row>
 <Row><Cell>Bonus Path Ability</Cell><Cell><Link to="/mythic/painful_gambit">Painful gambit</Link> (marshal)</Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 </>};
 const _cyclopean_myth_speaking = {title: "Cyclopean Myth-Speaking", parent_topics: ["gm_specific_campaigns","mythic_rules","running_a_mythic_game","founts_of_mythic_power"], siblings: ["the_cenotaph","doorway_to_the_red_star","the_mana_wells","the_mordant_spire","star_towers","the_starstone","cyclopean_myth_speaking"], jsx: <><p><strong>Sources</strong> <Link to="/source/distant_shores">Distant Shores pg. 11</Link></p>
 <p>Iblydos is an archipelago imbued with monstrous power and mythic potential, from the thanatotic magma of Mount Ebaios to the rare harpies, minotaurs, chimeras, and worse born with legendary strength. Just as the <Link to="/monster/cyclops">cyclopes</Link> were key to the Iblydans' surviving the Age of Darkness, so too are they the traditional gatekeepers of mythic power, harnessing their diminished prophetic powers to foretell the means of a hero's mythic ascension. In the millennia since the tradition began, hundreds of mortal paragons - warriors, artists, leaders, and explorers - have immortalized their names and delivered prosperity to their people by becoming hero-gods.</p>

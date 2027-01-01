@@ -1,4 +1,5 @@
-import {IonAccordionGroup,IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import {IonAccordion,IonItem,IonLabel} from '@ionic/react';
+import AccordionGroup from '../../components/AccordionGroup';
 import Link from '../../components/Link';
 import Pair from '../../components/AbPair';
 import Ability from '../../components/Ability';
@@ -2555,7 +2556,7 @@ const _ethereal_trapsmith = {title: "Ethereal Trapsmith", topLink: ["Trickster P
 <Pair title="Full-Round Action"><p>You can expend one use of mythic power to spontaneously create a mechanical trap in any empty space within 30 feet. This trap must be chosen from those listed below (other traps may be allowed at the GM's discretion). The trap's CR can't be higher than your tier, and the trap remains in the place you designate for a number of hours equal to your tier. As long as you have line of sight to a trap that you've summoned with this ability, created through other means, bypassed, or reprogrammed to your benefit, you can trigger that trap as a <strong className="hl">swift action</strong>, no matter your distance to it.</p>
 </Pair>
 </Ability>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="List of Traps"><IonItem color="light" slot="header"><IonLabel>List of Traps</IonLabel></IonItem><div slot="content">
+<div className="constrained"><AccordionGroup id="List of Traps"><IonAccordion value="List of Traps"><IonItem color="light" slot="header"><IonLabel>List of Traps</IonLabel></IonItem><div slot="content">
 <Block titled size="minimal"><Row><Cell><p>Ethereal Traps</p>
 </Cell></Row>
 <Row><Cell>CR 1</Cell><Cell><Link to="/trap/arrow_trap">Arrow Trap</Link><del>- <Link to="/trap/pit_trap">Pit Trap</Link></del>- <Link to="/trap/poisoned_dart_trap">Poisoned Dart Trap</Link>~- <Link to="/trap/swinging_axe_trap">Swinging Axe Trap</Link></Cell></Row>
@@ -2577,7 +2578,7 @@ const _ethereal_trapsmith = {title: "Ethereal Trapsmith", topLink: ["Trickster P
 <Row><Cell>CR 17</Cell><Cell><Link to="/trap/lightning_bolt_gallery_trap">Lightning Bolt Gallery Trap</Link></Cell></Row>
 <Row><Cell>CR 18</Cell><Cell><Link to="/trap/deadly_spear_trap">Deadly Spear Trap</Link></Cell></Row>
 <Row><Cell>CR 19</Cell><Cell><Link to="/trap/meteor_swarm_trap">Meteor Swarm Trap</Link></Cell></Row></Block>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 </>};
 const _feather_step = {title: "Feather Step", topLink: ["Trickster Path Abilities","ability/trickster_path_abilities"], jsx: <><p><strong>Sources</strong> <Link to="/source/mythic_origins">Mythic Origins pg. 31</Link></p>
 <Ability id="feather-step-su" icon={["boost","def","power"]}>

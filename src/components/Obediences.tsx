@@ -1,9 +1,10 @@
-import { IonAccordion, IonAccordionGroup, IonIcon, IonItem, IonLabel } from '@ionic/react';
+import { IonAccordion, IonIcon, IonItem, IonLabel } from '@ionic/react';
 import { informationCircleOutline } from 'ionicons/icons';
 import { ReactNode, useContext } from 'react';
 import { IconType } from './getIcon';
 import { IdContext, TitleContext } from './contexts';
 import convertLinks, { convertTextToLink } from './convertLinks';
+import AccordionGroup from './AccordionGroup';
 import Link from './Link';
 import Ability from './Ability';
 import Pair from './AbPair';
@@ -34,11 +35,14 @@ interface Simple extends SourceObject {
 	evangelist?: never
 	sentinel?: never
 }
-interface Full extends SourceObject {
+export interface Full extends SourceObject {
 	exalted: Boons
 	evangelist: Boons
 	sentinel: Boons
 	simple?: never
+}
+interface TrioProps extends Full {
+	id: string
 }
 interface BoonContentProps extends Boons {
 	id: string
@@ -46,7 +50,6 @@ interface BoonContentProps extends Boons {
 interface SingleProps extends BoonContentProps {
 	title: string
 }
-
 interface Info {
 	title: string
 	content: string
@@ -98,10 +101,10 @@ const BoonContent = (props: BoonContentProps) => {
 	);
 };
 
-const Trio = (props: Full) => {
-	const {exalted, evangelist, sentinel} = props;
+const Trio = (props: TrioProps) => {
+	const {id, exalted, evangelist, sentinel} = props;
 	return (
-		<IonAccordionGroup expand="inset">
+		<AccordionGroup id={id + "-triple-boon"}>
 			<IonAccordion value="exalted">
 				<IonItem slot="header" color="light" className="endAlign">
 					<IonLabel>Exalted Boons</IonLabel>
@@ -120,27 +123,27 @@ const Trio = (props: Full) => {
 				</IonItem>
 				<BoonContent {...sentinel} id="sentinel" />
 			</IonAccordion>
-		</IonAccordionGroup>
+		</AccordionGroup>
 	);
 };
 
 const Single = (props: SingleProps) => {
 	const {id, title, ...etc} = props;
 	return (
-		<IonAccordionGroup expand="inset">
+		<AccordionGroup id={id + "-singular-boon"}>
 			<IonAccordion value="exalted">
 				<IonItem slot="header" color="light" className="endAlign">
 					<IonLabel>{title}</IonLabel>
 				</IonItem>
-				<BoonContent {...etc} id={id} />
+				<BoonContent {...etc} id={id + "-singular"} />
 			</IonAccordion>
-		</IonAccordionGroup>
+		</AccordionGroup>
 	);
 };
 
 const BaseType = ({title, content}: {title: string, content: ReactNode}) => {
 	return (
-		<IonAccordionGroup expand="inset">
+		<AccordionGroup id={"base-type-" + title}>
 			<IonAccordion value={"type-"+title}>
 				<IonItem color="light" slot="header" className="endAlign">
 					<IonLabel color="tertiary">{title}</IonLabel>
@@ -150,7 +153,7 @@ const BaseType = ({title, content}: {title: string, content: ReactNode}) => {
 					{content}
 				</div>
 			</IonAccordion>
-		</IonAccordionGroup>
+		</AccordionGroup>
 	);
 };
 
@@ -227,7 +230,7 @@ export const Obediences = (props: ObedienceProps) => {
 	return (<>
 		<p>A number of feats exist that offer benefits to worshippers of a deity. These vary from faith to faith.</p>
 		<div className="constrained">
-			<IonAccordionGroup expand="inset">
+			<AccordionGroup id="obedience-benefits">
 				<IonAccordion value="basic">
 					<IonItem color="light" slot="header">
 						<IonLabel color="tertiary">Basic Obedience</IonLabel>
@@ -240,7 +243,7 @@ export const Obediences = (props: ObedienceProps) => {
 						</Ability>
 					</div>
 				</IonAccordion>
-			</IonAccordionGroup>
+			</AccordionGroup>
 			{fey ? (<>
 				{fey.source ? (
 					<p><strong>Sources</strong> <Link to={
@@ -248,7 +251,7 @@ export const Obediences = (props: ObedienceProps) => {
 					}>{fey.source} pg. {fey.sourcePage}</Link></p>
 				) : ""}
 				<p>{deity} offers boons through the <Link to="/feat/fey_obedience">Fey Obedience</Link> feat and the <Link to="/pclass/feysworn">Feysworn</Link> prestige class.</p>
-				<Single {...fey.simple} id="fey" title="Boons" />
+				<Single {...fey.simple} title="Boons" id="fey" />
 			</>) : ""}
 			{celestial ? (<>
 				{celestial.source ? (
@@ -257,7 +260,7 @@ export const Obediences = (props: ObedienceProps) => {
 					}>{celestial.source} pg. {celestial.sourcePage}</Link></p>
 				) : ""}
 				<p>{deity} offers boons through the <Link to="/feat/celestial_obedience">Celestial Obedience</Link> feat and the <Link to="/pclass/mystery_cultist">Mystery Cultist</Link> prestige class.</p>
-				<Single {...celestial.simple} id="celestial" title="Boons" />
+				<Single {...celestial.simple} title="Boons" id="celestial" />
 			</>) : ""}
 			{deific ? (<>
 				{deific.source ? (
@@ -266,7 +269,7 @@ export const Obediences = (props: ObedienceProps) => {
 					}>{deific.source} pg. {deific.sourcePage}</Link></p>
 				) : ""}
 				<p>{deity}{celestial ? " also" : ""} offers boons through the <Link to="/feat/deific_obedience">Deific Obedience</Link> feat and the <Link to="/pclass/exalted">Exalted</Link>, <Link to="/pclass/evangelist">Evangelist</Link>, and <Link to="/pclass/sentinel">Sentinel</Link> prestige classes.</p>
-				<Trio {...deific} />
+				<Trio {...deific} id="deific" />
 			</>) : ""}
 			{monitor ? (<>
 				{monitor.source ? (
@@ -275,7 +278,7 @@ export const Obediences = (props: ObedienceProps) => {
 					}>{monitor.source} pg. {monitor.sourcePage}</Link></p>
 				) : ""}
 				<p>{deity}{deific ? " also" : ""} offers boons through the <Link to="/feat/monitor_obedience">Monitor Obedience</Link> feat and the <Link to="/pclass/proctor">Proctor</Link> prestige class.</p>
-				<Single {...monitor.simple} id="celestial" title="Boons" />
+				<Single {...monitor.simple} title="Boons" id="monitor" />
 			</>) : ""}
 			{fiendish ? (<>
 				{fiendish.source ? (
@@ -284,7 +287,7 @@ export const Obediences = (props: ObedienceProps) => {
 					}>{fiendish.source} pg. {fiendish.sourcePage}</Link></p>
 				) : ""}
 				<p>{deity}{deific ? " also" : ""} offers {fiendish.simple ? "a limited amount of " : ""}boons through the <Link to="/feat/fiendish_obedience">Fiendish Obedience</Link> feat{fiendish.simple ? "" : " and its associated prestige classes"}.</p>
-				{fiendish.simple ? <Single {...fiendish.simple} id="fiendish" title="Simple Boons" /> : <Trio {...fiendish} />}
+				{fiendish.simple ? <Single {...fiendish.simple} title="Simple Boons" id="fiendish1" /> : <Trio {...fiendish} id="fiendish3" />}
 			</>) : ""}
 			{demonic ? (<>
 				{demonic.source ? (
@@ -293,11 +296,11 @@ export const Obediences = (props: ObedienceProps) => {
 					}>{demonic.source} pg. {demonic.sourcePage}</Link></p>
 				) : ""}
 				<p>{deity}{(deific || fiendish) ? " additionally" : ""} offers boons through the <Link to="/feat/demonic_obedience">Demonic Obedience</Link> feat and the <Link to="/pclass/demoniac">Demoniac</Link> prestige class.</p>
-				<Single {...demonic.simple} id="demonic" title="Boons" />
+				<Single {...demonic.simple} title="Boons" id="demonic" />
 			</>) : ""}
 			{type ? <Type type={type} /> : ""}
 			{info ? (
-				<IonAccordionGroup expand="inset">
+				<AccordionGroup id="deity-info">
 					<IonAccordion value="basic">
 						<IonItem color="light" slot="header">
 							<IonLabel color="tertiary">{info.title}</IonLabel>
@@ -306,7 +309,7 @@ export const Obediences = (props: ObedienceProps) => {
 							<Markdown>{info.content}</Markdown>
 						</div>
 					</IonAccordion>
-				</IonAccordionGroup>
+				</AccordionGroup>
 			) : ""}
 		</div>
 	</>);

@@ -20,6 +20,7 @@ import searchReducer, {SearchState} from './searchSlice';
 import displayTableReducer, {DisplayTableState} from './displayTableSlice';
 import bookmarksReducer, {BookmarkDB, BookmarkGroup, BookmarkState, Catalog} from './bookmarksSlice';
 import settingsReducer, {initialState as settings, SettingsState} from './settingsSlice';
+import accordionReducer, { AccordionState } from './accordionSlice';
 
 interface InitialAppState {
 	scroll: ScrollState
@@ -28,6 +29,7 @@ interface InitialAppState {
 	displayTable: DisplayTableState
 	bookmarks: BookmarkState
 	settings: SettingsState
+	accordion: AccordionState
 }
 
 const migrations = {
@@ -672,6 +674,10 @@ const migrations = {
 				catalog
 			}
 		};
+	},
+	33: (state: any) => {
+		// Add new slice
+		return {...state, accordion: {}};
 	}
 };
 
@@ -682,14 +688,15 @@ const reducerConfig = {
 	search: searchReducer,
 	displayTable: displayTableReducer,
 	bookmarks: bookmarksReducer,
-	settings: settingsReducer
+	settings: settingsReducer,
+	accordion: accordionReducer
 };
 const stateReconciler = (incomingState: any, originalState: any, reducedState: any, config: any) => {
 	return autoMergeLevel1(incomingState, originalState, reducedState, config);
 };
 const persistConfig: PersistConfig<InitialAppState> = {
 	key: 'root-pf-data',
-	version: 32,
+	version: 33,
 	storage,
 	stateReconciler,
 	migrate: createMigrate(migrations, { debug: false }),

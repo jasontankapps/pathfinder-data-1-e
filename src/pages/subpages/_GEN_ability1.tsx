@@ -1,5 +1,6 @@
-import {IonAccordionGroup,IonAccordion,IonItem,IonLabel,IonRippleEffect} from '@ionic/react';
+import {IonAccordion,IonItem,IonLabel,IonRippleEffect} from '@ionic/react';
 import DisplayTable from '../../components/DisplayTable';
+import AccordionGroup from '../../components/AccordionGroup';
 import Link from '../../components/Link';
 import Pair from '../../components/AbPair';
 import Ability from '../../components/Ability';
@@ -1941,7 +1942,7 @@ const _phrenic_amplifications = {title: "Phrenic Amplifications", topLink: ["Psy
 <li id="ability-phrenic_amplifications-fake-fn-4-target"><p><Link to="/source/heroes_of_golarion">Heroes of Golarion</Link> pg. 13 <InnerLink aria-label="Back to reference 4" id="backlink-ability-phrenic_amplifications-fake-fn-4" data-hash-target to="ability-phrenic_amplifications-fake-fn-4">↩</InnerLink> <InnerLink aria-label="Back to reference 4" id="backlink-ability-phrenic_amplifications-fake-fn-4.2" data-hash-target to="ability-phrenic_amplifications-fake-fn-4.2">↩<sup>2</sup></InnerLink> <InnerLink aria-label="Back to reference 4" id="backlink-ability-phrenic_amplifications-fake-fn-4.3" data-hash-target to="ability-phrenic_amplifications-fake-fn-4.3">↩<sup>3</sup></InnerLink> <InnerLink aria-label="Back to reference 4" id="backlink-ability-phrenic_amplifications-fake-fn-4.4" data-hash-target to="ability-phrenic_amplifications-fake-fn-4.4">↩<sup>4</sup></InnerLink></p></li>
 <li id="ability-phrenic_amplifications-fake-fn-5-target"><p>Occult Adventures pg. 62 <InnerLink aria-label="Back to reference 5" id="backlink-ability-phrenic_amplifications-fake-fn-5" data-hash-target to="ability-phrenic_amplifications-fake-fn-5">↩</InnerLink> <InnerLink aria-label="Back to reference 5" id="backlink-ability-phrenic_amplifications-fake-fn-5.2" data-hash-target to="ability-phrenic_amplifications-fake-fn-5.2">↩<sup>2</sup></InnerLink> <InnerLink aria-label="Back to reference 5" id="backlink-ability-phrenic_amplifications-fake-fn-5.3" data-hash-target to="ability-phrenic_amplifications-fake-fn-5.3">↩<sup>3</sup></InnerLink> <InnerLink aria-label="Back to reference 5" id="backlink-ability-phrenic_amplifications-fake-fn-5.4" data-hash-target to="ability-phrenic_amplifications-fake-fn-5.4">↩<sup>4</sup></InnerLink></p></li>
 </ol></section></div>};
-const _universal_path_abilities = {title: "Universal Path Abilities", topLink: ["Mythic Paths","rule/mythic_paths"], jsx: <div className="compilation"><div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="1st-Tier Universal Path Abilities"><IonItem color="light" slot="header"><IonLabel>1st-Tier Universal Path Abilities</IonLabel></IonItem><div slot="content">
+const _universal_path_abilities = {title: "Universal Path Abilities", topLink: ["Mythic Paths","rule/mythic_paths"], jsx: <div className="compilation"><div className="constrained"><AccordionGroup id="1st-Tier Universal Path Abilities"><IonAccordion value="1st-Tier Universal Path Abilities"><IonItem color="light" slot="header"><IonLabel>1st-Tier Universal Path Abilities</IonLabel></IonItem><div slot="content">
 <Ability id="mythicakitonianphysiology-akitonian-physiology-ex-fn1" icon={["power","down"]}>
 <Pair single id="mythicakitonianphysiology-akitonian-physiology-ex-fn1"><Link to="/mythic/akitonian_physiology">⮞</Link> Akitonian Physiology (Ex) <sup><InnerLink showBacklink="backlink-ability-universal_path_abilities-fake-fn-1" id="ability-universal_path_abilities-fake-fn-1" data-hash-target to="ability-universal_path_abilities-fake-fn-1-target">1</InnerLink></sup></Pair>
 <Pair title="Prerequisites">Gained mythic power via <Link to="/rule/doorway_to_the_red_star">Doorway to the Red Star</Link></Pair>
@@ -2088,8 +2089,8 @@ const _universal_path_abilities = {title: "Universal Path Abilities", topLink: [
 <Pair title="Ability">When acting in a surprise round, you can expend two uses of mythic power to take both a standard and a move action (or a full-round action) in the surprise round.</Pair>
 <Pair title="Special">This ability doesn't prevent you from being flat-footed before you have acted.</Pair>
 </Ability>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="3rd-Tier Universal Path Abilities"><IonItem color="light" slot="header"><IonLabel>3rd-Tier Universal Path Abilities</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="3rd-Tier Universal Path Abilities"><IonAccordion value="3rd-Tier Universal Path Abilities"><IonItem color="light" slot="header"><IonLabel>3rd-Tier Universal Path Abilities</IonLabel></IonItem><div slot="content">
 <Ability id="mythicbeyondmorality-beyond-morality-ex-fn4-16" icon={["power","def"]}>
 <Pair single id="mythicbeyondmorality-beyond-morality-ex-fn4-16"><Link to="/mythic/beyond_morality">⮞</Link> Beyond Morality (Ex) <sup><InnerLink showBacklink="backlink-ability-universal_path_abilities-fake-fn-4.16" id="ability-universal_path_abilities-fake-fn-4.16" data-hash-target to="ability-universal_path_abilities-fake-fn-4-target">4</InnerLink></sup></Pair>
 <Pair title="Prerequisites">3rd tier or higher</Pair>
@@ -2213,8 +2214,8 @@ const _universal_path_abilities = {title: "Universal Path Abilities", topLink: [
 <Pair title="At 9th tier">You can use this ability to create a <Link to="/discovery/grand_cognatogen">grand cognatogen</Link>.</Pair>
 <Pair title="Special">If you expend one additional use of mythic power when brewing the waters of contemplation, you gain the benefit of <Link to="/spell/tongues">tongues</Link> for as long as the cognatogen lasts.</Pair>
 </Ability>
-</div></IonAccordion></IonAccordionGroup></div>
-<div className="constrained"><IonAccordionGroup expand="inset"><IonAccordion value="6th-Tier Universal Path Abilities"><IonItem color="light" slot="header"><IonLabel>6th-Tier Universal Path Abilities</IonLabel></IonItem><div slot="content">
+</div></IonAccordion></AccordionGroup></div>
+<div className="constrained"><AccordionGroup id="6th-Tier Universal Path Abilities"><IonAccordion value="6th-Tier Universal Path Abilities"><IonItem color="light" slot="header"><IonLabel>6th-Tier Universal Path Abilities</IonLabel></IonItem><div slot="content">
 <Ability id="mythicfarwalker-farwalker-sp-fn12-10" icon={["magic"]}>
 <Pair single id="mythicfarwalker-farwalker-sp-fn12-10" flavor="The boundaries of the Material Plane mean little to you."><Link to="/mythic/farwalker">⮞</Link> Farwalker (Sp) <sup><InnerLink showBacklink="backlink-ability-universal_path_abilities-fake-fn-12.10" id="ability-universal_path_abilities-fake-fn-12.10" data-hash-target to="ability-universal_path_abilities-fake-fn-12-target">12</InnerLink></sup></Pair>
 <Pair title="Prerequisites">6th tier or higher</Pair>
@@ -2249,7 +2250,7 @@ const _universal_path_abilities = {title: "Universal Path Abilities", topLink: [
 <Pair title="Prerequisites">6th tier or higher</Pair>
 <Pair title="Ability">You can understand and speak any language, as the <Link to="/spell/tongues">tongues</Link> spell. If this ability is dispelled, you can resume it as a <strong className="hl">free action</strong>.</Pair>
 </Ability>
-</div></IonAccordion></IonAccordionGroup></div>
+</div></IonAccordion></AccordionGroup></div>
 <section data-footnotes><h3 id="ability-universal_path_abilities-label">Footnotes</h3><ol>
 <li id="ability-universal_path_abilities-fake-fn-1-target"><p><Link to="/source/mythic_realms">Mythic Realms</Link> pg. 9 <InnerLink aria-label="Back to reference 1" id="backlink-ability-universal_path_abilities-fake-fn-1" data-hash-target to="ability-universal_path_abilities-fake-fn-1">↩</InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-ability-universal_path_abilities-fake-fn-1.2" data-hash-target to="ability-universal_path_abilities-fake-fn-1.2">↩<sup>2</sup></InnerLink> <InnerLink aria-label="Back to reference 1" id="backlink-ability-universal_path_abilities-fake-fn-1.3" data-hash-target to="ability-universal_path_abilities-fake-fn-1.3">↩<sup>3</sup></InnerLink></p></li>
 <li id="ability-universal_path_abilities-fake-fn-2-target"><p><Link to="/source/distant_shores">Distant Shores</Link> pg. 12 <InnerLink aria-label="Back to reference 2" id="backlink-ability-universal_path_abilities-fake-fn-2" data-hash-target to="ability-universal_path_abilities-fake-fn-2">↩</InnerLink> <InnerLink aria-label="Back to reference 2" id="backlink-ability-universal_path_abilities-fake-fn-2.2" data-hash-target to="ability-universal_path_abilities-fake-fn-2.2">↩<sup>2</sup></InnerLink></p></li>
