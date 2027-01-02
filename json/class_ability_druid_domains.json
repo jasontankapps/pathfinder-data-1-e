@@ -250,7 +250,7 @@
 			"",
 			"::ab[Migrating Herd (Su)]{icon=magic-boost ability=\"When you summon an ‹monster/aurochs«, bison›, ‹monster/elephant«, mastodon›, ‹monster/horse›, ‹monster/pony›, or similar quadruped herbivore with a summoning spell, the duration of the spell is increased by 100% (this does not stack with ‹feat/Extend Spell›). The creature's land speed is increased by 10 feet.\"}",
 			"",
-			"::ab[Pounce (Ex)]{l=6 icon=power ability=\"You may use the ‹umr/pounce› special attack once per day.\" incrementPlain=\"You can use this~6~3\" incrementDesc=ability incrementEnd=\" times a day.\"}",
+			"::ab[Pounce (Ex)]{l=6 icon=power ability=\"You may use the ‹umr/pounce› special attack once per day.\" incrementUse=You~6~3}",
 			"",
 			"::spelllist[Domain Spells]{all=\"mount~chameleon stride~haste~aspect of the stag~control winds~find the path~whirlwind~animal shapes~world wave\"}"
 		]

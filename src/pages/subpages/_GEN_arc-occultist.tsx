@@ -79,9 +79,9 @@ const _battle_host = {title: "Battle Host", jsx: <><h2 id="arc-occultist-battle_
 <Pair hl title="Replaces">Aura sight</Pair>
 <Pair title="Gained">At 5th Level</Pair>
 <Pair title="Standard Action">Once per day, a battle host can call forth the spirit of a dead warrior who once owned his bonded item. This ability functions as <Link to="/spell/spiritual_ally">spiritual ally</Link>, using the battle host's occultist level as his caster level and his Intelligence modifier instead of his Wisdom modifier to determine the spell's effects.</Pair>
-<Pair title="At 9th Level">He can use this ability 2 times a day.</Pair>
-<Pair title="At 13th Level">He can use this action 3 times a day.</Pair>
-<Pair title="At 17th Level">He can use this ability 4 times a day.</Pair>
+<Pair title="At 9th Level">He can use this ability 2 times/day.</Pair>
+<Pair title="At 13th Level">He can use this ability 3 times/day.</Pair>
+<Pair title="At 17th Level">He can use this ability 4 times/day.</Pair>
 <Pair title="Special">Unlike the use of most spell-like abilities, this doesn't provoke an attack of opportunity.</Pair>
 </Ability>
 <Ability id="heroic-splendor-su" icon={["boost"]}>
@@ -89,9 +89,9 @@ const _battle_host = {title: "Battle Host", jsx: <><h2 id="arc-occultist-battle_
 <Pair hl title="Replaces">Outside contact</Pair>
 <Pair title="Gained">At 6th Level</Pair>
 <Pair title="Swift Action">Once a day, a battle host can grant himself a +4 insight bonus to Strength, Dexterity, or Constitution for 1 minute.</Pair>
-<Pair title="At 10th Level">He can use this ability 2 times a day.</Pair>
-<Pair title="At 14th Level">He can use this power 3 times a day.</Pair>
-<Pair title="At 18th Level">He can use this ability 4 times a day.</Pair>
+<Pair title="At 10th Level">He can use this ability 2 times/day.</Pair>
+<Pair title="At 14th Level">He can use this ability 3 times/day.</Pair>
+<Pair title="At 18th Level">He can use this ability 4 times/day.</Pair>
 <Pair title="Special">If he activates <em>heroic splendor</em> again before the duration expires, the new use of <em>heroic splendor</em> replaces the old use.</Pair>
 </Ability>
 </>};

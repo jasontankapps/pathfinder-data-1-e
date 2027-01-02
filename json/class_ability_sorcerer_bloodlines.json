@@ -1374,11 +1374,11 @@
 			"",
 			"::ab[Beguiling Voice (Ex)]{l=1 icon=magic-lower ability=\"You can use the sound of your voice to lull a target creature into taking no action. This ability acts as the ‹spell/daze› spell, except it is language-dependent, has a duration of 1 round, and affects a living creature whose Hit Dice do not exceed your sorcerer level.\" useMod=Charisma3}",
 			"",
-			"::ab[Fascinate (Ex)]{l=3 icon=power-select-lower ability=\"You gain the ability to use a Perform skill to cause one or more creatures to become fascinated with you. This acts as the ‹performance/fascinate› bardic perform ability, except the save DC is 10 + half your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day.\" incrementPlain=\"You may use this~3~5\" incrementDesc=ability incrementEnd=\" times per day.\"}",
+			"::ab[Fascinate (Ex)]{l=3 icon=power-select-lower ability=\"You gain the ability to use a Perform skill to cause one or more creatures to become fascinated with you. This acts as the ‹performance/fascinate› bardic perform ability, except the save DC is 10 + half your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day.\" incrementUse=You~3~5}",
 			"",
 			"::ab[Perfect Voice (Su)]{l=9 icon=power-boost order=ap ability=\"You understand all efforts to communicate through sound, and can make yourself understood to any creature able to understand language. You can speak to, and understand the speech of, any creature that understands at least one spoken language.\" passive=\"The save DCs of language-dependent spells you cast increase by +1.\"}",
 			"",
-			"::ab[Inspire (Sp)]{l=15 icon=magic flavor=\"Your artistic magic can inspire your allies to great accomplishments.\" ability=\"You can use ‹spell/greater heroism› as a spell-like ability once per day.\" incrementPlain=\"You may use this~15~2\" incrementDesc=ability incrementEnd=\" times per day.\"}",
+			"::ab[Inspire (Sp)]{l=15 icon=magic flavor=\"Your artistic magic can inspire your allies to great accomplishments.\" ability=\"You can use ‹spell/greater heroism› as a spell-like ability once per day.\" incrementUse=You~15~2}",
 			"",
 			"::ab[Grand Maestro (Su)]{l=20 icon=boost-def flavor=\"The power of pure magic music flows through you.\" ability=\"You cast any spell with a verbal component as if it had the ‹feat/Still Spell› metamagic feat applied to it, with no increase to the casting time or spell slot required to cast it.\" order=ap passive=\"You gain immunity to sonic damage and language-dependent spells.\"}"
 		]

@@ -97,13 +97,13 @@ const _avenging_beast = {title: "Avenging Beast", jsx: <><h2 id="arc-vigilante-a
 <Pair hl title="Replaces">Startling appearance, frightening appearance, stunning appearance</Pair>
 <Pair title="Gained">At 5th Level</Pair>
 <Pair title="Ability">Once per day, when in his vigilante identity, the avenging beast gains the ability to take on the shape of the animal represented by his animal mask. This ability functions identically to the <Link to="/class/druid">druid's</Link> <em>wild shape</em> ability, except the ability does not improve beyond functioning as <Link to="/spell/beast_shape_i">beast shape I</Link>. The avenging beast treats his vigilante level as his druid level for the purposes of this ability.</Pair>
-<Pair title="At 7th Level">He can use this 2 times a day.</Pair>
-<Pair title="At 9th Level">He can use this 3 times a day.</Pair>
-<Pair title="At 11th Level">He can use this 4 times a day.</Pair>
-<Pair title="At 13th Level">He can use this 5 times a day.</Pair>
-<Pair title="At 15th Level">He can use this 6 times a day.</Pair>
-<Pair title="At 17th Level">He can use this 7 times a day.</Pair>
-<Pair title="At 19th Level">He can use this 8 times a day.</Pair>
+<Pair title="At 7th Level">He can use this ability 2 times/day.</Pair>
+<Pair title="At 9th Level">He can use this ability 3 times/day.</Pair>
+<Pair title="At 11th Level">He can use this ability 4 times/day.</Pair>
+<Pair title="At 13th Level">He can use this ability 5 times/day.</Pair>
+<Pair title="At 15th Level">He can use this ability 6 times/day.</Pair>
+<Pair title="At 17th Level">He can use this ability 7 times/day.</Pair>
+<Pair title="At 19th Level">He can use this ability 8 times/day.</Pair>
 </Ability>
 <Ability id="wild-shape-su" extraClasses="subAbility" icon={["power"]}>
 <Pair single id="wild-shape-su">Wild Shape (Su)</Pair>

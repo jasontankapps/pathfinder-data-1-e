@@ -2113,9 +2113,9 @@ const _maestro = {title: "Maestro", jsx: <><h2 id="sorcbloodline-maestro-maestro
 <Pair single id="fascinate-ex">Fascinate (Ex)</Pair>
 <Pair title="Gained">At 3rd Level</Pair>
 <Pair title="Ability">You gain the ability to use a Perform skill to cause one or more creatures to become fascinated with you. This acts as the <Link to="/performance/fascinate">fascinate</Link> bardic perform ability, except the save DC is 10 + half your sorcerer level + your Charisma bonus, and it lasts 1 round/level. You may use this ability once per day.</Pair>
-<Pair title="At 8th Level">You may use this ability 2 times per day.</Pair>
-<Pair title="At 13th Level">You may use this ability 3 times per day.</Pair>
-<Pair title="At 18th Level">You may use this ability 4 times per day.</Pair>
+<Pair title="At 8th Level">You can use this ability 2 times/day.</Pair>
+<Pair title="At 13th Level">You can use this ability 3 times/day.</Pair>
+<Pair title="At 18th Level">You can use this ability 4 times/day.</Pair>
 </Ability>
 <Ability id="perfect-voice-su" icon={["power","boost"]}>
 <Pair single id="perfect-voice-su">Perfect Voice (Su)</Pair>
@@ -2127,8 +2127,8 @@ const _maestro = {title: "Maestro", jsx: <><h2 id="sorcbloodline-maestro-maestro
 <Pair single id="inspire-sp" flavor="Your artistic magic can inspire your allies to great accomplishments.">Inspire (Sp)</Pair>
 <Pair title="Gained">At 15th Level</Pair>
 <Pair title="Ability">You can use <Link to="/spell/greater_heroism">greater heroism</Link> as a spell-like ability once per day.</Pair>
-<Pair title="At 17th Level">You may use this ability 2 times per day.</Pair>
-<Pair title="At 19th Level">You may use this ability 3 times per day.</Pair>
+<Pair title="At 17th Level">You can use this ability 2 times/day.</Pair>
+<Pair title="At 19th Level">You can use this ability 3 times/day.</Pair>
 </Ability>
 <Ability id="grand-maestro-su" icon={["boost","def"]}>
 <Pair single id="grand-maestro-su" flavor="The power of pure magic music flows through you.">Grand Maestro (Su)</Pair>

@@ -252,10 +252,10 @@ const _plains = {title: "Plains", jsx: <><h2 id="druiddomain-plains-plains-domai
 <Pair single id="pounce-ex">Pounce (Ex)</Pair>
 <Pair title="Gained">At 6th Level</Pair>
 <Pair title="Ability">You may use the <Link to="/umr/pounce">pounce</Link> special attack once per day.</Pair>
-<Pair title="At 9th Level">You can use this ability 2 times a day.</Pair>
-<Pair title="At 12th Level">You can use this ability 3 times a day.</Pair>
-<Pair title="At 15th Level">You can use this ability 4 times a day.</Pair>
-<Pair title="At 18th Level">You can use this ability 5 times a day.</Pair>
+<Pair title="At 9th Level">You can use this ability 2 times/day.</Pair>
+<Pair title="At 12th Level">You can use this ability 3 times/day.</Pair>
+<Pair title="At 15th Level">You can use this ability 4 times/day.</Pair>
+<Pair title="At 18th Level">You can use this ability 5 times/day.</Pair>
 </Ability>
 <SpellList id="domain-spells" links={[[1,"mount","mount"],[2,"chameleon stride","chameleon_stride"],[3,"haste","haste"],[4,"aspect of the stag","aspect_of_the_stag"],[5,"control winds","control_winds"],[6,"find the path","find_the_path"],[7,"whirlwind","whirlwind"],[8,"animal shapes","animal_shapes"],[9,"world wave","world_wave"]]}>Domain Spells</SpellList>
 </>};

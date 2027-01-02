@@ -182,10 +182,10 @@ const _apocalypse = {hasJL:true,title: "Apocalypse", jsx: <><div className="jump
 <Pair single id="pass-the-torch-su">Pass the Torch (Su)</Pair>
 <Pair title="Usage">1 round/day per two oracle levels<ByLevelPop levels={[[2,1],[4,2],[6,3],[8,4],[10,5],[12,6],[14,7],[16,8],[18,9],[20,10]]} unit="round" postText="/day" /></Pair>
 <Pair title="Swift Action">Once per day, you can channel the energy of the apocalypse into your body, causing you to ignite. You take 1d4 points of fire damage when you activate this ability and again at the beginning of your turn until you end the effect. Any creature that begins its turn adjacent to you takes 1d6 points of fire damage as the fire spreads, plus 1 additional point of fire damage for each previous round you have had this ability active. For example, adjacent creatures take 1d6+5 points of damage if you have had this ability active for 5 rounds. You can end this ability as a <strong className="hl">free action</strong>.</Pair>
-<Pair title="At 5th Level">You can use this ability 2 times a day.</Pair>
-<Pair title="At 10th Level">You can use this ability 3 times a day.</Pair>
-<Pair title="At 15th Level">You can use this ability 4 times a day.</Pair>
-<Pair title="At 20th Level">You can use this ability 5 times a day.</Pair>
+<Pair title="At 5th Level">You can use this ability 2 times/day.</Pair>
+<Pair title="At 10th Level">You can use this ability 3 times/day.</Pair>
+<Pair title="At 15th Level">You can use this ability 4 times/day.</Pair>
+<Pair title="At 20th Level">You can use this ability 5 times/day.</Pair>
 </Ability>
 <Ability id="power-of-the-fallen-sp" icon={["magic"]}>
 <Pair single id="power-of-the-fallen-sp">Power of the Fallen (Sp)</Pair>

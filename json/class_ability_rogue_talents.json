@@ -1619,7 +1619,7 @@
 		"category": "R_Advanced Primary Sneak Attack Talents",
 		"topLink": [ "Advanced Rogue Talents", "ability/advanced_rogue_talents" ],
 		"description": [
-			"::ab{title=\"&L&Harrow Strike (Ex)&FN&\" icon=lower ability=\"Once per day while making a sneak attack against a creature, you can draw a random card from a ‹eq-misc/harrow deck› you own. If your attack hits, instead of dealing sneak attack damage as normal, you deal a number of points of ability damage equal to your number of sneak attack dice. The ability score damaged is the score affiliated with the suit of the harrow card drawn.\" incrementPlain=\"You can use~10~5\" incrementDesc=this incrementEnd=\" times/day.\"}"
+			"::ab{title=\"&L&Harrow Strike (Ex)&FN&\" icon=lower ability=\"Once per day while making a sneak attack against a creature, you can draw a random card from a ‹eq-misc/harrow deck› you own. If your attack hits, instead of dealing sneak attack damage as normal, you deal a number of points of ability damage equal to your number of sneak attack dice. The ability score damaged is the score affiliated with the suit of the harrow card drawn.\" incrementUse=You~10~5}"
 		],
 		"addenda": [ "sneakattack" ]
 	},

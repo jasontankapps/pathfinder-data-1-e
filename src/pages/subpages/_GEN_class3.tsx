@@ -2149,12 +2149,12 @@ const _paladin = {hasJL:true,title: "Paladin", jsx: <><div className="jumpList" 
 <p>In addition, while <em>smite evil</em> is in effect, you gain a deflection bonus equal to your Charisma modifier (if any) to your AC against attacks made by the target of the smite.</p>
 <p>The <em>smite evil</em> effect remains until the target of the smite is dead or the next time you rest and regain your uses of this ability.</p>
 </Pair>
-<Pair title="At 4th Level">You can smite 2 times a day.</Pair>
-<Pair title="At 7th Level">You can smite 3 times a day.</Pair>
-<Pair title="At 10th Level">You can smite 4 times a day.</Pair>
-<Pair title="At 13th Level">You can smite 5 times a day.</Pair>
-<Pair title="At 16th Level">You can smite 6 times a day.</Pair>
-<Pair title="At 19th Level">You can smite 7 times a day.</Pair>
+<Pair title="At 4th Level">You can smite 2 times/day.</Pair>
+<Pair title="At 7th Level">You can smite 3 times/day.</Pair>
+<Pair title="At 10th Level">You can smite 4 times/day.</Pair>
+<Pair title="At 13th Level">You can smite 5 times/day.</Pair>
+<Pair title="At 16th Level">You can smite 6 times/day.</Pair>
+<Pair title="At 19th Level">You can smite 7 times/day.</Pair>
 </Ability>
 <aside><p><strong className="hl" id="class-paladin-oaths" data-hash-target>Oaths:</strong> Optionally, a paladin may take <Link to="/ability/oaths">an oath</Link>. While all paladins have their own codes of conduct, either taught by an order, handed down from the gods, or inspired by personal conviction, an oathbound paladin devotes herself to a singular cause, which grants her additional powers but also gives further edicts she must follow. An oathbound paladin swears an oath to eradicate a certain kind of evil. This powerful oath gives her access to new spells and adds to or alters typical paladin abilities.</p>
 </aside><Ability id="divine-grace-su" icon={["def"]}>

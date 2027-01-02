@@ -840,8 +840,8 @@ const _witch_killer = {title: "Witch Killer", jsx: <><h2 id="arc-slayer-witch_ki
 <Pair hl title="Replaces">Slayer talent gained at 10th level</Pair>
 <Pair title="Gained">At 10th Level</Pair>
 <Pair title="Ability">Once per day when a witch killer observes a creature within 30 feet cast an arcane spell or use an arcane spell-like ability, he can use <Link to="/spell/foster_hatred">foster hatred</Link> on that character, or target one creature harmed by the arcane effect with <Link to="/spell/vengeful_outrage">vengeful outrage</Link>, identifying the caster as the enemy.</Pair>
-<Pair title="At 15th Level">He can use this ability 2 times a day.</Pair>
-<Pair title="At 20th Level">He can use this ability 3 times a day.</Pair>
+<Pair title="At 15th Level">He can use this ability 2 times/day.</Pair>
+<Pair title="At 20th Level">He can use this ability 3 times/day.</Pair>
 <Pair title="Special">The save DC is Charisma-based and uses the witch killer's slayer level as his caster level.</Pair>
 </Ability>
 </>};

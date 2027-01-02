@@ -1343,8 +1343,8 @@ const _harrow_strike = {title: "Harrow Strike", topLink: ["Advanced Rogue Talent
 <Ability id="harrow-strike-ex" icon={["lower"]}>
 <Pair single id="harrow-strike-ex">Harrow Strike (Ex)</Pair>
 <Pair title="Ability">Once per day while making a sneak attack against a creature, you can draw a random card from a <Link to="/eq-misc/harrow_deck">harrow deck</Link> you own. If your attack hits, instead of dealing sneak attack damage as normal, you deal a number of points of ability damage equal to your number of sneak attack dice. The ability score damaged is the score affiliated with the suit of the harrow card drawn.</Pair>
-<Pair title="At 15th Level">You can use this 2 times/day.</Pair>
-<Pair title="At 20th Level">You can use this 3 times/day.</Pair>
+<Pair title="At 15th Level">You can use this ability 2 times/day.</Pair>
+<Pair title="At 20th Level">You can use this ability 3 times/day.</Pair>
 </Ability>
 </>};
 const _improved_shadows_chill = {title: "Improved Shadow's Chill", topLink: ["Advanced Rogue Talents","ability/advanced_rogue_talents"], addenda: ["sneakattack"], jsx: <><p><strong>Sources</strong> <Link to="/source/blood_of_shadows">Blood of Shadows pg. 9</Link></p>

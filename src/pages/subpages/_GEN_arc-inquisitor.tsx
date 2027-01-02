@@ -217,9 +217,9 @@ const _faith_hunter = {title: "Faith Hunter", jsx: <><h2 id="arc-inquisitor-fait
 <Pair title="Choice">A faith hunter chooses a single alignment (such as chaotic evil, rather than simply chaotic or evil) that directly opposes her own along either the law/chaos axis or the good/evil axis (so a lawful good faith hunter can choose chaotic good, chaotic neutral, chaotic evil, neutral evil, or lawful evil, whereas a neutral good faith hunter can only choose chaotic evil, neutral evil, or lawful evil). Creatures of this alignment are her <strong>sworn enemies.</strong></Pair>
 <Pair title="Ability">She can detect creatures of the chosen alignment at will, functioning as <Link to="/spell/detect_evil">detect evil</Link>, except this ability works only on creatures and detects the specific alignment.</Pair>
 <Pair title="At 6th Level">Once per day as a <strong className="hl">swift action</strong>, a faith hunter can smite one foe she can see. If the foe is of the faith hunter's <em>sworn enemy</em> alignment, the faith hunter gains a +4 sacred bonus on attack rolls against that foe and a sacred bonus equal to half her inquisitor level on damage rolls made against the foe. Smites against targets of the faith hunter's <em>sworn enemy</em> alignment automatically bypass any DR the creature might possess. If the faith hunter targets a creature that is not of her <em>sworn enemy</em> alignment, the smite is wasted with no effect.</Pair>
-<Pair title="At 10th Level">A faith hunter can now smite 2 times a day.</Pair>
-<Pair title="At 14th Level">A faith hunter can now smite 3 times a day.</Pair>
-<Pair title="At 18th Level">A faith hunter can now smite 4 times a day.</Pair>
+<Pair title="At 10th Level">A faith hunter can now smite 2 times/day.</Pair>
+<Pair title="At 14th Level">A faith hunter can now smite 3 times/day.</Pair>
+<Pair title="At 18th Level">A faith hunter can now smite 4 times/day.</Pair>
 <Pair title="Special">The smite effect remains until the foe is dead or the next time the faith hunter rests and regains her uses of this ability. At 10th level and every 4 inquisitor levels thereafter, a faith hunter can smite her enemies one additional time per day, to a maximum of four times per day at 18th level. A faith hunter does not gain the justice or destruction judgments.</Pair>
 </Ability>
 <Ability id="enemy-revealed-su" icon={["lower"]}>

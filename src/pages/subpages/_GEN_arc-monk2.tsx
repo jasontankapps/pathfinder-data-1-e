@@ -1118,8 +1118,8 @@ const _serpent_fire_adept = {title: "Serpent-Fire Adept", jsx: <><h2 id="arc-mon
 <Pair hl title="Replaces">Wholeness of body</Pair>
 <Pair title="Gained">At 7th Level</Pair>
 <Pair title="Standard Action">Once per day, the serpent-fire adept can open multiple chakras at once. The round that she does this, she is required to make saving throws only to resist being overwhelmed by the highest chakra she opens, though the save DCs are increased by 5.</Pair>
-<Pair title="At 12th Level">She can now do this 2 times a day.</Pair>
-<Pair title="At 17th Level">She can now do this 3 times a day.</Pair>
+<Pair title="At 12th Level">She can use this ability 2 times/day.</Pair>
+<Pair title="At 17th Level">She can use this ability 3 times/day.</Pair>
 </Ability>
 <Ability id="chakra-mastery-ex" icon={["power"]}>
 <Pair single id="chakra-mastery-ex">Chakra Mastery (Ex)</Pair>
@@ -1166,8 +1166,8 @@ const _serpent_fire_adept_uc = {title: "Serpent-Fire Adept (Unchained)", topLink
 <Pair hl title="Replaces">8th-level ki power</Pair>
 <Pair title="Gained">At 7th Level</Pair>
 <Pair title="Standard Action">Once per day, the serpent-fire adept can open multiple chakras at once. The round that she does this, she is required to make saving throws only to resist being overwhelmed by the highest chakra she opens, though the save DCs are increased by 5.</Pair>
-<Pair title="At 12th Level">She can now do this 2 times a day.</Pair>
-<Pair title="At 17th Level">She can now do this 3 times a day.</Pair>
+<Pair title="At 12th Level">She can use this ability 2 times/day.</Pair>
+<Pair title="At 17th Level">She can use this ability 3 times/day.</Pair>
 </Ability>
 <Ability id="chakra-mastery-ex" icon={["power"]}>
 <Pair single id="chakra-mastery-ex">Chakra Mastery (Ex)</Pair>
